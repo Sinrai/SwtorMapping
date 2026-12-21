@@ -1,0 +1,1912 @@
+{
+  "zone_name": "Voss",
+  "zone_slug": "voss",
+  "region_zoom_threshold": 0,
+  "world_map": "map_world",
+  "maps": [
+    {
+      "name": "map_corrupted_field",
+      "image": "maps/map_corrupted_field.png",
+      "bounds": [
+        [
+          -17.90331268310547,
+          -79.08711242675781
+        ],
+        [
+          23.407012939453125,
+          -37.77678680419922
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_corrupted_field_tunnel_eastern",
+      "image": "maps/map_corrupted_field_tunnel_eastern.png",
+      "bounds": [
+        [
+          20.12253189086914,
+          -59.792903900146484
+        ],
+        [
+          39.41677474975586,
+          -40.498661041259766
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_corrupted_field_tunnel_southern",
+      "image": "maps/map_corrupted_field_tunnel_southern.png",
+      "bounds": [
+        [
+          -5.965522289276123,
+          -90.85325622558594
+        ],
+        [
+          10.862548828125,
+          -74.02519226074219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_agent",
+      "image": "maps/map_garage_imperial_airlock_agent.png",
+      "bounds": [
+        [
+          79.54674530029297,
+          -7.41923189163208
+        ],
+        [
+          91.58380889892578,
+          4.617831707000732
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_bounty",
+      "image": "maps/map_garage_imperial_airlock_bounty.png",
+      "bounds": [
+        [
+          108.4392318725586,
+          -7.406033039093018
+        ],
+        [
+          120.44989776611328,
+          4.60463285446167
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_inquisitor",
+      "image": "maps/map_garage_imperial_airlock_inquisitor.png",
+      "bounds": [
+        [
+          98.98458099365234,
+          -20.455270767211914
+        ],
+        [
+          110.99422454833984,
+          -8.44563102722168
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_warrior",
+      "image": "maps/map_garage_imperial_airlock_warrior.png",
+      "bounds": [
+        [
+          89.00240325927734,
+          -20.44901466369629
+        ],
+        [
+          101.00579071044922,
+          -8.44563102722168
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_lobby",
+      "image": "maps/map_garage_imperial_lobby.png",
+      "bounds": [
+        [
+          86.70471954345703,
+          -8.050220489501953
+        ],
+        [
+          113.30889129638672,
+          18.553951263427734
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_consular",
+      "image": "maps/map_garage_republic_airlock_consular.png",
+      "bounds": [
+        [
+          -101.03933715820312,
+          -20.46010398864746
+        ],
+        [
+          -89.02786254882812,
+          -8.44863510131836
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_knight",
+      "image": "maps/map_garage_republic_airlock_knight.png",
+      "bounds": [
+        [
+          -111.06794738769531,
+          -20.473140716552734
+        ],
+        [
+          -99.04345703125,
+          -8.448650360107422
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_smuggler",
+      "image": "maps/map_garage_republic_airlock_smuggler.png",
+      "bounds": [
+        [
+          -120.46327209472656,
+          -7.456993579864502
+        ],
+        [
+          -108.45149230957031,
+          4.554793834686279
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_trooper",
+      "image": "maps/map_garage_republic_airlock_trooper.png",
+      "bounds": [
+        [
+          -91.59541320800781,
+          -7.47221040725708
+        ],
+        [
+          -79.55319213867188,
+          4.570010662078857
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_lobby",
+      "image": "maps/map_garage_republic_lobby.png",
+      "bounds": [
+        [
+          -113.29840087890625,
+          -8.053821563720703
+        ],
+        [
+          -86.66848754882812,
+          18.576099395751953
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_h1r_interior_pass_through",
+      "image": "maps/map_h1g_h1r_interior_pass_through.png",
+      "bounds": [
+        [
+          -192.34420776367188,
+          -75.71377563476562
+        ],
+        [
+          -173.49075317382812,
+          -56.860321044921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_abandoned_gormak_outpost_08",
+      "image": "maps/map_h1g_interior_abandoned_gormak_outpost_08.png",
+      "bounds": [
+        [
+          -44.83666229248047,
+          -9.647615432739258
+        ],
+        [
+          -17.838275909423828,
+          17.350770950317383
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_abandoned_gormak_outpost_08_top",
+      "image": "maps/map_h1g_interior_abandoned_gormak_outpost_08_top.png",
+      "bounds": [
+        [
+          -50.19999313354492,
+          -13.310976028442383
+        ],
+        [
+          -27.289493560791016,
+          9.59952163696289
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_bounty_hunter_instance_03",
+      "image": "maps/map_h1g_interior_bounty_hunter_instance_03.png",
+      "bounds": [
+        [
+          -141.8585968017578,
+          -35.5582160949707
+        ],
+        [
+          -102.77433776855469,
+          3.526042938232422
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_dusk_squardon_camp_04",
+      "image": "maps/map_h1g_interior_dusk_squardon_camp_04.png",
+      "bounds": [
+        [
+          -207.7002410888672,
+          -45.727752685546875
+        ],
+        [
+          -174.9518585205078,
+          -12.9793701171875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_exchange_market_03",
+      "image": "maps/map_h1g_interior_exchange_market_03.png",
+      "bounds": [
+        [
+          -153.25543212890625,
+          81.74893951416016
+        ],
+        [
+          -128.34259033203125,
+          106.6617660522461
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_smuggler_instance_01",
+      "image": "maps/map_h1g_interior_smuggler_instance_01.png",
+      "bounds": [
+        [
+          -229.21478271484375,
+          41.55207824707031
+        ],
+        [
+          -209.28961181640625,
+          61.477264404296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_syndicate_hideout_10",
+      "image": "maps/map_h1g_interior_syndicate_hideout_10.png",
+      "bounds": [
+        [
+          -79.28199768066406,
+          -86.49078369140625
+        ],
+        [
+          -31.090314865112305,
+          -38.299102783203125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_trooper_instance_04",
+      "image": "maps/map_h1g_interior_trooper_instance_04.png",
+      "bounds": [
+        [
+          -259.7538146972656,
+          -48.73841094970703
+        ],
+        [
+          -220.0465087890625,
+          -9.031105041503906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1g_interior_warrior_instance_01",
+      "image": "maps/map_h1g_interior_warrior_instance_01.png",
+      "bounds": [
+        [
+          -61.747825622558594,
+          -23.183629989624023
+        ],
+        [
+          -44.30370330810547,
+          -5.739511489868164
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1r2_bronze_cave",
+      "image": "maps/map_h1r2_bronze_cave.png",
+      "bounds": [
+        [
+          -289.4415588378906,
+          86.06514739990234
+        ],
+        [
+          -271.3497009277344,
+          104.1570053100586
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1r2_interior_overrun_facility",
+      "image": "maps/map_h1r2_interior_overrun_facility.png",
+      "bounds": [
+        [
+          -224.24624633789062,
+          100.19802856445312
+        ],
+        [
+          -193.83013916015625,
+          130.6141357421875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1r2_interior_overrun_facility_top",
+      "image": "maps/map_h1r2_interior_overrun_facility_top.png",
+      "bounds": [
+        [
+          -202.44692993164062,
+          111.58908081054688
+        ],
+        [
+          -195.51071166992188,
+          118.52531433105469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2g_interior_h2g8_room2",
+      "image": "maps/map_h2g_interior_h2g8_room2.png",
+      "bounds": [
+        [
+          -233.63531494140625,
+          137.543701171875
+        ],
+        [
+          -216.84832763671875,
+          154.3306884765625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2g_interior_trooper_smuggler_public_02",
+      "image": "maps/map_h2g_interior_trooper_smuggler_public_02.png",
+      "bounds": [
+        [
+          44.22764587402344,
+          158.97958374023438
+        ],
+        [
+          78.51113891601562,
+          193.26309204101562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2g_interior_trooper_smuggler_public_03",
+      "image": "maps/map_h2g_interior_trooper_smuggler_public_03.png",
+      "bounds": [
+        [
+          56.267311096191406,
+          145.5590362548828
+        ],
+        [
+          101.49384307861328,
+          190.7855682373047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2r1_interior_tech_mono_01",
+      "image": "maps/map_h2r1_interior_tech_mono_01.png",
+      "bounds": [
+        [
+          -89.25051879882812,
+          187.5305633544922
+        ],
+        [
+          -71.76809692382812,
+          205.0129852294922
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2r1_interior_tech_mono_02",
+      "image": "maps/map_h2r1_interior_tech_mono_02.png",
+      "bounds": [
+        [
+          -142.24557495117188,
+          164.77337646484375
+        ],
+        [
+          -120.0876235961914,
+          186.93133544921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2r1_interior_tech_mono_03",
+      "image": "maps/map_h2r1_interior_tech_mono_03.png",
+      "bounds": [
+        [
+          -122.34439086914062,
+          140.3870849609375
+        ],
+        [
+          -103.83181762695312,
+          158.899658203125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2r2_damn_entrance_01",
+      "image": "maps/map_h2r2_damn_entrance_01.png",
+      "bounds": [
+        [
+          113.92880249023438,
+          262.9769287109375
+        ],
+        [
+          137.21340942382812,
+          286.26153564453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h2r2_interior_forgotten_ruins",
+      "image": "maps/map_h2r2_interior_forgotten_ruins.png",
+      "bounds": [
+        [
+          -194.5166015625,
+          202.83279418945312
+        ],
+        [
+          -135.4354248046875,
+          261.9139709472656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g10_interior",
+      "image": "maps/map_h3g10_interior.png",
+      "bounds": [
+        [
+          -15.11553955078125,
+          -315.2479248046875
+        ],
+        [
+          28.673126220703125,
+          -271.45928955078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g11_interior_02",
+      "image": "maps/map_h3g11_interior_02.png",
+      "bounds": [
+        [
+          29.0465087890625,
+          -306.7412109375
+        ],
+        [
+          61.941436767578125,
+          -273.8463134765625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g12_gormak_religious_cave_trooper_02",
+      "image": "maps/map_h3g12_gormak_religious_cave_trooper_02.png",
+      "bounds": [
+        [
+          44.59343338012695,
+          -273.55767822265625
+        ],
+        [
+          93.30049133300781,
+          -224.8506317138672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g8_interior_gormakhq_dungeon_and_battery_arena_hallway_05",
+      "image": "maps/map_h3g8_interior_gormakhq_dungeon_and_battery_arena_hallway_05.png",
+      "bounds": [
+        [
+          -77.48506927490234,
+          -277.59130859375
+        ],
+        [
+          -30.94622039794922,
+          -231.0524444580078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g_interior_rep_war_post_public_hall_01",
+      "image": "maps/map_h3g_interior_rep_war_post_public_hall_01.png",
+      "bounds": [
+        [
+          -103.36424255371094,
+          -172.9134979248047
+        ],
+        [
+          -49.09452819824219,
+          -118.64378356933594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g_interior_stronghold_imp_05",
+      "image": "maps/map_h3g_interior_stronghold_imp_05.png",
+      "bounds": [
+        [
+          5.044200897216797,
+          -273.6220397949219
+        ],
+        [
+          46.04916000366211,
+          -232.61709594726562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g_interior_stronghold_imp_05_mid",
+      "image": "maps/map_h3g_interior_stronghold_imp_05_mid.png",
+      "bounds": [
+        [
+          -39.0926628112793,
+          -268.05377197265625
+        ],
+        [
+          26.975452423095703,
+          -201.98565673828125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3g_interior_warrior_instance_04",
+      "image": "maps/map_h3g_interior_warrior_instance_04.png",
+      "bounds": [
+        [
+          -48.3242073059082,
+          -288.7850646972656
+        ],
+        [
+          -26.437549591064453,
+          -266.8984069824219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3r3_commando_outpost_cave_back",
+      "image": "maps/map_h3r3_commando_outpost_cave_back.png",
+      "bounds": [
+        [
+          -7.562552452087402,
+          -153.36021423339844
+        ],
+        [
+          13.666176795959473,
+          -132.13148498535156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h4g_interior_poi2_secret_bomb_dig_site_05",
+      "image": "maps/map_h4g_interior_poi2_secret_bomb_dig_site_05.png",
+      "bounds": [
+        [
+          42.98554229736328,
+          -53.801353454589844
+        ],
+        [
+          90.5065689086914,
+          -6.28032112121582
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2",
+      "image": "maps/map_h4g_interior_poi5a_imp_dark_heart_spy_hall2.png",
+      "bounds": [
+        [
+          208.47303771972656,
+          9.55151653289795
+        ],
+        [
+          240.1593475341797,
+          41.23781967163086
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+      "image": "maps/map_h4g_interior_poi5b_rep_dark_heart_entrance_hall.png",
+      "bounds": [
+        [
+          203.67469787597656,
+          0.017355918884277344
+        ],
+        [
+          228.9342803955078,
+          25.276939392089844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1",
+      "image": "maps/map_hub1.png",
+      "bounds": [
+        [
+          -284.16009521484375,
+          -66.60041809082031
+        ],
+        [
+          -27.213958740234375,
+          190.34571838378906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_scratchs_shop",
+      "image": "maps/map_hub1_int_scratchs_shop.png",
+      "bounds": [
+        [
+          -156.64004516601562,
+          97.14554595947266
+        ],
+        [
+          -152.56454467773438,
+          101.2210464477539
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_command_center",
+      "image": "maps/map_hub1_republic_command_center.png",
+      "bounds": [
+        [
+          -145.77915954589844,
+          59.42353820800781
+        ],
+        [
+          -139.4190216064453,
+          65.78369140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_spirit_world",
+      "image": "maps/map_hub1_spirit_world.png",
+      "bounds": [
+        [
+          -151.62564086914062,
+          5.374383926391602
+        ],
+        [
+          -131.6929931640625,
+          25.307016372680664
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2",
+      "image": "maps/map_hub2.png",
+      "bounds": [
+        [
+          -159.68460083007812,
+          37.851959228515625
+        ],
+        [
+          136.21322631835938,
+          333.7497863769531
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_int_imperialhouse_a_01",
+      "image": "maps/map_hub2_int_imperialhouse_a_01.png",
+      "bounds": [
+        [
+          -51.33970642089844,
+          148.11416625976562
+        ],
+        [
+          -48.77191162109375,
+          150.68197631835938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_int_imperialhouse_b_01",
+      "image": "maps/map_hub2_int_imperialhouse_b_01.png",
+      "bounds": [
+        [
+          -48.75551986694336,
+          142.77804565429688
+        ],
+        [
+          -43.15067672729492,
+          148.38290405273438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_int_lost_vault",
+      "image": "maps/map_hub2_int_lost_vault.png",
+      "bounds": [
+        [
+          -13.290752410888672,
+          191.15560913085938
+        ],
+        [
+          3.705514907836914,
+          208.15188598632812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_shield_bunker_interior",
+      "image": "maps/map_hub2_shield_bunker_interior.png",
+      "bounds": [
+        [
+          12.440780639648438,
+          225.62957763671875
+        ],
+        [
+          16.250019073486328,
+          229.43881225585938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_shrine_healing",
+      "image": "maps/map_hub2_shrine_healing.png",
+      "bounds": [
+        [
+          -238.69384765625,
+          169.03765869140625
+        ],
+        [
+          -159.10946655273438,
+          248.6220703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_shrine_healing_lower",
+      "image": "maps/map_hub2_shrine_healing_lower.png",
+      "bounds": [
+        [
+          -207.05874633789062,
+          232.511474609375
+        ],
+        [
+          -175.52737426757812,
+          264.0428466796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_shrine_healing_upper",
+      "image": "maps/map_hub2_shrine_healing_upper.png",
+      "bounds": [
+        [
+          -203.60406494140625,
+          192.36837768554688
+        ],
+        [
+          -180.34823608398438,
+          215.62423706054688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3",
+      "image": "maps/map_hub3.png",
+      "bounds": [
+        [
+          -93.69499969482422,
+          -275.69659423828125
+        ],
+        [
+          120.9959945678711,
+          -61.00560760498047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_int_gormak_cave_settlement",
+      "image": "maps/map_hub3_int_gormak_cave_settlement.png",
+      "bounds": [
+        [
+          32.46259307861328,
+          -71.86975860595703
+        ],
+        [
+          46.31285858154297,
+          -58.019493103027344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_int_inquisitor_instance_spirit",
+      "image": "maps/map_hub3_int_inquisitor_instance_spirit.png",
+      "bounds": [
+        [
+          -128.43289184570312,
+          -127.83698272705078
+        ],
+        [
+          -107.3219223022461,
+          -106.72602081298828
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_int_rep_med_center_03",
+      "image": "maps/map_hub3_int_rep_med_center_03.png",
+      "bounds": [
+        [
+          78.03938293457031,
+          -81.12213134765625
+        ],
+        [
+          82.96762084960938,
+          -76.19390869140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_rep_war_post_public_backcave",
+      "image": "maps/map_hub3_rep_war_post_public_backcave.png",
+      "bounds": [
+        [
+          -70.30610656738281,
+          -215.971923828125
+        ],
+        [
+          -46.368412017822266,
+          -192.03424072265625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4",
+      "image": "maps/map_hub4.png",
+      "bounds": [
+        [
+          -7.6104888916015625,
+          -150.30458068847656
+        ],
+        [
+          269.960693359375,
+          127.26661682128906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_cave_passthru",
+      "image": "maps/map_hub4_cave_passthru.png",
+      "bounds": [
+        [
+          -121.0126724243164,
+          216.4248046875
+        ],
+        [
+          -90.34215545654297,
+          247.0953369140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_agent",
+      "image": "maps/map_hub4_dark_heart_agent.png",
+      "bounds": [
+        [
+          239.82969665527344,
+          -2.1243324279785156
+        ],
+        [
+          294.1240234375,
+          52.17000961303711
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_bounty_hunter",
+      "image": "maps/map_hub4_dark_heart_bounty_hunter.png",
+      "bounds": [
+        [
+          229.07516479492188,
+          14.45969009399414
+        ],
+        [
+          247.65911865234375,
+          33.043643951416016
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_consular",
+      "image": "maps/map_hub4_dark_heart_consular.png",
+      "bounds": [
+        [
+          205.78192138671875,
+          23.895532608032227
+        ],
+        [
+          238.4073486328125,
+          56.520957946777344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_inquisitor",
+      "image": "maps/map_hub4_dark_heart_inquisitor.png",
+      "bounds": [
+        [
+          230.1676025390625,
+          11.123916625976562
+        ],
+        [
+          240.287353515625,
+          21.243682861328125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_knight",
+      "image": "maps/map_hub4_dark_heart_knight.png",
+      "bounds": [
+        [
+          200.61257934570312,
+          22.100940704345703
+        ],
+        [
+          215.26290893554688,
+          36.75127410888672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_smuggler",
+      "image": "maps/map_hub4_dark_heart_smuggler.png",
+      "bounds": [
+        [
+          188.1937255859375,
+          13.952655792236328
+        ],
+        [
+          208.45684814453125,
+          34.215789794921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dark_heart_warrior",
+      "image": "maps/map_hub4_dark_heart_warrior.png",
+      "bounds": [
+        [
+          202.57809448242188,
+          23.58348846435547
+        ],
+        [
+          223.80416870117188,
+          44.80957794189453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_gormak_shaman_ritual_grounds",
+      "image": "maps/map_hub4_gormak_shaman_ritual_grounds.png",
+      "bounds": [
+        [
+          -84.44806671142578,
+          -129.81680297851562
+        ],
+        [
+          -56.51586151123047,
+          -101.88459014892578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_imp_lookout1",
+      "image": "maps/map_hub4_imp_lookout1.png",
+      "bounds": [
+        [
+          123.68582153320312,
+          73.14520263671875
+        ],
+        [
+          125.98321533203125,
+          75.44259643554688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_imp_lookout2",
+      "image": "maps/map_hub4_imp_lookout2.png",
+      "bounds": [
+        [
+          117.6380844116211,
+          80.93448638916016
+        ],
+        [
+          120.29351043701172,
+          83.58991241455078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_int_rep_houseb",
+      "image": "maps/map_hub4_int_rep_houseb.png",
+      "bounds": [
+        [
+          130.31492614746094,
+          -18.87636947631836
+        ],
+        [
+          134.3336639404297,
+          -14.85763168334961
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_spirit_world_dark_heart",
+      "image": "maps/map_hub4_spirit_world_dark_heart.png",
+      "bounds": [
+        [
+          230.16671752929688,
+          -5.485199451446533
+        ],
+        [
+          255.11105346679688,
+          19.459121704101562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_spirit_world_datacron_cave",
+      "image": "maps/map_hub4_spirit_world_datacron_cave.png",
+      "bounds": [
+        [
+          206.76876831054688,
+          77.53047943115234
+        ],
+        [
+          222.6494140625,
+          93.41112518310547
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_the_dead_hollow",
+      "image": "maps/map_hub4_the_dead_hollow.png",
+      "bounds": [
+        [
+          150.5201416015625,
+          -6.659065246582031
+        ],
+        [
+          158.49526977539062,
+          1.3160653114318848
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_h1g_group_content_room1b",
+      "image": "maps/map_int_h1g_group_content_room1b.png",
+      "bounds": [
+        [
+          -71.41091918945312,
+          6.527174949645996
+        ],
+        [
+          -48.3797607421875,
+          29.558334350585938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_proving_grounds",
+      "image": "maps/map_proving_grounds.png",
+      "bounds": [
+        [
+          -259.2513427734375,
+          217.7709197998047
+        ],
+        [
+          -209.95391845703125,
+          267.068359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_shield_bunker",
+      "image": "maps/map_shield_bunker.png",
+      "bounds": [
+        [
+          -4.093650817871094,
+          220.06353759765625
+        ],
+        [
+          24.60906219482422,
+          248.7662353515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_deadhollow_hall_entrance",
+      "image": "maps/map_voss_creepycave_deadhollow_hall_entrance.png",
+      "bounds": [
+        [
+          189.94277954101562,
+          -47.538692474365234
+        ],
+        [
+          220.10385131835938,
+          -17.377620697021484
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_fissure_main_01",
+      "image": "maps/map_voss_creepycave_fissure_main_01.png",
+      "bounds": [
+        [
+          68.60891723632812,
+          46.26826858520508
+        ],
+        [
+          88.07269287109375,
+          65.7320556640625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_grellik_main",
+      "image": "maps/map_voss_creepycave_grellik_main.png",
+      "bounds": [
+        [
+          147.5453338623047,
+          -44.717437744140625
+        ],
+        [
+          174.7532196044922,
+          -17.509567260742188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_grim_main",
+      "image": "maps/map_voss_creepycave_grim_main.png",
+      "bounds": [
+        [
+          155.3271942138672,
+          38.31260681152344
+        ],
+        [
+          176.7409210205078,
+          59.726348876953125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_kerrianslair_room_main_01",
+      "image": "maps/map_voss_creepycave_kerrianslair_room_main_01.png",
+      "bounds": [
+        [
+          114.29341125488281,
+          -9.679696083068848
+        ],
+        [
+          144.5522918701172,
+          20.579193115234375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_natural_main_01",
+      "image": "maps/map_voss_creepycave_natural_main_01.png",
+      "bounds": [
+        [
+          157.00350952148438,
+          -20.821659088134766
+        ],
+        [
+          176.6029052734375,
+          -1.2222614288330078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_vile_main_01",
+      "image": "maps/map_voss_creepycave_vile_main_01.png",
+      "bounds": [
+        [
+          140.1519775390625,
+          23.365795135498047
+        ],
+        [
+          162.99658203125,
+          46.21039962768555
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_creepycave_vorantiki_main_03",
+      "image": "maps/map_voss_creepycave_vorantiki_main_03.png",
+      "bounds": [
+        [
+          49.52971649169922,
+          -1.9791717529296875
+        ],
+        [
+          93.5353012084961,
+          42.02641296386719
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_h1g_lord_fulminiss",
+      "image": "maps/map_voss_h1g_lord_fulminiss.png",
+      "bounds": [
+        [
+          -246.8006591796875,
+          -66.28858947753906
+        ],
+        [
+          -221.59716796875,
+          -41.085113525390625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_naturalcave_beast_hall_02",
+      "image": "maps/map_voss_naturalcave_beast_hall_02.png",
+      "bounds": [
+        [
+          -85.72476196289062,
+          272.578125
+        ],
+        [
+          -68.56832885742188,
+          289.73455810546875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_naturalcave_bestiary",
+      "image": "maps/map_voss_naturalcave_bestiary.png",
+      "bounds": [
+        [
+          66.59403991699219,
+          -173.2225799560547
+        ],
+        [
+          124.66670227050781,
+          -115.14991760253906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_naturalcave_mausoleum_main",
+      "image": "maps/map_voss_naturalcave_mausoleum_main.png",
+      "bounds": [
+        [
+          -141.9582977294922,
+          -9.488578796386719
+        ],
+        [
+          -124.50056457519531,
+          7.969146728515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_naturalcave_predator1_hall_03",
+      "image": "maps/map_voss_naturalcave_predator1_hall_03.png",
+      "bounds": [
+        [
+          -246.57550048828125,
+          -15.931795120239258
+        ],
+        [
+          -222.1497802734375,
+          8.493925094604492
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_naturalcave_predator2_hall_01",
+      "image": "maps/map_voss_naturalcave_predator2_hall_01.png",
+      "bounds": [
+        [
+          -194.35238647460938,
+          -73.40049743652344
+        ],
+        [
+          -171.68685913085938,
+          -50.73497009277344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_voss_naturalcave_ruin01_hall_main_01",
+      "image": "maps/map_voss_naturalcave_ruin01_hall_main_01.png",
+      "bounds": [
+        [
+          -150.81272888183594,
+          5.005714416503906
+        ],
+        [
+          -130.27635192871094,
+          25.54207992553711
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska",
+      "image": "maps/map_vosska.png",
+      "bounds": [
+        [
+          -48.32923889160156,
+          -43.43260955810547
+        ],
+        [
+          67.63269805908203,
+          72.52932739257812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_alien_enclave_consular",
+      "image": "maps/map_vosska_alien_enclave_consular.png",
+      "bounds": [
+        [
+          -26.541893005371094,
+          0.29700422286987305
+        ],
+        [
+          -21.650306701660156,
+          5.188588619232178
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_impembassy",
+      "image": "maps/map_vosska_impembassy.png",
+      "bounds": [
+        [
+          -13.313414573669434,
+          28.48519515991211
+        ],
+        [
+          -8.827784538269043,
+          32.9708251953125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_int_republic_hub_generic_01",
+      "image": "maps/map_vosska_int_republic_hub_generic_01.png",
+      "bounds": [
+        [
+          -18.2281436920166,
+          -32.7230110168457
+        ],
+        [
+          -15.944055557250977,
+          -30.438922882080078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_neutral_hub_generic_01",
+      "image": "maps/map_vosska_neutral_hub_generic_01.png",
+      "bounds": [
+        [
+          -29.862464904785156,
+          16.39464569091797
+        ],
+        [
+          -25.926136016845703,
+          20.330978393554688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_proper_generic_06",
+      "image": "maps/map_vosska_proper_generic_06.png",
+      "bounds": [
+        [
+          15.042811393737793,
+          -35.608848571777344
+        ],
+        [
+          18.953388214111328,
+          -31.698272705078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_proper_poi10_bountyhunter_govt_court",
+      "image": "maps/map_vosska_proper_poi10_bountyhunter_govt_court.png",
+      "bounds": [
+        [
+          17.30221176147461,
+          -18.915834426879883
+        ],
+        [
+          21.32707977294922,
+          -14.890966415405273
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_proper_poi8_meeting_hall",
+      "image": "maps/map_vosska_proper_poi8_meeting_hall.png",
+      "bounds": [
+        [
+          3.782719850540161,
+          -18.078649520874023
+        ],
+        [
+          7.740618705749512,
+          -14.12075138092041
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_proper_poi9_spy_shrine",
+      "image": "maps/map_vosska_proper_poi9_spy_shrine.png",
+      "bounds": [
+        [
+          7.846864700317383,
+          -26.166894912719727
+        ],
+        [
+          11.775854110717773,
+          -22.237905502319336
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_rep_vehicle_hangar_02",
+      "image": "maps/map_vosska_rep_vehicle_hangar_02.png",
+      "bounds": [
+        [
+          -10.925477981567383,
+          -1.1800673007965088
+        ],
+        [
+          -5.611743927001953,
+          4.1336669921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_republic_hub_generic_04",
+      "image": "maps/map_vosska_republic_hub_generic_04.png",
+      "bounds": [
+        [
+          -33.705322265625,
+          -16.600372314453125
+        ],
+        [
+          -29.692779541015625,
+          -12.587830543518066
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_senator_evrans_office",
+      "image": "maps/map_vosska_senator_evrans_office.png",
+      "bounds": [
+        [
+          -19.97869873046875,
+          19.549114227294922
+        ],
+        [
+          -15.453327178955078,
+          24.074485778808594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_tower_of_prophecy_level_2",
+      "image": "maps/map_vosska_tower_of_prophecy_level_2.png",
+      "bounds": [
+        [
+          31.756120681762695,
+          5.843906402587891
+        ],
+        [
+          55.67668151855469,
+          29.76446533203125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vosska_tower_of_prophecy_lobby",
+      "image": "maps/map_vosska_tower_of_prophecy_lobby.png",
+      "bounds": [
+        [
+          34.61393737792969,
+          12.088701248168945
+        ],
+        [
+          46.040733337402344,
+          23.5154972076416
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_world",
+      "image": "maps/map_world.png",
+      "bounds": [
+        [
+          -292.463623046875,
+          -287.44921875
+        ],
+        [
+          306.05841064453125,
+          311.07281494140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ]
+}

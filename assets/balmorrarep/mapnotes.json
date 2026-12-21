@@ -1,0 +1,167 @@
+[
+  {
+    "name": "to_okara_droid_factory_main_level.mpn",
+    "type": "maplink",
+    "position": [-97.1140975952, 175.520294189],
+    "angle": -180,
+    "level": 0,
+    "target_level": 1
+  },
+  {
+    "name": "to_computer_control_center.mpn",
+    "type": "maplink",
+    "position": [-97.1083984375, 175.726806641],
+    "angle": 0,
+    "level": 1,
+    "target_level": 0
+  },
+  {
+    "name": "to_okara_droid_factory_main_level.mpn",
+    "type": "maplink",
+    "position": [-110.298797607, 167.546798706],
+    "angle": 0,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_power_generator.mpn",
+    "type": "maplink",
+    "position": [-109.923400879, 167.554000854],
+    "angle": -90,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_okara_droid_factory_main_level.mpn",
+    "type": "maplink",
+    "position": [-116.79599762, 161.545700073],
+    "angle": -90.382797,
+    "level": 0,
+    "target_level": -2
+  },
+  {
+    "name": "to_assembly_line.mpn",
+    "type": "maplink",
+    "position": [-117.181098938, 161.537704468],
+    "angle": -90,
+    "level": -2,
+    "target_level": 0
+  },
+  {
+    "name": "to_okara_droid_factory_main_level.mpn",
+    "type": "maplink",
+    "position": [-112.730499268, 157.140304565],
+    "angle": -90,
+    "level": -3,
+    "target_level": 0
+  },
+  {
+    "name": "to_research_and_development.mpn",
+    "type": "maplink",
+    "position": [-112.365097046, 158.037994385],
+    "angle": 1.9e-05,
+    "level": 0,
+    "target_level": -3
+  },
+  {
+    "name": "to_outpost_victory.mpn",
+    "type": "maplink",
+    "position": [49.5569992065, 192.635803223],
+    "angle": -136.257004,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_gorinth_plateau.mpn",
+    "type": "maplink",
+    "position": [49.3151016235, 192.997695923],
+    "angle": 44.7826,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_command_center.mpn",
+    "type": "maplink",
+    "position": [45.8628997803, 189.804397583],
+    "angle": -89.508598,
+    "level": 0,
+    "target_level": -2
+  },
+  {
+    "name": "to_gorinth_plateau.mpn",
+    "type": "maplink",
+    "position": [44.9860992432, 189.768493652],
+    "angle": 89.986603,
+    "level": -2,
+    "target_level": 0
+  },
+  {
+    "name": "to_bugtown.mpn",
+    "type": "maplink",
+    "position": [7.66239976883, -49.648601532],
+    "angle": 90.4058,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_farnel_research_facility.mpn",
+    "type": "maplink",
+    "position": [8.42840003967, -49.6651992798],
+    "angle": -89.223396,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "wnkdest_gorinth_brig.mpn",
+    "type": "elevator",
+    "position": [15.356300354, 209.960403442],
+    "angle": 0,
+    "level": -3,
+    "target_level": 0
+  },
+  {
+    "name": "wnkdest_gorinth_brig_lower_level.mpn",
+    "type": "elevator",
+    "position": [15.3929004669, 209.996200562],
+    "angle": 0,
+    "level": 0,
+    "target_level": -3
+  },
+  {
+    "name": "wnkdest_camp_vigil_access_corridor.mpn",
+    "type": "elevator",
+    "position": [-42.3721008301, 103.058700562],
+    "angle": 0,
+    "level": 1,
+    "target_level": 0
+  },
+  {
+    "name": "wnkdest_camp_vigil.mpn",
+    "type": "elevator",
+    "position": [-42.3656997681, 103.076301575],
+    "angle": 0,
+    "level": 0,
+    "target_level": 1
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [-119.121002197, 149.834701538],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [-22.316400528, 123.154998779],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [144.895996094, 75.4300003052],
+    "angle": 0,
+    "level": 0
+  }
+]

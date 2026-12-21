@@ -1,0 +1,279 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #f3f3f3;
+}
+
+#sidebar {
+  width: 360px;
+  min-width: 360px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  box-sizing: border-box;
+  background: #1b1d21;
+  border-right: 1px solid #2c3138;
+  overflow: hidden;
+}
+
+#map {
+  flex: 1;
+  height: 100%;
+  background: #000;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sidebar-header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.sidebar-subtitle,
+.muted,
+.status-text {
+  margin: 4px 0 0;
+  color: #aeb6c2;
+  font-size: 12px;
+}
+
+.viewer-link {
+  color: #8ec8ff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.panel {
+  background: #24282e;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #c5ced9;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #c5ced9;
+}
+
+.field + .field {
+  margin-top: 8px;
+}
+
+.field input,
+.field select,
+.inspector input,
+.inspector select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #15171b;
+  color: #f3f3f3;
+  border: 1px solid #3a414b;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 13px;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.tab-btn,
+.primary-btn,
+.danger-btn,
+.secondary-btn {
+  appearance: none;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 7px 8px;
+  background: #2c3138;
+  color: #d7dee8;
+}
+
+.tab-btn.is-active {
+  background: #f1f3f4;
+  color: #202124;
+  font-weight: 600;
+}
+
+.item-list {
+  flex: 1;
+  min-height: 120px;
+  overflow: auto;
+  background: #15171b;
+  border: 1px solid #2c3138;
+  border-radius: 6px;
+}
+
+.item-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-bottom: 1px solid #2c3138;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.item-row:hover,
+.item-row.is-selected {
+  background: #2a313a;
+}
+
+.item-name {
+  font-size: 13px;
+}
+
+.item-meta {
+  font-size: 11px;
+  color: #9aa6b5;
+}
+
+.inspector .field {
+  margin-top: 8px;
+}
+
+.inspector-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.primary-btn {
+  background: #3d8bfd;
+  color: #fff;
+  padding: 8px 10px;
+}
+
+.primary-btn:disabled {
+  background: #3c4654;
+  color: #9aa6b5;
+  cursor: default;
+}
+
+.secondary-btn {
+  background: #3c4043;
+  color: #fff;
+  padding: 7px 10px;
+}
+
+.danger-btn {
+  background: #a33b3b;
+  color: #fff;
+  padding: 7px 10px;
+}
+
+.sidebar-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.region-highlight {
+  pointer-events: none;
+}
+
+.mapnote-icon {
+  background: transparent;
+  border: none;
+}
+
+.mapnote-icon-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.mapnote-icon-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transform-origin: center center;
+}
+
+.mapnote-icon.is-selected .mapnote-icon-inner {
+  outline: 2px solid #f1c40f;
+  outline-offset: 1px;
+  border-radius: 4px;
+}
+
+.level-switcher {
+  background: rgba(20, 20, 22, 0.95);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.level-switcher-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.level-btn {
+  appearance: none;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: #3c4043;
+  color: #ffffff;
+  font-size: 14px;
+  height: 30px;
+  width: 30px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.level-btn.is-active {
+  background: #f1f3f4;
+  color: #202124;
+  font-weight: 600;
+}
+
+.coords-control {
+  background: rgba(32, 32, 36, 0.9);
+  color: #f3f3f3;
+  padding: 8px 10px;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  white-space: pre;
+}

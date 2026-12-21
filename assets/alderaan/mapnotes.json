@@ -1,0 +1,58 @@
+[
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [237.067001343, 59.2591018677],
+    "angle": -73.620697,
+    "level": 0
+  },
+  {
+    "name": "to_hub5.mpn",
+    "type": "maplink",
+    "position": [236.043395996, 58.9548988342],
+    "angle": 107.023003,
+    "level": 0
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [-25.2138996124, 158.947097778],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [171.503494263, 118.91570282],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [260.005615234, 129.690002441],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [246.94430542, -200.132202148],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [212.961898804, -11.4093999863],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [68.307800293, -21.0167007446],
+    "angle": 0,
+    "level": 0
+  }
+]

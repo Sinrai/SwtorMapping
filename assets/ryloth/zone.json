@@ -2,6 +2,7 @@
   "zone_name": "Ryloth",
   "zone_slug": "ryloth",
   "region_zoom_threshold": 3,
+  "world_map": "world_map",
   "maps": [
     {
       "name": "city_exterior",

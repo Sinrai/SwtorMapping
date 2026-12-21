@@ -1,0 +1,213 @@
+{
+  "zone_name": "Ziost",
+  "zone_slug": "ziost",
+  "region_zoom_threshold": 1,
+  "world_map": "map_ziost_world",
+  "maps": [
+    {
+      "name": "map_admin",
+      "image": "maps/map_admin.png",
+      "bounds": [
+        [
+          206.19891357421875,
+          46.94611358642578
+        ],
+        [
+          211.94989013671875,
+          52.69709014892578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_area1",
+      "image": "maps/map_area1.png",
+      "bounds": [
+        [
+          166.60324096679688,
+          36.76445007324219
+        ],
+        [
+          220.95535278320312,
+          91.11654663085938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": -1,
+      "hidden": false
+    },
+    {
+      "name": "map_area1_landing",
+      "image": "maps/map_area1_landing.png",
+      "bounds": [
+        [
+          53.76170349121094,
+          -115.73539733886719
+        ],
+        [
+          128.64549255371094,
+          -40.85160827636719
+        ]
+      ],
+      "level": 0,
+      "draw_priority": -1,
+      "hidden": false
+    },
+    {
+      "name": "map_area2",
+      "image": "maps/map_area2.png",
+      "bounds": [
+        [
+          -65.95719909667969,
+          -134.3625946044922
+        ],
+        [
+          35.618797302246094,
+          -32.78660202026367
+        ]
+      ],
+      "level": 0,
+      "draw_priority": -1,
+      "hidden": false
+    },
+    {
+      "name": "map_area4",
+      "image": "maps/map_area4.png",
+      "bounds": [
+        [
+          36.42970275878906,
+          -67.13310241699219
+        ],
+        [
+          149.8737030029297,
+          46.31089782714844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": -1,
+      "hidden": false
+    },
+    {
+      "name": "map_armory",
+      "image": "maps/map_armory.png",
+      "bounds": [
+        [
+          196.5071258544922,
+          72.04792785644531
+        ],
+        [
+          202.2894744873047,
+          77.83027648925781
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_cantina",
+      "image": "maps/map_cantina.png",
+      "bounds": [
+        [
+          17.10993194580078,
+          -90.50849914550781
+        ],
+        [
+          25.36066436767578,
+          -82.25776672363281
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_medbay",
+      "image": "maps/map_medbay.png",
+      "bounds": [
+        [
+          5.097080230712891,
+          -82.21922302246094
+        ],
+        [
+          7.286319732666016,
+          -80.02998352050781
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_security_center",
+      "image": "maps/map_security_center.png",
+      "bounds": [
+        [
+          8.274675369262695,
+          -71.4074478149414
+        ],
+        [
+          14.813108444213867,
+          -64.86901092529297
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vehicle_bay_01",
+      "image": "maps/map_vehicle_bay_01.png",
+      "bounds": [
+        [
+          178.14329528808594,
+          61.87999725341797
+        ],
+        [
+          185.1688995361328,
+          68.90560150146484
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_vehicle_bay_02",
+      "image": "maps/map_vehicle_bay_02.png",
+      "bounds": [
+        [
+          179.01461791992188,
+          60.50682067871094
+        ],
+        [
+          184.29757690429688,
+          65.78977966308594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 1,
+      "hidden": false
+    },
+    {
+      "name": "map_ziost_world",
+      "image": "maps/map_ziost_world.png",
+      "bounds": [
+        [
+          -370.1286315917969,
+          -316.95343017578125
+        ],
+        [
+          233.42642211914062,
+          286.60162353515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ],
+  "default_zoom": 1
+}

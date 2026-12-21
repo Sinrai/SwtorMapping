@@ -1,0 +1,863 @@
+[
+  {
+    "name": "to_spaceport_level_1.mpn",
+    "type": "maplink",
+    "position": [-125.937797546, -381.699493408],
+    "angle": 90,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_1.mpn",
+    "type": "maplink",
+    "position": [-125.908798218, -376.845611572],
+    "angle": 89.786797,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_1.mpn",
+    "type": "maplink",
+    "position": [-103.267601013, -376.912811279],
+    "angle": -89.753098,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_1.mpn",
+    "type": "maplink",
+    "position": [-114.587997437, -407.883605957],
+    "angle": 180,
+    "level": 0
+  },
+  {
+    "name": "to_senate_tower_level_2.mpn",
+    "type": "maplink",
+    "position": [-117.530097961, -491.709686279],
+    "angle": 90,
+    "level": 0
+  },
+  {
+    "name": "to_senate_tower_level_1.mpn",
+    "type": "maplink",
+    "position": [-117.136001587, -491.742004395],
+    "angle": -90,
+    "level": 0
+  },
+  {
+    "name": "to_senate_tower_level_2.mpn",
+    "type": "maplink",
+    "position": [-111.766403198, -491.840606689],
+    "angle": -90.349297,
+    "level": 0
+  },
+  {
+    "name": "to_senate_tower_level_1.mpn",
+    "type": "maplink",
+    "position": [-112.0440979, -491.843902588],
+    "angle": 90.340797,
+    "level": 0
+  },
+  {
+    "name": "to_senate_tower_level_1.mpn",
+    "type": "maplink",
+    "position": [-114.604598999, -453.516296387],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_silent_sun_cantina_level_1.mpn",
+    "type": "maplink",
+    "position": [-366.605407715, 18.5116004944],
+    "angle": 179.755005,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-366.596008301, 19.0956993103],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_silent_sun_cantina_level_2.mpn",
+    "type": "maplink",
+    "position": [-362.890014648, 34.576499939],
+    "angle": 179.804001,
+    "level": 0
+  },
+  {
+    "name": "to_silent_sun_cantina_level_1.mpn",
+    "type": "maplink",
+    "position": [-362.886993408, 34.835899353],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_silent_sun_cantina_level_2.mpn",
+    "type": "maplink",
+    "position": [-365.420501709, 34.576499939],
+    "angle": -179.746002,
+    "level": 0
+  },
+  {
+    "name": "to_silent_sun_cantina_level_1.mpn",
+    "type": "maplink",
+    "position": [-365.404296875, 34.835899353],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_secured_holovault.mpn",
+    "type": "maplink",
+    "position": [-386.611602783, 22.0776996613],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-386.598388672, 21.8225002289],
+    "angle": -179.850998,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-380.73260498, 29.1970996857],
+    "angle": -90,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-374.847595215, 41.1870002747],
+    "angle": -89.866096,
+    "level": 0
+  },
+  {
+    "name": "to_hydro_supply_station.mpn",
+    "type": "maplink",
+    "position": [-375.373687744, -7.66190004349],
+    "angle": -179.878006,
+    "level": 0
+  },
+  {
+    "name": "to_dealers_den_cantina_level_1.mpn",
+    "type": "maplink",
+    "position": [231.652999878, 69.8035964966],
+    "angle": -89.668503,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_taxi_station_level_2.mpn",
+    "type": "maplink",
+    "position": [236.752807617, 61.8512001038],
+    "angle": 90.2948,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_taxi_station_level_1.mpn",
+    "type": "maplink",
+    "position": [242.219192505, 59.4005012512],
+    "angle": 89.884903,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_taxi_station_level_2.mpn",
+    "type": "maplink",
+    "position": [242.524703979, 59.395198822],
+    "angle": -91.608498,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_taxi_station_level_2.mpn",
+    "type": "maplink",
+    "position": [242.526992798, 64.198600769],
+    "angle": -90.769997,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_taxi_station_level_1.mpn",
+    "type": "maplink",
+    "position": [242.218093872, 64.1675033569],
+    "angle": 90.000504,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_warehouse.mpn",
+    "type": "maplink",
+    "position": [226.296096802, 122.108802795],
+    "angle": -90,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [225.992996216, 122.100898743],
+    "angle": 90,
+    "level": 0
+  },
+  {
+    "name": "to_back_alleys.mpn",
+    "type": "maplink",
+    "position": [244.10949707, 140.023193359],
+    "angle": 179.936005,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [244.108703613, 140.204605103],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_ugnaught_workshop.mpn",
+    "type": "maplink",
+    "position": [249.499893188, 130.354400635],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [249.51260376, 129.980392456],
+    "angle": -179.753006,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_shop.mpn",
+    "type": "maplink",
+    "position": [260.299713135, 141.306396484],
+    "angle": 89.520103,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [260.671112061, 141.32119751],
+    "angle": -90.183197,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [224.378997803, 138.089004517],
+    "angle": 88.891197,
+    "level": 0
+  },
+  {
+    "name": "to_cybernetics_laboratory.mpn",
+    "type": "maplink",
+    "position": [224.612503052, 138.084701538],
+    "angle": -90.044899,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-295.787109375, 281.921295166],
+    "angle": -90.123299,
+    "level": 0
+  },
+  {
+    "name": "to_the_high_corridor.mpn",
+    "type": "maplink",
+    "position": [-296.032287598, 281.92300415],
+    "angle": 89.419098,
+    "level": 0
+  },
+  {
+    "name": "to_council_chambers.mpn",
+    "type": "maplink",
+    "position": [-280.99798584, 309.80380249],
+    "angle": -179.744003,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-280.995391846, 310.06741333],
+    "angle": -0.496457,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_archives.mpn",
+    "type": "maplink",
+    "position": [-319.008392334, 296.835510254],
+    "angle": -0.397253,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-318.993804932, 296.600585938],
+    "angle": 179.662994,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-305.618591309, 289.680999756],
+    "angle": -118.513,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [263.591003418, 118.115097046],
+    "angle": -90.3013,
+    "level": 0
+  },
+  {
+    "name": "to_dancers_quarters.mpn",
+    "type": "maplink",
+    "position": [262.499511719, 126.918403625],
+    "angle": 179.929993,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [262.497314453, 127.194099426],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [258.498596191, 124.005203247],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_security_checkpoint.mpn",
+    "type": "maplink",
+    "position": [119.981796265, 424.510009766],
+    "angle": 179.968002,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_main.mpn",
+    "type": "maplink",
+    "position": [119.981903076, 424.702087402],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_computer_lab.mpn",
+    "type": "maplink",
+    "position": [62.6450004578, 457.186706543],
+    "angle": -90.749298,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_prison.mpn",
+    "type": "maplink",
+    "position": [90.1061019897, 449.336212158],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_science_lab_level_1.mpn",
+    "type": "maplink",
+    "position": [59.3671989441, 445.218414307],
+    "angle": -89.319,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_2.mpn",
+    "type": "maplink",
+    "position": [-103.329498291, -376.895812988],
+    "angle": -89.869904,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_2.mpn",
+    "type": "maplink",
+    "position": [-125.89440155, -376.954803467],
+    "angle": 90.486603,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_2.mpn",
+    "type": "maplink",
+    "position": [-125.890098572, -381.694793701],
+    "angle": 90,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_headquarters.mpn",
+    "type": "maplink",
+    "position": [-375.209411621, 41.1916999817],
+    "angle": 90.059799,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_concourse.mpn",
+    "type": "maplink",
+    "position": [223.388000488, 86.0953979492],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_concourse.mpn",
+    "type": "maplink",
+    "position": [226.60899353, 86.0953979492],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_concourse.mpn",
+    "type": "maplink",
+    "position": [231.381896973, 69.8312988281],
+    "angle": 89.807503,
+    "level": 0
+  },
+  {
+    "name": "to_galactic_market_concourse.mpn",
+    "type": "maplink",
+    "position": [236.997894287, 61.8515014648],
+    "angle": -89.396004,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_74.mpn",
+    "type": "maplink",
+    "position": [-125.533302307, -381.696899414],
+    "angle": -89.949203,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_67.mpn",
+    "type": "maplink",
+    "position": [-125.533302307, -376.902099609],
+    "angle": -89.7705,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_62.mpn",
+    "type": "maplink",
+    "position": [-103.608001709, -376.967498779],
+    "angle": 90.457001,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_79.mpn",
+    "type": "maplink",
+    "position": [-103.608001709, -381.694000244],
+    "angle": 90.076599,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_level_1.mpn",
+    "type": "maplink",
+    "position": [-103.28150177, -381.709289551],
+    "angle": -89.7967,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_84.mpn",
+    "type": "maplink",
+    "position": [-125.519996643, -381.70111084],
+    "angle": -90,
+    "level": 0
+  },
+  {
+    "name": "to_nemodian_coalition.mpn",
+    "type": "maplink",
+    "position": [263.370788574, 118.113098145],
+    "angle": 89.912598,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_computer_lab.mpn",
+    "type": "maplink",
+    "position": [258.498504639, 123.598098755],
+    "angle": -179.770004,
+    "level": 0
+  },
+  {
+    "name": "to_republic_barricade.mpn",
+    "type": "maplink",
+    "position": [-381.026092529, 29.1875991821],
+    "angle": 89.9534,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_82.mpn",
+    "type": "maplink",
+    "position": [-125.595397949, -376.922302246],
+    "angle": -89.970001,
+    "level": 0
+  },
+  {
+    "name": "to_docking_bay_87.mpn",
+    "type": "maplink",
+    "position": [-103.677001953, -376.87701416],
+    "angle": 90.786499,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-375.387298584, -7.12419986725],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_main.mpn",
+    "type": "maplink",
+    "position": [62.4364013672, 457.194488525],
+    "angle": 89.948799,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_main.mpn",
+    "type": "maplink",
+    "position": [90.1027984619, 448.641113281],
+    "angle": 178.921997,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_main.mpn",
+    "type": "maplink",
+    "position": [59.1208992004, 445.227294922],
+    "angle": 90.126801,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [223.394195557, 85.4145965576],
+    "angle": -179.455994,
+    "level": 0
+  },
+  {
+    "name": "to_merchants_guild_main.mpn",
+    "type": "maplink",
+    "position": [226.606201172, 85.4145965576],
+    "angle": -179.718994,
+    "level": 0
+  },
+  {
+    "name": "to_senate_taxi.mpn",
+    "type": "maplink",
+    "position": [-114.605102539, -453.74911499],
+    "angle": 179.852005,
+    "level": 0
+  },
+  {
+    "name": "to_senate_taxi.mpn",
+    "type": "maplink",
+    "position": [-114.610702515, -407.567901611],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_clinic.mpn",
+    "type": "maplink",
+    "position": [-318.888000488, -50.0112991333],
+    "angle": 89.440498,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-318.611206055, -50.0093994141],
+    "angle": -89.375999,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_clinic.mpn",
+    "type": "maplink",
+    "position": [-315.202911377, -51.2887001038],
+    "angle": -89.302902,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_clinic.mpn",
+    "type": "maplink",
+    "position": [-315.202911377, -48.686000824],
+    "angle": -90,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_clinic_upper.mpn",
+    "type": "maplink",
+    "position": [-315.400787354, -48.682598114],
+    "angle": 90.239197,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_clinic_upper.mpn",
+    "type": "maplink",
+    "position": [-315.400787354, -51.2863998413],
+    "angle": 90.014099,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_main.mpn",
+    "type": "maplink",
+    "position": [109.606697083, 413.278289795],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_heroic.mpn",
+    "type": "maplink",
+    "position": [109.60320282, 413.068695068],
+    "angle": 179.953995,
+    "level": 0
+  },
+  {
+    "name": "to_senate_taxi.mpn",
+    "type": "maplink",
+    "position": [-118.216796875, -444.117706299],
+    "angle": 89.614304,
+    "level": 0
+  },
+  {
+    "name": "to_senate_commercial_district.mpn",
+    "type": "maplink",
+    "position": [-117.57119751, -444.075500488],
+    "angle": -89.566498,
+    "level": 0
+  },
+  {
+    "name": "to_senate_commercial_district.mpn",
+    "type": "maplink",
+    "position": [-111.734703064, -444.05279541],
+    "angle": 90.386299,
+    "level": 0
+  },
+  {
+    "name": "to_senate_taxi.mpn",
+    "type": "maplink",
+    "position": [-110.886497498, -444.055511475],
+    "angle": -90.632401,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-304.332489014, 281.894989014],
+    "angle": 89.883499,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_matrix_room.mpn",
+    "type": "maplink",
+    "position": [-304.064300537, 281.887695313],
+    "angle": -89.566399,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_level_1_left.mpn",
+    "type": "elevator",
+    "position": [-112.918197632, -404.900512695],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_level_1_right.mpn",
+    "type": "elevator",
+    "position": [-116.288803101, -404.900512695],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_shuttle_left.mpn",
+    "type": "elevator",
+    "position": [-113.801498413, -400.934814453],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_shuttle_right.mpn",
+    "type": "elevator",
+    "position": [-115.400299072, -400.934814453],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_level_2_right.mpn",
+    "type": "elevator",
+    "position": [-116.287696838, -404.959991455],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_level_2_left.mpn",
+    "type": "elevator",
+    "position": [-112.914199829, -404.897094727],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_shuttle_hangar_right.mpn",
+    "type": "elevator",
+    "position": [-101.696800232, -390.312591553],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_shuttle_hangar_left.mpn",
+    "type": "elevator",
+    "position": [-101.718002319, -388.696685791],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_jedi_temple_taxi.mpn",
+    "type": "elevator",
+    "position": [-272.290496826, 317.769500732],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_jedi_temple_level_1.mpn",
+    "type": "elevator",
+    "position": [-299.999511719, 279.395904541],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_works_right.mpn",
+    "type": "elevator",
+    "position": [122.397796631, 431.1171875],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_works_justicar_right.mpn",
+    "type": "elevator",
+    "position": [125.086700439, 430.853088379],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_back_alleys_balcony.mpn",
+    "type": "elevator",
+    "position": [259.815490723, 154.504104614],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_back_alleys.mpn",
+    "type": "elevator",
+    "position": [260.114898682, 154.497695923],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_justicar_detention_level_2.mpn",
+    "type": "elevator",
+    "position": [54.0980987549, 447.130187988],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_justicar_detention.mpn",
+    "type": "elevator",
+    "position": [54.1052017212, 447.112304688],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_justicar_maintenence_level_1.mpn",
+    "type": "elevator",
+    "position": [94.7265014648, 424.782989502],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_justicar_maintenence.mpn",
+    "type": "elevator",
+    "position": [94.4699020386, 424.810211182],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_territory.mpn",
+    "type": "maplink",
+    "position": [-363.79309082, 1.74759995937],
+    "angle": 179.563004,
+    "level": 0
+  },
+  {
+    "name": "to_black_sun_jaxos_apartment.mpn",
+    "type": "maplink",
+    "position": [-363.798797607, 2.00629997253],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_heroic_upper.mpn",
+    "type": "maplink",
+    "position": [100.402000427, 430.602813721],
+    "angle": 179.770996,
+    "level": 0
+  },
+  {
+    "name": "to_justicar_heroic.mpn",
+    "type": "maplink",
+    "position": [100.380699158, 430.824707031],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "to_dealers_den_cantina_backroom_level_1.mpn",
+    "type": "maplink",
+    "position": [222.750305176, 65.8057022095],
+    "angle": -90,
+    "level": 0
+  },
+  {
+    "name": "to_dealers_den_cantina_level_1.mpn",
+    "type": "maplink",
+    "position": [222.281005859, 65.8100967407],
+    "angle": 90,
+    "level": 0
+  },
+  {
+    "name": "security_access.mpn",
+    "type": "quicktravel",
+    "position": [69.0664978027, 463.930786133],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "works_taxi.mpn",
+    "type": "quicktravel",
+    "position": [84.8583984375, 482.291503906],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "skyline_lower.mpn",
+    "type": "quicktravel",
+    "position": [228.403701782, 132.158996582],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "skyline_upper.mpn",
+    "type": "quicktravel",
+    "position": [245.732299805, 130.798599243],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "gangland.mpn",
+    "type": "quicktravel",
+    "position": [-387.43951416, 27.2402000427],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "graffiti_square.mpn",
+    "type": "quicktravel",
+    "position": [-372.000396729, 7.08690023422],
+    "angle": 0,
+    "level": 0
+  }
+]

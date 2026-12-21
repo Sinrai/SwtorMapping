@@ -1,0 +1,394 @@
+[
+  {
+    "name": "to_gnarls_cavern.mpn",
+    "type": "maplink",
+    "position": [28.4157009125, -87.4225006104],
+    "angle": 179.990997,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-29.700799942, -44.4921989441],
+    "angle": -91.058098,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_2.mpn",
+    "type": "maplink",
+    "position": [-38.0, -42.3833007813],
+    "angle": -83.460197,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-39.942401886, -42.7513999939],
+    "angle": 118.609001,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_1.mpn",
+    "type": "maplink",
+    "position": [-39.9086990356, -45.9650993347],
+    "angle": 64.805603,
+    "level": 0
+  },
+  {
+    "name": "to_jedi_temple_level_2.mpn",
+    "type": "maplink",
+    "position": [-37.9682006836, -46.3935012817],
+    "angle": -96.569801,
+    "level": 0
+  },
+  {
+    "name": "to_upper_hollows.mpn",
+    "type": "maplink",
+    "position": [38.0457992554, -19.2502994537],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_waterfall_passage.mpn",
+    "type": "maplink",
+    "position": [3.38199996948, 48.3058929443],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_meditation_tunnel.mpn",
+    "type": "maplink",
+    "position": [-48.5750007629, -12.1498003006],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_passage.mpn",
+    "type": "maplink",
+    "position": [-11.0798997879, 110.761199951],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_tunnel.mpn",
+    "type": "maplink",
+    "position": [-19.7611999512, 114.07800293],
+    "angle": -179.507004,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_passage.mpn",
+    "type": "maplink",
+    "position": [14.527299881, 125.474395752],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_ruined_acropolis.mpn",
+    "type": "maplink",
+    "position": [-4.34809970856, 76.6811065674],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_meditation_tunnel.mpn",
+    "type": "maplink",
+    "position": [-61.2229995728, -17.6119995117],
+    "angle": 89.946503,
+    "level": 0
+  },
+  {
+    "name": "to_lower_hollows.mpn",
+    "type": "maplink",
+    "position": [49.7042999268, -10.5998001099],
+    "angle": -175.754995,
+    "level": 0
+  },
+  {
+    "name": "to_chamber_of_speech.mpn",
+    "type": "maplink",
+    "position": [-75.0746002197, 9.75220012665],
+    "angle": -93.752403,
+    "level": 0
+  },
+  {
+    "name": "to_flesh_raider_cave.mpn",
+    "type": "maplink",
+    "position": [33.6809005737, 25.8766994476],
+    "angle": -176.746994,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-2.99009990692, -8.83759975433],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-2.92359995842, 0.72159999609],
+    "angle": 178.783005,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_shrine.mpn",
+    "type": "maplink",
+    "position": [-60.1534004211, -17.4799995422],
+    "angle": -89.612198,
+    "level": 0
+  },
+  {
+    "name": "to_forsaken_den.mpn",
+    "type": "maplink",
+    "position": [-47.7764015198, 17.7117004395],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-3.77760004997, -61.8478012085],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_waterfall_passage.mpn",
+    "type": "maplink",
+    "position": [-13.4130001068, 23.5594997406],
+    "angle": 173.472,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_forge.mpn",
+    "type": "maplink",
+    "position": [14.4524002075, 124.681297302],
+    "angle": 179.761993,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [28.3402996063, -86.8589019775],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-30.8222007751, -44.3582000732],
+    "angle": 89.807602,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [38.0105018616, -19.9666004181],
+    "angle": 179.966995,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [49.6562995911, -9.78429985046],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [33.6123008728, 27.0561008453],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-13.379699707, 24.2889995575],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_forge2.mpn",
+    "type": "maplink",
+    "position": [-17.2858009338, 130.701797485],
+    "angle": 178.763,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-47.7510986328, 18.7994003296],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-75.4803009033, 9.75990009308],
+    "angle": 89.937103,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [-48.5884017944, -13.1503000259],
+    "angle": -179.472,
+    "level": 0
+  },
+  {
+    "name": "to_mountain_pass.mpn",
+    "type": "maplink",
+    "position": [-2.88499999046, 1.53209996223],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mountain_pass.mpn",
+    "type": "maplink",
+    "position": [-2.94400000572, -9.67370033264],
+    "angle": 179.641998,
+    "level": 0
+  },
+  {
+    "name": "to_tython.mpn",
+    "type": "maplink",
+    "position": [13.5830001831, -42.2464981079],
+    "angle": 122.657118,
+    "level": 0
+  },
+  {
+    "name": "to_matriarch_building.mpn",
+    "type": "maplink",
+    "position": [13.853099823, -42.1133995056],
+    "angle": -62.2519,
+    "level": 0
+  },
+  {
+    "name": "to_tython_submap_ancient_forge.mpn",
+    "type": "maplink",
+    "position": [-10.4409999847, 110.74079895],
+    "angle": -90.664497,
+    "level": 0
+  },
+  {
+    "name": "to_tython_submap_ancient_forge.mpn",
+    "type": "maplink",
+    "position": [-19.7141990662, 114.741500854],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tython_submap_ancient_forge.mpn",
+    "type": "maplink",
+    "position": [-4.36070013046, 76.1569976807],
+    "angle": 179.779007,
+    "level": 0
+  },
+  {
+    "name": "to_tython_submap_ancient_forge.mpn",
+    "type": "maplink",
+    "position": [3.37220001221, 47.5247993469],
+    "angle": 179.858994,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_trooper_lobby.mpn",
+    "type": "elevator",
+    "position": [-94.2990036011, 1.40110003948],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_trooper.mpn",
+    "type": "elevator",
+    "position": [-90.6640014648, 1.41159999371],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_smuggler_lobby.mpn",
+    "type": "elevator",
+    "position": [-105.671401978, 1.39849996567],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_smuggler.mpn",
+    "type": "elevator",
+    "position": [-109.302597046, 1.38610005379],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_knight_lobby.mpn",
+    "type": "elevator",
+    "position": [-101.698898315, 7.18680000305],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_knight.mpn",
+    "type": "elevator",
+    "position": [-105.000999451, 9.31029987335],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_consular_lobby.mpn",
+    "type": "elevator",
+    "position": [-98.3047027588, 7.18680000305],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_consular.mpn",
+    "type": "elevator",
+    "position": [-95.0007019043, 9.32190036774],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_garage_lobby.mpn",
+    "type": "elevator",
+    "position": [-99.6703033447, -13.6328001022],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_garage_surface.mpn",
+    "type": "elevator",
+    "position": [-43.542301178, -54.1680984497],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_ancient_tunnel.mpn",
+    "type": "maplink",
+    "position": [-17.3379993439, 131.255401611],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_ruins_of_kaleth.mpn",
+    "type": "quicktravel",
+    "position": [-44.7913017273, -4.47149991989],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_raider_cave.mpn",
+    "type": "quicktravel",
+    "position": [32.6767997742, 25.2803993225],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_forge_remnants.mpn",
+    "type": "quicktravel",
+    "position": [-13.2624998093, 104.350196838],
+    "angle": 0.0,
+    "level": 0
+  }
+]

@@ -1,0 +1,774 @@
+{
+  "zone_name": "Ord Mantell",
+  "zone_slug": "ord_mantell",
+  "region_zoom_threshold": 2,
+  "world_map": "map_world_ord_mantell",
+  "maps": [
+    {
+      "name": "map_drelliad_village",
+      "image": "maps/map_drelliad_village.png",
+      "bounds": [
+        [
+          -6.531652450561523,
+          30.429458618164062
+        ],
+        [
+          26.587800979614258,
+          63.548912048339844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_fort_garnik",
+      "image": "maps/map_fort_garnik.png",
+      "bounds": [
+        [
+          -1.430276870727539,
+          -18.913101196289062
+        ],
+        [
+          34.35447692871094,
+          16.87165069580078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_drelliad_building_03",
+      "image": "maps/map_int_drelliad_building_03.png",
+      "bounds": [
+        [
+          -0.5835695266723633,
+          46.17896270751953
+        ],
+        [
+          13.629969596862793,
+          60.39250183105469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_drelliad_store_01_floor_01",
+      "image": "maps/map_int_drelliad_store_01_floor_01.png",
+      "bounds": [
+        [
+          14.332584381103516,
+          40.35124588012695
+        ],
+        [
+          16.634105682373047,
+          42.652767181396484
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_drelliad_store_01_floor_02",
+      "image": "maps/map_int_drelliad_store_01_floor_02.png",
+      "bounds": [
+        [
+          15.088556289672852,
+          40.69114685058594
+        ],
+        [
+          16.702333450317383,
+          42.30492401123047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_garnik_building_01",
+      "image": "maps/map_int_garnik_building_01.png",
+      "bounds": [
+        [
+          4.778046607971191,
+          -1.9954400062561035
+        ],
+        [
+          11.173702239990234,
+          4.400215148925781
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_garnik_building_02_floor_01",
+      "image": "maps/map_int_garnik_building_02_floor_01.png",
+      "bounds": [
+        [
+          6.405055522918701,
+          -8.079370498657227
+        ],
+        [
+          10.910301208496094,
+          -3.574124336242676
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_garnik_building_03",
+      "image": "maps/map_int_garnik_building_03.png",
+      "bounds": [
+        [
+          10.198394775390625,
+          -16.554317474365234
+        ],
+        [
+          16.928874969482422,
+          -9.823835372924805
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_garnik_spaceport",
+      "image": "maps/map_int_garnik_spaceport.png",
+      "bounds": [
+        [
+          8.814691543579102,
+          -42.539859771728516
+        ],
+        [
+          35.33247375488281,
+          -16.022079467773438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_garnik_warehouse_01_floor_01",
+      "image": "maps/map_int_garnik_warehouse_01_floor_01.png",
+      "bounds": [
+        [
+          16.02035140991211,
+          -8.149104118347168
+        ],
+        [
+          27.109981536865234,
+          2.940524101257324
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_garnik_warehouse_01_floor_02",
+      "image": "maps/map_int_garnik_warehouse_01_floor_02.png",
+      "bounds": [
+        [
+          21.135906219482422,
+          -6.627044677734375
+        ],
+        [
+          28.778446197509766,
+          1.0154962539672852
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_building_01",
+      "image": "maps/map_int_mannett_point_building_01.png",
+      "bounds": [
+        [
+          71.22923278808594,
+          -33.81551742553711
+        ],
+        [
+          77.96978759765625,
+          -27.074962615966797
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_building_02_floor_01",
+      "image": "maps/map_int_mannett_point_building_02_floor_01.png",
+      "bounds": [
+        [
+          63.39806365966797,
+          -47.6273193359375
+        ],
+        [
+          67.93228912353516,
+          -43.09309387207031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_building_02_floor_02",
+      "image": "maps/map_int_mannett_point_building_02_floor_02.png",
+      "bounds": [
+        [
+          64.24192810058594,
+          -48.57539749145508
+        ],
+        [
+          67.40974426269531,
+          -45.407588958740234
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_cave_base_floor_01",
+      "image": "maps/map_int_mannett_point_cave_base_floor_01.png",
+      "bounds": [
+        [
+          63.54389953613281,
+          -59.389930725097656
+        ],
+        [
+          78.36891174316406,
+          -44.564918518066406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_cave_base_floor_02",
+      "image": "maps/map_int_mannett_point_cave_base_floor_02.png",
+      "bounds": [
+        [
+          70.44824981689453,
+          -57.517333984375
+        ],
+        [
+          78.3991470336914,
+          -49.566436767578125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_enemy_base_basement_01",
+      "image": "maps/map_int_mannett_point_enemy_base_basement_01.png",
+      "bounds": [
+        [
+          63.64879608154297,
+          -50.515933990478516
+        ],
+        [
+          89.61608123779297,
+          -24.548648834228516
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_enemy_base_basement_02",
+      "image": "maps/map_int_mannett_point_enemy_base_basement_02.png",
+      "bounds": [
+        [
+          62.735107421875,
+          -38.555335998535156
+        ],
+        [
+          76.22293090820312,
+          -25.06751823425293
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_enemy_base_basement_02b",
+      "image": "maps/map_int_mannett_point_enemy_base_basement_02b.png",
+      "bounds": [
+        [
+          71.51631164550781,
+          -44.80706024169922
+        ],
+        [
+          79.51664733886719,
+          -36.80671691894531
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_enemy_base_ground_floor",
+      "image": "maps/map_int_mannett_point_enemy_base_ground_floor.png",
+      "bounds": [
+        [
+          82.42750549316406,
+          -43.99781799316406
+        ],
+        [
+          88.82035827636719,
+          -37.604957580566406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_mannett_point_medical_center",
+      "image": "maps/map_int_mannett_point_medical_center.png",
+      "bounds": [
+        [
+          72.418212890625,
+          -45.89009094238281
+        ],
+        [
+          75.99879455566406,
+          -42.30950927734375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_north_island_tech_cave_basement",
+      "image": "maps/map_int_north_island_tech_cave_basement.png",
+      "bounds": [
+        [
+          -35.160255432128906,
+          78.7041015625
+        ],
+        [
+          -13.488109588623047,
+          100.37625122070312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_north_island_tech_cave_ground_floor",
+      "image": "maps/map_int_north_island_tech_cave_ground_floor.png",
+      "bounds": [
+        [
+          -19.09872817993164,
+          93.97808074951172
+        ],
+        [
+          -13.475214958190918,
+          99.60160064697266
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_building_02_floor_01",
+      "image": "maps/map_int_oradam_building_02_floor_01.png",
+      "bounds": [
+        [
+          -34.49429702758789,
+          48.90678405761719
+        ],
+        [
+          -29.96274185180664,
+          53.43833923339844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_building_02_floor_02",
+      "image": "maps/map_int_oradam_building_02_floor_02.png",
+      "bounds": [
+        [
+          -35.46728515625,
+          49.43278121948242
+        ],
+        [
+          -32.34069061279297,
+          52.55937576293945
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_building_03",
+      "image": "maps/map_int_oradam_building_03.png",
+      "bounds": [
+        [
+          -29.098215103149414,
+          51.06988525390625
+        ],
+        [
+          -22.301424026489258,
+          57.866676330566406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_store_01_floor_01",
+      "image": "maps/map_int_oradam_store_01_floor_01.png",
+      "bounds": [
+        [
+          -26.66466522216797,
+          47.34634780883789
+        ],
+        [
+          -24.36455535888672,
+          49.64645767211914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_store_01_floor_02",
+      "image": "maps/map_int_oradam_store_01_floor_02.png",
+      "bounds": [
+        [
+          -25.932037353515625,
+          47.663063049316406
+        ],
+        [
+          -24.27776336669922,
+          49.31733703613281
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_store_02_floor_01",
+      "image": "maps/map_int_oradam_store_02_floor_01.png",
+      "bounds": [
+        [
+          -33.78783416748047,
+          44.09053039550781
+        ],
+        [
+          -31.408790588378906,
+          46.469573974609375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_oradam_store_02_floor_02",
+      "image": "maps/map_int_oradam_store_02_floor_02.png",
+      "bounds": [
+        [
+          -33.40827560424805,
+          44.09412384033203
+        ],
+        [
+          -31.791324615478516,
+          45.71107482910156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_talloran_building_02_floor_01",
+      "image": "maps/map_int_talloran_building_02_floor_01.png",
+      "bounds": [
+        [
+          49.25691223144531,
+          16.49413299560547
+        ],
+        [
+          53.7901611328125,
+          21.027381896972656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_talloran_building_02_floor_02",
+      "image": "maps/map_int_talloran_building_02_floor_02.png",
+      "bounds": [
+        [
+          49.8270263671875,
+          18.848716735839844
+        ],
+        [
+          52.9420166015625,
+          21.96371078491211
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_talloran_store_01_floor_01",
+      "image": "maps/map_int_talloran_store_01_floor_01.png",
+      "bounds": [
+        [
+          42.69499969482422,
+          20.110776901245117
+        ],
+        [
+          45.06749725341797,
+          22.483274459838867
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_talloran_store_01_floor_02",
+      "image": "maps/map_int_talloran_store_01_floor_02.png",
+      "bounds": [
+        [
+          42.69560241699219,
+          20.49240493774414
+        ],
+        [
+          44.311798095703125,
+          22.108596801757812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_talloran_warehouse_01_level_01",
+      "image": "maps/map_int_talloran_warehouse_01_level_01.png",
+      "bounds": [
+        [
+          33.049827575683594,
+          9.63890552520752
+        ],
+        [
+          44.496620178222656,
+          21.085693359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_talloran_warehouse_01_level_02",
+      "image": "maps/map_int_talloran_warehouse_01_level_02.png",
+      "bounds": [
+        [
+          31.323291778564453,
+          11.596441268920898
+        ],
+        [
+          38.95270919799805,
+          19.225858688354492
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_volcano_base_floor_00",
+      "image": "maps/map_int_volcano_base_floor_00.png",
+      "bounds": [
+        [
+          -76.50177764892578,
+          -31.114917755126953
+        ],
+        [
+          -38.733360290527344,
+          6.653494834899902
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_volcano_base_floor_01",
+      "image": "maps/map_int_volcano_base_floor_01.png",
+      "bounds": [
+        [
+          -70.915283203125,
+          -39.613887786865234
+        ],
+        [
+          -28.430553436279297,
+          2.8708457946777344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_volcano_base_floor_02",
+      "image": "maps/map_int_volcano_base_floor_02.png",
+      "bounds": [
+        [
+          -82.66537475585938,
+          -52.965370178222656
+        ],
+        [
+          -41.85136795043945,
+          -12.1513671875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_volcano_base_landing_pad",
+      "image": "maps/map_int_volcano_base_landing_pad.png",
+      "bounds": [
+        [
+          -91.14889526367188,
+          -27.17591094970703
+        ],
+        [
+          -78.38467407226562,
+          -14.411689758300781
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_mannett_point",
+      "image": "maps/map_mannett_point.png",
+      "bounds": [
+        [
+          37.80268096923828,
+          -66.80570220947266
+        ],
+        [
+          107.54535675048828,
+          2.936971664428711
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_oradam_village",
+      "image": "maps/map_oradam_village.png",
+      "bounds": [
+        [
+          -44.78944778442383,
+          37.63205337524414
+        ],
+        [
+          -17.940898895263672,
+          64.48060607910156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_savrip_island_heroic",
+      "image": "maps/map_savrip_island_heroic.png",
+      "bounds": [
+        [
+          -83.60191345214844,
+          39.96852111816406
+        ],
+        [
+          -50.5773811340332,
+          72.99304962158203
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_talloran_village",
+      "image": "maps/map_talloran_village.png",
+      "bounds": [
+        [
+          38.940650939941406,
+          7.822198867797852
+        ],
+        [
+          54.453453063964844,
+          23.33500099182129
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_world_ord_mantell",
+      "image": "maps/map_world_ord_mantell.png",
+      "bounds": [
+        [
+          -115.0027084350586,
+          -95.76091003417969
+        ],
+        [
+          102.86431121826172,
+          122.10610961914062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ],
+  "default_zoom": 2
+}

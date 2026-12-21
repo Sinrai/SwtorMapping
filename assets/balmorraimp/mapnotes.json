@@ -1,0 +1,254 @@
+[
+  {
+    "name": "to_nebray_encampment.mpn",
+    "type": "maplink",
+    "position": [-54.8404998779, 173.077194214],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_assembly_line.mpn",
+    "type": "maplink",
+    "position": [-116.685096741, 161.484100342],
+    "angle": -89.878304,
+    "level": 0,
+    "target_level": -2
+  },
+  {
+    "name": "to_okara_droid_factory_level_1.mpn",
+    "type": "maplink",
+    "position": [-116.001602173, 161.559295654],
+    "angle": -89.744797,
+    "level": -2,
+    "target_level": 0
+  },
+  {
+    "name": "to_research_and_development.mpn",
+    "type": "maplink",
+    "position": [-112.347702026, 157.554702759],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_okara_droid_factory_level_1.mpn",
+    "type": "maplink",
+    "position": [-112.311500549, 157.137802124],
+    "angle": -89.6157,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_command_office.mpn",
+    "type": "maplink",
+    "position": [45.839099884, 189.850601196],
+    "angle": -90.076797,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_outpost_victory.mpn",
+    "type": "maplink",
+    "position": [49.823299408, 192.603302002],
+    "angle": -131.095001,
+    "level": 0,
+    "target_level": -2
+  },
+  {
+    "name": "to_sunken_sarlaac_cantina_level_2.mpn",
+    "type": "maplink",
+    "position": [-16.9020004272, 128.646194458],
+    "angle": 90.898499,
+    "level": 0,
+    "target_level": 1
+  },
+  {
+    "name": "to_sunken_sarlaac_cantina_level_1.mpn",
+    "type": "maplink",
+    "position": [-17.1131000519, 128.591705322],
+    "angle": 90.1092,
+    "level": 1,
+    "target_level": 0
+  },
+  {
+    "name": "to_workshop_a6.mpn",
+    "type": "maplink",
+    "position": [-13.7479000092, 170.406799316],
+    "angle": 90.075897,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_imperial_vehicle_hangar_level_1.mpn",
+    "type": "maplink",
+    "position": [82.3103027344, 145.345092773],
+    "angle": 156.727025,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_satellite_control_tower_level_1.mpn",
+    "type": "maplink",
+    "position": [-52.7919998169, 121.853500366],
+    "angle": 89.334396,
+    "level": 1,
+    "target_level": 0
+  },
+  {
+    "name": "to_satellite_control_tower_level_2.mpn",
+    "type": "maplink",
+    "position": [-52.9425010681, 121.745697021],
+    "angle": 90.078796,
+    "level": 0,
+    "target_level": 1
+  },
+  {
+    "name": "to_hazard_vault_305.mpn",
+    "type": "maplink",
+    "position": [123.721603394, 4.3779001236],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_gorinth_plateau.mpn",
+    "type": "maplink",
+    "position": [-13.3498001099, 170.419998169],
+    "angle": -89.440498,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_gorinth_plateau.mpn",
+    "type": "maplink",
+    "position": [-54.8077011108, 172.711196899],
+    "angle": 180,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_gorinth_plateau.mpn",
+    "type": "maplink",
+    "position": [49.1058006287, 193.32800293],
+    "angle": 45,
+    "level": -2,
+    "target_level": 0
+  },
+  {
+    "name": "to_gorinth_plateau.mpn",
+    "type": "maplink",
+    "position": [45.0951004028, 189.877807617],
+    "angle": 90,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_balmorran_arms_factory.mpn",
+    "type": "maplink",
+    "position": [113.735900879, 23.4780006409],
+    "angle": -139.266006,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_cave_52_level_2.mpn",
+    "type": "maplink",
+    "position": [5.01539993286, 200.807693481],
+    "angle": -89.283401,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_cave_52_level_1.mpn",
+    "type": "maplink",
+    "position": [4.60750007629, 200.778106689],
+    "angle": -89.749001,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_vogel_laboratory.mpn",
+    "type": "maplink",
+    "position": [8.43360042572, -49.5946998596],
+    "angle": -90.815804,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_bugtown.mpn",
+    "type": "maplink",
+    "position": [7.3720998764, -49.5148010254],
+    "angle": 90.004402,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "wnkdest_bounty_okara.mpn",
+    "type": "elevator",
+    "position": [-97.0873031616, 175.546295166],
+    "angle": 0,
+    "level": 0,
+    "target_level": -2
+  },
+  {
+    "name": "wnkdest_bounty_okara_computer_control.mpn",
+    "type": "elevator",
+    "position": [-97.1160964966, 175.623001099],
+    "angle": 0,
+    "level": -2,
+    "target_level": 0
+  },
+  {
+    "name": "wnkdest_spy_okara.mpn",
+    "type": "elevator",
+    "position": [-110.657501221, 167.558395386],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "wnkdest_spy_okara_power_generator.mpn",
+    "type": "elevator",
+    "position": [-110.672698975, 167.565093994],
+    "angle": 0,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_sundari_flatlands.mpn",
+    "type": "maplink",
+    "position": [82.6099014282, 145.919906616],
+    "angle": -25.3664,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "bind_point_balmorran_arms.mpn",
+    "type": "quicktravel",
+    "position": [120.632202148, 74.0438995361],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_okara.mpn",
+    "type": "quicktravel",
+    "position": [-103.640403748, 153.763000488],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_power_center.mpn",
+    "type": "quicktravel",
+    "position": [133.74710083, 25.4349994659],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_windswept_plateau.mpn",
+    "type": "quicktravel",
+    "position": [39.2999992371, 202.013595581],
+    "angle": 0,
+    "level": 0
+  }
+]

@@ -24,6 +24,7 @@ const state = {
   requestedZoom: Number.isFinite(requestedZoom) ? requestedZoom : null,
   requestedLevel: Number.isInteger(requestedLevel) ? requestedLevel : null,
   regionZoomThreshold: 0,
+  worldMapName: "",
   activeLevel: 0,
   worldLayers: [],
   regionalLayers: [],
@@ -37,9 +38,15 @@ function toLeafletBounds(bounds) {
   return L.latLngBounds(L.latLng(minY, minX), L.latLng(maxY, maxX));
 }
 
+function isRegionalMode() {
+  if (!state.worldMapName || state.worldLayers.length === 0) {
+    return true;
+  }
+  return map.getZoom() > state.regionZoomThreshold;
+}
+
 function updateLayerVisibility() {
-  const zoom = map.getZoom();
-  const inRegionalMode = zoom > state.regionZoomThreshold;
+  const inRegionalMode = isRegionalMode();
   const showWorldByZoom = !inRegionalMode;
   const showRegionalsByZoom = inRegionalMode;
 
@@ -361,7 +368,7 @@ async function loadContentLayers(zoneAssetBase) {
 
 async function loadMapnotes(zoneAssetBase) {
   try {
-    const response = await fetch(`${zoneAssetBase}/mapnotes.json`);
+    const response = await fetch(`${zoneAssetBase}/mapnotes.json`, { cache: "no-store" });
     if (!response.ok) {
       console.warn("mapnotes.json not found or unavailable, skipping mapnotes overlay.");
       return;
@@ -387,6 +394,9 @@ async function loadMapnotes(zoneAssetBase) {
       const type = String(entry.type || "maplink");
       const angle = Number.isFinite(Number(entry.angle)) ? Number(entry.angle) : 0;
       const level = Number.isFinite(Number(entry.level)) ? Number(entry.level) : 0;
+      const targetLevel = Number.isFinite(Number(entry.target_level))
+        ? Number(entry.target_level)
+        : null;
       const name = String(entry.name || "");
 
       const latLng = mapnotePositionToLatLng(pos);
@@ -402,18 +412,43 @@ async function loadMapnotes(zoneAssetBase) {
       const coordSubtitle = `x: ${x.toFixed(5)}, y: ${z.toFixed(5)}`;
 
       let popupHtml = `<div class="popup-content"><div class="popup-title">${escapeHtml(label)}</div>`;
+      if (targetLevel !== null) {
+        popupHtml += `<div class="popup-coords">to layer ${escapeHtml(String(targetLevel))}</div>`;
+      }
       if (debug) {
         popupHtml += `<div class="popup-coords">${escapeHtml(coordSubtitle)}</div>`;
       }
       popupHtml += `</div>`;
       marker.bindPopup(popupHtml);
 
-      state.mapnoteMarkers.push({ marker, level, type });
+      if ((type === "maplink" || type === "elevator") && targetLevel !== null) {
+        marker.on("click", () => {
+          setActiveLevel(targetLevel);
+        });
+      }
+
+      state.mapnoteMarkers.push({ marker, level, type, targetLevel });
       state.mapnoteGroup.addLayer(marker);
     }
   } catch (error) {
     console.warn("Failed to load mapnotes.json, skipping mapnotes overlay:", error);
   }
+}
+
+function setActiveLevel(level) {
+  const nextLevel = Number(level);
+  const available = new Set(state.regionalLayers.map((layerDef) => layerDef.level));
+  if (!available.has(nextLevel)) {
+    return;
+  }
+  state.activeLevel = nextLevel;
+  document.querySelectorAll(".level-btn").forEach((button) => {
+    button.classList.toggle(
+      "is-active",
+      Number(button.dataset.level) === state.activeLevel
+    );
+  });
+  updateLayerVisibility();
 }
 
 function createLevelControl(levels) {
@@ -441,14 +476,7 @@ function createLevelControl(levels) {
 
   document.querySelectorAll(".level-btn").forEach((el) => {
     el.addEventListener("click", (event) => {
-      state.activeLevel = Number(event.currentTarget.dataset.level);
-      document.querySelectorAll(".level-btn").forEach((button) => {
-        button.classList.toggle(
-          "is-active",
-          Number(button.dataset.level) === state.activeLevel
-        );
-      });
-      updateLayerVisibility();
+      setActiveLevel(Number(event.currentTarget.dataset.level));
     });
   });
 }
@@ -487,13 +515,18 @@ async function loadZone() {
   const status = showStatus(`Loading zone: ${state.zoneSlug}`);
   try {
     const zoneAssetBase = `assets/${state.zoneSlug}`;
-    const response = await fetch(`${zoneAssetBase}/zone.json`);
+    const response = await fetch(`${zoneAssetBase}/zone.json`, { cache: "no-store" });
     if (!response.ok) {
       throw new Error(`Could not load zone.json for "${state.zoneSlug}"`);
     }
 
     const zoneData = await response.json();
     state.regionZoomThreshold = Number(zoneData.region_zoom_threshold ?? 0);
+    if (Object.prototype.hasOwnProperty.call(zoneData, "world_map")) {
+      state.worldMapName = zoneData.world_map ? String(zoneData.world_map) : "";
+    } else {
+      state.worldMapName = "world_map";
+    }
 
     const maps = Array.isArray(zoneData.maps) ? zoneData.maps : [];
     if (maps.length === 0) {
@@ -528,7 +561,7 @@ async function loadZone() {
       } else {
         combinedBounds.extend(bounds);
       }
-      if (mapDef.name === "world_map") {
+      if (state.worldMapName && mapDef.name === state.worldMapName) {
         state.worldLayers.push(layerDef);
       } else {
         state.regionalLayers.push(layerDef);
@@ -552,8 +585,11 @@ async function loadZone() {
 
     map.fitBounds(combinedBounds, { padding: [20, 20] });
     map.setMaxBounds(combinedBounds.pad(0.35));
+    const zoneDefaultZoom = Number(zoneData.default_zoom);
     if (state.requestedZoom !== null) {
       map.setZoom(state.requestedZoom);
+    } else if (Number.isFinite(zoneDefaultZoom)) {
+      map.setZoom(zoneDefaultZoom);
     }
 
     createCoordsControl();

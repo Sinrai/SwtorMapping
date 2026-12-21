@@ -2,6 +2,7 @@
   "zone_name": "Crash Site Outpost",
   "zone_slug": "crash_site_outpost",
   "region_zoom_threshold": 2,
+  "world_map": "world_map",
   "maps": [
     {
       "name": "abandoned_control_center",

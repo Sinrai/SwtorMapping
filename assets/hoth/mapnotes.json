@@ -1,0 +1,419 @@
+[
+  {
+    "name": "to_hub1_mechanical_lab.mpn",
+    "type": "maplink",
+    "position": [-238.692398071, -80.0933990479],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub1_red_overrun_republic_pow.mpn",
+    "type": "maplink",
+    "position": [-306.925811768, 59.4781990051],
+    "angle": 88.894402,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub1_red_wampa_cave.mpn",
+    "type": "maplink",
+    "position": [-351.781799316, 16.0121002197],
+    "angle": -90.4058,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub1_talzbase_landing.mpn",
+    "type": "maplink",
+    "position": [-201.36529541, 97.0093994141],
+    "angle": 90,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_green_ortolan_pit_mine.mpn",
+    "type": "maplink",
+    "position": [-79.5656967163, -97.1248016357],
+    "angle": 90,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_pirate_cave.mpn",
+    "type": "maplink",
+    "position": [-192.378692627, -82.6647033691],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_whitemaw_geothermal_plant.mpn",
+    "type": "maplink",
+    "position": [-101.26260376, 35.2672996521],
+    "angle": 178.923004,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_whitemaw_mining.mpn",
+    "type": "maplink",
+    "position": [-93.9349975586, 10.3673000336],
+    "angle": 88.368698,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_red_ice_cave_a.mpn",
+    "type": "maplink",
+    "position": [-292.86138916, 1.05320000648],
+    "angle": -89.849197,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_shared_tech_cave.mpn",
+    "type": "maplink",
+    "position": [-110.345199585, -26.6833992004],
+    "angle": 90.277496,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub2_talz_commando_cave.mpn",
+    "type": "maplink",
+    "position": [-159.836196899, -29.0844993591],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3_green_assassin_temple.mpn",
+    "type": "maplink",
+    "position": [83.1661987305, 7.09749984741],
+    "angle": 91.102303,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3_green_black_market.mpn",
+    "type": "maplink",
+    "position": [3.27189993858, -7.83260011673],
+    "angle": -90.774902,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3_sis_outpost.mpn",
+    "type": "maplink",
+    "position": [90.5178985596, 49.8291015625],
+    "angle": 90.379501,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub1_green_main_hall.mpn",
+    "type": "maplink",
+    "position": [-267.560913086, 84.3641967773],
+    "angle": -89.785896,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub1_green_main_hall.mpn",
+    "type": "maplink",
+    "position": [-255.841903687, 84.2912979126],
+    "angle": 90.493202,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3_green_crashed_ship.mpn",
+    "type": "maplink",
+    "position": [10.0057001114, -29.1168994904],
+    "angle": 133.809998,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [-79.174697876, -97.1417999268],
+    "angle": -90.275398,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [10.4517002106, -28.664899826],
+    "angle": -42.555901,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [2.79830002785, -7.7810997963],
+    "angle": 90.758003,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [55.6380996704, -0.938399970531],
+    "angle": 88.340202,
+    "level": -2,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [83.706199646, 7.06209993362],
+    "angle": -88.397301,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [91.1680984497, 49.8759994507],
+    "angle": -90.633499,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [60.8620986938, 76.4033966064],
+    "angle": 0,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub2.mpn",
+    "type": "maplink",
+    "position": [-109.759101868, -26.6615009308],
+    "angle": -91.185997,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub2.mpn",
+    "type": "maplink",
+    "position": [-159.814697266, -29.4913005829],
+    "angle": 179.063004,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub2.mpn",
+    "type": "maplink",
+    "position": [-93.2294006348, 10.3599996567],
+    "angle": -91.714996,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub2.mpn",
+    "type": "maplink",
+    "position": [-101.345703125, 35.8266983032],
+    "angle": 0,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub5.mpn",
+    "type": "maplink",
+    "position": [-192.380996704, -83.3477020264],
+    "angle": -179.522995,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub1_imperial.mpn",
+    "type": "maplink",
+    "position": [-269.850585938, 84.3432998657],
+    "angle": -90.462898,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub1_imperial.mpn",
+    "type": "maplink",
+    "position": [-253.507003784, 84.2939987183],
+    "angle": 90.334801,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub1_republic.mpn",
+    "type": "maplink",
+    "position": [-251.792297363, -117.398803711],
+    "angle": -89.695,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub5.mpn",
+    "type": "maplink",
+    "position": [-293.289611816, 1.03910005093],
+    "angle": 91.0354,
+    "level": -1,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub5.mpn",
+    "type": "maplink",
+    "position": [-306.12020874, 59.4719009399],
+    "angle": -89.847504,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [35.2769012451, 36.6367988586],
+    "angle": 0,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub5.mpn",
+    "type": "maplink",
+    "position": [-352.08190918, 15.9856004715],
+    "angle": 90.358704,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub1_republic.mpn",
+    "type": "maplink",
+    "position": [-238.745605469, -80.7837982178],
+    "angle": -179.225006,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub1_talzbase_lower.mpn",
+    "type": "maplink",
+    "position": [-201.620803833, 97.0311965942],
+    "angle": 89.839203,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub4_red_2_lord_koth_cave.mpn",
+    "type": "maplink",
+    "position": [-291.162414551, -35.9009017944],
+    "angle": -91.487999,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub5.mpn",
+    "type": "maplink",
+    "position": [-291.795196533, -35.923500061],
+    "angle": 89.2864,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "to_hub1_techcave_03.mpn",
+    "type": "maplink",
+    "position": [-252.210403442, -117.403900146],
+    "angle": 88.262604,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3_green_white_maw_pow.mpn",
+    "type": "maplink",
+    "position": [56.1223983765, -0.947600007057],
+    "angle": -90.3116,
+    "level": 0,
+    "target_level": -2
+  },
+  {
+    "name": "to_hub3_green_white_smelting.mpn",
+    "type": "maplink",
+    "position": [35.2459983826, 36.0746002197],
+    "angle": 179.766998,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "to_hub3_green_shared_room_10_access.mpn",
+    "type": "maplink",
+    "position": [60.8643989563, 75.9881973267],
+    "angle": -179.141006,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "wnkdest_terror_brigade_compound_holdout.mpn",
+    "type": "elevator",
+    "position": [103.444297791, -93.4841003418],
+    "angle": 0,
+    "level": -1,
+    "target_level": 0
+  },
+  {
+    "name": "wnkdest_terror_brigade_compound_access.mpn",
+    "type": "elevator",
+    "position": [104.098602295, -93.8028030396],
+    "angle": 0,
+    "level": 0,
+    "target_level": -1
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [-242.484695435, 202.592803955],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [-161.383102417, 126.848197937],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [32.2559013367, 21.9223003387],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_4.mpn",
+    "type": "quicktravel",
+    "position": [280.080810547, 6.67999982834],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [32.4440002441, -43.1767997742],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [17.6693000793, 77.1675033569],
+    "angle": 0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [281.330413818, 16.6774997711],
+    "angle": 0,
+    "level": 0
+  }
+]

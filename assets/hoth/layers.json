@@ -1,0 +1,53 @@
+{
+  "layers": [
+    {
+      "id": "imperial_expert_venture_targets",
+      "name": "Imperial Expert Venture Targets",
+      "enabled": true,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "zakxon_gewchi",
+          "name": "Zakxon Gewchi",
+          "coord": [-1582, 795],
+          "level": 0
+        },
+        {
+          "id": "legendary_wampa",
+          "name": "Legendary Wampa",
+          "coord": [-744, 78],
+          "level": 0
+        },
+        {
+          "id": "trevor_kirieleison",
+          "name": "Tre'vor Kirieleison",
+          "coord": [-1052, 486],
+          "level": 0
+        },
+        {
+          "id": "x39_r32",
+          "name": "X39-R32",
+          "coord": [-684, 10],
+          "level": 0
+        },
+        {
+          "id": "talz_taskmaster",
+          "name": "Talz Taskmaster",
+          "coord": [-2795, 1946],
+          "level": 0
+        },
+        {
+          "id": "kazianna_alvamma",
+          "name": "Kazianna Alvamma",
+          "coord": [1165, -967],
+          "level": 0
+        }
+      ]
+    }
+  ]
+}

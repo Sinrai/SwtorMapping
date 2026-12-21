@@ -1,0 +1,1504 @@
+{
+  "zone_name": "Makeb",
+  "zone_slug": "makeb",
+  "region_zoom_threshold": 0,
+  "world_map": "map_makeb_world",
+  "maps": [
+    {
+      "name": "map_abandoned_mining_mesa",
+      "image": "maps/map_abandoned_mining_mesa.png",
+      "bounds": [
+        [
+          -264.0784912109375,
+          -185.71563720703125
+        ],
+        [
+          -211.7532958984375,
+          -133.39044189453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_abandoned_mining_mesa_lower_catwalks",
+      "image": "maps/map_abandoned_mining_mesa_lower_catwalks.png",
+      "bounds": [
+        [
+          -256.6163330078125,
+          -184.4007568359375
+        ],
+        [
+          -223.9742431640625,
+          -151.7586669921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_abandoned_mining_mesa_midpoint",
+      "image": "maps/map_abandoned_mining_mesa_midpoint.png",
+      "bounds": [
+        [
+          -242.6787567138672,
+          -168.34095764160156
+        ],
+        [
+          -228.69471740722656,
+          -154.35691833496094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_aboro_mesa",
+      "image": "maps/map_aboro_mesa.png",
+      "bounds": [
+        [
+          330.6455993652344,
+          -179.6392822265625
+        ],
+        [
+          402.6964416503906,
+          -107.58844757080078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_arc_construction_site",
+      "image": "maps/map_arc_construction_site.png",
+      "bounds": [
+        [
+          32.08428955078125,
+          -12.633529663085938
+        ],
+        [
+          45.49751281738281,
+          0.7796897888183594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_arc_construction_site_observation_level",
+      "image": "maps/map_arc_construction_site_observation_level.png",
+      "bounds": [
+        [
+          33.086097717285156,
+          -7.386500358581543
+        ],
+        [
+          39.10810089111328,
+          -1.3645000457763672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_arc_construction_site_supply_tunnel",
+      "image": "maps/map_arc_construction_site_supply_tunnel.png",
+      "bounds": [
+        [
+          37.19562530517578,
+          -25.298324584960938
+        ],
+        [
+          67.41968536376953,
+          4.925732612609863
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_avestas_plantation",
+      "image": "maps/map_avestas_plantation.png",
+      "bounds": [
+        [
+          231.37091064453125,
+          -151.398681640625
+        ],
+        [
+          280.485107421875,
+          -102.28446960449219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_brakan_mesa",
+      "image": "maps/map_brakan_mesa.png",
+      "bounds": [
+        [
+          343.995849609375,
+          -235.9759979248047
+        ],
+        [
+          400.5806884765625,
+          -179.3911895751953
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_cartel_mining_mesa",
+      "image": "maps/map_cartel_mining_mesa.png",
+      "bounds": [
+        [
+          -134.29273986816406,
+          -331.70458984375
+        ],
+        [
+          13.984146118164062,
+          -183.42771911621094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_civil_defense_center",
+      "image": "maps/map_civil_defense_center.png",
+      "bounds": [
+        [
+          420.2998962402344,
+          16.059497833251953
+        ],
+        [
+          426.5998840332031,
+          22.359500885009766
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_22",
+      "image": "maps/map_communications_bunker_22.png",
+      "bounds": [
+        [
+          85.08748626708984,
+          -473.71270751953125
+        ],
+        [
+          90.51354217529297,
+          -468.28662109375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_31",
+      "image": "maps/map_communications_bunker_31.png",
+      "bounds": [
+        [
+          -33.66563034057617,
+          -298.4646301269531
+        ],
+        [
+          -29.536922454833984,
+          -294.3359069824219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_33",
+      "image": "maps/map_communications_bunker_33.png",
+      "bounds": [
+        [
+          -85.46263885498047,
+          -213.56723022460938
+        ],
+        [
+          -81.32897186279297,
+          -209.43356323242188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_71",
+      "image": "maps/map_communications_bunker_71.png",
+      "bounds": [
+        [
+          -353.0016174316406,
+          1.0006999969482422
+        ],
+        [
+          -348.8016052246094,
+          5.200699806213379
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_71_control_room",
+      "image": "maps/map_communications_bunker_71_control_room.png",
+      "bounds": [
+        [
+          -352.8999938964844,
+          0.7006998062133789
+        ],
+        [
+          -348.6000061035156,
+          5.000699996948242
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_72",
+      "image": "maps/map_communications_bunker_72.png",
+      "bounds": [
+        [
+          -325.093017578125,
+          -23.803104400634766
+        ],
+        [
+          -320.89300537109375,
+          -19.603092193603516
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_bunker_75",
+      "image": "maps/map_communications_bunker_75.png",
+      "bounds": [
+        [
+          -356.4914245605469,
+          -25.893400192260742
+        ],
+        [
+          -352.2914123535156,
+          -21.69339942932129
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_communications_hub",
+      "image": "maps/map_communications_hub.png",
+      "bounds": [
+        [
+          372.3077392578125,
+          -154.54649353027344
+        ],
+        [
+          386.419189453125,
+          -140.4350128173828
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_drill_control_center",
+      "image": "maps/map_drill_control_center.png",
+      "bounds": [
+        [
+          -244.3151092529297,
+          -172.39999389648438
+        ],
+        [
+          -233.61509704589844,
+          -161.69998168945312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_drill_observation_ring",
+      "image": "maps/map_drill_observation_ring.png",
+      "bounds": [
+        [
+          -248.9539031982422,
+          -176.84170532226562
+        ],
+        [
+          -229.09169006347656,
+          -156.9794921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_farend_cantina",
+      "image": "maps/map_farend_cantina.png",
+      "bounds": [
+        [
+          -377.6482849121094,
+          185.4370880126953
+        ],
+        [
+          -372.9482727050781,
+          190.13710021972656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_frinn_mesa",
+      "image": "maps/map_frinn_mesa.png",
+      "bounds": [
+        [
+          55.507469177246094,
+          -299.99969482421875
+        ],
+        [
+          188.35125732421875,
+          -167.1558837890625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_giants_spear_command_post",
+      "image": "maps/map_giants_spear_command_post.png",
+      "bounds": [
+        [
+          -16.4593505859375,
+          6.03550910949707
+        ],
+        [
+          4.634410858154297,
+          27.129270553588867
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_giants_spear_wilds",
+      "image": "maps/map_giants_spear_wilds.png",
+      "bounds": [
+        [
+          61.641448974609375,
+          -1.9797496795654297
+        ],
+        [
+          81.84295654296875,
+          18.221759796142578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_4",
+      "image": "maps/map_gravity_hook_4.png",
+      "bounds": [
+        [
+          -390.4593505859375,
+          -334.25213623046875
+        ],
+        [
+          -315.866455078125,
+          -259.65924072265625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_4_docking_ring",
+      "image": "maps/map_gravity_hook_4_docking_ring.png",
+      "bounds": [
+        [
+          -351.642578125,
+          -326.48529052734375
+        ],
+        [
+          -332.61865234375,
+          -307.46136474609375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_4_loading_ring",
+      "image": "maps/map_gravity_hook_4_loading_ring.png",
+      "bounds": [
+        [
+          -365.27947998046875,
+          -306.90704345703125
+        ],
+        [
+          -343.97613525390625,
+          -285.60369873046875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_4_service_level",
+      "image": "maps/map_gravity_hook_4_service_level.png",
+      "bounds": [
+        [
+          -359.3063659667969,
+          -304.1225891113281
+        ],
+        [
+          -339.5375061035156,
+          -284.3537292480469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_7",
+      "image": "maps/map_gravity_hook_7.png",
+      "bounds": [
+        [
+          -379.40155029296875,
+          -41.93714904785156
+        ],
+        [
+          -290.41204833984375,
+          47.05237579345703
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_7_docking_ring",
+      "image": "maps/map_gravity_hook_7_docking_ring.png",
+      "bounds": [
+        [
+          -339.8078308105469,
+          -17.76252555847168
+        ],
+        [
+          -321.5265808105469,
+          0.5187511444091797
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_7_loading_ring",
+      "image": "maps/map_gravity_hook_7_loading_ring.png",
+      "bounds": [
+        [
+          -342.19891357421875,
+          2.2970056533813477
+        ],
+        [
+          -320.39892578125,
+          24.09699249267578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gravity_hook_7_service_level",
+      "image": "maps/map_gravity_hook_7_service_level.png",
+      "bounds": [
+        [
+          -344.8748779296875,
+          5.144512176513672
+        ],
+        [
+          -325.327392578125,
+          24.692028045654297
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hall_of_records",
+      "image": "maps/map_hall_of_records.png",
+      "bounds": [
+        [
+          428.6999816894531,
+          37.57498550415039
+        ],
+        [
+          433.1000061035156,
+          41.97500991821289
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hesk_estate_guest_house",
+      "image": "maps/map_hesk_estate_guest_house.png",
+      "bounds": [
+        [
+          -289.444580078125,
+          270.59918212890625
+        ],
+        [
+          -284.0086669921875,
+          276.03509521484375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hesk_mansion",
+      "image": "maps/map_hesk_mansion.png",
+      "bounds": [
+        [
+          -324.7812194824219,
+          266.8606262207031
+        ],
+        [
+          -310.9802551269531,
+          280.6615905761719
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hutt_embassy",
+      "image": "maps/map_hutt_embassy.png",
+      "bounds": [
+        [
+          450.27044677734375,
+          9.302698135375977
+        ],
+        [
+          467.46942138671875,
+          26.501672744750977
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hutt_embassy_landing_pad",
+      "image": "maps/map_hutt_embassy_landing_pad.png",
+      "bounds": [
+        [
+          467.03729248046875,
+          14.134683609008789
+        ],
+        [
+          481.31512451171875,
+          28.412546157836914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hutt_strongholds",
+      "image": "maps/map_hutt_strongholds.png",
+      "bounds": [
+        [
+          -54.518577575683594,
+          383.4053039550781
+        ],
+        [
+          55.33440399169922,
+          493.2582702636719
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_imp_space_garage",
+      "image": "maps/map_imp_space_garage.png",
+      "bounds": [
+        [
+          -337.2532653808594,
+          0.26346588134765625
+        ],
+        [
+          -317.0306701660156,
+          20.48604965209961
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_kinlo_plantation",
+      "image": "maps/map_kinlo_plantation.png",
+      "bounds": [
+        [
+          -410.7356872558594,
+          158.69110107421875
+        ],
+        [
+          -406.2356872558594,
+          163.19110107421875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_maintenance_shaft",
+      "image": "maps/map_maintenance_shaft.png",
+      "bounds": [
+        [
+          -241.51651000976562,
+          -134.73146057128906
+        ],
+        [
+          -209.58920288085938,
+          -102.80415344238281
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_makeb_cultural_archives",
+      "image": "maps/map_makeb_cultural_archives.png",
+      "bounds": [
+        [
+          161.35426330566406,
+          168.1594696044922
+        ],
+        [
+          175.80113220214844,
+          182.60633850097656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_makeb_world",
+      "image": "maps/map_makeb_world.png",
+      "bounds": [
+        [
+          -581.9308471679688,
+          -580.678955078125
+        ],
+        [
+          568.6792602539062,
+          569.93115234375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_mayoral_residence",
+      "image": "maps/map_mayoral_residence.png",
+      "bounds": [
+        [
+          207.74600219726562,
+          195.1488037109375
+        ],
+        [
+          211.25119018554688,
+          198.65399169921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_mayoral_residence_landing_pad",
+      "image": "maps/map_mayoral_residence_landing_pad.png",
+      "bounds": [
+        [
+          208.35214233398438,
+          192.3336639404297
+        ],
+        [
+          225.65658569335938,
+          209.6381072998047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_mine_shaft_access",
+      "image": "maps/map_mine_shaft_access.png",
+      "bounds": [
+        [
+          -246.0750732421875,
+          -167.8687744140625
+        ],
+        [
+          -234.3525390625,
+          -156.146240234375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_orggurobbs_lab",
+      "image": "maps/map_orggurobbs_lab.png",
+      "bounds": [
+        [
+          99.75398254394531,
+          -463.0167541503906
+        ],
+        [
+          127.20637512207031,
+          -435.5643615722656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_orggurobbs_lab_communications_level",
+      "image": "maps/map_orggurobbs_lab_communications_level.png",
+      "bounds": [
+        [
+          99.43494415283203,
+          -455.66888427734375
+        ],
+        [
+          103.5700912475586,
+          -451.53375244140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_perekta_mesa",
+      "image": "maps/map_perekta_mesa.png",
+      "bounds": [
+        [
+          -258.32708740234375,
+          -456.75494384765625
+        ],
+        [
+          -130.4458770751953,
+          -328.87371826171875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_plantation_office",
+      "image": "maps/map_plantation_office.png",
+      "bounds": [
+        [
+          263.7193603515625,
+          -119.5509262084961
+        ],
+        [
+          267.13250732421875,
+          -116.13777923583984
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_primary_mining_control_center",
+      "image": "maps/map_primary_mining_control_center.png",
+      "bounds": [
+        [
+          -42.464080810546875,
+          -236.1604766845703
+        ],
+        [
+          -38.33441162109375,
+          -232.0308074951172
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_quake_shelter_14_k",
+      "image": "maps/map_quake_shelter_14_k.png",
+      "bounds": [
+        [
+          153.69491577148438,
+          -261.0958251953125
+        ],
+        [
+          166.42422485351562,
+          -248.36651611328125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_regulator_bunker",
+      "image": "maps/map_regulator_bunker.png",
+      "bounds": [
+        [
+          -137.6053466796875,
+          182.61016845703125
+        ],
+        [
+          -133.89382934570312,
+          186.32171630859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_rep_space_garage",
+      "image": "maps/map_rep_space_garage.png",
+      "bounds": [
+        [
+          248.09317016601562,
+          -96.6168212890625
+        ],
+        [
+          268.4612731933594,
+          -76.24870300292969
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_savage_bypass",
+      "image": "maps/map_savage_bypass.png",
+      "bounds": [
+        [
+          -148.52517700195312,
+          167.357666015625
+        ],
+        [
+          -124.86190032958984,
+          191.02093505859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_sky_lancer_control_center",
+      "image": "maps/map_sky_lancer_control_center.png",
+      "bounds": [
+        [
+          -140.36837768554688,
+          146.81600952148438
+        ],
+        [
+          -136.24246215820312,
+          150.94192504882812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_solida_hesks_estate",
+      "image": "maps/map_solida_hesks_estate.png",
+      "bounds": [
+        [
+          -331.4363098144531,
+          223.08697509765625
+        ],
+        [
+          -264.2447204589844,
+          290.278564453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_stronghold_one",
+      "image": "maps/map_stronghold_one.png",
+      "bounds": [
+        [
+          -246.51773071289062,
+          -274.7059631347656
+        ],
+        [
+          -224.75430297851562,
+          -252.94253540039062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_stronghold_one_command_center",
+      "image": "maps/map_stronghold_one_command_center.png",
+      "bounds": [
+        [
+          -241.81101989746094,
+          -266.4173278808594
+        ],
+        [
+          -214.30918884277344,
+          -238.91549682617188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_stronghold_one_vault",
+      "image": "maps/map_stronghold_one_vault.png",
+      "bounds": [
+        [
+          -242.3125762939453,
+          -276.4757995605469
+        ],
+        [
+          -225.89161682128906,
+          -260.0548400878906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_supply_storage_annex",
+      "image": "maps/map_supply_storage_annex.png",
+      "bounds": [
+        [
+          8.65184497833252,
+          399.0066223144531
+        ],
+        [
+          15.782523155212402,
+          406.1372985839844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_talaos_city",
+      "image": "maps/map_talaos_city.png",
+      "bounds": [
+        [
+          340.83880615234375,
+          -43.624908447265625
+        ],
+        [
+          482.177978515625,
+          97.71426391601562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_talaos_city_utilities",
+      "image": "maps/map_talaos_city_utilities.png",
+      "bounds": [
+        [
+          417.1993408203125,
+          38.713775634765625
+        ],
+        [
+          431.94775390625,
+          53.462188720703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_talos_police_station",
+      "image": "maps/map_talos_police_station.png",
+      "bounds": [
+        [
+          369.4854736328125,
+          9.249175071716309
+        ],
+        [
+          373.504150390625,
+          13.267865180969238
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_tarlem_estates",
+      "image": "maps/map_tarlem_estates.png",
+      "bounds": [
+        [
+          145.55941772460938,
+          137.869140625
+        ],
+        [
+          227.55294799804688,
+          219.8626708984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_tarlem_oasis_cantina",
+      "image": "maps/map_tarlem_oasis_cantina.png",
+      "bounds": [
+        [
+          191.29840087890625,
+          197.74636840820312
+        ],
+        [
+          194.00469970703125,
+          200.45266723632812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_tarlem_oasis_cantina_landing_pad",
+      "image": "maps/map_tarlem_oasis_cantina_landing_pad.png",
+      "bounds": [
+        [
+          181.01620483398438,
+          196.9422149658203
+        ],
+        [
+          198.51107788085938,
+          214.4370880126953
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_tarlem_shuttle_pads",
+      "image": "maps/map_tarlem_shuttle_pads.png",
+      "bounds": [
+        [
+          175.52523803710938,
+          191.03695678710938
+        ],
+        [
+          179.05197143554688,
+          194.563720703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_tarlem_shuttle_pads_landing_pad",
+      "image": "maps/map_tarlem_shuttle_pads_landing_pad.png",
+      "bounds": [
+        [
+          164.97889709472656,
+          188.51156616210938
+        ],
+        [
+          175.4821319580078,
+          199.01480102539062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_telemur_mesa",
+      "image": "maps/map_telemur_mesa.png",
+      "bounds": [
+        [
+          -180.94935607910156,
+          112.96817016601562
+        ],
+        [
+          -74.76429748535156,
+          219.15322875976562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_archons_palace",
+      "image": "maps/map_the_archons_palace.png",
+      "bounds": [
+        [
+          -32.12693786621094,
+          447.21539306640625
+        ],
+        [
+          -3.2800731658935547,
+          476.062255859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_fingers",
+      "image": "maps/map_the_fingers.png",
+      "bounds": [
+        [
+          273.5772705078125,
+          -186.51284790039062
+        ],
+        [
+          341.22589111328125,
+          -118.86419677734375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_giants_spear",
+      "image": "maps/map_the_giants_spear.png",
+      "bounds": [
+        [
+          35.13469696044922,
+          -13.078010559082031
+        ],
+        [
+          67.52117919921875,
+          19.3084716796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_sanctuary",
+      "image": "maps/map_the_sanctuary.png",
+      "bounds": [
+        [
+          75.64199829101562,
+          -484.9655456542969
+        ],
+        [
+          133.15988159179688,
+          -427.4476623535156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_storm_carrier",
+      "image": "maps/map_the_storm_carrier.png",
+      "bounds": [
+        [
+          242.91146850585938,
+          -385.9303283691406
+        ],
+        [
+          279.7313537597656,
+          -349.1104431152344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_storm_carrier_engineering_deck",
+      "image": "maps/map_the_storm_carrier_engineering_deck.png",
+      "bounds": [
+        [
+          268.70263671875,
+          -376.00909423828125
+        ],
+        [
+          291.5970458984375,
+          -353.11468505859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_the_third_eye",
+      "image": "maps/map_the_third_eye.png",
+      "bounds": [
+        [
+          -451.90570068359375,
+          24.402198791503906
+        ],
+        [
+          -415.0208740234375,
+          61.28700256347656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_third_eye_command_deck",
+      "image": "maps/map_third_eye_command_deck.png",
+      "bounds": [
+        [
+          -444.84210205078125,
+          27.37900733947754
+        ],
+        [
+          -415.01763916015625,
+          57.203453063964844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_third_eye_supply_station",
+      "image": "maps/map_third_eye_supply_station.png",
+      "bounds": [
+        [
+          -375.4036865234375,
+          23.36760711669922
+        ],
+        [
+          -356.4488525390625,
+          42.322410583496094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_toborros_palace",
+      "image": "maps/map_toborros_palace.png",
+      "bounds": [
+        [
+          20.032649993896484,
+          396.4462890625
+        ],
+        [
+          42.4124870300293,
+          418.82611083984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_toborros_palace_courtyard",
+      "image": "maps/map_toborros_palace_courtyard.png",
+      "bounds": [
+        [
+          21.131439208984375,
+          416.774658203125
+        ],
+        [
+          42.225860595703125,
+          437.86907958984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_toborros_palace_secret_passage",
+      "image": "maps/map_toborros_palace_secret_passage.png",
+      "bounds": [
+        [
+          12.827710151672363,
+          408.7230529785156
+        ],
+        [
+          40.0986442565918,
+          435.9939880371094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_volcanic_mesa",
+      "image": "maps/map_volcanic_mesa.png",
+      "bounds": [
+        [
+          -286.4076843261719,
+          -305.14599609375
+        ],
+        [
+          -201.43759155273438,
+          -220.1759033203125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_westwater_abode",
+      "image": "maps/map_westwater_abode.png",
+      "bounds": [
+        [
+          -364.7786560058594,
+          173.22677612304688
+        ],
+        [
+          -360.4227600097656,
+          177.58267211914062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_westwater_home",
+      "image": "maps/map_westwater_home.png",
+      "bounds": [
+        [
+          -369.0543212890625,
+          189.65550231933594
+        ],
+        [
+          -364.85430908203125,
+          193.8555145263672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_westwater_house",
+      "image": "maps/map_westwater_house.png",
+      "bounds": [
+        [
+          -357.16412353515625,
+          189.14378356933594
+        ],
+        [
+          -352.76409912109375,
+          193.54380798339844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_westwater_settlements",
+      "image": "maps/map_westwater_settlements.png",
+      "bounds": [
+        [
+          -423.82708740234375,
+          137.0452117919922
+        ],
+        [
+          -343.05072021484375,
+          217.82154846191406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ]
+}

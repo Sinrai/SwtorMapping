@@ -1,0 +1,603 @@
+{
+  "zone_name": "Ilum",
+  "zone_slug": "ilum",
+  "region_zoom_threshold": 0,
+  "world_map": "map_ilum_world",
+  "maps": [
+    {
+      "name": "map_cross_shelf_corridor",
+      "image": "maps/map_cross_shelf_corridor.png",
+      "bounds": [
+        [
+          -122.48257446289062,
+          -9.718624114990234
+        ],
+        [
+          -98.20492553710938,
+          14.559024810791016
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_crystal_mine",
+      "image": "maps/map_crystal_mine.png",
+      "bounds": [
+        [
+          -76.57598876953125,
+          -107.17665100097656
+        ],
+        [
+          -14.348197937011719,
+          -44.9488639831543
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_dreadguard_hideout",
+      "image": "maps/map_dreadguard_hideout.png",
+      "bounds": [
+        [
+          -86.99957275390625,
+          -33.66319274902344
+        ],
+        [
+          -82.29258728027344,
+          -28.956207275390625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_dreadguard_hideout_level_2",
+      "image": "maps/map_dreadguard_hideout_level_2.png",
+      "bounds": [
+        [
+          105.60783386230469,
+          15.993976593017578
+        ],
+        [
+          139.23934936523438,
+          49.6254997253418
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_eastern_shelf",
+      "image": "maps/map_eastern_shelf.png",
+      "bounds": [
+        [
+          -121.71340942382812,
+          -122.99180603027344
+        ],
+        [
+          132.41360473632812,
+          131.1352081298828
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_agent",
+      "image": "maps/map_garage_imperial_agent.png",
+      "bounds": [
+        [
+          79.55049133300781,
+          -7.3964691162109375
+        ],
+        [
+          91.55802917480469,
+          4.6110687255859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_bounty",
+      "image": "maps/map_garage_imperial_bounty.png",
+      "bounds": [
+        [
+          108.44377136230469,
+          -7.394134521484375
+        ],
+        [
+          120.44664001464844,
+          4.608734130859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_inquisitor",
+      "image": "maps/map_garage_imperial_inquisitor.png",
+      "bounds": [
+        [
+          98.99884796142578,
+          -20.441518783569336
+        ],
+        [
+          110.98255157470703,
+          -8.45781135559082
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_lobby",
+      "image": "maps/map_garage_imperial_lobby.png",
+      "bounds": [
+        [
+          86.70330047607422,
+          -8.041389465332031
+        ],
+        [
+          113.29358673095703,
+          18.548900604248047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_warrior",
+      "image": "maps/map_garage_imperial_warrior.png",
+      "bounds": [
+        [
+          89.03148651123047,
+          -20.44804573059082
+        ],
+        [
+          101.02172088623047,
+          -8.45781135559082
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_consular",
+      "image": "maps/map_garage_republic_consular.png",
+      "bounds": [
+        [
+          -101.0140609741211,
+          -20.452030181884766
+        ],
+        [
+          -89.00614166259766,
+          -8.444110870361328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_knight",
+      "image": "maps/map_garage_republic_knight.png",
+      "bounds": [
+        [
+          -110.97692108154297,
+          -20.449748992919922
+        ],
+        [
+          -98.97127532958984,
+          -8.444110870361328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_lobby",
+      "image": "maps/map_garage_republic_lobby.png",
+      "bounds": [
+        [
+          -113.29744720458984,
+          -8.027688980102539
+        ],
+        [
+          -86.70716094970703,
+          18.56260108947754
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_smuggler",
+      "image": "maps/map_garage_republic_smuggler.png",
+      "bounds": [
+        [
+          -120.44425964355469,
+          -7.379793167114258
+        ],
+        [
+          -108.44267272949219,
+          4.621793746948242
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_trooper",
+      "image": "maps/map_garage_republic_trooper.png",
+      "bounds": [
+        [
+          -91.5570297241211,
+          -7.381723403930664
+        ],
+        [
+          -79.55158233642578,
+          4.623723983764648
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_gray_secant",
+      "image": "maps/map_gray_secant.png",
+      "bounds": [
+        [
+          -220.03604125976562,
+          103.29331970214844
+        ],
+        [
+          -187.76785278320312,
+          135.56149291992188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_icefall_cavern",
+      "image": "maps/map_icefall_cavern.png",
+      "bounds": [
+        [
+          -258.6629638671875,
+          80.72975158691406
+        ],
+        [
+          -242.9001922607422,
+          96.49253845214844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_ilum_world",
+      "image": "maps/map_ilum_world.png",
+      "bounds": [
+        [
+          -250.12911987304688,
+          -193.45091247558594
+        ],
+        [
+          137.89691162109375,
+          194.5751190185547
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_jedi_temple",
+      "image": "maps/map_jedi_temple.png",
+      "bounds": [
+        [
+          87.72859191894531,
+          15.072526931762695
+        ],
+        [
+          113.10652160644531,
+          40.45044708251953
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_kaedans_camp",
+      "image": "maps/map_kaedans_camp.png",
+      "bounds": [
+        [
+          -8.68385124206543,
+          54.6127815246582
+        ],
+        [
+          19.20232582092285,
+          82.49896240234375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_kaleesh_crystal_mines",
+      "image": "maps/map_kaleesh_crystal_mines.png",
+      "bounds": [
+        [
+          -119.21572875976562,
+          40.325164794921875
+        ],
+        [
+          -50.84870910644531,
+          108.69218444824219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_lord_loyat",
+      "image": "maps/map_lord_loyat.png",
+      "bounds": [
+        [
+          -44.168724060058594,
+          -66.65486907958984
+        ],
+        [
+          -28.206558227539062,
+          -50.69270324707031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_mine",
+      "image": "maps/map_mine.png",
+      "bounds": [
+        [
+          -6.42829704284668,
+          -134.11892700195312
+        ],
+        [
+          31.426027297973633,
+          -96.26460266113281
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_mining_foreman_camp",
+      "image": "maps/map_mining_foreman_camp.png",
+      "bounds": [
+        [
+          -112.92684173583984,
+          3.422666549682617
+        ],
+        [
+          -96.88294219970703,
+          19.46656608581543
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_outpost",
+      "image": "maps/map_outpost.png",
+      "bounds": [
+        [
+          45.561195373535156,
+          36.514564514160156
+        ],
+        [
+          64.51791381835938,
+          55.471275329589844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_outpost_lower",
+      "image": "maps/map_outpost_lower.png",
+      "bounds": [
+        [
+          42.99359130859375,
+          33.52154541015625
+        ],
+        [
+          58.30108642578125,
+          48.82904052734375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_prison_camp",
+      "image": "maps/map_prison_camp.png",
+      "bounds": [
+        [
+          45.046142578125,
+          -140.23828125
+        ],
+        [
+          64.09133911132812,
+          -121.19308471679688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_republic_base",
+      "image": "maps/map_republic_base.png",
+      "bounds": [
+        [
+          70.37580871582031,
+          -39.113006591796875
+        ],
+        [
+          134.0863037109375,
+          24.597488403320312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_republic_outpost",
+      "image": "maps/map_republic_outpost.png",
+      "bounds": [
+        [
+          45.2181396484375,
+          -64.81099700927734
+        ],
+        [
+          63.82171630859375,
+          -46.207420349121094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_republic_outpost_lower",
+      "image": "maps/map_republic_outpost_lower.png",
+      "bounds": [
+        [
+          46.0040397644043,
+          -57.770442962646484
+        ],
+        [
+          56.836666107177734,
+          -46.93781661987305
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_republic_research",
+      "image": "maps/map_republic_research.png",
+      "bounds": [
+        [
+          -25.086109161376953,
+          -9.650535583496094
+        ],
+        [
+          -16.361438751220703,
+          -0.9258651733398438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_republic_waystation",
+      "image": "maps/map_republic_waystation.png",
+      "bounds": [
+        [
+          -6.7983551025390625,
+          -16.744476318359375
+        ],
+        [
+          5.348016738891602,
+          -4.5981035232543945
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_snowdrift_cave",
+      "image": "maps/map_snowdrift_cave.png",
+      "bounds": [
+        [
+          -163.21414184570312,
+          77.0418701171875
+        ],
+        [
+          -144.18911743164062,
+          96.06689453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_temple_escape_tunnel",
+      "image": "maps/map_temple_escape_tunnel.png",
+      "bounds": [
+        [
+          69.69949340820312,
+          25.040454864501953
+        ],
+        [
+          111.67449951171875,
+          67.01545715332031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_western_shelf",
+      "image": "maps/map_western_shelf.png",
+      "bounds": [
+        [
+          -334.5793151855469,
+          -134.7703094482422
+        ],
+        [
+          -63.632293701171875,
+          136.1767120361328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ]
+}

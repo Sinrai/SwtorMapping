@@ -1,0 +1,555 @@
+[
+  {
+    "name": "wonkavator_to_shuttlepad.mpn",
+    "type": "elevator",
+    "position": [-72.5933990479, 43.8345947266],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wonkavator.mpn",
+    "type": "elevator",
+    "position": [-77.1611022949, 48.0115966797],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-43.4365997314, 26.7245006561],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_house_01.mpn",
+    "type": "maplink",
+    "position": [-46.1990013123, 34.5694007874],
+    "angle": -43.2253,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-46.5168991089, 34.2583999634],
+    "angle": 134.563004,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_house_04.mpn",
+    "type": "maplink",
+    "position": [-41.2686004639, 37.2663993835],
+    "angle": 60.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-41.0350990295, 37.1228981018],
+    "angle": -120.0,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_house_02.mpn",
+    "type": "maplink",
+    "position": [-49.4571990967, 38.6598014832],
+    "angle": 178.117996,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_spaceport.mpn",
+    "type": "maplink",
+    "position": [-65.0999984741, 43.9000015259],
+    "angle": -89.582497,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-65.8591003418, 43.9432983398],
+    "angle": 89.617998,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_spaceport.mpn",
+    "type": "maplink",
+    "position": [-72.0410995483, 37.4225006104],
+    "angle": 92.556801,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_hangar_01.mpn",
+    "type": "maplink",
+    "position": [-71.3896026611, 37.4398994446],
+    "angle": -88.027,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_spaceport.mpn",
+    "type": "maplink",
+    "position": [-75.4402008057, 50.2332000732],
+    "angle": 89.853996,
+    "level": 0
+  },
+  {
+    "name": "to_spaceport_hangar_02.mpn",
+    "type": "maplink",
+    "position": [-74.7893981934, 50.20470047],
+    "angle": -90.282303,
+    "level": 0
+  },
+  {
+    "name": "to_nemros_palace_level_1.mpn",
+    "type": "maplink",
+    "position": [-52.4351005554, 51.0247993469],
+    "angle": 179.798004,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-1.90199995041, 21.0529994965],
+    "angle": 169.419006,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [20.4221992493, 23.7686004639],
+    "angle": -18.560499,
+    "level": 0
+  },
+  {
+    "name": "to_runoff_factory_level_01.mpn",
+    "type": "maplink",
+    "position": [-31.8041992188, -5.88940000534],
+    "angle": -91.883904,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-33.7243995667, -5.90170001984],
+    "angle": 89.796097,
+    "level": 0
+  },
+  {
+    "name": "to_runoff_factory_level_02.mpn",
+    "type": "maplink",
+    "position": [-44.0292015076, -2.391299963],
+    "angle": -89.6073,
+    "level": 0
+  },
+  {
+    "name": "to_runoff_factory_level_01.mpn",
+    "type": "maplink",
+    "position": [-44.6251983643, -2.38590240479],
+    "angle": 90.234398,
+    "level": 0
+  },
+  {
+    "name": "to_runoff_factory_basement.mpn",
+    "type": "maplink",
+    "position": [-48.4095993042, -2.71840000153],
+    "angle": 179.628006,
+    "level": 0
+  },
+  {
+    "name": "to_runoff_factory_level_01.mpn",
+    "type": "maplink",
+    "position": [-48.3833007813, -2.59590005875],
+    "angle": -179.647003,
+    "level": 0
+  },
+  {
+    "name": "to_abandoned_farmhouse_02.mpn",
+    "type": "maplink",
+    "position": [-0.0627999976277, 30.4818000793],
+    "angle": -179.528,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-0.0511999130249, 31.0805969238],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [41.9824981689, 21.091999054],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_gas_mining_facility_level_01.mpn",
+    "type": "maplink",
+    "position": [42.001701355, 22.0970993042],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_gas_mining_facility_level_02.mpn",
+    "type": "maplink",
+    "position": [38.4522018433, 11.0606002808],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_gas_mining_facility_level_01.mpn",
+    "type": "maplink",
+    "position": [38.4369010925, 9.99670028687],
+    "angle": -178.938004,
+    "level": 0
+  },
+  {
+    "name": "to_gas_mining_facility_basement.mpn",
+    "type": "maplink",
+    "position": [38.6590995789, 6.4251999855],
+    "angle": -89.884804,
+    "level": 0
+  },
+  {
+    "name": "to_gas_mining_facility_level_01.mpn",
+    "type": "maplink",
+    "position": [39.1337013245, 6.45090007782],
+    "angle": -89.861702,
+    "level": 0
+  },
+  {
+    "name": "to_faathras_palace_level_01.mpn",
+    "type": "maplink",
+    "position": [42.8852005005, 67.4200973511],
+    "angle": 90.925301,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [43.6255989075, 67.4525985718],
+    "angle": -91.768097,
+    "level": 0
+  },
+  {
+    "name": "to_safehouse.mpn",
+    "type": "maplink",
+    "position": [-11.7680997849, 105.394897461],
+    "angle": 179.766006,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-11.7838001251, 105.827903748],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_eagles_hideout.mpn",
+    "type": "maplink",
+    "position": [-38.1652984619, 104.48739624],
+    "angle": -89.4702,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-38.856098175, 104.466598511],
+    "angle": 90.2845,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-52.4429016113, 51.4196014404],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [32.6882019043, 19.2481002808],
+    "angle": 178.634995,
+    "level": 0
+  },
+  {
+    "name": "to_mining_operations_level_02.mpn",
+    "type": "maplink",
+    "position": [27.9428005219, 12.5760002136],
+    "angle": 90.337196,
+    "level": 0
+  },
+  {
+    "name": "to_mining_operations_level_01.mpn",
+    "type": "maplink",
+    "position": [28.6585998535, 12.529299736],
+    "angle": -89.680496,
+    "level": 0
+  },
+  {
+    "name": "to_mining_operations_level_01.mpn",
+    "type": "maplink",
+    "position": [29.239200592, 17.4395999908],
+    "angle": 90.292999,
+    "level": 0
+  },
+  {
+    "name": "to_mining_operations_basement.mpn",
+    "type": "maplink",
+    "position": [29.1851997375, 17.4463005066],
+    "angle": 89.541,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [51.7999000549, 18.8199005127],
+    "angle": -93.065804,
+    "level": 0
+  },
+  {
+    "name": "to_gas_processing_level_01.mpn",
+    "type": "maplink",
+    "position": [50.9283981323, 18.809299469],
+    "angle": 86.739601,
+    "level": 0
+  },
+  {
+    "name": "to_gas_processing_level_01.mpn",
+    "type": "maplink",
+    "position": [58.5438995361, 15.4094009399],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_gas_processing_level_02.mpn",
+    "type": "maplink",
+    "position": [58.5083999634, 14.382399559],
+    "angle": 179.186005,
+    "level": 0
+  },
+  {
+    "name": "to_mining_operations_level_01.mpn",
+    "type": "maplink",
+    "position": [32.706199646, 19.7238998413],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-23.010099411, 26.1100006104],
+    "angle": -89.523003,
+    "level": 0
+  },
+  {
+    "name": "to_abandoned_farmhouse_01.mpn",
+    "type": "maplink",
+    "position": [-23.6086997986, 26.1257991791],
+    "angle": 85.479202,
+    "level": 0
+  },
+  {
+    "name": "to_poison_pit_cantina.mpn",
+    "type": "maplink",
+    "position": [-43.3415985107, 27.3680992126],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-48.8474006653, 36.1431007385],
+    "angle": -135.955002,
+    "level": 0
+  },
+  {
+    "name": "to_jiguuna_medical_bay.mpn",
+    "type": "maplink",
+    "position": [-43.2705993652, 50.9729995728],
+    "angle": 129.947006,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-29.1968994141, 108.606697083],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_nomen_karrs_safehouse.mpn",
+    "type": "maplink",
+    "position": [-29.1823997498, 107.651199341],
+    "angle": -179.223999,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-49.4595985413, 38.9986991882],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_sewer_tunnel.mpn",
+    "type": "maplink",
+    "position": [-1.81949996948, 22.5396995544],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_sewer_tunnel.mpn",
+    "type": "maplink",
+    "position": [20.1928005219, 22.7709007263],
+    "angle": 179.115005,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_faathra_level_1.mpn",
+    "type": "elevator",
+    "position": [57.9020996094, 61.9732017517],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_faathra_level_2.mpn",
+    "type": "elevator",
+    "position": [57.8959999084, 61.9776000977],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_faathra_level_3.mpn",
+    "type": "elevator",
+    "position": [57.8865013123, 61.9473991394],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hutta.mpn",
+    "type": "maplink",
+    "position": [-42.840801239, 51.2980995178],
+    "angle": -50.756302,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
+    "type": "elevator",
+    "position": [105.726699829, 1.40840005875],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_bounty.mpn",
+    "type": "elevator",
+    "position": [109.302497864, 1.39979994297],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_spy_lobby.mpn",
+    "type": "elevator",
+    "position": [94.3109970093, 1.39359998703],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_spy.mpn",
+    "type": "elevator",
+    "position": [90.6853027344, 1.40910005569],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+    "type": "elevator",
+    "position": [101.699203491, 7.18699979782],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_inquisitor.mpn",
+    "type": "elevator",
+    "position": [105.004699707, 9.33250045776],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_warrior_lobby.mpn",
+    "type": "elevator",
+    "position": [98.2927017212, 7.22069978714],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_warrior.mpn",
+    "type": "elevator",
+    "position": [95.0147018433, 9.32870006561],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_garage_lobby.mpn",
+    "type": "elevator",
+    "position": [99.5762023926, -12.2171001434],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_surface.mpn",
+    "type": "elevator",
+    "position": [-72.7416992188, 25.2707004547],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_nemro_level_1.mpn",
+    "type": "elevator",
+    "position": [-46.8529014587, 66.0229034424],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_nemro_level_2.mpn",
+    "type": "elevator",
+    "position": [-46.7873001099, 66.0132980347],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "the_bog.mpn",
+    "type": "quicktravel",
+    "position": [-14.2941999435, 88.6787033081],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "faathras_palace.mpn",
+    "type": "quicktravel",
+    "position": [42.2641983032, 69.7108001709],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "rust_yards.mpn",
+    "type": "quicktravel",
+    "position": [43.9459991455, 21.9666004181],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "imp_minboosa_to_hutta.mpn",
+    "type": "elevator",
+    "position": [-72.648399353, 25.4302005768],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "imp_minboosa_to_orbital.mpn",
+    "type": "elevator",
+    "position": [99.522102356, -12.0855998993],
+    "angle": 0.0,
+    "level": 0
+  }
+]

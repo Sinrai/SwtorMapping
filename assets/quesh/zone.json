@@ -1,0 +1,1198 @@
+{
+  "zone_name": "Quesh",
+  "zone_slug": "quesh",
+  "region_zoom_threshold": 0,
+  "world_map": "map_quesh_main",
+  "maps": [
+    {
+      "name": "map_garage_imperial_airlock_agent",
+      "image": "maps/map_garage_imperial_airlock_agent.png",
+      "bounds": [
+        [
+          79.58911895751953,
+          -7.375006675720215
+        ],
+        [
+          91.54833221435547,
+          4.584206581115723
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_bounty",
+      "image": "maps/map_garage_imperial_airlock_bounty.png",
+      "bounds": [
+        [
+          108.45184326171875,
+          -7.393458366394043
+        ],
+        [
+          120.44796752929688,
+          4.602658271789551
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_inquisitor",
+      "image": "maps/map_garage_imperial_airlock_inquisitor.png",
+      "bounds": [
+        [
+          98.93170166015625,
+          -20.452251434326172
+        ],
+        [
+          111.01589965820312,
+          -8.368059158325195
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_warrior",
+      "image": "maps/map_garage_imperial_airlock_warrior.png",
+      "bounds": [
+        [
+          88.90682983398438,
+          -20.45002555847168
+        ],
+        [
+          100.90597534179688,
+          -8.450876235961914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_lobby",
+      "image": "maps/map_garage_imperial_lobby.png",
+      "bounds": [
+        [
+          86.66880798339844,
+          -8.042381286621094
+        ],
+        [
+          113.33738708496094,
+          18.626201629638672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_consular",
+      "image": "maps/map_garage_republic_airlock_consular.png",
+      "bounds": [
+        [
+          -101.05828857421875,
+          -20.448644638061523
+        ],
+        [
+          -88.97770690917969,
+          -8.368059158325195
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_knight",
+      "image": "maps/map_garage_republic_airlock_knight.png",
+      "bounds": [
+        [
+          -111.08370208740234,
+          -20.447465896606445
+        ],
+        [
+          -99.08710479736328,
+          -8.450876235961914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_smuggler",
+      "image": "maps/map_garage_republic_airlock_smuggler.png",
+      "bounds": [
+        [
+          -120.44947814941406,
+          -7.398409843444824
+        ],
+        [
+          -108.44346618652344,
+          4.607609748840332
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_trooper",
+      "image": "maps/map_garage_republic_airlock_trooper.png",
+      "bounds": [
+        [
+          -91.53995513916016,
+          -7.390532493591309
+        ],
+        [
+          -79.54969024658203,
+          4.599732398986816
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_lobby",
+      "image": "maps/map_garage_republic_lobby.png",
+      "bounds": [
+        [
+          -113.32299041748047,
+          -8.042381286621094
+        ],
+        [
+          -86.65441131591797,
+          18.626201629638672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adasca_facility",
+      "image": "maps/map_int_adasca_facility.png",
+      "bounds": [
+        [
+          2.043741226196289,
+          -67.35155487060547
+        ],
+        [
+          11.287858963012695,
+          -58.10743713378906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adasca_facility_upper",
+      "image": "maps/map_int_adasca_facility_upper.png",
+      "bounds": [
+        [
+          3.4168543815612793,
+          -65.72435760498047
+        ],
+        [
+          11.060371398925781,
+          -58.080841064453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adrenal_processing",
+      "image": "maps/map_int_adrenal_processing.png",
+      "bounds": [
+        [
+          19.097900390625,
+          -112.67835998535156
+        ],
+        [
+          28.571693420410156,
+          -103.20457458496094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adrenal_processing_lower",
+      "image": "maps/map_int_adrenal_processing_lower.png",
+      "bounds": [
+        [
+          15.214078903198242,
+          -112.17179870605469
+        ],
+        [
+          30.34351921081543,
+          -97.0423583984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adrenal_processing_upper",
+      "image": "maps/map_int_adrenal_processing_upper.png",
+      "bounds": [
+        [
+          20.950504302978516,
+          -112.18842315673828
+        ],
+        [
+          28.56570816040039,
+          -104.5732192993164
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adrenal_synthesis",
+      "image": "maps/map_int_adrenal_synthesis.png",
+      "bounds": [
+        [
+          -24.22019386291504,
+          -20.664796829223633
+        ],
+        [
+          -14.83220100402832,
+          -11.276803970336914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adrenal_synthesis_lower",
+      "image": "maps/map_int_adrenal_synthesis_lower.png",
+      "bounds": [
+        [
+          -26.00910758972168,
+          -26.887615203857422
+        ],
+        [
+          -10.878091812133789,
+          -11.756599426269531
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_adrenal_synthesis_upper",
+      "image": "maps/map_int_adrenal_synthesis_upper.png",
+      "bounds": [
+        [
+          -24.214107513427734,
+          -19.320377349853516
+        ],
+        [
+          -16.59500503540039,
+          -11.701273918151855
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_chemmine_delta",
+      "image": "maps/map_int_chemmine_delta.png",
+      "bounds": [
+        [
+          -12.11209487915039,
+          18.684274673461914
+        ],
+        [
+          -5.043243408203125,
+          25.75312614440918
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imp_base_cantina",
+      "image": "maps/map_int_imp_base_cantina.png",
+      "bounds": [
+        [
+          27.20810317993164,
+          -183.15281677246094
+        ],
+        [
+          35.81127166748047,
+          -174.5496368408203
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imp_base_cantina_lower",
+      "image": "maps/map_int_imp_base_cantina_lower.png",
+      "bounds": [
+        [
+          27.780494689941406,
+          -182.3343963623047
+        ],
+        [
+          34.61786651611328,
+          -175.4970245361328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imp_base_storage",
+      "image": "maps/map_int_imp_base_storage.png",
+      "bounds": [
+        [
+          2.3860740661621094,
+          -170.127197265625
+        ],
+        [
+          11.859874725341797,
+          -160.65338134765625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imp_base_storage_upper",
+      "image": "maps/map_int_imp_base_storage_upper.png",
+      "bounds": [
+        [
+          3.107069969177246,
+          -170.1212158203125
+        ],
+        [
+          10.722289085388184,
+          -162.5059814453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imp_base_warehouse",
+      "image": "maps/map_int_imp_base_warehouse.png",
+      "bounds": [
+        [
+          21.507164001464844,
+          -171.62205505371094
+        ],
+        [
+          32.650428771972656,
+          -160.4788055419922
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imp_base_warehouse_upper",
+      "image": "maps/map_int_imp_base_warehouse_upper.png",
+      "bounds": [
+        [
+          26.312931060791016,
+          -169.92526245117188
+        ],
+        [
+          33.954410552978516,
+          -162.28378295898438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_lord_cineratus_stronghold",
+      "image": "maps/map_int_lord_cineratus_stronghold.png",
+      "bounds": [
+        [
+          19.118755340576172,
+          13.966392517089844
+        ],
+        [
+          30.22899627685547,
+          25.07663345336914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_lord_cineratus_stronghold_upper",
+      "image": "maps/map_int_lord_cineratus_stronghold_upper.png",
+      "bounds": [
+        [
+          24.176002502441406,
+          15.597681045532227
+        ],
+        [
+          31.793827056884766,
+          23.215505599975586
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_rep_base_command",
+      "image": "maps/map_int_rep_base_command.png",
+      "bounds": [
+        [
+          78.912841796875,
+          -17.728412628173828
+        ],
+        [
+          85.30023193359375,
+          -11.341015815734863
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_rep_base_store",
+      "image": "maps/map_int_rep_base_store.png",
+      "bounds": [
+        [
+          88.80963897705078,
+          -13.00621509552002
+        ],
+        [
+          91.18372344970703,
+          -10.632128715515137
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_rep_base_store_upper",
+      "image": "maps/map_int_rep_base_store_upper.png",
+      "bounds": [
+        [
+          89.18928527832031,
+          -13.003015518188477
+        ],
+        [
+          90.79931640625,
+          -11.392984390258789
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_rep_base_warehouse",
+      "image": "maps/map_int_rep_base_warehouse.png",
+      "bounds": [
+        [
+          73.36930847167969,
+          -3.0692973136901855
+        ],
+        [
+          84.4803466796875,
+          8.041740417480469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_rep_base_warehouse_upper",
+      "image": "maps/map_int_rep_base_warehouse_upper.png",
+      "bounds": [
+        [
+          72.07534790039062,
+          -1.3223400115966797
+        ],
+        [
+          79.6788330078125,
+          6.281139850616455
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_shroud_lieutenant_hideout",
+      "image": "maps/map_int_shroud_lieutenant_hideout.png",
+      "bounds": [
+        [
+          109.33157348632812,
+          -150.24229431152344
+        ],
+        [
+          136.34912109375,
+          -123.22474670410156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_shroud_lieutenant_hideout_imp_entrance",
+      "image": "maps/map_int_shroud_lieutenant_hideout_imp_entrance.png",
+      "bounds": [
+        [
+          29.62773895263672,
+          -138.03656005859375
+        ],
+        [
+          36.291664123535156,
+          -131.37261962890625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_shroud_lieutenant_hideout_rep_entrance",
+      "image": "maps/map_int_shroud_lieutenant_hideout_rep_entrance.png",
+      "bounds": [
+        [
+          71.87210845947266,
+          -71.83250427246094
+        ],
+        [
+          78.54167938232422,
+          -65.16293334960938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_shroud_lieutenant_hideout_sewer",
+      "image": "maps/map_int_shroud_lieutenant_hideout_sewer.png",
+      "bounds": [
+        [
+          119.923095703125,
+          -157.36639404296875
+        ],
+        [
+          134.19454956054688,
+          -143.09494018554688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_tunnel_datacron",
+      "image": "maps/map_int_tunnel_datacron.png",
+      "bounds": [
+        [
+          -2.5871429443359375,
+          -90.76078033447266
+        ],
+        [
+          46.85240173339844,
+          -41.32123565673828
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_agent_shadowarsenal",
+      "image": "maps/map_que_int_agent_shadowarsenal.png",
+      "bounds": [
+        [
+          10.625356674194336,
+          110.23643493652344
+        ],
+        [
+          29.1838436126709,
+          128.794921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_agent_shadowarsenal_entrance",
+      "image": "maps/map_que_int_agent_shadowarsenal_entrance.png",
+      "bounds": [
+        [
+          -11.157135009765625,
+          64.66133117675781
+        ],
+        [
+          39.17393493652344,
+          114.99240112304688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_agent_shadowarsenal_upper",
+      "image": "maps/map_que_int_agent_shadowarsenal_upper.png",
+      "bounds": [
+        [
+          12.281518936157227,
+          113.55574035644531
+        ],
+        [
+          27.47088050842285,
+          128.74510192871094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_agent_shadowarsenal_warehouse",
+      "image": "maps/map_que_int_agent_shadowarsenal_warehouse.png",
+      "bounds": [
+        [
+          14.665786743164062,
+          84.30919647216797
+        ],
+        [
+          25.703094482421875,
+          95.34650421142578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_agent_shadowarsenal_warehouse_upper",
+      "image": "maps/map_que_int_agent_shadowarsenal_warehouse_upper.png",
+      "bounds": [
+        [
+          16.387928009033203,
+          89.11890411376953
+        ],
+        [
+          24.011760711669922,
+          96.74272918701172
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_brogas_palace_entrance",
+      "image": "maps/map_que_int_brogas_palace_entrance.png",
+      "bounds": [
+        [
+          36.63902282714844,
+          -221.0947265625
+        ],
+        [
+          64.58815002441406,
+          -193.14559936523438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_brogas_palace_entrance_low",
+      "image": "maps/map_que_int_brogas_palace_entrance_low.png",
+      "bounds": [
+        [
+          44.08062744140625,
+          -217.8349609375
+        ],
+        [
+          55.375030517578125,
+          -206.54055786132812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_brogas_palace_sewer_tunnel",
+      "image": "maps/map_que_int_brogas_palace_sewer_tunnel.png",
+      "bounds": [
+        [
+          47.05825424194336,
+          -222.84735107421875
+        ],
+        [
+          84.17672729492188,
+          -185.7288818359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_consular_testing_facility",
+      "image": "maps/map_que_int_consular_testing_facility.png",
+      "bounds": [
+        [
+          -2.167055130004883,
+          -33.58205795288086
+        ],
+        [
+          7.226485252380371,
+          -24.18851661682129
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_consular_testing_facility_upper",
+      "image": "maps/map_que_int_consular_testing_facility_upper.png",
+      "bounds": [
+        [
+          -0.35492515563964844,
+          -33.21835708618164
+        ],
+        [
+          7.213890075683594,
+          -25.649539947509766
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_counselor_researchbase",
+      "image": "maps/map_que_int_counselor_researchbase.png",
+      "bounds": [
+        [
+          13.48635482788086,
+          -45.64080047607422
+        ],
+        [
+          32.06404495239258,
+          -27.0631103515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_final_defense_mine",
+      "image": "maps/map_que_int_final_defense_mine.png",
+      "bounds": [
+        [
+          103.05785369873047,
+          -231.33706665039062
+        ],
+        [
+          170.50885009765625,
+          -163.88607788085938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_imp_command_big_room",
+      "image": "maps/map_que_int_imp_command_big_room.png",
+      "bounds": [
+        [
+          43.00128173828125,
+          -169.95970153808594
+        ],
+        [
+          72.99409484863281,
+          -139.9668731689453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_imp_command_entrance",
+      "image": "maps/map_que_int_imp_command_entrance.png",
+      "bounds": [
+        [
+          43.00128173828125,
+          -158.8927764892578
+        ],
+        [
+          52.443634033203125,
+          -149.45042419433594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_imp_outpost_warehouse",
+      "image": "maps/map_que_int_imp_outpost_warehouse.png",
+      "bounds": [
+        [
+          34.26897430419922,
+          -74.71131896972656
+        ],
+        [
+          45.35429382324219,
+          -63.62599563598633
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_imp_outpost_warehouse_upper",
+      "image": "maps/map_que_int_imp_outpost_warehouse_upper.png",
+      "bounds": [
+        [
+          39.20164489746094,
+          -72.973876953125
+        ],
+        [
+          46.803436279296875,
+          -65.37208557128906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_knight_researchbase",
+      "image": "maps/map_que_int_knight_researchbase.png",
+      "bounds": [
+        [
+          72.90034484863281,
+          -96.39346313476562
+        ],
+        [
+          107.69068908691406,
+          -61.60310745239258
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_norvaan_kel",
+      "image": "maps/map_que_int_norvaan_kel.png",
+      "bounds": [
+        [
+          65.23725128173828,
+          17.719196319580078
+        ],
+        [
+          69.90921783447266,
+          22.391162872314453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_palace_three_families_bottom",
+      "image": "maps/map_que_int_palace_three_families_bottom.png",
+      "bounds": [
+        [
+          93.876220703125,
+          30.226863861083984
+        ],
+        [
+          104.62899780273438,
+          40.97964096069336
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_palace_three_families_top",
+      "image": "maps/map_que_int_palace_three_families_top.png",
+      "bounds": [
+        [
+          80.76124572753906,
+          22.963428497314453
+        ],
+        [
+          108.11245727539062,
+          50.314640045166016
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_planetstation",
+      "image": "maps/map_que_int_planetstation.png",
+      "bounds": [
+        [
+          86.11399841308594,
+          -120.9367446899414
+        ],
+        [
+          118.155517578125,
+          -88.89522552490234
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_queshshowdown",
+      "image": "maps/map_que_int_queshshowdown.png",
+      "bounds": [
+        [
+          52.5305061340332,
+          64.84608459472656
+        ],
+        [
+          95.93733215332031,
+          108.25291442871094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_queshshowdown_factory_main",
+      "image": "maps/map_que_int_queshshowdown_factory_main.png",
+      "bounds": [
+        [
+          89.92267608642578,
+          88.40612030029297
+        ],
+        [
+          105.3214340209961,
+          103.80487823486328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_queshshowdown_factory_small",
+      "image": "maps/map_que_int_queshshowdown_factory_small.png",
+      "bounds": [
+        [
+          54.719024658203125,
+          60.257781982421875
+        ],
+        [
+          65.73736572265625,
+          71.276123046875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_rep_mine_venom_safeguard",
+      "image": "maps/map_que_int_rep_mine_venom_safeguard.png",
+      "bounds": [
+        [
+          84.61100769042969,
+          -52.55382537841797
+        ],
+        [
+          108.66075134277344,
+          -28.50408935546875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_rep_mines_toxic_clash",
+      "image": "maps/map_que_int_rep_mines_toxic_clash.png",
+      "bounds": [
+        [
+          -77.43849182128906,
+          -99.6150894165039
+        ],
+        [
+          -24.01127815246582,
+          -46.18787384033203
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_rep_stronghold_big_room",
+      "image": "maps/map_que_int_rep_stronghold_big_room.png",
+      "bounds": [
+        [
+          7.03774356842041,
+          -18.08979606628418
+        ],
+        [
+          28.62942123413086,
+          3.5018811225891113
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_republic_mine",
+      "image": "maps/map_que_int_republic_mine.png",
+      "bounds": [
+        [
+          40.64005661010742,
+          -61.813011169433594
+        ],
+        [
+          50.25209426879883,
+          -52.20097351074219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_secret_cavern",
+      "image": "maps/map_que_int_secret_cavern.png",
+      "bounds": [
+        [
+          -77.2280044555664,
+          -33.31674575805664
+        ],
+        [
+          -41.04877471923828,
+          2.86248779296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_smuggler_cut",
+      "image": "maps/map_que_int_smuggler_cut.png",
+      "bounds": [
+        [
+          84.11068725585938,
+          -74.16018676757812
+        ],
+        [
+          111.9532470703125,
+          -46.31763458251953
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_underworld_medcenter",
+      "image": "maps/map_que_int_underworld_medcenter.png",
+      "bounds": [
+        [
+          24.191293716430664,
+          -73.98453521728516
+        ],
+        [
+          30.083581924438477,
+          -68.09224700927734
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_que_int_war_outpost",
+      "image": "maps/map_que_int_war_outpost.png",
+      "bounds": [
+        [
+          43.887821197509766,
+          -139.44097900390625
+        ],
+        [
+          57.42768478393555,
+          -125.901123046875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_quesh_main",
+      "image": "maps/map_quesh_main.png",
+      "bounds": [
+        [
+          -162.83029174804688,
+          -240.65640258789062
+        ],
+        [
+          202.40570068359375,
+          124.57958984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ]
+}

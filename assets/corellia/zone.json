@@ -1,0 +1,3120 @@
+{
+  "zone_name": "Corellia",
+  "zone_slug": "corellia",
+  "region_zoom_threshold": 0,
+  "world_map": "map_corellia_world",
+  "maps": [
+    {
+      "name": "map_corellia_world",
+      "image": "maps/map_corellia_world.png",
+      "bounds": [
+        [
+          -405.81982421875,
+          -394.66741943359375
+        ],
+        [
+          436.07122802734375,
+          447.2236328125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial",
+      "image": "maps/map_hub1_imperial.png",
+      "bounds": [
+        [
+          -301.9081115722656,
+          -342.0845947265625
+        ],
+        [
+          -92.7031021118164,
+          -132.87957763671875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_aegis_base",
+      "image": "maps/map_hub1_imperial_aegis_base.png",
+      "bounds": [
+        [
+          -349.923583984375,
+          -251.29751586914062
+        ],
+        [
+          -327.14019775390625,
+          -228.51412963867188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_aegis_base_courtyard",
+      "image": "maps/map_hub1_imperial_aegis_base_courtyard.png",
+      "bounds": [
+        [
+          -336.341064453125,
+          -254.4455108642578
+        ],
+        [
+          -307.6514892578125,
+          -225.7559051513672
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_cec_bldg",
+      "image": "maps/map_hub1_imperial_cec_bldg.png",
+      "bounds": [
+        [
+          -207.96194458007812,
+          -136.5986328125
+        ],
+        [
+          -183.23403930664062,
+          -111.87073516845703
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_cec_bldg_upper",
+      "image": "maps/map_hub1_imperial_cec_bldg_upper.png",
+      "bounds": [
+        [
+          -188.6478729248047,
+          -135.17076110839844
+        ],
+        [
+          -172.1527862548828,
+          -118.67567443847656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_cec_island",
+      "image": "maps/map_hub1_imperial_cec_island.png",
+      "bounds": [
+        [
+          -221.11883544921875,
+          -181.97479248046875
+        ],
+        [
+          -171.9034423828125,
+          -132.7593994140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_cec_island_entrance",
+      "image": "maps/map_hub1_imperial_cec_island_entrance.png",
+      "bounds": [
+        [
+          -215.96331787109375,
+          -186.91192626953125
+        ],
+        [
+          -192.84881591796875,
+          -163.79742431640625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_corellia_corp_courtyard",
+      "image": "maps/map_hub1_imperial_corellia_corp_courtyard.png",
+      "bounds": [
+        [
+          -318.72222900390625,
+          -187.36224365234375
+        ],
+        [
+          -290.25482177734375,
+          -158.89480590820312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_corellia_corp_office",
+      "image": "maps/map_hub1_imperial_corellia_corp_office.png",
+      "bounds": [
+        [
+          -318.0930480957031,
+          -164.62374877929688
+        ],
+        [
+          -295.7691345214844,
+          -142.29983520507812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_corellia_corp_office_lvl2",
+      "image": "maps/map_hub1_imperial_corellia_corp_office_lvl2.png",
+      "bounds": [
+        [
+          -317.1483154296875,
+          -149.2877655029297
+        ],
+        [
+          -304.9686279296875,
+          -137.10804748535156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_czerka_island",
+      "image": "maps/map_hub1_imperial_czerka_island.png",
+      "bounds": [
+        [
+          -193.74880981445312,
+          -342.1486511230469
+        ],
+        [
+          -160.49099731445312,
+          -308.8908386230469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_czerka_island_room_01",
+      "image": "maps/map_hub1_imperial_czerka_island_room_01.png",
+      "bounds": [
+        [
+          -183.05157470703125,
+          -363.7079772949219
+        ],
+        [
+          -157.7763671875,
+          -338.4327697753906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_int_bh_poi1",
+      "image": "maps/map_hub1_imperial_int_bh_poi1.png",
+      "bounds": [
+        [
+          -179.6667022705078,
+          -207.15133666992188
+        ],
+        [
+          -174.7425079345703,
+          -202.22714233398438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_int_poi_11",
+      "image": "maps/map_hub1_imperial_int_poi_11.png",
+      "bounds": [
+        [
+          -183.0257568359375,
+          -228.75160217285156
+        ],
+        [
+          -160.2088623046875,
+          -205.93470764160156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_int_spy_poi1",
+      "image": "maps/map_hub1_imperial_int_spy_poi1.png",
+      "bounds": [
+        [
+          -150.8272705078125,
+          -213.12045288085938
+        ],
+        [
+          -145.9659423828125,
+          -208.25912475585938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_int_warrior_poi_05",
+      "image": "maps/map_hub1_imperial_int_warrior_poi_05.png",
+      "bounds": [
+        [
+          -225.14608764648438,
+          -235.61517333984375
+        ],
+        [
+          -217.91702270507812,
+          -228.38613891601562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_int_warrior_poi_05_landing",
+      "image": "maps/map_hub1_imperial_int_warrior_poi_05_landing.png",
+      "bounds": [
+        [
+          -227.83924865722656,
+          -237.04095458984375
+        ],
+        [
+          -217.8097381591797,
+          -227.01144409179688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_outpost_alpha",
+      "image": "maps/map_hub1_imperial_outpost_alpha.png",
+      "bounds": [
+        [
+          -177.97140502929688,
+          -297.3900146484375
+        ],
+        [
+          -170.3885498046875,
+          -289.80718994140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_skar_outpost",
+      "image": "maps/map_hub1_imperial_skar_outpost.png",
+      "bounds": [
+        [
+          -306.953857421875,
+          -376.3898620605469
+        ],
+        [
+          -254.81292724609375,
+          -324.2489318847656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_skar_outpost_room",
+      "image": "maps/map_hub1_imperial_skar_outpost_room.png",
+      "bounds": [
+        [
+          -287.9928894042969,
+          -379.1546936035156
+        ],
+        [
+          -273.6178283691406,
+          -364.7796325683594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport",
+      "image": "maps/map_hub1_imperial_spaceport.png",
+      "bounds": [
+        [
+          -169.97250366210938,
+          -199.06170654296875
+        ],
+        [
+          -144.49227905273438,
+          -173.58148193359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport_agent",
+      "image": "maps/map_hub1_imperial_spaceport_agent.png",
+      "bounds": [
+        [
+          -145.70692443847656,
+          -204.2288360595703
+        ],
+        [
+          -117.04414367675781,
+          -175.56605529785156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport_bounty",
+      "image": "maps/map_hub1_imperial_spaceport_bounty.png",
+      "bounds": [
+        [
+          -145.70692443847656,
+          -204.2288360595703
+        ],
+        [
+          -117.04414367675781,
+          -175.56605529785156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport_inquisitor",
+      "image": "maps/map_hub1_imperial_spaceport_inquisitor.png",
+      "bounds": [
+        [
+          -197.36305236816406,
+          -204.31167602539062
+        ],
+        [
+          -168.6593780517578,
+          -175.60800170898438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport_upper",
+      "image": "maps/map_hub1_imperial_spaceport_upper.png",
+      "bounds": [
+        [
+          -160.9146270751953,
+          -187.44992065429688
+        ],
+        [
+          -153.37437438964844,
+          -179.90966796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport_warrior",
+      "image": "maps/map_hub1_imperial_spaceport_warrior.png",
+      "bounds": [
+        [
+          -197.36305236816406,
+          -204.31167602539062
+        ],
+        [
+          -168.6593780517578,
+          -175.60800170898438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_spaceport_world",
+      "image": "maps/map_hub1_imperial_spaceport_world.png",
+      "bounds": [
+        [
+          -186.7354736328125,
+          -214.7738037109375
+        ],
+        [
+          -158.14642333984375,
+          -186.18475341796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_tears_of_taris",
+      "image": "maps/map_hub1_imperial_tears_of_taris.png",
+      "bounds": [
+        [
+          -358.9031982421875,
+          -43.814064025878906
+        ],
+        [
+          -338.0899658203125,
+          -23.00086212158203
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_vowrawn_penthouse",
+      "image": "maps/map_hub1_imperial_vowrawn_penthouse.png",
+      "bounds": [
+        [
+          -357.7509765625,
+          -293.54693603515625
+        ],
+        [
+          -330.34814453125,
+          -266.14404296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_vowrawn_penthouse_courtyard",
+      "image": "maps/map_hub1_imperial_vowrawn_penthouse_courtyard.png",
+      "bounds": [
+        [
+          -336.30169677734375,
+          -292.83648681640625
+        ],
+        [
+          -307.65496826171875,
+          -264.18975830078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_vowrawn_penthouse_upper",
+      "image": "maps/map_hub1_imperial_vowrawn_penthouse_upper.png",
+      "bounds": [
+        [
+          -361.02630615234375,
+          -287.5252380371094
+        ],
+        [
+          -353.57489013671875,
+          -280.0738220214844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_warrior_landing",
+      "image": "maps/map_hub1_imperial_warrior_landing.png",
+      "bounds": [
+        [
+          -212.49688720703125,
+          -279.2962951660156
+        ],
+        [
+          -205.89910888671875,
+          -272.6985168457031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_warrior_landing_a",
+      "image": "maps/map_hub1_imperial_warrior_landing_a.png",
+      "bounds": [
+        [
+          -204.6095733642578,
+          -208.98876953125
+        ],
+        [
+          -197.8412322998047,
+          -202.22042846679688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_warrior_landing_a_elevator",
+      "image": "maps/map_hub1_imperial_warrior_landing_a_elevator.png",
+      "bounds": [
+        [
+          -204.8863067626953,
+          -209.80667114257812
+        ],
+        [
+          -197.51658630371094,
+          -202.43695068359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_imperial_warrior_landing_elevator",
+      "image": "maps/map_hub1_imperial_warrior_landing_elevator.png",
+      "bounds": [
+        [
+          -214.22195434570312,
+          -278.87213134765625
+        ],
+        [
+          -207.37478637695312,
+          -272.02496337890625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic",
+      "image": "maps/map_hub1_republic.png",
+      "bounds": [
+        [
+          -46.590919494628906,
+          -250.06591796875
+        ],
+        [
+          152.9481201171875,
+          -50.526885986328125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_base",
+      "image": "maps/map_hub1_republic_base.png",
+      "bounds": [
+        [
+          37.32917022705078,
+          -149.6732635498047
+        ],
+        [
+          63.07463836669922,
+          -123.92778778076172
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_burning_apt_knight",
+      "image": "maps/map_hub1_republic_burning_apt_knight.png",
+      "bounds": [
+        [
+          91.00418853759766,
+          -157.8274383544922
+        ],
+        [
+          104.26142120361328,
+          -144.57020568847656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_cantina_knight",
+      "image": "maps/map_hub1_republic_cantina_knight.png",
+      "bounds": [
+        [
+          6.871654987335205,
+          -81.05147552490234
+        ],
+        [
+          13.836509704589844,
+          -74.08661651611328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_captured_smuggler",
+      "image": "maps/map_hub1_republic_captured_smuggler.png",
+      "bounds": [
+        [
+          -16.881610870361328,
+          -241.35760498046875
+        ],
+        [
+          11.74081039428711,
+          -212.73516845703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_coronet_shipping",
+      "image": "maps/map_hub1_republic_coronet_shipping.png",
+      "bounds": [
+        [
+          -30.866817474365234,
+          -192.5967559814453
+        ],
+        [
+          8.53769302368164,
+          -153.19224548339844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_coronet_shipping_office",
+      "image": "maps/map_hub1_republic_coronet_shipping_office.png",
+      "bounds": [
+        [
+          -9.931808471679688,
+          -201.80555725097656
+        ],
+        [
+          -0.7040257453918457,
+          -192.57777404785156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_corsec_station",
+      "image": "maps/map_hub1_republic_corsec_station.png",
+      "bounds": [
+        [
+          18.669944763183594,
+          -107.22457885742188
+        ],
+        [
+          34.81401062011719,
+          -91.08050537109375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_corsec_station_lvl2",
+      "image": "maps/map_hub1_republic_corsec_station_lvl2.png",
+      "bounds": [
+        [
+          21.396827697753906,
+          -101.06939697265625
+        ],
+        [
+          31.821861267089844,
+          -90.64436340332031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_corsec_station_lvl3",
+      "image": "maps/map_hub1_republic_corsec_station_lvl3.png",
+      "bounds": [
+        [
+          23.338499069213867,
+          -100.86625671386719
+        ],
+        [
+          33.061912536621094,
+          -91.14283752441406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_drizan_consular",
+      "image": "maps/map_hub1_republic_drizan_consular.png",
+      "bounds": [
+        [
+          66.13641357421875,
+          -125.13352966308594
+        ],
+        [
+          76.40423583984375,
+          -114.86570739746094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_rendilis_corp",
+      "image": "maps/map_hub1_republic_rendilis_corp.png",
+      "bounds": [
+        [
+          -8.838240623474121,
+          -88.81520080566406
+        ],
+        [
+          13.218667030334473,
+          -66.75828552246094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_residential_trooper",
+      "image": "maps/map_hub1_republic_residential_trooper.png",
+      "bounds": [
+        [
+          1.3121681213378906,
+          -151.56570434570312
+        ],
+        [
+          19.689823150634766,
+          -133.18804931640625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_rooftop_access",
+      "image": "maps/map_hub1_republic_rooftop_access.png",
+      "bounds": [
+        [
+          10.467300415039062,
+          -224.26821899414062
+        ],
+        [
+          28.4039306640625,
+          -206.33157348632812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_rusty_freighter_cantina",
+      "image": "maps/map_hub1_republic_rusty_freighter_cantina.png",
+      "bounds": [
+        [
+          13.809070587158203,
+          -87.13146209716797
+        ],
+        [
+          24.645950317382812,
+          -76.2945785522461
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_safehouses_smuggler_02",
+      "image": "maps/map_hub1_republic_safehouses_smuggler_02.png",
+      "bounds": [
+        [
+          19.1490478515625,
+          -80.45354461669922
+        ],
+        [
+          26.527923583984375,
+          -73.07466888427734
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_selonian_tunnels",
+      "image": "maps/map_hub1_republic_selonian_tunnels.png",
+      "bounds": [
+        [
+          -38.910301208496094,
+          -158.52273559570312
+        ],
+        [
+          10.433174133300781,
+          -109.17926025390625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_socorro_knight",
+      "image": "maps/map_hub1_republic_socorro_knight.png",
+      "bounds": [
+        [
+          91.43002319335938,
+          -126.35462951660156
+        ],
+        [
+          101.77197265625,
+          -116.01268005371094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport",
+      "image": "maps/map_hub1_republic_spaceport.png",
+      "bounds": [
+        [
+          71.13648986816406,
+          -97.36491394042969
+        ],
+        [
+          96.61671447753906,
+          -71.88468933105469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport_consular",
+      "image": "maps/map_hub1_republic_spaceport_consular.png",
+      "bounds": [
+        [
+          43.88195037841797,
+          -102.44441986083984
+        ],
+        [
+          72.4311294555664,
+          -73.8952407836914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport_knight",
+      "image": "maps/map_hub1_republic_spaceport_knight.png",
+      "bounds": [
+        [
+          43.88629913330078,
+          -102.47147369384766
+        ],
+        [
+          72.43111419677734,
+          -73.9266586303711
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport_smuggler",
+      "image": "maps/map_hub1_republic_spaceport_smuggler.png",
+      "bounds": [
+        [
+          95.38186645507812,
+          -102.53523254394531
+        ],
+        [
+          124.04464721679688,
+          -73.87245178222656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport_trooper",
+      "image": "maps/map_hub1_republic_spaceport_trooper.png",
+      "bounds": [
+        [
+          95.38186645507812,
+          -102.53523254394531
+        ],
+        [
+          124.04464721679688,
+          -73.87245178222656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport_upper",
+      "image": "maps/map_hub1_republic_spaceport_upper.png",
+      "bounds": [
+        [
+          80.12627410888672,
+          -85.48052978515625
+        ],
+        [
+          87.6665267944336,
+          -77.94027709960938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_spaceport_world",
+      "image": "maps/map_hub1_republic_spaceport_world.png",
+      "bounds": [
+        [
+          84.84855651855469,
+          -113.01885223388672
+        ],
+        [
+          113.36863708496094,
+          -84.49877166748047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_star_cruiser_knight",
+      "image": "maps/map_hub1_republic_star_cruiser_knight.png",
+      "bounds": [
+        [
+          22.556930541992188,
+          -168.37965393066406
+        ],
+        [
+          45.01551818847656,
+          -145.9210662841797
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_tunnel_knight",
+      "image": "maps/map_hub1_republic_tunnel_knight.png",
+      "bounds": [
+        [
+          -26.71820068359375,
+          -111.97013854980469
+        ],
+        [
+          -7.629402160644531,
+          -92.88133239746094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_tunnel_smuggler",
+      "image": "maps/map_hub1_republic_tunnel_smuggler.png",
+      "bounds": [
+        [
+          8.848386764526367,
+          -235.59701538085938
+        ],
+        [
+          26.695798873901367,
+          -217.74960327148438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_republic_vermillions_hideout",
+      "image": "maps/map_hub1_republic_vermillions_hideout.png",
+      "bounds": [
+        [
+          -3.0297887325286865,
+          -177.62548828125
+        ],
+        [
+          7.404338836669922,
+          -167.19134521484375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2",
+      "image": "maps/map_hub2.png",
+      "bounds": [
+        [
+          -406.7174072265625,
+          98.27841186523438
+        ],
+        [
+          -171.72142028808594,
+          333.2744140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_abandoned_factory_trooper",
+      "image": "maps/map_hub2_abandoned_factory_trooper.png",
+      "bounds": [
+        [
+          -282.30133056640625,
+          320.61859130859375
+        ],
+        [
+          -265.69891357421875,
+          337.22100830078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_ardas_industries",
+      "image": "maps/map_hub2_ardas_industries.png",
+      "bounds": [
+        [
+          -401.6702880859375,
+          220.94374084472656
+        ],
+        [
+          -381.9561767578125,
+          240.65782165527344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_baharen_factory",
+      "image": "maps/map_hub2_baharen_factory.png",
+      "bounds": [
+        [
+          -416.84722900390625,
+          170.44772338867188
+        ],
+        [
+          -391.3499755859375,
+          195.94497680664062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_caicos_factory_smuggler",
+      "image": "maps/map_hub2_caicos_factory_smuggler.png",
+      "bounds": [
+        [
+          -341.62811279296875,
+          273.16119384765625
+        ],
+        [
+          -324.66448974609375,
+          290.12481689453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_camp_jari_orez",
+      "image": "maps/map_hub2_camp_jari_orez.png",
+      "bounds": [
+        [
+          -370.3888244628906,
+          298.15106201171875
+        ],
+        [
+          -366.4109802246094,
+          302.12890625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_chemical_plant",
+      "image": "maps/map_hub2_chemical_plant.png",
+      "bounds": [
+        [
+          -406.306884765625,
+          267.0621337890625
+        ],
+        [
+          -391.65380859375,
+          281.7152099609375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_chemical_plant_upper",
+      "image": "maps/map_hub2_chemical_plant_upper.png",
+      "bounds": [
+        [
+          -414.37237548828125,
+          269.5880126953125
+        ],
+        [
+          -390.30889892578125,
+          293.6514892578125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_corellia_chemical",
+      "image": "maps/map_hub2_corellia_chemical.png",
+      "bounds": [
+        [
+          -339.7660827636719,
+          199.89918518066406
+        ],
+        [
+          -320.3614807128906,
+          219.3037872314453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_corellian_resistance_front",
+      "image": "maps/map_hub2_corellian_resistance_front.png",
+      "bounds": [
+        [
+          -213.98431396484375,
+          154.02780151367188
+        ],
+        [
+          -202.33407592773438,
+          165.67803955078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_corellian_resistance_rear",
+      "image": "maps/map_hub2_corellian_resistance_rear.png",
+      "bounds": [
+        [
+          -205.47994995117188,
+          150.4302215576172
+        ],
+        [
+          -193.34909057617188,
+          162.5610809326172
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_corellian_stardrive_plant",
+      "image": "maps/map_hub2_corellian_stardrive_plant.png",
+      "bounds": [
+        [
+          -286.75811767578125,
+          181.28160095214844
+        ],
+        [
+          -265.28521728515625,
+          202.7544708251953
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_datacron_passage",
+      "image": "maps/map_hub2_datacron_passage.png",
+      "bounds": [
+        [
+          -250.4453125,
+          85.14112091064453
+        ],
+        [
+          -227.38031005859375,
+          108.20612335205078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_fuel_refinery",
+      "image": "maps/map_hub2_fuel_refinery.png",
+      "bounds": [
+        [
+          -348.5681457519531,
+          59.548892974853516
+        ],
+        [
+          -318.0570983886719,
+          90.05996704101562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_knight_var_suthra_camp",
+      "image": "maps/map_hub2_knight_var_suthra_camp.png",
+      "bounds": [
+        [
+          -322.0690612792969,
+          240.35726928710938
+        ],
+        [
+          -312.3266906738281,
+          250.09963989257812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_moff_zakars_landing_facility",
+      "image": "maps/map_hub2_moff_zakars_landing_facility.png",
+      "bounds": [
+        [
+          -268.6778259277344,
+          88.04863739013672
+        ],
+        [
+          -248.92422485351562,
+          107.8022232055664
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_moff_zakars_landing_pad",
+      "image": "maps/map_hub2_moff_zakars_landing_pad.png",
+      "bounds": [
+        [
+          -264.6116638183594,
+          93.92994689941406
+        ],
+        [
+          -254.87313842773438,
+          103.66845703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_moff_zakars_shuttle",
+      "image": "maps/map_hub2_moff_zakars_shuttle.png",
+      "bounds": [
+        [
+          -271.7488708496094,
+          95.61626434326172
+        ],
+        [
+          -265.8177185058594,
+          101.54741668701172
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_murthils_tunnels",
+      "image": "maps/map_hub2_murthils_tunnels.png",
+      "bounds": [
+        [
+          -373.13482666015625,
+          72.40572357177734
+        ],
+        [
+          -347.6287841796875,
+          97.91175079345703
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_prototype_lab",
+      "image": "maps/map_hub2_prototype_lab.png",
+      "bounds": [
+        [
+          -355.44635009765625,
+          330.1761474609375
+        ],
+        [
+          -315.76470947265625,
+          369.8577880859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_prototype_lab_control",
+      "image": "maps/map_hub2_prototype_lab_control.png",
+      "bounds": [
+        [
+          -340.46502685546875,
+          363.57098388671875
+        ],
+        [
+          -329.1104736328125,
+          374.925537109375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_rebel_strongpoint_a",
+      "image": "maps/map_hub2_rebel_strongpoint_a.png",
+      "bounds": [
+        [
+          -348.53143310546875,
+          253.4559783935547
+        ],
+        [
+          -339.97833251953125,
+          262.00909423828125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_rebel_strongpoint_b",
+      "image": "maps/map_hub2_rebel_strongpoint_b.png",
+      "bounds": [
+        [
+          -348.51556396484375,
+          205.1650848388672
+        ],
+        [
+          -339.64813232421875,
+          214.03248596191406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_rebel_strongpoint_c",
+      "image": "maps/map_hub2_rebel_strongpoint_c.png",
+      "bounds": [
+        [
+          -367.896484375,
+          211.87156677246094
+        ],
+        [
+          -359.308349609375,
+          220.45973205566406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_resistance_hideout_b",
+      "image": "maps/map_hub2_resistance_hideout_b.png",
+      "bounds": [
+        [
+          -290.00830078125,
+          195.51634216308594
+        ],
+        [
+          -280.8436279296875,
+          204.6809844970703
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_resistance_hideout_c",
+      "image": "maps/map_hub2_resistance_hideout_c.png",
+      "bounds": [
+        [
+          -299.5752258300781,
+          176.29080200195312
+        ],
+        [
+          -290.3594665527344,
+          185.50656127929688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_selonian_dens",
+      "image": "maps/map_hub2_selonian_dens.png",
+      "bounds": [
+        [
+          -412.5775451660156,
+          85.6763916015625
+        ],
+        [
+          -375.4441833496094,
+          122.80978393554688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_selonian_tunnel_network",
+      "image": "maps/map_hub2_selonian_tunnel_network.png",
+      "bounds": [
+        [
+          -385.1934509277344,
+          81.8883056640625
+        ],
+        [
+          -318.8244934082031,
+          148.25726318359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_toxic_smoke_zone_a",
+      "image": "maps/map_hub2_toxic_smoke_zone_a.png",
+      "bounds": [
+        [
+          -383.00079345703125,
+          294.55377197265625
+        ],
+        [
+          -371.78338623046875,
+          305.77117919921875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_toxic_smoke_zone_b",
+      "image": "maps/map_hub2_toxic_smoke_zone_b.png",
+      "bounds": [
+        [
+          -360.5858154296875,
+          268.9599609375
+        ],
+        [
+          -349.368408203125,
+          280.1773681640625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_toxic_smoke_zone_c",
+      "image": "maps/map_hub2_toxic_smoke_zone_c.png",
+      "bounds": [
+        [
+          -387.3760070800781,
+          251.04156494140625
+        ],
+        [
+          -376.1585998535156,
+          262.25897216796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_walker_factory",
+      "image": "maps/map_hub2_walker_factory.png",
+      "bounds": [
+        [
+          -322.4708557128906,
+          275.14569091796875
+        ],
+        [
+          -305.5660705566406,
+          292.05047607421875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_wookie_factory",
+      "image": "maps/map_hub2_wookie_factory.png",
+      "bounds": [
+        [
+          -248.74880981445312,
+          176.42449951171875
+        ],
+        [
+          -231.24578857421875,
+          193.92752075195312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_worker_tenements",
+      "image": "maps/map_hub2_worker_tenements.png",
+      "bounds": [
+        [
+          -333.1519470214844,
+          205.35421752929688
+        ],
+        [
+          -320.7040100097656,
+          217.80215454101562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3",
+      "image": "maps/map_hub3.png",
+      "bounds": [
+        [
+          -26.640701293945312,
+          147.3626251220703
+        ],
+        [
+          176.5340118408203,
+          350.537353515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_apocalypse_party",
+      "image": "maps/map_hub3_apocalypse_party.png",
+      "bounds": [
+        [
+          79.9801254272461,
+          281.8360595703125
+        ],
+        [
+          89.06865692138672,
+          290.924560546875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_apocalypse_party_hangar",
+      "image": "maps/map_hub3_apocalypse_party_hangar.png",
+      "bounds": [
+        [
+          81.26011657714844,
+          282.47601318359375
+        ],
+        [
+          89.06867980957031,
+          290.28460693359375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_bakvalen_hall",
+      "image": "maps/map_hub3_bakvalen_hall.png",
+      "bounds": [
+        [
+          -26.53804588317871,
+          242.3837890625
+        ],
+        [
+          -7.368871688842773,
+          261.552978515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_bakvalen_hall_courtyard",
+      "image": "maps/map_hub3_bakvalen_hall_courtyard.png",
+      "bounds": [
+        [
+          -27.172489166259766,
+          228.3275146484375
+        ],
+        [
+          -13.045124053955078,
+          242.45489501953125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_corellian_industry_museum",
+      "image": "maps/map_hub3_corellian_industry_museum.png",
+      "bounds": [
+        [
+          172.96145629882812,
+          256.6304931640625
+        ],
+        [
+          199.45535278320312,
+          283.1243896484375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_corsec_academy",
+      "image": "maps/map_hub3_corsec_academy.png",
+      "bounds": [
+        [
+          -2.4664297103881836,
+          257.6240234375
+        ],
+        [
+          8.688082695007324,
+          268.778564453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_corsec_hq",
+      "image": "maps/map_hub3_corsec_hq.png",
+      "bounds": [
+        [
+          170.8336181640625,
+          290.8206481933594
+        ],
+        [
+          185.9718017578125,
+          305.9588317871094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_datacron_thoroughfare",
+      "image": "maps/map_hub3_datacron_thoroughfare.png",
+      "bounds": [
+        [
+          52.33818817138672,
+          168.30319213867188
+        ],
+        [
+          73.93073272705078,
+          189.895751953125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_doaba_house",
+      "image": "maps/map_hub3_doaba_house.png",
+      "bounds": [
+        [
+          -10.379290580749512,
+          266.84869384765625
+        ],
+        [
+          8.722485542297363,
+          285.95050048828125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_gowix_corp",
+      "image": "maps/map_hub3_gowix_corp.png",
+      "bounds": [
+        [
+          49.34595489501953,
+          154.44644165039062
+        ],
+        [
+          73.90416717529297,
+          179.00466918945312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_gowix_corp_shuttlebay",
+      "image": "maps/map_hub3_gowix_corp_shuttlebay.png",
+      "bounds": [
+        [
+          58.2222785949707,
+          171.2396697998047
+        ],
+        [
+          65.98731994628906,
+          179.0047149658203
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_groundskeeping",
+      "image": "maps/map_hub3_groundskeeping.png",
+      "bounds": [
+        [
+          105.43893432617188,
+          320.60186767578125
+        ],
+        [
+          126.86627197265625,
+          342.02923583984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_imperial_command",
+      "image": "maps/map_hub3_imperial_command.png",
+      "bounds": [
+        [
+          44.71843719482422,
+          191.59051513671875
+        ],
+        [
+          58.43769073486328,
+          205.30978393554688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_imperial_garrison",
+      "image": "maps/map_hub3_imperial_garrison.png",
+      "bounds": [
+        [
+          68.13131713867188,
+          177.53408813476562
+        ],
+        [
+          86.66014099121094,
+          196.06289672851562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_imperial_garrison_lower",
+      "image": "maps/map_hub3_imperial_garrison_lower.png",
+      "bounds": [
+        [
+          75.20004272460938,
+          190.45787048339844
+        ],
+        [
+          80.80825805664062,
+          196.0660858154297
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_korvalus_tower",
+      "image": "maps/map_hub3_korvalus_tower.png",
+      "bounds": [
+        [
+          -28.612354278564453,
+          192.041748046875
+        ],
+        [
+          -13.47232437133789,
+          207.1817626953125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_korvalus_tower_landing",
+      "image": "maps/map_hub3_korvalus_tower_landing.png",
+      "bounds": [
+        [
+          -29.024173736572266,
+          207.0913543701172
+        ],
+        [
+          -14.97964859008789,
+          221.13587951660156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_korvalus_tower_upper",
+      "image": "maps/map_hub3_korvalus_tower_upper.png",
+      "bounds": [
+        [
+          -32.534786224365234,
+          195.52420043945312
+        ],
+        [
+          -21.190715789794922,
+          206.86825561523438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_museum_alien_history",
+      "image": "maps/map_hub3_museum_alien_history.png",
+      "bounds": [
+        [
+          77.62625122070312,
+          194.02774047851562
+        ],
+        [
+          95.37332153320312,
+          211.77481079101562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_museum_republica",
+      "image": "maps/map_hub3_museum_republica.png",
+      "bounds": [
+        [
+          42.419281005859375,
+          215.14959716796875
+        ],
+        [
+          66.50801086425781,
+          239.23834228515625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_republic_bunker",
+      "image": "maps/map_hub3_republic_bunker.png",
+      "bounds": [
+        [
+          97.24763488769531,
+          255.85299682617188
+        ],
+        [
+          110.61952209472656,
+          269.2248840332031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_republic_safehouse",
+      "image": "maps/map_hub3_republic_safehouse.png",
+      "bounds": [
+        [
+          70.7347183227539,
+          320.57928466796875
+        ],
+        [
+          93.55107879638672,
+          343.3956298828125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_science_museum",
+      "image": "maps/map_hub3_science_museum.png",
+      "bounds": [
+        [
+          56.185691833496094,
+          343.209228515625
+        ],
+        [
+          73.73821258544922,
+          360.76171875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_selonian_tunnels_smuggler",
+      "image": "maps/map_hub3_selonian_tunnels_smuggler.png",
+      "bounds": [
+        [
+          91.50321960449219,
+          198.0160369873047
+        ],
+        [
+          106.68495178222656,
+          213.19776916503906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_starship_museum",
+      "image": "maps/map_hub3_starship_museum.png",
+      "bounds": [
+        [
+          32.33592224121094,
+          162.2779541015625
+        ],
+        [
+          59.66570281982422,
+          189.60772705078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_starship_museum_roof",
+      "image": "maps/map_hub3_starship_museum_roof.png",
+      "bounds": [
+        [
+          26.097686767578125,
+          172.04598999023438
+        ],
+        [
+          34.006507873535156,
+          179.95480346679688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_tyrelli_habitat",
+      "image": "maps/map_hub3_tyrelli_habitat.png",
+      "bounds": [
+        [
+          -29.67242431640625,
+          162.32797241210938
+        ],
+        [
+          -11.931593894958496,
+          180.06881713867188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_tyrelli_habitat_shuttle",
+      "image": "maps/map_hub3_tyrelli_habitat_shuttle.png",
+      "bounds": [
+        [
+          -27.14682960510254,
+          172.764404296875
+        ],
+        [
+          -11.056772232055664,
+          188.85446166992188
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_zoo_imperial_outpost",
+      "image": "maps/map_hub3_zoo_imperial_outpost.png",
+      "bounds": [
+        [
+          125.04080963134766,
+          218.81280517578125
+        ],
+        [
+          135.40814208984375,
+          229.18011474609375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_zoo_imperial_outpost_ilun_office",
+      "image": "maps/map_hub3_zoo_imperial_outpost_ilun_office.png",
+      "bounds": [
+        [
+          131.52667236328125,
+          219.1138916015625
+        ],
+        [
+          136.521728515625,
+          224.10894775390625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_zoo_imperial_outpost_shadow_office",
+      "image": "maps/map_hub3_zoo_imperial_outpost_shadow_office.png",
+      "bounds": [
+        [
+          132.01449584960938,
+          225.17713928222656
+        ],
+        [
+          136.07321166992188,
+          229.23585510253906
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4",
+      "image": "maps/map_hub4.png",
+      "bounds": [
+        [
+          173.0165252685547,
+          76.77960205078125
+        ],
+        [
+          467.58026123046875,
+          371.3433532714844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_calicos_mansion",
+      "image": "maps/map_hub4_calicos_mansion.png",
+      "bounds": [
+        [
+          273.7069091796875,
+          304.5659484863281
+        ],
+        [
+          284.6920166015625,
+          315.5510559082031
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_calicos_mansion_upper",
+      "image": "maps/map_hub4_calicos_mansion_upper.png",
+      "bounds": [
+        [
+          270.1149597167969,
+          305.0796203613281
+        ],
+        [
+          284.8755798339844,
+          319.8402404785156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_calicos_shuttle_bay",
+      "image": "maps/map_hub4_calicos_shuttle_bay.png",
+      "bounds": [
+        [
+          272.1465759277344,
+          312.09075927734375
+        ],
+        [
+          279.8642272949219,
+          319.80841064453125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_citadel_automated",
+      "image": "maps/map_hub4_citadel_automated.png",
+      "bounds": [
+        [
+          226.00270080566406,
+          398.393798828125
+        ],
+        [
+          258.43389892578125,
+          430.824951171875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_citadel_bastion",
+      "image": "maps/map_hub4_citadel_bastion.png",
+      "bounds": [
+        [
+          220.381103515625,
+          365.28961181640625
+        ],
+        [
+          246.27813720703125,
+          391.1866455078125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_citadel_bastion_gate",
+      "image": "maps/map_hub4_citadel_bastion_gate.png",
+      "bounds": [
+        [
+          224.74818420410156,
+          343.9472351074219
+        ],
+        [
+          246.1007843017578,
+          365.2998352050781
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_citadel_infantry",
+      "image": "maps/map_hub4_citadel_infantry.png",
+      "bounds": [
+        [
+          212.6313018798828,
+          391.15020751953125
+        ],
+        [
+          245.45420837402344,
+          423.97308349609375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_citadel_rakton",
+      "image": "maps/map_hub4_citadel_rakton.png",
+      "bounds": [
+        [
+          215.59214782714844,
+          423.90643310546875
+        ],
+        [
+          240.02479553222656,
+          448.33905029296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_citadel_tank",
+      "image": "maps/map_hub4_citadel_tank.png",
+      "bounds": [
+        [
+          188.68499755859375,
+          383.0813293457031
+        ],
+        [
+          236.4222412109375,
+          430.8185729980469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_consular_cave",
+      "image": "maps/map_hub4_consular_cave.png",
+      "bounds": [
+        [
+          213.28805541992188,
+          255.7512664794922
+        ],
+        [
+          221.84954833984375,
+          264.312744140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_cor_sec_prison",
+      "image": "maps/map_hub4_cor_sec_prison.png",
+      "bounds": [
+        [
+          319.10791015625,
+          71.30711364746094
+        ],
+        [
+          355.6302490234375,
+          107.82948303222656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_corellia_comm_center",
+      "image": "maps/map_hub4_corellia_comm_center.png",
+      "bounds": [
+        [
+          304.6988830566406,
+          273.92608642578125
+        ],
+        [
+          317.9784240722656,
+          287.20562744140625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_coronet_arms_hotel",
+      "image": "maps/map_hub4_coronet_arms_hotel.png",
+      "bounds": [
+        [
+          285.472412109375,
+          150.711669921875
+        ],
+        [
+          303.2684326171875,
+          168.50765991210938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_coronet_arms_rooftop",
+      "image": "maps/map_hub4_coronet_arms_rooftop.png",
+      "bounds": [
+        [
+          291.44110107421875,
+          155.24488830566406
+        ],
+        [
+          301.35870361328125,
+          165.1625213623047
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_council_guardhouse",
+      "image": "maps/map_hub4_council_guardhouse.png",
+      "bounds": [
+        [
+          229.3777618408203,
+          218.42318725585938
+        ],
+        [
+          238.6157684326172,
+          227.66119384765625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_darth_barass_lair",
+      "image": "maps/map_hub4_darth_barass_lair.png",
+      "bounds": [
+        [
+          358.97265625,
+          170.98388671875
+        ],
+        [
+          389.678466796875,
+          201.68972778320312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_darth_barass_lair_chamber",
+      "image": "maps/map_hub4_darth_barass_lair_chamber.png",
+      "bounds": [
+        [
+          384.11053466796875,
+          180.3092041015625
+        ],
+        [
+          393.4864501953125,
+          189.68511962890625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_darth_barass_lair_upper",
+      "image": "maps/map_hub4_darth_barass_lair_upper.png",
+      "bounds": [
+        [
+          355.6488342285156,
+          170.84703063964844
+        ],
+        [
+          384.8764953613281,
+          200.07469177246094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_drall_library",
+      "image": "maps/map_hub4_drall_library.png",
+      "bounds": [
+        [
+          327.6808166503906,
+          214.99057006835938
+        ],
+        [
+          342.7427062988281,
+          230.05245971679688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_dreadnaught",
+      "image": "maps/map_hub4_dreadnaught.png",
+      "bounds": [
+        [
+          350.0084533691406,
+          287.15362548828125
+        ],
+        [
+          382.9930725097656,
+          320.13824462890625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_gardens_council_chamber",
+      "image": "maps/map_hub4_gardens_council_chamber.png",
+      "bounds": [
+        [
+          395.2851257324219,
+          167.01260375976562
+        ],
+        [
+          409.5323181152344,
+          181.25979614257812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_gardens_council_courtyard",
+      "image": "maps/map_hub4_gardens_council_courtyard.png",
+      "bounds": [
+        [
+          402.7220764160156,
+          139.93048095703125
+        ],
+        [
+          430.0603332519531,
+          167.26873779296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_govt_bunker",
+      "image": "maps/map_hub4_govt_bunker.png",
+      "bounds": [
+        [
+          197.90130615234375,
+          227.12472534179688
+        ],
+        [
+          219.7000732421875,
+          248.92349243164062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_govt_plaza_inquistor",
+      "image": "maps/map_hub4_govt_plaza_inquistor.png",
+      "bounds": [
+        [
+          331.9312744140625,
+          202.0239715576172
+        ],
+        [
+          340.6893310546875,
+          210.7820281982422
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_govt_plaza_inquistor_upper",
+      "image": "maps/map_hub4_govt_plaza_inquistor_upper.png",
+      "bounds": [
+        [
+          330.3690185546875,
+          202.54637145996094
+        ],
+        [
+          341.060791015625,
+          213.23814392089844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_grand_assembly",
+      "image": "maps/map_hub4_grand_assembly.png",
+      "bounds": [
+        [
+          226.5013427734375,
+          157.52609252929688
+        ],
+        [
+          240.32470703125,
+          171.34945678710938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_hall_of_records",
+      "image": "maps/map_hub4_hall_of_records.png",
+      "bounds": [
+        [
+          251.57327270507812,
+          303.9549865722656
+        ],
+        [
+          266.8019714355469,
+          319.1836853027344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_holdout_room",
+      "image": "maps/map_hub4_holdout_room.png",
+      "bounds": [
+        [
+          206.45970153808594,
+          141.248779296875
+        ],
+        [
+          246.8322296142578,
+          181.62130737304688
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_imperial_central_command",
+      "image": "maps/map_hub4_imperial_central_command.png",
+      "bounds": [
+        [
+          255.13339233398438,
+          153.57196044921875
+        ],
+        [
+          271.2629699707031,
+          169.7015380859375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_intracorellian_intel",
+      "image": "maps/map_hub4_intracorellian_intel.png",
+      "bounds": [
+        [
+          272.736572265625,
+          175.14674377441406
+        ],
+        [
+          287.323974609375,
+          189.73411560058594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_intracorellian_intel_lvl2",
+      "image": "maps/map_hub4_intracorellian_intel_lvl2.png",
+      "bounds": [
+        [
+          272.75439453125,
+          183.9734649658203
+        ],
+        [
+          279.2261962890625,
+          190.44529724121094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_main_govt_bldg",
+      "image": "maps/map_hub4_main_govt_bldg.png",
+      "bounds": [
+        [
+          227.7395782470703,
+          244.4076385498047
+        ],
+        [
+          237.8599090576172,
+          254.52796936035156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_military_history_museum",
+      "image": "maps/map_hub4_military_history_museum.png",
+      "bounds": [
+        [
+          293.5324401855469,
+          159.6943817138672
+        ],
+        [
+          300.0707702636719,
+          166.2327117919922
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_military_history_museum_lvl2",
+      "image": "maps/map_hub4_military_history_museum_lvl2.png",
+      "bounds": [
+        [
+          287.82501220703125,
+          147.5298614501953
+        ],
+        [
+          307.16815185546875,
+          166.8730010986328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_military_history_museum_sewer",
+      "image": "maps/map_hub4_military_history_museum_sewer.png",
+      "bounds": [
+        [
+          309.5484313964844,
+          159.69522094726562
+        ],
+        [
+          314.2495422363281,
+          164.39633178710938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_moff_pyrons_hq",
+      "image": "maps/map_hub4_moff_pyrons_hq.png",
+      "bounds": [
+        [
+          238.7947998046875,
+          128.33804321289062
+        ],
+        [
+          250.80377197265625,
+          140.34701538085938
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_port_pervaria",
+      "image": "maps/map_hub4_port_pervaria.png",
+      "bounds": [
+        [
+          320.43572998046875,
+          307.139892578125
+        ],
+        [
+          357.1396484375,
+          343.84375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_press_room",
+      "image": "maps/map_hub4_press_room.png",
+      "bounds": [
+        [
+          214.1064453125,
+          122.26824951171875
+        ],
+        [
+          222.63616943359375,
+          130.79798889160156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_republic_foundation_museum",
+      "image": "maps/map_hub4_republic_foundation_museum.png",
+      "bounds": [
+        [
+          243.78121948242188,
+          203.92495727539062
+        ],
+        [
+          272.7337951660156,
+          232.87753295898438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_republic_foundation_museum_lower",
+      "image": "maps/map_hub4_republic_foundation_museum_lower.png",
+      "bounds": [
+        [
+          257.201416015625,
+          204.90570068359375
+        ],
+        [
+          270.354736328125,
+          218.05899047851562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_speakers_courtyard",
+      "image": "maps/map_hub4_speakers_courtyard.png",
+      "bounds": [
+        [
+          211.73191833496094,
+          130.78123474121094
+        ],
+        [
+          226.6732940673828,
+          145.7226104736328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_traffic_control_tower",
+      "image": "maps/map_hub4_traffic_control_tower.png",
+      "bounds": [
+        [
+          321.2633972167969,
+          320.586181640625
+        ],
+        [
+          331.5239562988281,
+          330.84674072265625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_tunnel_citadel",
+      "image": "maps/map_hub4_tunnel_citadel.png",
+      "bounds": [
+        [
+          242.39102172851562,
+          342.64849853515625
+        ],
+        [
+          267.11090087890625,
+          367.36834716796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vanguard_hangar_a",
+      "image": "maps/map_hub4_vanguard_hangar_a.png",
+      "bounds": [
+        [
+          256.09613037109375,
+          361.9652099609375
+        ],
+        [
+          263.70489501953125,
+          369.573974609375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vanguard_hangar_b",
+      "image": "maps/map_hub4_vanguard_hangar_b.png",
+      "bounds": [
+        [
+          265.7047119140625,
+          361.9652099609375
+        ],
+        [
+          273.29449462890625,
+          369.5550537109375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vanguard_hangar_c",
+      "image": "maps/map_hub4_vanguard_hangar_c.png",
+      "bounds": [
+        [
+          275.3056640625,
+          361.9652099609375
+        ],
+        [
+          282.89495849609375,
+          369.5545654296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vanguard_hangars",
+      "image": "maps/map_hub4_vanguard_hangars.png",
+      "bounds": [
+        [
+          256.9237365722656,
+          355.1082458496094
+        ],
+        [
+          282.0790100097656,
+          380.2635192871094
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vanguard_hq",
+      "image": "maps/map_hub4_vanguard_hq.png",
+      "bounds": [
+        [
+          256.44561767578125,
+          362.73626708984375
+        ],
+        [
+          263.55230712890625,
+          369.84295654296875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vorins_rise",
+      "image": "maps/map_hub4_vorins_rise.png",
+      "bounds": [
+        [
+          254.12750244140625,
+          151.9276123046875
+        ],
+        [
+          270.26708984375,
+          168.06719970703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_vowrawns_safehouse",
+      "image": "maps/map_hub4_vowrawns_safehouse.png",
+      "bounds": [
+        [
+          231.53187561035156,
+          141.71612548828125
+        ],
+        [
+          238.4959259033203,
+          148.68017578125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_traintown_coronet_junction",
+      "image": "maps/map_traintown_coronet_junction.png",
+      "bounds": [
+        [
+          -323.61395263671875,
+          -283.5606994628906
+        ],
+        [
+          358.83197021484375,
+          398.8852233886719
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    }
+  ],
+  "default_zoom": 0
+}

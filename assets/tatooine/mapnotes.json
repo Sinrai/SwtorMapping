@@ -1,0 +1,2368 @@
+[
+  {
+    "name": "to_anchorhead_spaceport_main_level_2.mpn",
+    "type": "maplink",
+    "position": [166.111404419, -339.603088379],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_spaceport_main_level_1.mpn",
+    "type": "maplink",
+    "position": [165.801895142, -339.615692139],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_spaceport_main_level_2.mpn",
+    "type": "maplink",
+    "position": [166.105499268, -345.410491943],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_spaceport_main_level_1.mpn",
+    "type": "maplink",
+    "position": [165.789703369, -345.417114258],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_spaceport_main_level_1.mpn",
+    "type": "maplink",
+    "position": [171.823394775, -342.514099121],
+    "angle": -88.067596,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [174.961791992, -362.643005371],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [172.13659668, -366.785400391],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_warehouse_02_level_2.mpn",
+    "type": "maplink",
+    "position": [171.639205933, -366.789489746],
+    "angle": 89.613899,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_house_01.mpn",
+    "type": "maplink",
+    "position": [208.314605713, -374.409698486],
+    "angle": 89.949097,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [220.044189453, -368.760101318],
+    "angle": 89.765602,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [223.274093628, -365.848205566],
+    "angle": 90.759201,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_butcher_level_1.mpn",
+    "type": "maplink",
+    "position": [224.708496094, -394.18069458],
+    "angle": 89.203003,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_butcher_level_2.mpn",
+    "type": "maplink",
+    "position": [212.850997925, -406.82901001],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_butcher_level_1.mpn",
+    "type": "maplink",
+    "position": [212.892196655, -407.397796631],
+    "angle": -179.832993,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_warehouse_01_level_1.mpn",
+    "type": "maplink",
+    "position": [241.341491699, -375.972686768],
+    "angle": 179.876007,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_warehouse_01_level_2.mpn",
+    "type": "maplink",
+    "position": [241.226806641, -367.338012695],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_techcave_01_main.mpn",
+    "type": "maplink",
+    "position": [247.496505737, -381.921203613],
+    "angle": 89.192398,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_techcave_01_main.mpn",
+    "type": "maplink",
+    "position": [241.995498657, -381.868408203],
+    "angle": 89.400101,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_techcave_01_lower_level.mpn",
+    "type": "maplink",
+    "position": [247.498001099, -381.922210693],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub1_imperial_cave_1.mpn",
+    "type": "maplink",
+    "position": [103.582595825, 335.433685303],
+    "angle": 88.813599,
+    "level": 0
+  },
+  {
+    "name": "to_hub1_imperial_techcave_01.mpn",
+    "type": "maplink",
+    "position": [108.80039978, 246.93850708],
+    "angle": -0.127445,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_smuggler_techcave_01.mpn",
+    "type": "maplink",
+    "position": [39.1630020142, -277.777404785],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_blacksun_cave_01.mpn",
+    "type": "maplink",
+    "position": [68.4549026489, -202.160308838],
+    "angle": 90.482498,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_house_06.mpn",
+    "type": "maplink",
+    "position": [121.948402405, -201.433410645],
+    "angle": 177.516006,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_01.mpn",
+    "type": "maplink",
+    "position": [29.3766021729, -219.1381073],
+    "angle": -14.0581,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_01_level_1.mpn",
+    "type": "maplink",
+    "position": [18.1066970825, -225.551803589],
+    "angle": -31.484301,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_house_07.mpn",
+    "type": "maplink",
+    "position": [33.8379974365, -100.144798279],
+    "angle": 145.535004,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_house_02.mpn",
+    "type": "maplink",
+    "position": [68.1940002441, -157.29510498],
+    "angle": -179.610992,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [67.8804016113, -170.625305176],
+    "angle": -90.6054,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [65.0866012573, -173.541503906],
+    "angle": -89.992699,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_cantina_01_level_2.mpn",
+    "type": "maplink",
+    "position": [64.5780029297, -173.538208008],
+    "angle": 90.0849,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_house_09.mpn",
+    "type": "maplink",
+    "position": [156.36920166, -184.958496094],
+    "angle": 30.217199,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_house_10.mpn",
+    "type": "maplink",
+    "position": [195.928192139, -154.998001099],
+    "angle": 30.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_medical_02.mpn",
+    "type": "maplink",
+    "position": [174.641494751, -107.818702698],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_warehouse_03_level_1.mpn",
+    "type": "maplink",
+    "position": [35.3066482544, -254.245681763],
+    "angle": -178.940002,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_warehouse_03_level_2.mpn",
+    "type": "maplink",
+    "position": [35.3099365234, -253.845977783],
+    "angle": 1.1455,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [72.2579956055, -276.177185059],
+    "angle": 1.652599,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_warehouse_02_level_2.mpn",
+    "type": "maplink",
+    "position": [72.2579956055, -276.547393799],
+    "angle": -177.660004,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [67.6508789063, -269.308959961],
+    "angle": 87.557999,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_07.mpn",
+    "type": "maplink",
+    "position": [161.975708008, -59.9521026611],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_hangar_01.mpn",
+    "type": "maplink",
+    "position": [109.197494507, -75.2949981689],
+    "angle": 80.818703,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_11.mpn",
+    "type": "maplink",
+    "position": [47.0800018311, -79.0018005371],
+    "angle": 73.677498,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_hangar_01.mpn",
+    "type": "maplink",
+    "position": [62.5842971802, -25.542301178],
+    "angle": 56.6604,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_10.mpn",
+    "type": "maplink",
+    "position": [68.9614028931, -7.40570068359],
+    "angle": 34.346001,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_09.mpn",
+    "type": "maplink",
+    "position": [86.4613037109, -9.18659973145],
+    "angle": -91.233101,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_04.mpn",
+    "type": "maplink",
+    "position": [124.516098022, 1.05899810791],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_03.mpn",
+    "type": "maplink",
+    "position": [124.589500427, 4.12550354004],
+    "angle": 173.837997,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_08.mpn",
+    "type": "maplink",
+    "position": [11.6553039551, 29.4449005127],
+    "angle": 88.754799,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_05.mpn",
+    "type": "maplink",
+    "position": [150.918197632, -3.40699768066],
+    "angle": 44.7813,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_warehouse_01_level_2.mpn",
+    "type": "maplink",
+    "position": [164.488891602, 65.5587005615],
+    "angle": 178.524002,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_warehouse_01_level_1.mpn",
+    "type": "maplink",
+    "position": [164.491210938, 65.9387969971],
+    "angle": 0.416504,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_07.mpn",
+    "type": "maplink",
+    "position": [6.86019897461, 23.931602478],
+    "angle": -87.8964,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_warehouse_01_level_1.mpn",
+    "type": "maplink",
+    "position": [159.917572021, 68.255859375],
+    "angle": 88.915009,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_02.mpn",
+    "type": "maplink",
+    "position": [124.365699768, 13.5755996704],
+    "angle": -119.509003,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_06.mpn",
+    "type": "maplink",
+    "position": [10.4429016113, 36.4758987427],
+    "angle": -179.835007,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cave_tunnel_01.mpn",
+    "type": "maplink",
+    "position": [126.214004517, 57.5670928955],
+    "angle": 89.916901,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_techcave_02.mpn",
+    "type": "maplink",
+    "position": [-6.36889648438, 48.6307983398],
+    "angle": -0.21003,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cave_tunnel_01.mpn",
+    "type": "maplink",
+    "position": [145.56300354, 52.6105041504],
+    "angle": -90.792801,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_czerka_techcave_01_level_1.mpn",
+    "type": "maplink",
+    "position": [-29.8446960449, -147.711090088],
+    "angle": 179.733002,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_czerka_techcave_01_level_2.mpn",
+    "type": "maplink",
+    "position": [-29.9477996826, -135.595001221],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_czerka_techcave_01_level_1.mpn",
+    "type": "maplink",
+    "position": [-29.883605957, -135.70980835],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cave_03.mpn",
+    "type": "maplink",
+    "position": [233.023101807, 25.3585968018],
+    "angle": -178.720001,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_01.mpn",
+    "type": "maplink",
+    "position": [78.6321029663, 69.0339050293],
+    "angle": 132.615005,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [67.9341964722, 68.4725036621],
+    "angle": -89.212601,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cantina_01_level_2.mpn",
+    "type": "maplink",
+    "position": [63.9172973633, 65.613494873],
+    "angle": 90.251404,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [65.2343978882, 65.5662994385],
+    "angle": -90.068802,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_medical_bay_01.mpn",
+    "type": "maplink",
+    "position": [64.2845001221, 74.7046051025],
+    "angle": -103.676003,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_house_06.mpn",
+    "type": "maplink",
+    "position": [176.809692383, -13.8617019653],
+    "angle": 179.656006,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_04.mpn",
+    "type": "maplink",
+    "position": [-27.8424987793, -188.281402588],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_02.mpn",
+    "type": "maplink",
+    "position": [-18.2510070801, -199.402191162],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_02.mpn",
+    "type": "maplink",
+    "position": [-23.1775970459, -209.442596436],
+    "angle": 179.026993,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_03.mpn",
+    "type": "maplink",
+    "position": [3.32319641113, -190.772491455],
+    "angle": 87.304901,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_11.mpn",
+    "type": "maplink",
+    "position": [2.66920471191, -212.32170105],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_03.mpn",
+    "type": "maplink",
+    "position": [2.78050231934, -222.236495972],
+    "angle": 88.6082,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_04.mpn",
+    "type": "maplink",
+    "position": [3.79040527344, -174.555999756],
+    "angle": -127.834,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_05.mpn",
+    "type": "maplink",
+    "position": [7.64430236816, -163.943695068],
+    "angle": -122.472,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_01_level_1.mpn",
+    "type": "maplink",
+    "position": [-8.00570678711, -243.613601685],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_01_level_2.mpn",
+    "type": "maplink",
+    "position": [0.256301879883, -249.405593872],
+    "angle": -88.308403,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_01_level_1.mpn",
+    "type": "maplink",
+    "position": [-0.287002563477, -249.07069397],
+    "angle": 90.337601,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [4.07080078125, -251.027801514],
+    "angle": -24.921,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_02_level_2.mpn",
+    "type": "maplink",
+    "position": [-0.324996948242, -260.244689941],
+    "angle": 155.041,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [0.203903198242, -259.159179688],
+    "angle": -24.9592,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_09.mpn",
+    "type": "maplink",
+    "position": [23.9445037842, 39.9848022461],
+    "angle": -90.851601,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_techcave_01.mpn",
+    "type": "maplink",
+    "position": [-31.4304046631, -1.31220245361],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_06.mpn",
+    "type": "maplink",
+    "position": [-31.2272033691, -24.9532012939],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_cave_07.mpn",
+    "type": "maplink",
+    "position": [-26.0020999908, 40.9213981628],
+    "angle": -89.5308,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_house_02.mpn",
+    "type": "maplink",
+    "position": [16.2003936768, -219.171798706],
+    "angle": -113.388,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_cave_02.mpn",
+    "type": "maplink",
+    "position": [-120.0703125, -101.442703247],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_cave_03.mpn",
+    "type": "maplink",
+    "position": [-128.028594971, -112.839401245],
+    "angle": -90.554497,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_house_02.mpn",
+    "type": "maplink",
+    "position": [-87.1544952393, -129.403305054],
+    "angle": -88.169098,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_cave_01.mpn",
+    "type": "maplink",
+    "position": [-62.9785003662, -120.839401245],
+    "angle": 90.309799,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_house_03.mpn",
+    "type": "maplink",
+    "position": [-114.060119629, -131.642791748],
+    "angle": 150.242996,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_house_04.mpn",
+    "type": "maplink",
+    "position": [-202.507995605, -132.468292236],
+    "angle": -133.595001,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_02_level_1.mpn",
+    "type": "maplink",
+    "position": [-236.743301392, -31.3381004333],
+    "angle": -89.591003,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_01.mpn",
+    "type": "maplink",
+    "position": [-201.100891113, -139.649902344],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_room_2_level_2.mpn",
+    "type": "maplink",
+    "position": [-190.097106934, -143.613189697],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_01.mpn",
+    "type": "maplink",
+    "position": [-190.10559082, -144.312408447],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_room_1_level_2.mpn",
+    "type": "maplink",
+    "position": [-194.391098022, -161.949707031],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_01.mpn",
+    "type": "maplink",
+    "position": [-194.370788574, -160.818908691],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_01.mpn",
+    "type": "maplink",
+    "position": [-190.654907227, -160.818893433],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_techcave_room_1_level_2.mpn",
+    "type": "maplink",
+    "position": [-190.56539917, -161.949707031],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_03_level_1.mpn",
+    "type": "maplink",
+    "position": [77.7180023193, -31.4667053223],
+    "angle": -0.488007,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_03_level_2.mpn",
+    "type": "maplink",
+    "position": [77.7234039307, -32.4775085449],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_medical_bay_01.mpn",
+    "type": "maplink",
+    "position": [-39.8255004883, -194.270996094],
+    "angle": 64.944603,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_main_level_1.mpn",
+    "type": "maplink",
+    "position": [60.8740997314, 354.053588867],
+    "angle": 179.287994,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_main_level_2.mpn",
+    "type": "maplink",
+    "position": [63.7883987427, 359.951385498],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_main_level_1.mpn",
+    "type": "maplink",
+    "position": [63.785900116, 360.266693115],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_main_level_1.mpn",
+    "type": "maplink",
+    "position": [57.9930992126, 360.266693115],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_main_level_2.mpn",
+    "type": "maplink",
+    "position": [57.9981002808, 359.952911377],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_house_02.mpn",
+    "type": "maplink",
+    "position": [59.7449035645, 328.025512695],
+    "angle": -90.027,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_house_03.mpn",
+    "type": "maplink",
+    "position": [64.9233016968, 324.902801514],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [79.2613983154, 332.383514404],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_cantina_01_level_2.mpn",
+    "type": "maplink",
+    "position": [76.3161010742, 335.878509521],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_cantina_01_level_1.mpn",
+    "type": "maplink",
+    "position": [76.4008026123, 335.154388428],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_house_01.mpn",
+    "type": "maplink",
+    "position": [69.7799987793, 295.960296631],
+    "angle": -102.370003,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_warehouse_02_level_2.mpn",
+    "type": "maplink",
+    "position": [51.1941986084, 277.889587402],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [51.2236022949, 278.277893066],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_warehouse_02_level_1.mpn",
+    "type": "maplink",
+    "position": [51.3044967651, 286.802886963],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "txt_anchorhead.mpn",
+    "type": "maplink",
+    "position": [190.312103271, -301.568115234],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "txt_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-189.670684814, -72.8665008545],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "txt_mos_ila.mpn",
+    "type": "maplink",
+    "position": [115.219398499, 285.759002686],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_cantina_01_level_2.mpn",
+    "type": "maplink",
+    "position": [230.008911133, -368.371185303],
+    "angle": -179.526001,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_cantina_01_level_2.mpn",
+    "type": "maplink",
+    "position": [223.584503174, -365.859588623],
+    "angle": -89.793999,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_warehouse_01_level_1.mpn",
+    "type": "maplink",
+    "position": [241.269699097, -367.716888428],
+    "angle": 179.679993,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_landing_pad.mpn",
+    "type": "maplink",
+    "position": [-63.4761962891, -94.9564971924],
+    "angle": 86.015602,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [60.8760986328, 354.755706787],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [58.5989990234, 328.052886963],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [64.9887008667, 324.55380249],
+    "angle": -179.830994,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [79.2610015869, 333.022888184],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [104.564804077, 335.447296143],
+    "angle": -90.021202,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [51.2629013062, 285.94821167],
+    "angle": 179.615997,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [69.2862014771, 296.065795898],
+    "angle": 77.426003,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [97.6898956299, 261.639892578],
+    "angle": 166.419998,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [108.780197144, 246.617904663],
+    "angle": -179.705994,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [171.221298218, -342.494293213],
+    "angle": 89.715103,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [174.31930542, -363.178405762],
+    "angle": 179.018997,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [208.83039856, -374.43270874],
+    "angle": -89.666702,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [220.385299683, -368.765991211],
+    "angle": -89.723602,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [229.979705811, -368.066589355],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [242.970703125, -381.89630127],
+    "angle": -90.133003,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [241.233093262, -375.213409424],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-113.791107178, -131.178604126],
+    "angle": -28.735399,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-201.101303101, -140.335494995],
+    "angle": -179.811005,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-202.847106934, -132.181091309],
+    "angle": 50.318901,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-128.787506104, -112.934997559],
+    "angle": 89.734001,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-120.084503174, -100.48110199],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-62.4537963867, -94.8695983887],
+    "angle": -89.799103,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-62.0926971436, -120.849601746],
+    "angle": -88.992104,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-60.9770965576, -147.467193604],
+    "angle": -58.377102,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [77.7033004761, -23.3628005981],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [-29.9394073486, -146.411590576],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [-43.4591064453, -152.163604736],
+    "angle": 31.5625,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [-27.7117004395, -189.125900269],
+    "angle": -179.050995,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [-38.870300293, -194.65020752],
+    "angle": -113.697998,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [-18.2902069092, -200.129394531],
+    "angle": -179.794006,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [7.27180480957, -163.701400757],
+    "angle": 52.8428,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [3.43530273438, -174.260192871],
+    "angle": 57.187698,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [4.14529418945, -190.765899658],
+    "angle": -90.965897,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [2.69219970703, -212.707901001],
+    "angle": -178.270996,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [3.50689697266, -222.260192871],
+    "angle": -90.069702,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [-8.03230285645, -244.503997803],
+    "angle": -179.899994,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [3.50090026855, -252.010101318],
+    "angle": 155.041,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [15.8144989014, -219.003204346],
+    "angle": 69.718697,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [18.0027008057, -225.728897095],
+    "angle": 144.182999,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [29.1964035034, -219.643203735],
+    "angle": 164.490997,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [39.0475006104, -278.431396484],
+    "angle": -177.649994,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [68.6970977783, -202.114303589],
+    "angle": -90.355103,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [67.3559036255, -170.607299805],
+    "angle": 89.644699,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [68.1781005859, -156.872497559],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [47.6106033325, -79.1743011475],
+    "angle": -105.740997,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [109.500099182, -75.3447036743],
+    "angle": -99.794197,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [121.954299927, -201.004608154],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [156.620407104, -185.366088867],
+    "angle": -152.279999,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [93.9087982178, -239.047393799],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [196.206497192, -155.456497192],
+    "angle": -150.992996,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [68.4080963135, -269.294494629],
+    "angle": -85.5476,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [38.8266983032, -256.528594971],
+    "angle": 89.926399,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [174.658294678, -108.268600464],
+    "angle": -179.852997,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [133.100799561, -120.515899658],
+    "angle": -26.027399,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [161.996200562, -60.4692993164],
+    "angle": -176.552994,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [176.797897339, -13.3718032837],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [151.254699707, -3.75060272217],
+    "angle": -132.709948,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [232.961196899, 25.8918991089],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [124.61869812, 4.60790252686],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [124.519195557, 0.463302612305],
+    "angle": -179.345993,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [123.984901428, 13.8093032837],
+    "angle": 59.383099,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [79.0883026123, 69.4658966064],
+    "angle": -47.314098,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [67.4705963135, 68.4553070068],
+    "angle": 91.005997,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [63.2413024902, 74.9691009521],
+    "angle": 78.8339,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [86.1103973389, -9.15289974213],
+    "angle": 93.240402,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [69.3162002563, -7.95030212402],
+    "angle": -147.056,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [63.1160964966, -25.8928985596],
+    "angle": -124.203003,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [6.41999816895, 23.9227981567],
+    "angle": 89.954201,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [12.1493988037, 29.4425964355],
+    "angle": -90.909302,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [12.2859954834, 26.5286026001],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [10.4472045898, 36.9382019043],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [112.508102417, -77.2366027832],
+    "angle": -10.7531,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [112.957801819, -74.5546035767],
+    "angle": 169.457993,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [225.377990723, -394.190704346],
+    "angle": -89.976898,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [121.629997253, 0.39990234375],
+    "angle": -90.665901,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [126.981903076, 57.5814056396],
+    "angle": -91.377502,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [74.262298584, -255.829696655],
+    "angle": 179.464996,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [26.4192962646, -219.096801758],
+    "angle": -107.114998,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [34.1312026978, -99.7050018311],
+    "angle": -29.531601,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [100.124198914, -247.010406494],
+    "angle": 1.0277,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [50.4881973267, -79.8065032959],
+    "angle": 165.132004,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-87.903793335, -129.384094238],
+    "angle": 90.484596,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-238.310394287, -31.4724998474],
+    "angle": 89.861,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [23.1359024048, 39.9814987183],
+    "angle": 85.336403,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [55.7245025635, 327.932189941],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_01_level_1.mpn",
+    "type": "maplink",
+    "position": [21.7116012573, -231.750701904],
+    "angle": 59.354038,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_01_level_2.mpn",
+    "type": "maplink",
+    "position": [22.3005981445, -232.054397583],
+    "angle": -125.511002,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_esus_mesa.mpn",
+    "type": "maplink",
+    "position": [-23.2041931152, -208.899505615],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_rowan_delks_hut.mpn",
+    "type": "maplink",
+    "position": [80.8683013916, -158.914596558],
+    "angle": 90.012802,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [81.0828018188, -158.898010254],
+    "angle": -90.129204,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cave_02.mpn",
+    "type": "maplink",
+    "position": [186.20880127, 80.7841949463],
+    "angle": 89.579697,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_krayt_cave_01.mpn",
+    "type": "maplink",
+    "position": [163.760604858, 87.7574005127],
+    "angle": -90.200203,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_techcave_03.mpn",
+    "type": "maplink",
+    "position": [-28.0011997223, 75.6610031128],
+    "angle": -179.921005,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_warehouse_03_level_1.mpn",
+    "type": "maplink",
+    "position": [39.5878982544, -256.521392822],
+    "angle": -90.2295,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_grommik.mpn",
+    "type": "maplink",
+    "position": [93.1539993286, -238.9815979],
+    "angle": 89.974899,
+    "level": 0
+  },
+  {
+    "name": "to_hub3_warehouse_03_level_1.mpn",
+    "type": "maplink",
+    "position": [77.6941986084, -22.873500824],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_gamorean_bunker_level_1.mpn",
+    "type": "maplink",
+    "position": [148.825897217, 9.47239685059],
+    "angle": 119.666,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [149.194000244, 9.68460083008],
+    "angle": -60.284401,
+    "level": 0
+  },
+  {
+    "name": "to_gamorean_bunker_level_2.mpn",
+    "type": "maplink",
+    "position": [153.780303955, 9.41179656982],
+    "angle": -148.727005,
+    "level": 0
+  },
+  {
+    "name": "to_gamorean_bunker_level_1.mpn",
+    "type": "maplink",
+    "position": [153.660797119, 9.60469818115],
+    "angle": 32.131302,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [123.662200928, -104.07510376],
+    "angle": -89.852402,
+    "level": 0
+  },
+  {
+    "name": "to_twin_sun_pirates_den.mpn",
+    "type": "maplink",
+    "position": [123.321502686, -104.075698853],
+    "angle": 90.002502,
+    "level": 0
+  },
+  {
+    "name": "to_militia_watchpost.mpn",
+    "type": "maplink",
+    "position": [169.032897949, -216.784194946],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [169.063293457, -217.254699707],
+    "angle": -179.983002,
+    "level": 0
+  },
+  {
+    "name": "to_overrun_militia_warehouse_level_1.mpn",
+    "type": "maplink",
+    "position": [203.074295044, -143.701690674],
+    "angle": -149.447998,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [202.885192871, -143.359405518],
+    "angle": 30.602301,
+    "level": 0
+  },
+  {
+    "name": "to_overrun_militia_warehouse_level_2.mpn",
+    "type": "maplink",
+    "position": [203.282699585, -138.829299927],
+    "angle": -60.576,
+    "level": 0
+  },
+  {
+    "name": "to_overrun_militia_warehouse_level_1.mpn",
+    "type": "maplink",
+    "position": [203.060501099, -138.965606689],
+    "angle": 120.682999,
+    "level": 0
+  },
+  {
+    "name": "to_overrun_militia_shelter_level_1.mpn",
+    "type": "maplink",
+    "position": [213.374603271, -155.763305664],
+    "angle": 31.3864,
+    "level": 0
+  },
+  {
+    "name": "to_overrun_militia_shelter_level_2.mpn",
+    "type": "maplink",
+    "position": [213.634796143, -156.243896484],
+    "angle": -146.983002,
+    "level": 0
+  },
+  {
+    "name": "to_overrun_militia_shelter_level_1.mpn",
+    "type": "maplink",
+    "position": [205.988006592, -152.057800293],
+    "angle": 121.293999,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [206.390701294, -151.812194824],
+    "angle": -58.9701,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic_house_11.mpn",
+    "type": "maplink",
+    "position": [132.927703857, -120.932495117],
+    "angle": 150.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [207.600601196, -367.678314209],
+    "angle": 179.054001,
+    "level": 0
+  },
+  {
+    "name": "to_mayor_klerrens_office.mpn",
+    "type": "maplink",
+    "position": [207.602508545, -367.316497803],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tatooine_hidden.mpn",
+    "type": "maplink",
+    "position": [188.125595093, -313.980895996],
+    "angle": -179.574997,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_hidden.mpn",
+    "type": "maplink",
+    "position": [188.156005859, -313.30960083],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tatooine_hidden.mpn",
+    "type": "maplink",
+    "position": [79.3427963257, 235.497894287],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila_hidden.mpn",
+    "type": "maplink",
+    "position": [79.3058013916, 234.627807617],
+    "angle": -178.983994,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [86.5410995483, 92.8887939453],
+    "angle": 32.259602,
+    "level": 0
+  },
+  {
+    "name": "to_tatooine_hidden.mpn",
+    "type": "maplink",
+    "position": [87.045501709, 92.1324005127],
+    "angle": -144.848007,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [127.820098877, 343.288909912],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub1_imperial_camp_canali.mpn",
+    "type": "maplink",
+    "position": [127.806900024, 342.605987549],
+    "angle": 179.531998,
+    "level": 0
+  },
+  {
+    "name": "to_hub1_imperial_house_01.mpn",
+    "type": "maplink",
+    "position": [97.7965011597, 262.06149292],
+    "angle": -9.65246,
+    "level": 0
+  },
+  {
+    "name": "txt_jundland.mpn",
+    "type": "maplink",
+    "position": [48.1552963257, -54.5813980103],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_rep_heroic_lower.mpn",
+    "type": "maplink",
+    "position": [214.250900269, -341.340209961],
+    "angle": -179.580002,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_rep_heroic.mpn",
+    "type": "maplink",
+    "position": [214.280899048, -340.901397705],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead.mpn",
+    "type": "maplink",
+    "position": [217.254394531, -342.917602539],
+    "angle": 89.2836,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_rep_heroic.mpn",
+    "type": "maplink",
+    "position": [217.813995361, -342.93560791],
+    "angle": -89.267502,
+    "level": 0
+  },
+  {
+    "name": "txt_poi_mos_ila_vendors.mpn",
+    "type": "maplink",
+    "position": [80.3777008057, 314.740814209],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "txt_poi_mos_ila_spaceport.mpn",
+    "type": "maplink",
+    "position": [60.8963012695, 360.031005859],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "txt_poi_anchorhead_vendors.mpn",
+    "type": "maplink",
+    "position": [198.5, -367.5],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "txt_poi_anchorhead_spaceport.mpn",
+    "type": "maplink",
+    "position": [164.5, -342.5],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [72.3647994995, 60.6067962646],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_varath.mpn",
+    "type": "maplink",
+    "position": [72.6231002808, 60.5942993164],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [162.623794556, -54.0853996277],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_ridgeside.mpn",
+    "type": "maplink",
+    "position": [162.395294189, -54.0953979492],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [126.587600708, -6.72930145264],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_rennar.mpn",
+    "type": "maplink",
+    "position": [126.603302002, -6.40170288086],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_mosanek.mpn",
+    "type": "maplink",
+    "position": [-4.783203125, 34.9121017456],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [-4.7698059082, 34.5766983032],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_salara.mpn",
+    "type": "maplink",
+    "position": [10.979598999, -155.946411133],
+    "angle": 21.490801,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [11.2306976318, -155.786499023],
+    "angle": 21.0846,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [82.9206008911, -161.912994385],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_dreviad.mpn",
+    "type": "maplink",
+    "position": [83.1782989502, -162.011810303],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_karnori.mpn",
+    "type": "maplink",
+    "position": [168.785202026, -213.961105347],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [168.807006836, -213.617599487],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_largona.mpn",
+    "type": "maplink",
+    "position": [168.384597778, -109.080596924],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [168.254104614, -109.352500916],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_mos_ila.mpn",
+    "type": "maplink",
+    "position": [86.3263015747, 322.863494873],
+    "angle": -89.914001,
+    "level": 0
+  },
+  {
+    "name": "to_menaces_house.mpn",
+    "type": "maplink",
+    "position": [85.9738006592, 322.860595703],
+    "angle": 90.078102,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_bounty_hangar64_spaceport.mpn",
+    "type": "elevator",
+    "position": [72.9677963257, 363.317810059],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_bounty_hangar64.mpn",
+    "type": "elevator",
+    "position": [72.9998016357, 363.276000977],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_inquisitor.mpn",
+    "type": "elevator",
+    "position": [69.6996002197, 360.013092041],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_inquisitor_hangar.mpn",
+    "type": "elevator",
+    "position": [69.6666030884, 359.995513916],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_warrior.mpn",
+    "type": "elevator",
+    "position": [68.1054000854, 360.013092041],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_warrior_hangar.mpn",
+    "type": "elevator",
+    "position": [68.0954971313, 359.995513916],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_spy.mpn",
+    "type": "elevator",
+    "position": [53.6895980835, 360.013092041],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_spy_hangar.mpn",
+    "type": "elevator",
+    "position": [53.6929016113, 359.99810791],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_bounty.mpn",
+    "type": "elevator",
+    "position": [52.0842971802, 360.013092041],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_bounty_hangar.mpn",
+    "type": "elevator",
+    "position": [52.0931015015, 359.970611572],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_smuggler.mpn",
+    "type": "elevator",
+    "position": [161.188095093, -354.585510254],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_smuggler_hangar.mpn",
+    "type": "elevator",
+    "position": [161.193206787, -354.624908447],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_knight.mpn",
+    "type": "elevator",
+    "position": [162.785400391, -354.588806152],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_knight_hangar.mpn",
+    "type": "elevator",
+    "position": [162.794006348, -354.602111816],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_world_hangar21_spaceport.mpn",
+    "type": "elevator",
+    "position": [166.087493896, -335.321105957],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_world_hangar21.mpn",
+    "type": "elevator",
+    "position": [166.117492676, -335.301300049],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_trooper.mpn",
+    "type": "elevator",
+    "position": [162.814102173, -330.407104492],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_trooper_hangar.mpn",
+    "type": "elevator",
+    "position": [162.795394897, -330.399291992],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_consular.mpn",
+    "type": "elevator",
+    "position": [161.198608398, -330.407714844],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_spaceport_consular_hangar.mpn",
+    "type": "elevator",
+    "position": [161.204605103, -330.373291016],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea.mpn",
+    "type": "maplink",
+    "position": [-70.1850967407, -89.4095993042],
+    "angle": -91.0606,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea_no_minimap.mpn",
+    "type": "maplink",
+    "position": [-57.3535003662, -55.9888000488],
+    "angle": -113.650002,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_no_minimap.mpn",
+    "type": "maplink",
+    "position": [-54.4037017822, -159.967498779],
+    "angle": 95.071297,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea_no_minimap.mpn",
+    "type": "maplink",
+    "position": [-53.7513999939, -159.691497803],
+    "angle": -64.170097,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm_no_minimap.mpn",
+    "type": "maplink",
+    "position": [-57.7195014954, -55.7056999207],
+    "angle": 55.051899,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_severin_mesa.mpn",
+    "type": "maplink",
+    "position": [187.297302246, 80.7378005981],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_severin_mesa.mpn",
+    "type": "maplink",
+    "position": [160.662597656, 68.2055969238],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_severin_mesa.mpn",
+    "type": "maplink",
+    "position": [145.034301758, 52.6632003784],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_severin_mesa.mpn",
+    "type": "maplink",
+    "position": [167.37890625, 43.8091011047],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_severin_mesa.mpn",
+    "type": "maplink",
+    "position": [162.649795532, 87.87159729],
+    "angle": 81.5858,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_republic_tunnel.mpn",
+    "type": "maplink",
+    "position": [-41.3942985535, -75.0385971069],
+    "angle": -90.148903,
+    "level": 0
+  },
+  {
+    "name": "to_hub4_republic_tunnel.mpn",
+    "type": "maplink",
+    "position": [-70.6259994507, -89.4150009155],
+    "angle": 90.019402,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [-19.6473999023, -150.337097168],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm.mpn",
+    "type": "maplink",
+    "position": [-41.7675018311, -75.0622024536],
+    "angle": 89.092697,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm_hidden.mpn",
+    "type": "maplink",
+    "position": [-33.8058013916, -81.1512985229],
+    "angle": 171.701996,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm.mpn",
+    "type": "maplink",
+    "position": [-31.9598999023, -24.9291000366],
+    "angle": 90.404099,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm.mpn",
+    "type": "maplink",
+    "position": [-32.5891990662, -1.30369997025],
+    "angle": 89.538101,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_hidden.mpn",
+    "type": "maplink",
+    "position": [-6.67780017853, 29.7185993195],
+    "angle": 89.538399,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm_hidden.mpn",
+    "type": "maplink",
+    "position": [-6.41149997711, 29.7285003662],
+    "angle": -86.105202,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm.mpn",
+    "type": "maplink",
+    "position": [-26.6352005005, 40.9504013062],
+    "angle": 90.0075,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm.mpn",
+    "type": "maplink",
+    "position": [-27.9652996063, 76.1893005371],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland_submap_southern_chasm.mpn",
+    "type": "maplink",
+    "position": [-6.38229990005, 48.2671012878],
+    "angle": 179.421997,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea_hidden.mpn",
+    "type": "maplink",
+    "position": [-68.9729003906, -59.6057014465],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea_submap_outpost_zaroshe.mpn",
+    "type": "maplink",
+    "position": [-69.3143997192, -59.7853012085],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea_hidden.mpn",
+    "type": "maplink",
+    "position": [-248.347106934, -226.617706299],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_the_dune_sea_submap_ghost_cell.mpn",
+    "type": "maplink",
+    "position": [-248.456695557, -227.340499878],
+    "angle": 150.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_czerka_dig_lab.mpn",
+    "type": "elevator",
+    "position": [-206.08770752, -18.8337993622],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_czerka_dig.mpn",
+    "type": "elevator",
+    "position": [-249.067306519, -21.7875995636],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_republic.mpn",
+    "type": "maplink",
+    "position": [181.817199707, -201.433700562],
+    "angle": 180.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_safehouse.mpn",
+    "type": "maplink",
+    "position": [181.807693481, -200.667404175],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_spaceport_from_hangar_03_level_1.mpn",
+    "type": "maplink",
+    "position": [166.104797363, -333.706695557],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_hangar_03_level_2.mpn",
+    "type": "maplink",
+    "position": [72.9923019409, 364.863800049],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "to_mosisla_spaceport_from_hangar_03_level_2.mpn",
+    "type": "maplink",
+    "position": [73.007598877, 364.899108887],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [144.362106323, 58.4056015015],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [182.309494019, 9.34510040283],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [-187.409301758, -6.7376999855],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_1.mpn",
+    "type": "quicktravel",
+    "position": [36.2197990417, -272.067199707],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_2.mpn",
+    "type": "quicktravel",
+    "position": [195.975494385, -74.9863967896],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "bind_point_3.mpn",
+    "type": "quicktravel",
+    "position": [-193.526306152, -88.5626983643],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_hub2_imperial_cave_01.mpn",
+    "type": "maplink",
+    "position": [167.532699585, 44.731300354],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_jundland.mpn",
+    "type": "maplink",
+    "position": [153.88710022, -81.2947006226],
+    "angle": -150.0,
+    "level": 0
+  },
+  {
+    "name": "to_anchorhead_spaceport_hangar_03_level_1.mpn",
+    "type": "maplink",
+    "position": [166.080093384, -333.602996826],
+    "angle": -90.0,
+    "level": 0
+  }
+]
