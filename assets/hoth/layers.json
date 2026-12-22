@@ -33,7 +33,8 @@
           "coord": [-1044, 485],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": ["normal", "classic", "expert"],
+          "interior": "map_hub2_int_white_maw_geothermal_plant"
         },
         {
           "id": "x39_r32",
@@ -259,7 +260,8 @@
           "coord": [-1044, 485],
           "level": 0,
           "faction": "imperial",
-          "mode": "expert"
+          "mode": "expert",
+          "interior": "map_hub2_int_white_maw_geothermal_plant"
         },
         {
           "id": "expert_imperial_x39_r32",
@@ -324,7 +326,8 @@
           "coord": [-1044, 485],
           "level": 0,
           "faction": "republic",
-          "mode": "expert"
+          "mode": "expert",
+          "interior": "map_hub2_int_white_maw_geothermal_plant"
         },
         {
           "id": "expert_republic_x39_r32",
