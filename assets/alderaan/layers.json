@@ -1,0 +1,353 @@
+{
+  "layers": [
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "vorn_tiger",
+          "name": "Vorn Tiger",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "iraida",
+          "name": "Iraida",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bolraida",
+          "name": "Bolraida",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "thranta",
+          "name": "Thranta",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "noble_houses",
+          "name": "Noble Houses",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            207,
+            -1301
+          ],
+          "interior": "map_hub1_spaceport_imp_entrance_top"
+        },
+        {
+          "id": "history_of_alderaan",
+          "name": "History of Alderaan",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1342,
+            1794
+          ]
+        },
+        {
+          "id": "battle_of_alderaan",
+          "name": "Battle of Alderaan",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1775,
+            -544
+          ]
+        },
+        {
+          "id": "the_war_for_alderaan_s_throne",
+          "name": "The War for Alderaan's Throne",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2413,
+            -405
+          ]
+        },
+        {
+          "id": "joiners_and_the_killik_hive_mind",
+          "name": "Joiners and the Killik Hive Mind",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            807,
+            -2105
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_damaged_lift_datacron_juran_mountains",
+          "name": "Damaged Lift Datacron",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            1735,
+            -289
+          ]
+        },
+        {
+          "id": "classic_shared_commander_nayel_found_castle_panteer",
+          "name": "Commander Nayel Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            -2333,
+            -508
+          ]
+        },
+        {
+          "id": "classic_republic_datacron_located_sunny_vale",
+          "name": "Datacron Located",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            2191,
+            -2019
+          ]
+        },
+        {
+          "id": "expert_imperial_ferocious_bolraida",
+          "name": "Ferocious Bolraida",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1471,
+            -627
+          ]
+        },
+        {
+          "id": "expert_republic_ferocious_bolraida",
+          "name": "Ferocious Bolraida",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1471,
+            -627
+          ]
+        },
+        {
+          "id": "expert_imperial_commander_gorm_rons",
+          "name": "Commander Gorm Rons",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            1354
+          ]
+        },
+        {
+          "id": "expert_republic_commander_gorm_rons",
+          "name": "Commander Gorm Rons",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            1354
+          ]
+        },
+        {
+          "id": "expert_imperial_elder_lraida",
+          "name": "Elder Lraida",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2465,
+            566
+          ]
+        },
+        {
+          "id": "expert_republic_elder_lraida",
+          "name": "Elder Lraida",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2465,
+            566
+          ]
+        },
+        {
+          "id": "expert_imperial_kitinitik_night_herald",
+          "name": "Kitinitik Night Herald",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1831,
+            -728
+          ]
+        },
+        {
+          "id": "expert_republic_kitinitik_night_herald",
+          "name": "Kitinitik Night Herald",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1831,
+            -728
+          ]
+        },
+        {
+          "id": "expert_imperial_overseer_verandala",
+          "name": "Overseer Verandala",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2763,
+            904
+          ],
+          "interior": "map_hub3_ulgo_shipping"
+        },
+        {
+          "id": "expert_republic_overseer_verandala",
+          "name": "Overseer Verandala",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2763,
+            904
+          ],
+          "interior": "map_hub3_ulgo_shipping"
+        },
+        {
+          "id": "expert_shared_ruur_kilik_burrows_discovered",
+          "name": "Ruur Kilik Burrows Discovered",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert",
+          "coord": [
+            2417,
+            2455
+          ]
+        },
+        {
+          "id": "expert_imperial_droid_factory_reached",
+          "name": "Droid Factory Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2346,
+            -2929
+          ],
+          "interior": "map_hub1_ulgo_droid_factory"
+        },
+        {
+          "id": "expert_republic_v_828_clearcutter",
+          "name": "V-828 Clearcutter",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1390,
+            1608
+          ]
+        },
+        {
+          "id": "expert_republic_crashed_probe_droid_found",
+          "name": "Crashed Probe Droid Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -545,
+            1501
+          ]
+        }
+      ]
+    }
+  ]
+}

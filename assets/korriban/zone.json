@@ -1,484 +1,374 @@
 {
   "zone_name": "Korriban",
   "zone_slug": "korriban",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 4,
+  "link_zoom_threshold": 5,
   "world_map": "map_korriban_main",
   "maps": [
     {
       "name": "map_garage_imperial_agent",
       "image": "maps/map_garage_imperial_agent.png",
       "bounds": [
-        [
-          79.48538208007812,
-          -7.4368062019348145
-        ],
-        [
-          91.56500244140625,
-          4.642806529998779
-        ]
+        [79.48538208007812, -7.4368062019348145],
+        [91.56500244140625, 4.642806529998779]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Korriban: Imperial Orbital Station Imperial Agent Airlock"
     },
     {
       "name": "map_garage_imperial_bounty",
       "image": "maps/map_garage_imperial_bounty.png",
       "bounds": [
-        [
-          108.43169403076172,
-          -7.411884784698486
-        ],
-        [
-          120.46146392822266,
-          4.617885112762451
-        ]
+        [108.43169403076172, -7.411884784698486],
+        [120.46146392822266, 4.617885112762451]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Korriban: Imperial Orbital Station Bounty Hunter Airlock"
     },
     {
       "name": "map_garage_imperial_inquisitor",
       "image": "maps/map_garage_imperial_inquisitor.png",
       "bounds": [
-        [
-          98.92984008789062,
-          -20.496030807495117
-        ],
-        [
-          111.07955932617188,
-          -8.346315383911133
-        ]
+        [98.92984008789062, -20.496030807495117],
+        [111.07955932617188, -8.346315383911133]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Korriban: Imperial Orbital Station Sith Inquisitor Airlock"
     },
     {
       "name": "map_garage_imperial_lobby",
       "image": "maps/map_garage_imperial_lobby.png",
       "bounds": [
-        [
-          86.70380401611328,
-          -8.089029312133789
-        ],
-        [
-          113.31172943115234,
-          18.51889991760254
-        ]
+        [86.70380401611328, -8.089029312133789],
+        [113.31172943115234, 18.51889991760254]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Korriban: Imperial Orbital Station"
     },
     {
       "name": "map_garage_imperial_warrior",
       "image": "maps/map_garage_imperial_warrior.png",
       "bounds": [
-        [
-          88.92316436767578,
-          -20.4495792388916
-        ],
-        [
-          101.02643585205078,
-          -8.346315383911133
-        ]
+        [88.92316436767578, -20.4495792388916],
+        [101.02643585205078, -8.346315383911133]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Korriban: Imperial Orbital Station Sith Warrior Airlock"
     },
     {
       "name": "map_int_academy_council_inquisitor",
       "image": "maps/map_int_academy_council_inquisitor.png",
       "bounds": [
-        [
-          -52.00020980834961,
-          -8.932551383972168
-        ],
-        [
-          -45.07890701293945,
-          -2.0112485885620117
-        ]
+        [-52.00020980834961, -8.932551383972168],
+        [-45.07890701293945, -2.0112485885620117]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_academy_council_inquisitor",
+      "display_name": "Sith Academy Dark Council Chamber"
     },
     {
       "name": "map_int_academy_council_warrior",
       "image": "maps/map_int_academy_council_warrior.png",
       "bounds": [
-        [
-          -50.08793640136719,
-          2.0859251022338867
-        ],
-        [
-          -42.089866638183594,
-          10.08399486541748
-        ]
+        [-50.08793640136719, 2.0859251022338867],
+        [-42.089866638183594, 10.08399486541748]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_academy_council_warrior",
+      "display_name": "Sith Academy Dark Council Chamber"
     },
     {
       "name": "map_int_lord_khresius_compound",
       "image": "maps/map_int_lord_khresius_compound.png",
       "bounds": [
-        [
-          50.94809341430664,
-          11.382369995117188
-        ],
-        [
-          66.47227478027344,
-          26.90655517578125
-        ]
+        [50.94809341430664, 11.382369995117188],
+        [66.47227478027344, 26.90655517578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_lord_khresius_compound",
+      "display_name": "Lord Khreusis's Stronghold"
     },
     {
       "name": "map_int_sith_academy_floor01",
       "image": "maps/map_int_sith_academy_floor01.png",
       "bounds": [
-        [
-          -46.90570068359375,
-          -11.023873329162598
-        ],
-        [
-          -24.82593536376953,
-          11.055893898010254
-        ]
+        [-46.90570068359375, -11.023873329162598],
+        [-24.82593536376953, 11.055893898010254]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sith_academy_floor01",
+      "display_name": "Sith Academy"
     },
     {
       "name": "map_int_sith_academy_floor02",
       "image": "maps/map_int_sith_academy_floor02.png",
       "bounds": [
-        [
-          -49.048973083496094,
-          -11.447059631347656
-        ],
-        [
-          -28.771347045898438,
-          8.830564498901367
-        ]
+        [-49.048973083496094, -11.447059631347656],
+        [-28.771347045898438, 8.830564498901367]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sith_academy_floor02",
+      "display_name": "Sith Academy Level 2"
     },
     {
       "name": "map_int_sith_academy_floor03",
       "image": "maps/map_int_sith_academy_floor03.png",
       "bounds": [
-        [
-          -58.83211135864258,
-          -9.245238304138184
-        ],
-        [
-          -38.65457534790039,
-          10.932297706604004
-        ]
+        [-58.83211135864258, -9.245238304138184],
+        [-38.65457534790039, 10.932297706604004]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sith_academy_floor03",
+      "display_name": "Sith Academy Level 3"
     },
     {
       "name": "map_int_sith_academy_tomb",
       "image": "maps/map_int_sith_academy_tomb.png",
       "bounds": [
-        [
-          -39.70096206665039,
-          -24.88351058959961
-        ],
-        [
-          -24.918041229248047,
-          -10.100590705871582
-        ]
+        [-39.70096206665039, -24.88351058959961],
+        [-24.918041229248047, -10.100590705871582]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sith_academy_floor01",
+      "display_name": "Sith Academy Ritual Chambers"
     },
     {
       "name": "map_int_starting_area_page1",
       "image": "maps/map_int_starting_area_page1.png",
       "bounds": [
-        [
-          7.125762939453125,
-          1.3969650268554688
-        ],
-        [
-          13.330238342285156,
-          7.6014404296875
-        ]
+        [7.125762939453125, 1.3969650268554688],
+        [13.330238342285156, 7.6014404296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_starting_area_page1",
+      "display_name": "Korriban Arrival Port"
     },
     {
       "name": "map_int_tomb01_floor01",
       "image": "maps/map_int_tomb01_floor01.png",
       "bounds": [
-        [
-          -22.972660064697266,
-          -20.802066802978516
-        ],
-        [
-          14.576899528503418,
-          16.747493743896484
-        ]
+        [-22.972660064697266, -20.802066802978516],
+        [14.576899528503418, 16.747493743896484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb01_floor01",
+      "display_name": "Tomb of Ajunta Pall"
     },
     {
       "name": "map_int_tomb01_floor02",
       "image": "maps/map_int_tomb01_floor02.png",
       "bounds": [
-        [
-          -27.226593017578125,
-          -26.292701721191406
-        ],
-        [
-          7.075116157531738,
-          8.00900650024414
-        ]
+        [-27.226593017578125, -26.292701721191406],
+        [7.075116157531738, 8.00900650024414]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb01_floor02",
+      "display_name": "Tomb of Ajunta Pall Upper Level"
     },
     {
       "name": "map_int_tomb01_inquisitor",
       "image": "maps/map_int_tomb01_inquisitor.png",
       "bounds": [
-        [
-          1.790792465209961,
-          -25.53738784790039
-        ],
-        [
-          15.254369735717773,
-          -12.073810577392578
-        ]
+        [1.790792465209961, -25.53738784790039],
+        [15.254369735717773, -12.073810577392578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb01_floor01",
+      "display_name": "Tomb of Ajunta Pall The Sacrificial Chamber"
     },
     {
       "name": "map_int_tomb01_warrior",
       "image": "maps/map_int_tomb01_warrior.png",
       "bounds": [
-        [
-          -6.506196975708008,
-          -33.3780632019043
-        ],
-        [
-          6.066797256469727,
-          -20.805068969726562
-        ]
+        [-6.506196975708008, -33.3780632019043],
+        [6.066797256469727, -20.805068969726562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb01_floor01",
+      "display_name": "Tomb of Ajunta Pall The Armory"
     },
     {
       "name": "map_int_tomb02_chamber",
       "image": "maps/map_int_tomb02_chamber.png",
       "bounds": [
-        [
-          39.44062805175781,
-          8.801069259643555
-        ],
-        [
-          56.22526550292969,
-          25.585702896118164
-        ]
+        [39.44062805175781, 8.801069259643555],
+        [56.22526550292969, 25.585702896118164]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb02_chamber",
+      "display_name": "Tomb of Marka Ragnos The Burial Grounds"
     },
     {
       "name": "map_int_tomb02_reliquary",
       "image": "maps/map_int_tomb02_reliquary.png",
       "bounds": [
-        [
-          28.552608489990234,
-          19.555740356445312
-        ],
-        [
-          54.33867263793945,
-          45.34180450439453
-        ]
+        [28.552608489990234, 19.555740356445312],
+        [54.33867263793945, 45.34180450439453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb02_reliquary",
+      "display_name": "Tomb of Marka Ragnos Reliquary"
     },
     {
       "name": "map_int_tomb03_archives",
       "image": "maps/map_int_tomb03_archives.png",
       "bounds": [
-        [
-          -7.76430606842041,
-          -62.273841857910156
-        ],
-        [
-          9.48438549041748,
-          -45.02515411376953
-        ]
+        [-7.76430606842041, -62.273841857910156],
+        [9.48438549041748, -45.02515411376953]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb03_archives",
+      "display_name": "Tomb of Tulak Hord The Archives"
     },
     {
       "name": "map_int_tomb03_entry",
       "image": "maps/map_int_tomb03_entry.png",
       "bounds": [
-        [
-          -14.29672622680664,
-          -32.914100646972656
-        ],
-        [
-          11.138814926147461,
-          -7.478560447692871
-        ]
+        [-14.29672622680664, -32.914100646972656],
+        [11.138814926147461, -7.478560447692871]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb03_entry",
+      "display_name": "Tomb of Tulak Hord Antechamber"
     },
     {
       "name": "map_int_tomb03_ruins",
       "image": "maps/map_int_tomb03_ruins.png",
       "bounds": [
-        [
-          -12.435598373413086,
-          -50.227996826171875
-        ],
-        [
-          15.439798355102539,
-          -22.35260009765625
-        ]
+        [-12.435598373413086, -50.227996826171875],
+        [15.439798355102539, -22.35260009765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb03_ruins",
+      "display_name": "Tomb of Tulak Hord The Ruined Atrium"
     },
     {
       "name": "map_int_tomb03_vault",
       "image": "maps/map_int_tomb03_vault.png",
       "bounds": [
-        [
-          8.53225326538086,
-          -55.46269989013672
-        ],
-        [
-          29.617328643798828,
-          -34.37762451171875
-        ]
+        [8.53225326538086, -55.46269989013672],
+        [29.617328643798828, -34.37762451171875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb03_vault",
+      "display_name": "Tomb of Tulak Hord The Machine Vault"
     },
     {
       "name": "map_int_tomb04_bottom_floor",
       "image": "maps/map_int_tomb04_bottom_floor.png",
       "bounds": [
-        [
-          -9.171951293945312,
-          43.094215393066406
-        ],
-        [
-          8.862545013427734,
-          61.12871551513672
-        ]
+        [-9.171951293945312, 43.094215393066406],
+        [8.862545013427734, 61.12871551513672]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb04_bottom_floor",
+      "display_name": "Tomb of Naga Sadow Chamber Undercroft"
     },
     {
       "name": "map_int_tomb04_cavern_warrior",
       "image": "maps/map_int_tomb04_cavern_warrior.png",
       "bounds": [
-        [
-          3.087078094482422,
-          38.39200210571289
-        ],
-        [
-          18.325931549072266,
-          53.630855560302734
-        ]
+        [3.087078094482422, 38.39200210571289],
+        [18.325931549072266, 53.630855560302734]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb04_entry",
+      "display_name": "Tomb of Naga Sadow Forbidden Cavern"
     },
     {
       "name": "map_int_tomb04_dashade_inquisitor",
       "image": "maps/map_int_tomb04_dashade_inquisitor.png",
       "bounds": [
-        [
-          -8.942584991455078,
-          43.805233001708984
-        ],
-        [
-          20.785879135131836,
-          73.53369903564453
-        ]
+        [-8.942584991455078, 43.805233001708984],
+        [20.785879135131836, 73.53369903564453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb04_entry",
+      "display_name": "Tomb of Naga Sadow Dashade Chamber"
     },
     {
       "name": "map_int_tomb04_entry",
       "image": "maps/map_int_tomb04_entry.png",
       "bounds": [
-        [
-          -17.256839752197266,
-          7.373622894287109
-        ],
-        [
-          25.826763153076172,
-          50.45722579956055
-        ]
+        [-17.256839752197266, 7.373622894287109],
+        [25.826763153076172, 50.45722579956055]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_tomb04_entry",
+      "display_name": "Tomb of Naga Sadow"
     },
     {
       "name": "map_korriban_main",
       "image": "maps/map_korriban_main.png",
       "bounds": [
-        [
-          -33.66395568847656,
-          -54.341880798339844
-        ],
-        [
-          70.32675170898438,
-          49.648826599121094
-        ]
+        [-33.66395568847656, -54.341880798339844],
+        [70.32675170898438, 49.648826599121094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Korriban"
     }
-  ]
+  ],
+  "default_zoom": 3
 }

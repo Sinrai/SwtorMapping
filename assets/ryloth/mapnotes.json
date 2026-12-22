@@ -4,382 +4,222 @@
     "type": "quicktravel",
     "position": [0.104500003159, -146.257202148],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.dynamic_events.ryloth.bind_point.city_hub_shared",
     "display_name": "Konanat",
     "faction": "shared",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "highlands_shared.mpn",
     "type": "quicktravel",
     "position": [13.8282003403, -178.144302368],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.dynamic_events.ryloth.bind_point.highlands_shared",
     "display_name": "Highlands",
     "faction": "shared",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "hutt_territory_shared.mpn",
     "type": "quicktravel",
     "position": [26.4009990692, -228.597702026],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.dynamic_events.ryloth.bind_point.hutt_territory_shared",
     "display_name": "Cartel Territory",
     "faction": "shared",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "maplink_to_sky_palace_1.mpn",
     "type": "maplink",
     "position": [65.1650009155, -210.888198853],
     "angle": 90.0,
-    "level": 0
+    "view": "sky_palace_2",
+    "target_view": "sky_palace",
+    "target_position": [65.3785018921, -210.888793945],
+    "display_name": "Sky-Palace - First Floor"
   },
   {
     "name": "maplink_to_sky_palace_2.mpn",
     "type": "maplink",
     "position": [65.3785018921, -210.888793945],
     "angle": -90.0,
-    "level": 0
+    "view": "sky_palace",
+    "target_view": "sky_palace_2",
+    "target_position": [65.1650009155, -210.888198853],
+    "display_name": "Sky-Palace - Second Floor"
   },
   {
     "name": "maplink_to_sky_palace_1.mpn",
     "type": "maplink",
     "position": [65.1083984375, -205.08380127],
     "angle": 90.0,
-    "level": 0
+    "view": "sky_palace_2",
+    "target_view": "sky_palace",
+    "target_position": [65.3764038086, -205.080596924],
+    "display_name": "Sky-Palace - First Floor"
   },
   {
     "name": "maplink_to_sky_palace_2.mpn",
     "type": "maplink",
     "position": [65.3764038086, -205.080596924],
     "angle": -90.0,
-    "level": 0
+    "view": "sky_palace",
+    "target_view": "sky_palace_2",
+    "target_position": [65.1083984375, -205.08380127],
+    "display_name": "Sky-Palace - Second Floor"
   },
   {
     "name": "maplink_platform_to_ground.mpn",
     "type": "maplink",
     "position": [37.3941001892, -201.64050293],
     "angle": -90.0,
-    "level": 0
+    "view": "sky_platform_1",
+    "display_name": "Cartel-Occupied Territory",
+    "target_view": "outdoor",
+    "target_position": [44.432800293, -199.723602295]
   },
   {
     "name": "maplink_platform_to_ground.mpn",
     "type": "maplink",
     "position": [50.865398407, -181.003204346],
     "angle": -90.0,
-    "level": 0
+    "view": "sky_platform_2",
+    "display_name": "Cartel-Occupied Territory",
+    "target_view": "outdoor",
+    "target_position": [44.4371986389, -199.729995728]
   },
   {
     "name": "maplink_palace_to_city.mpn",
     "type": "maplink",
     "position": [55.0582008362, -209.350402832],
     "angle": -90.0,
-    "level": 0
+    "view": "sky_palace",
+    "display_name": "City Center",
+    "target_view": "outdoor",
+    "target_position": [-1.29270005226, -150.007904053]
   },
   {
     "name": "maplink_ground_to_platform_2.mpn",
     "type": "maplink",
     "position": [43.8280982971, -201.382095337],
     "angle": 150.0,
-    "level": 0
+    "view": "sky_platform_1",
+    "target_view": "sky_platform_2",
+    "target_position": [50.865398407, -181.003204346],
+    "display_name": "Sky-Platform 2"
   },
   {
     "name": "maplink_ground_to_palace.mpn",
     "type": "maplink",
     "position": [56.7065010071, -180.984802246],
     "angle": 15.0,
-    "level": 0
+    "view": "sky_platform_2",
+    "display_name": "Sky-Palace - First Floor",
+    "target_view": "sky_palace",
+    "target_position": [65.3785018921, -210.888793945]
   },
   {
     "name": "maplink_ground_to_platform_1.mpn",
     "type": "maplink",
     "position": [44.432800293, -199.723602295],
     "angle": 135.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Sky-Platform 1",
+    "target_view": "sky_platform_1",
+    "target_position": [37.3941001892, -201.64050293]
   },
   {
     "name": "maplink_ground_to_platform_2.mpn",
     "type": "maplink",
     "position": [44.4371986389, -199.729995728],
     "angle": 105.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "sky_platform_2",
+    "target_position": [50.865398407, -181.003204346],
+    "display_name": "Sky-Platform 2"
   },
   {
     "name": "maplink_ground_to_palace.mpn",
     "type": "maplink",
     "position": [44.4333992004, -199.729095459],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_city_to_palace.mpn",
-    "type": "maplink",
-    "position": [-1.29270005226, -150.007904053],
-    "angle": 45.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_hutt_territory.mpn",
-    "type": "maplink",
-    "position": [13.7248001099, -217.820007324],
-    "angle": 135.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_sacred_site.mpn",
-    "type": "maplink",
-    "position": [14.3416996002, -217.255493164],
-    "angle": -45.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_hutt_territory.mpn",
-    "type": "maplink",
-    "position": [21.7828998566, -198.515197754],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [21.7479000092, -199.168502808],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_sacred_site.mpn",
-    "type": "maplink",
-    "position": [10.2132997513, -202.004592896],
-    "angle": 45.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [10.744799614, -202.50100708],
-    "angle": -135.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_hutt_territory.mpn",
-    "type": "maplink",
-    "position": [3.63019990921, -220.004394531],
-    "angle": 15.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_sacred_site.mpn",
-    "type": "maplink",
-    "position": [3.94919991493, -220.763198853],
-    "angle": -165.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_hutt_territory.mpn",
-    "type": "maplink",
-    "position": [-9.67059993744, -222.479003906],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_mines.mpn",
-    "type": "maplink",
-    "position": [-9.08240032196, -222.490097046],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_mines.mpn",
-    "type": "maplink",
-    "position": [-1.10529994965, -205.925094604],
-    "angle": -75.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_sacred_site.mpn",
-    "type": "maplink",
-    "position": [-1.66449999809, -206.086898804],
-    "angle": 105.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "sky_palace",
+    "target_position": [55.0582008362, -209.350402832],
+    "display_name": "Sky-Palace - First Floor"
   },
   {
     "name": "maplink_to_hutt_territory.mpn",
     "type": "maplink",
     "position": [-3.29590010643, -224.619995117],
     "angle": -90.0,
-    "level": 0
+    "view": "hutt_building",
+    "target_view": "outdoor",
+    "target_position": [-3.65709996223, -224.616897583],
+    "display_name": "Cartel-Occupied Territory"
   },
   {
     "name": "maplink_to_hutt_building.mpn",
     "type": "maplink",
     "position": [-3.65709996223, -224.616897583],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "hutt_building",
+    "target_position": [-3.29590010643, -224.619995117],
+    "display_name": "Cartel Factory"
   },
   {
     "name": "maplink_to_hutt_territory.mpn",
     "type": "maplink",
     "position": [4.7486000061, -234.464797974],
     "angle": 90.0,
-    "level": 0
+    "view": "hutt_building",
+    "target_view": "outdoor",
+    "target_position": [5.46199989319, -234.464904785],
+    "display_name": "Cartel-Occupied Territory"
   },
   {
     "name": "maplink_to_hutt_building.mpn",
     "type": "maplink",
     "position": [5.46199989319, -234.464904785],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "hutt_building",
+    "target_position": [4.7486000061, -234.464797974],
+    "display_name": "Cartel Factory"
   },
   {
-    "name": "maplink_to_highlands.mpn",
+    "name": "maplink_city_to_palace.mpn",
     "type": "maplink",
-    "position": [27.1854000092, -160.517196655],
-    "angle": 15.0,
-    "level": 0
+    "position": [-1.29270005226, -150.007904053],
+    "angle": 45.0,
+    "view": "outdoor",
+    "display_name": "Sky-Palace - First Floor",
+    "target_view": "sky_palace",
+    "target_position": [55.0582008362, -209.350402832]
   },
   {
-    "name": "maplink_to_city_hub.mpn",
+    "name": "return_maplink_ground_to_platform_2.mpn",
     "type": "maplink",
-    "position": [25.9239997864, -151.299301147],
-    "angle": -90.0,
-    "level": 0
+    "position": [50.865398407, -181.003204346],
+    "angle": -30.0,
+    "view": "sky_platform_2",
+    "target_view": "sky_platform_1",
+    "target_position": [43.8280982971, -201.382095337],
+    "display_name": "Sky-Platform 1"
   },
   {
-    "name": "maplink_to_exterior.mpn",
+    "name": "return_maplink_ground_to_palace.mpn",
     "type": "maplink",
-    "position": [25.3185005188, -151.142807007],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [20.9969997406, -161.451507568],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [20.9426002502, -162.346099854],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [5.5216999054, -161.911193848],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [5.68909978867, -162.60369873],
+    "position": [65.3785018921, -210.888793945],
     "angle": -165.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [-2.14499998093, -160.695205688],
-    "angle": 1e-06,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [-2.36089992523, -161.55039978],
-    "angle": 165.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [-9.13469982147, -166.033096313],
-    "angle": -105.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [-9.93190002441, -165.766098022],
-    "angle": 75.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [-21.6004009247, -165.250396729],
-    "angle": 150.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_slot_canyons.mpn",
-    "type": "maplink",
-    "position": [-20.710100174, -164.125900269],
-    "angle": -45.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_slot_canyons.mpn",
-    "type": "maplink",
-    "position": [-24.261100769, -147.992492676],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [-24.1016998291, -149.793502808],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_exterior.mpn",
-    "type": "maplink",
-    "position": [24.2642002106, -143.447906494],
-    "angle": 150.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [24.7057991028, -140.7315979],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_city_hub.mpn",
-    "type": "maplink",
-    "position": [22.7416000366, -123.845596313],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_exterior.mpn",
-    "type": "maplink",
-    "position": [22.0958003998, -123.911903381],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_highlands.mpn",
-    "type": "maplink",
-    "position": [-17.132900238, -173.199905396],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "maplink_to_slot_canyons.mpn",
-    "type": "maplink",
-    "position": [-15.9990997314, -173.355499268],
-    "angle": -90.0,
-    "level": 0
+    "view": "sky_palace",
+    "target_view": "sky_platform_2",
+    "target_position": [56.7065010071, -180.984802246],
+    "display_name": "Sky-Platform 2"
   }
 ]

@@ -1,0 +1,344 @@
+{
+  "layers": [
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "orobird",
+          "name": "Orobird",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "grophet",
+          "name": "Grophet",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "skar_kla",
+          "name": "Skar'kla",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "tonitran",
+          "name": "Tonitran",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "blaster_s_path",
+          "name": "Blaster's Path",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "rishii_village",
+          "name": "Rishii Village",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_aggressor",
+          "name": "The Aggressor",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "way_of_the_rishii",
+          "name": "Way of the Rishii",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            202,
+            -1800
+          ]
+        },
+        {
+          "id": "raider_s_cove",
+          "name": "Raider's Cove",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_settlement_of_rishi",
+          "name": "The Settlement of Rishi",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            881,
+            447
+          ]
+        },
+        {
+          "id": "rishi_maze",
+          "name": "Rishi Maze",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            362,
+            -1828
+          ]
+        },
+        {
+          "id": "exonium",
+          "name": "Exonium",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            229,
+            -1768
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "expert_imperial_nova_blade_slave_master",
+          "name": "Nova Blade Slave Master",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            3039,
+            -1766
+          ]
+        },
+        {
+          "id": "expert_republic_nova_blade_slave_master",
+          "name": "Nova Blade Slave Master",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            3039,
+            -1766
+          ]
+        },
+        {
+          "id": "expert_imperial_revanite_elite",
+          "name": "Revanite Elite",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -711,
+            -2026
+          ]
+        },
+        {
+          "id": "expert_republic_revanite_elite",
+          "name": "Revanite Elite",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -711,
+            -2026
+          ]
+        },
+        {
+          "id": "expert_imperial_she_who_greedily_devours",
+          "name": "She Who Greedily Devours",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -118,
+            -2149
+          ],
+          "interior": "map_hub02_legendary_beast"
+        },
+        {
+          "id": "expert_republic_she_who_greedily_devours",
+          "name": "She Who Greedily Devours",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -118,
+            -2149
+          ],
+          "interior": "map_hub02_legendary_beast"
+        },
+        {
+          "id": "expert_imperial_nova_blade_captain",
+          "name": "Nova Blade Captain",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -229,
+            -502
+          ]
+        },
+        {
+          "id": "expert_republic_nova_blade_captain",
+          "name": "Nova Blade Captain",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -229,
+            -502
+          ]
+        },
+        {
+          "id": "expert_imperial_nova_blade_boss",
+          "name": "Nova Blade Boss",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -627,
+            -14
+          ]
+        },
+        {
+          "id": "expert_republic_nova_blade_boss",
+          "name": "Nova Blade Boss",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -627,
+            -14
+          ]
+        },
+        {
+          "id": "expert_imperial_revanite_zealot",
+          "name": "Revanite Zealot",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            41,
+            -2357
+          ]
+        },
+        {
+          "id": "expert_republic_revanite_zealot",
+          "name": "Revanite Zealot",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            41,
+            -2357
+          ]
+        },
+        {
+          "id": "expert_shared_lair_of_she_who_greedily_devours_found",
+          "name": "Lair of \"She Who Greedily Devours\" Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert",
+          "coord": [
+            -98,
+            -2130
+          ],
+          "interior": "map_hub02_legendary_beast"
+        },
+        {
+          "id": "expert_shared_skar_kla_waterfall_discovered",
+          "name": "Skar'kla Waterfall Discovered",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert"
+        }
+      ]
+    }
+  ]
+}

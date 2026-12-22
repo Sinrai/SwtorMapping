@@ -1,2201 +1,1687 @@
 {
   "zone_name": "Alderaan",
   "zone_slug": "alderaan",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 1,
+  "link_zoom_threshold": 2,
   "world_map": "map_alderaan_main",
   "maps": [
     {
       "name": "map_alderaan_main",
       "image": "maps/map_alderaan_main.png",
       "bounds": [
-        [
-          -294.6263122558594,
-          -311.047607421875
-        ],
-        [
-          366.7737121582031,
-          350.3524169921875
-        ]
+        [-294.6263122558594, -311.047607421875],
+        [366.7737121582031, 350.3524169921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Alderaan"
     },
     {
       "name": "map_h1_counselor",
       "image": "maps/map_h1_counselor.png",
       "bounds": [
-        [
-          -99.47610473632812,
-          -82.95790100097656
-        ],
-        [
-          -92.96090698242188,
-          -76.44270324707031
-        ]
+        [-99.47610473632812, -82.95790100097656],
+        [-92.96090698242188, -76.44270324707031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_counselor",
+      "display_name": "Diplomatic Corps"
     },
     {
       "name": "map_h1_organa_knight",
       "image": "maps/map_h1_organa_knight.png",
       "bounds": [
-        [
-          -124.90396118164062,
-          -102.00077819824219
-        ],
-        [
-          -111.84844970703125,
-          -88.94526672363281
-        ]
+        [-124.90396118164062, -102.00077819824219],
+        [-111.84844970703125, -88.94526672363281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_knight",
+      "display_name": "House Alde Embassy"
     },
     {
       "name": "map_h1_organa_palace",
       "image": "maps/map_h1_organa_palace.png",
       "bounds": [
-        [
-          -88.29631042480469,
-          -124.44535827636719
-        ],
-        [
-          -65.79258728027344,
-          -101.94163513183594
-        ]
+        [-88.29631042480469, -124.44535827636719],
+        [-65.79258728027344, -101.94163513183594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace",
+      "display_name": "Organa Castle"
     },
     {
       "name": "map_h1_organa_palace_intelroom",
       "image": "maps/map_h1_organa_palace_intelroom.png",
       "bounds": [
-        [
-          -82.06212615966797,
-          -101.152099609375
-        ],
-        [
-          -70.1361312866211,
-          -89.22610473632812
-        ]
+        [-82.06212615966797, -101.152099609375],
+        [-70.1361312866211, -89.22610473632812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_intelroom",
+      "display_name": "Organa Castle Central Intelligence"
     },
     {
       "name": "map_h1_organa_palace_lower_east_mid",
       "image": "maps/map_h1_organa_palace_lower_east_mid.png",
       "bounds": [
-        [
-          -78.50725555419922,
-          -123.86323547363281
-        ],
-        [
-          -72.67935943603516,
-          -118.03533935546875
-        ]
+        [-78.50725555419922, -123.86323547363281],
+        [-72.67935943603516, -118.03533935546875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_lower_east_mid",
+      "display_name": "Organa Castle Reception Hall"
     },
     {
       "name": "map_h1_organa_palace_lower_west_mid",
       "image": "maps/map_h1_organa_palace_lower_west_mid.png",
       "bounds": [
-        [
-          -75.00674438476562,
-          -108.21534729003906
-        ],
-        [
-          -69.44000244140625,
-          -102.64860534667969
-        ]
+        [-75.00674438476562, -108.21534729003906],
+        [-69.44000244140625, -102.64860534667969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace",
+      "display_name": "Organa Castle Republic Dispatch Center"
     },
     {
       "name": "map_h1_organa_palace_stairway",
       "image": "maps/map_h1_organa_palace_stairway.png",
       "bounds": [
-        [
-          -79.7213363647461,
-          -109.85973358154297
-        ],
-        [
-          -68.54218292236328,
-          -98.68058013916016
-        ]
+        [-79.7213363647461, -109.85973358154297],
+        [-68.54218292236328, -98.68058013916016]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_stairway",
+      "display_name": "Organa Castle Central Stairway"
     },
     {
       "name": "map_h1_organa_palace_teraan_suite",
       "image": "maps/map_h1_organa_palace_teraan_suite.png",
       "bounds": [
-        [
-          -81.00376892089844,
-          -128.8196563720703
-        ],
-        [
-          -69.41682434082031,
-          -117.23271179199219
-        ]
+        [-81.00376892089844, -128.8196563720703],
+        [-69.41682434082031, -117.23271179199219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_teraan_suite",
+      "display_name": "Organa Castle Teraan's Suite"
     },
     {
       "name": "map_h1_organa_palace_upper",
       "image": "maps/map_h1_organa_palace_upper.png",
       "bounds": [
-        [
-          -86.37689208984375,
-          -123.71792602539062
-        ],
-        [
-          -65.85543823242188,
-          -103.19647216796875
-        ]
+        [-86.37689208984375, -123.71792602539062],
+        [-65.85543823242188, -103.19647216796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_upper",
+      "display_name": "Organa Castle Level 2"
     },
     {
       "name": "map_h1_organa_palace_upper_east",
       "image": "maps/map_h1_organa_palace_upper_east.png",
       "bounds": [
-        [
-          -82.64618682861328,
-          -122.44328308105469
-        ],
-        [
-          -77.43558502197266,
-          -117.23268127441406
-        ]
+        [-82.64618682861328, -122.44328308105469],
+        [-77.43558502197266, -117.23268127441406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_upper_east",
+      "display_name": "Organa Castle State Room"
     },
     {
       "name": "map_h1_organa_palace_upper_west_front_mid",
       "image": "maps/map_h1_organa_palace_upper_west_front_mid.png",
       "bounds": [
-        [
-          -82.69697570800781,
-          -109.31716918945312
-        ],
-        [
-          -77.39561462402344,
-          -104.01580810546875
-        ]
+        [-82.69697570800781, -109.31716918945312],
+        [-77.39561462402344, -104.01580810546875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_upper_west_front_mid",
+      "display_name": "Organa Castle Guest's Quarters"
     },
     {
       "name": "map_h1_organa_palace_upper_west_mid",
       "image": "maps/map_h1_organa_palace_upper_west_mid.png",
       "bounds": [
-        [
-          -79.21177673339844,
-          -109.31721496582031
-        ],
-        [
-          -71.96394348144531,
-          -102.06938171386719
-        ]
+        [-79.21177673339844, -109.31721496582031],
+        [-71.96394348144531, -102.06938171386719]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_organa_palace_upper_west_mid",
+      "display_name": "Organa Castle Duke Organa's Salon"
     },
     {
       "name": "map_h1_rep_cantina",
       "image": "maps/map_h1_rep_cantina.png",
       "bounds": [
-        [
-          -82.08554077148438,
-          -88.84799194335938
-        ],
-        [
-          -70.5618896484375,
-          -77.3243408203125
-        ]
+        [-82.08554077148438, -88.84799194335938],
+        [-70.5618896484375, -77.3243408203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_rep_cantina",
+      "display_name": "Shining Star Cantina"
     },
     {
       "name": "map_h1_rep_cantina_lv2",
       "image": "maps/map_h1_rep_cantina_lv2.png",
       "bounds": [
-        [
-          -80.71727752685547,
-          -89.2061538696289
-        ],
-        [
-          -71.0295181274414,
-          -79.51839447021484
-        ]
+        [-80.71727752685547, -89.2061538696289],
+        [-71.0295181274414, -79.51839447021484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_rep_cantina_lv2",
+      "display_name": "Shining Star Cantina Level 2"
     },
     {
       "name": "map_h1_rep_cantina_lv3",
       "image": "maps/map_h1_rep_cantina_lv3.png",
       "bounds": [
-        [
-          -82.76707458496094,
-          -85.7297592163086
-        ],
-        [
-          -75.5423583984375,
-          -78.50504302978516
-        ]
+        [-82.76707458496094, -85.7297592163086],
+        [-75.5423583984375, -78.50504302978516]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_rep_cantina_lv3",
+      "display_name": "Shining Star Cantina Level 3"
     },
     {
       "name": "map_h1_rep_hall_of_learning",
       "image": "maps/map_h1_rep_hall_of_learning.png",
       "bounds": [
-        [
-          -102.661376953125,
-          -83.65172576904297
-        ],
-        [
-          -97.240966796875,
-          -78.23131561279297
-        ]
+        [-102.661376953125, -83.65172576904297],
+        [-97.240966796875, -78.23131561279297]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h1_rep_hall_of_learning",
+      "display_name": "Hall of Learning"
     },
     {
       "name": "map_h2_rep_argenatt_lab",
       "image": "maps/map_h2_rep_argenatt_lab.png",
       "bounds": [
-        [
-          79.43849182128906,
-          -117.06702423095703
-        ],
-        [
-          108.64253234863281,
-          -87.86298370361328
-        ]
+        [79.43849182128906, -117.06702423095703],
+        [108.64253234863281, -87.86298370361328]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h2_rep_argenatt_lab",
+      "display_name": "The Pain Factory"
     },
     {
       "name": "map_h2_rep_mensaav_lab_",
       "image": "maps/map_h2_rep_mensaav_lab_.png",
       "bounds": [
-        [
-          44.72972106933594,
-          -121.49850463867188
-        ],
-        [
-          74.66587829589844,
-          -91.56234741210938
-        ]
+        [44.72972106933594, -121.49850463867188],
+        [74.66587829589844, -91.56234741210938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h2_rep_mensaav_lab",
+      "display_name": "Mensaav Military Laboratory"
     },
     {
       "name": "map_h3_house_rist_ent",
       "image": "maps/map_h3_house_rist_ent.png",
       "bounds": [
-        [
-          65.42931365966797,
-          -110.71080017089844
-        ],
-        [
-          98.49060821533203,
-          -77.64950561523438
-        ]
+        [65.42931365966797, -110.71080017089844],
+        [98.49060821533203, -77.64950561523438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_house_rist_ent_hall",
+      "display_name": "House Rist"
     },
     {
       "name": "map_h3_house_rist_ent_hall",
       "image": "maps/map_h3_house_rist_ent_hall.png",
       "bounds": [
-        [
-          57.07887649536133,
-          -85.69517517089844
-        ],
-        [
-          77.39915466308594,
-          -65.37489318847656
-        ]
+        [57.07887649536133, -85.69517517089844],
+        [77.39915466308594, -65.37489318847656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_house_rist_ent_hall",
+      "display_name": "House Rist Entrance Hall"
     },
     {
       "name": "map_h3_house_rist_lower",
       "image": "maps/map_h3_house_rist_lower.png",
       "bounds": [
-        [
-          65.82379913330078,
-          -93.43099212646484
-        ],
-        [
-          91.0077133178711,
-          -68.24707794189453
-        ]
+        [65.82379913330078, -93.43099212646484],
+        [91.0077133178711, -68.24707794189453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_house_rist_lower",
+      "display_name": "House Rist Guest Wing"
     },
     {
       "name": "map_h3_house_rist_lv_02",
       "image": "maps/map_h3_house_rist_lv_02.png",
       "bounds": [
-        [
-          74.34738159179688,
-          -106.22885131835938
-        ],
-        [
-          98.86953735351562,
-          -81.70669555664062
-        ]
+        [74.34738159179688, -106.22885131835938],
+        [98.86953735351562, -81.70669555664062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_house_rist_lv_02",
+      "display_name": "House Rist Secured Wing"
     },
     {
       "name": "map_h3_house_rist_rehanna",
       "image": "maps/map_h3_house_rist_rehanna.png",
       "bounds": [
-        [
-          94.12833404541016,
-          -109.74732208251953
-        ],
-        [
-          112.9665756225586,
-          -90.9090805053711
-        ]
+        [94.12833404541016, -109.74732208251953],
+        [112.9665756225586, -90.9090805053711]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_house_rist_ent_hall",
+      "display_name": "House Rist Rehanna's Residence"
     },
     {
       "name": "map_h3_int_gengessell_generator",
       "image": "maps/map_h3_int_gengessell_generator.png",
       "bounds": [
-        [
-          44.640174865722656,
-          -75.03268432617188
-        ],
-        [
-          66.83245849609375,
-          -52.84040832519531
-        ]
+        [44.640174865722656, -75.03268432617188],
+        [66.83245849609375, -52.84040832519531]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_int_gengessell_generator",
+      "display_name": "Planetary Power Generator Facility Lower Level"
     },
     {
       "name": "map_h3_int_gengessell_generator_entrance",
       "image": "maps/map_h3_int_gengessell_generator_entrance.png",
       "bounds": [
-        [
-          55.07243347167969,
-          -57.14593505859375
-        ],
-        [
-          60.77850341796875,
-          -51.43986511230469
-        ]
+        [55.07243347167969, -57.14593505859375],
+        [60.77850341796875, -51.43986511230469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_int_gengessell_generator_entrance",
+      "display_name": "Planetary Power Generator Facility"
     },
     {
       "name": "map_h3_int_house_rist_tunnel",
       "image": "maps/map_h3_int_house_rist_tunnel.png",
       "bounds": [
-        [
-          86.47872924804688,
-          53.39844512939453
-        ],
-        [
-          115.75881958007812,
-          82.67853546142578
-        ]
+        [86.47872924804688, 53.39844512939453],
+        [115.75881958007812, 82.67853546142578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_int_house_rist_tunnel",
+      "display_name": "House Rist Bunker"
     },
     {
       "name": "map_h3_int_house_rist_tunnel_lower",
       "image": "maps/map_h3_int_house_rist_tunnel_lower.png",
       "bounds": [
-        [
-          93.0306167602539,
-          70.0572738647461
-        ],
-        [
-          117.2066421508789,
-          94.2332992553711
-        ]
+        [93.0306167602539, 70.0572738647461],
+        [117.2066421508789, 94.2332992553711]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h3_int_house_rist_tunnel_lower",
+      "display_name": "House Rist Bunker Lower Level"
     },
     {
       "name": "map_h4_gearbox_bunker",
       "image": "maps/map_h4_gearbox_bunker.png",
       "bounds": [
-        [
-          -41.42020034790039,
-          69.43712615966797
-        ],
-        [
-          -20.285343170166016,
-          90.57198333740234
-        ]
+        [-41.42020034790039, 69.43712615966797],
+        [-20.285343170166016, 90.57198333740234]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_gearbox_bunker",
+      "display_name": "Gearbox's Bunker Generator Access"
     },
     {
       "name": "map_h4_int_swenda",
       "image": "maps/map_h4_int_swenda.png",
       "bounds": [
-        [
-          -167.02557373046875,
-          69.9178466796875
-        ],
-        [
-          -134.23147583007812,
-          102.71194458007812
-        ]
+        [-167.02557373046875, 69.9178466796875],
+        [-134.23147583007812, 102.71194458007812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_int_swenda",
+      "display_name": "Panteer Refuge"
     },
     {
       "name": "map_h4_killik_tunnels",
       "image": "maps/map_h4_killik_tunnels.png",
       "bounds": [
-        [
-          -5.429924011230469,
-          -54.554298400878906
-        ],
-        [
-          23.21701431274414,
-          -25.907358169555664
-        ]
+        [-5.429924011230469, -54.554298400878906],
+        [23.21701431274414, -25.907358169555664]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_killik_tunnels",
+      "display_name": "Aesea Killik Tunnels"
     },
     {
       "name": "map_h4_organa_medical_bay",
       "image": "maps/map_h4_organa_medical_bay.png",
       "bounds": [
-        [
-          -116.42850494384766,
-          -31.297956466674805
-        ],
-        [
-          -105.23499298095703,
-          -20.10444450378418
-        ]
+        [-116.42850494384766, -31.297956466674805],
+        [-105.23499298095703, -20.10444450378418]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_organa_medical_bay",
+      "display_name": "House Organa Medical Bay"
     },
     {
       "name": "map_h4_organa_medical_bay_upper",
       "image": "maps/map_h4_organa_medical_bay_upper.png",
       "bounds": [
-        [
-          -117.70442199707031,
-          -29.487579345703125
-        ],
-        [
-          -110.05485534667969,
-          -21.83802032470703
-        ]
+        [-117.70442199707031, -29.487579345703125],
+        [-110.05485534667969, -21.83802032470703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_organa_medical_bay_upper",
+      "display_name": "House Organa Medical Bay Upper Level"
     },
     {
       "name": "map_h4_organajr_inquisitor",
       "image": "maps/map_h4_organajr_inquisitor.png",
       "bounds": [
-        [
-          -113.48175048828125,
-          -49.16718292236328
-        ],
-        [
-          -100.45436096191406,
-          -36.139793395996094
-        ]
+        [-113.48175048828125, -49.16718292236328],
+        [-100.45436096191406, -36.139793395996094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_organajr_inquisitor",
+      "display_name": "House Organa Jedi Enclave"
     },
     {
       "name": "map_h4_organajr_warrior",
       "image": "maps/map_h4_organajr_warrior.png",
       "bounds": [
-        [
-          -91.61506652832031,
-          -54.30378341674805
-        ],
-        [
-          -85.78172302246094,
-          -48.4704475402832
-        ]
+        [-91.61506652832031, -54.30378341674805],
+        [-85.78172302246094, -48.4704475402832]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_organajr_warrior",
+      "display_name": "Castle Organa Central Tower"
     },
     {
       "name": "map_h4_organajr_warrior_lower",
       "image": "maps/map_h4_organajr_warrior_lower.png",
       "bounds": [
-        [
-          -91.51709747314453,
-          -61.0391960144043
-        ],
-        [
-          -80.03710174560547,
-          -49.559200286865234
-        ]
+        [-91.51709747314453, -61.0391960144043],
+        [-80.03710174560547, -49.559200286865234]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_organajr_warrior_lower",
+      "display_name": "Castle Organa Tower Chamber"
     },
     {
       "name": "map_h4_power_generator",
       "image": "maps/map_h4_power_generator.png",
       "bounds": [
-        [
-          -32.174720764160156,
-          -66.86705017089844
-        ],
-        [
-          5.023459434509277,
-          -29.668869018554688
-        ]
+        [-32.174720764160156, -66.86705017089844],
+        [5.023459434509277, -29.668869018554688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_h4_power_generator",
+      "display_name": "House Cortess Generator Facility"
     },
     {
       "name": "map_hub1_hangar_02",
       "image": "maps/map_hub1_hangar_02.png",
       "bounds": [
-        [
-          -97.91020202636719,
-          -185.2750701904297
-        ],
-        [
-          -91.15870666503906,
-          -178.52357482910156
-        ]
+        [-97.91020202636719, -185.2750701904297],
+        [-91.15870666503906, -178.52357482910156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_hangar_02",
+      "display_name": "Wolf Baron's Field Base"
     },
     {
       "name": "map_hub1_imperial",
       "image": "maps/map_hub1_imperial.png",
       "bounds": [
-        [
-          -74.95065307617188,
-          21.864273071289062
-        ],
-        [
-          273.66082763671875,
-          370.47576904296875
-        ]
+        [-74.95065307617188, 21.864273071289062],
+        [273.66082763671875, 370.47576904296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Kaamos Territory"
     },
     {
       "name": "map_hub1_int_cortess",
       "image": "maps/map_hub1_int_cortess.png",
       "bounds": [
-        [
-          -26.165016174316406,
-          70.83308410644531
-        ],
-        [
-          -14.134071350097656,
-          82.86402893066406
-        ]
+        [-26.165016174316406, 70.83308410644531],
+        [-14.134071350097656, 82.86402893066406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_cortess",
+      "display_name": "House Cortess"
     },
     {
       "name": "map_hub1_int_cortess_lower",
       "image": "maps/map_hub1_int_cortess_lower.png",
       "bounds": [
-        [
-          -25.17900848388672,
-          70.66831970214844
-        ],
-        [
-          -12.693801879882812,
-          83.15351867675781
-        ]
+        [-25.17900848388672, 70.66831970214844],
+        [-12.693801879882812, 83.15351867675781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_cortess_lower",
+      "display_name": "House Cortess Lower Level"
     },
     {
       "name": "map_hub1_int_cortess_upper",
       "image": "maps/map_hub1_int_cortess_upper.png",
       "bounds": [
-        [
-          -19.872520446777344,
-          79.51290893554688
-        ],
-        [
-          -14.725479125976562,
-          84.65994262695312
-        ]
+        [-19.872520446777344, 79.51290893554688],
+        [-14.725479125976562, 84.65994262695312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_cortess",
+      "display_name": "House Cortess Upper Level"
     },
     {
       "name": "map_hub1_int_fornaak",
       "image": "maps/map_hub1_int_fornaak.png",
       "bounds": [
-        [
-          5.0438385009765625,
-          245.16717529296875
-        ],
-        [
-          24.471969604492188,
-          264.5953063964844
-        ]
+        [5.0438385009765625, 245.16717529296875],
+        [24.471969604492188, 264.5953063964844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_fornaak",
+      "display_name": "Fornaak Falls Cavern"
     },
     {
       "name": "map_hub1_int_hangar_agent",
       "image": "maps/map_hub1_int_hangar_agent.png",
       "bounds": [
-        [
-          -9.672704696655273,
-          127.60514831542969
-        ],
-        [
-          19.024812698364258,
-          156.3026580810547
-        ]
+        [-9.672704696655273, 127.60514831542969],
+        [19.024812698364258, 156.3026580810547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_hangar_agent",
+      "display_name": "Alderaan: Rhu Caenus Spaceport Imperial Agent Hangar"
     },
     {
       "name": "map_hub1_int_hangar_bounty",
       "image": "maps/map_hub1_int_hangar_bounty.png",
       "bounds": [
-        [
-          -9.60268497467041,
-          127.67166137695312
-        ],
-        [
-          18.973236083984375,
-          156.24758911132812
-        ]
+        [-9.60268497467041, 127.67166137695312],
+        [18.973236083984375, 156.24758911132812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_spaceport_imp_entrance",
+      "display_name": "Alderaan: Rhu Caenus Spaceport Bounty Hunter Hangar"
     },
     {
       "name": "map_hub1_int_hangar_inquisitor",
       "image": "maps/map_hub1_int_hangar_inquisitor.png",
       "bounds": [
-        [
-          20.783554077148438,
-          127.61665344238281
-        ],
-        [
-          49.43360137939453,
-          156.26670837402344
-        ]
+        [20.783554077148438, 127.61665344238281],
+        [49.43360137939453, 156.26670837402344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_spaceport_imp_entrance",
+      "display_name": "Alderaan: Rhu Caenus Spaceport Sith Inquisitor Hangar"
     },
     {
       "name": "map_hub1_int_hangar_warrior",
       "image": "maps/map_hub1_int_hangar_warrior.png",
       "bounds": [
-        [
-          20.86248779296875,
-          127.6318359375
-        ],
-        [
-          49.461151123046875,
-          156.23049926757812
-        ]
+        [20.86248779296875, 127.6318359375],
+        [49.461151123046875, 156.23049926757812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_hangar_warrior",
+      "display_name": "Alderaan: Rhu Caenus Spaceport Sith Warrior Hangar"
     },
     {
       "name": "map_hub1_int_house_girard",
       "image": "maps/map_hub1_int_house_girard.png",
       "bounds": [
-        [
-          63.595603942871094,
-          117.33038330078125
-        ],
-        [
-          76.10688018798828,
-          129.84165954589844
-        ]
+        [63.595603942871094, 117.33038330078125],
+        [76.10688018798828, 129.84165954589844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_house_girard",
+      "display_name": "House Girard"
     },
     {
       "name": "map_hub1_int_imp_augis_command",
       "image": "maps/map_hub1_int_imp_augis_command.png",
       "bounds": [
-        [
-          -59.92591857910156,
-          178.48193359375
-        ],
-        [
-          -55.44966125488281,
-          182.95819091796875
-        ]
+        [-59.92591857910156, 178.48193359375],
+        [-55.44966125488281, 182.95819091796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_imp_augis_command",
+      "display_name": "Augis Command Center"
     },
     {
       "name": "map_hub1_int_imp_droid_coordinates",
       "image": "maps/map_hub1_int_imp_droid_coordinates.png",
       "bounds": [
-        [
-          -55.01161193847656,
-          186.06788635253906
-        ],
-        [
-          -32.46397399902344,
-          208.6155242919922
-        ]
+        [-55.01161193847656, 186.06788635253906],
+        [-32.46397399902344, 208.6155242919922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_imp_droid_coordinates",
+      "display_name": "Soros Killik Burrows"
     },
     {
       "name": "map_hub1_int_imp_vektors_killik_cavern",
       "image": "maps/map_hub1_int_imp_vektors_killik_cavern.png",
       "bounds": [
-        [
-          25.61362075805664,
-          149.05630493164062
-        ],
-        [
-          45.00053787231445,
-          168.44320678710938
-        ]
+        [25.61362075805664, 149.05630493164062],
+        [45.00053787231445, 168.44320678710938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_imp_vektors_killik_cavern",
+      "display_name": "Oroboro Killik Caverns"
     },
     {
       "name": "map_hub1_int_saviron_camp",
       "image": "maps/map_hub1_int_saviron_camp.png",
       "bounds": [
-        [
-          63.96143341064453,
-          198.5696258544922
-        ],
-        [
-          99.92276763916016,
-          234.5309600830078
-        ]
+        [63.96143341064453, 198.5696258544922],
+        [99.92276763916016, 234.5309600830078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_saviron_camp",
+      "display_name": "Lustar Cave"
     },
     {
       "name": "map_hub1_int_spaceport_imp_smuggler",
       "image": "maps/map_hub1_int_spaceport_imp_smuggler.png",
       "bounds": [
-        [
-          31.44051742553711,
-          86.75430297851562
-        ],
-        [
-          59.915950775146484,
-          115.229736328125
-        ]
+        [31.44051742553711, 86.75430297851562],
+        [59.915950775146484, 115.229736328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_spaceport_courtyard",
+      "display_name": "Alderaan: Rhu Caenus Spaceport Hangar IS-64"
     },
     {
       "name": "map_hub1_int_thul_palace",
       "image": "maps/map_hub1_int_thul_palace.png",
       "bounds": [
-        [
-          81.16120147705078,
-          121.01201629638672
-        ],
-        [
-          103.54759979248047,
-          143.39840698242188
-        ]
+        [81.16120147705078, 121.01201629638672],
+        [103.54759979248047, 143.39840698242188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_thul_palace",
+      "display_name": "Thul Palace"
     },
     {
       "name": "map_hub1_int_thul_palace_basement",
       "image": "maps/map_hub1_int_thul_palace_basement.png",
       "bounds": [
-        [
-          76.15138244628906,
-          121.86976623535156
-        ],
-        [
-          113.93412780761719,
-          159.6525115966797
-        ]
+        [76.15138244628906, 121.86976623535156],
+        [113.93412780761719, 159.6525115966797]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_thul_palace_basement",
+      "display_name": "Thul Palace Basement"
     },
     {
       "name": "map_hub1_int_thul_palace_elana_suite",
       "image": "maps/map_hub1_int_thul_palace_elana_suite.png",
       "bounds": [
-        [
-          85.69022369384766,
-          137.18954467773438
-        ],
-        [
-          91.56957244873047,
-          143.06887817382812
-        ]
+        [85.69022369384766, 137.18954467773438],
+        [91.56957244873047, 143.06887817382812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_thul_palace_elana_suite",
+      "display_name": "Thul Palace Elana Thul's Suite"
     },
     {
       "name": "map_hub1_int_thul_palace_stateroom",
       "image": "maps/map_hub1_int_thul_palace_stateroom.png",
       "bounds": [
-        [
-          85.92366790771484,
-          118.49012756347656
-        ],
-        [
-          94.61426544189453,
-          127.18072509765625
-        ]
+        [85.92366790771484, 118.49012756347656],
+        [94.61426544189453, 127.18072509765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_thul_palace",
+      "display_name": "Thul Palace Lord Serjey Thul's Stateroom"
     },
     {
       "name": "map_hub1_int_thul_palace_store_room",
       "image": "maps/map_hub1_int_thul_palace_store_room.png",
       "bounds": [
-        [
-          88.01109313964844,
-          137.11277770996094
-        ],
-        [
-          99.18885803222656,
-          148.29054260253906
-        ]
+        [88.01109313964844, 137.11277770996094],
+        [99.18885803222656, 148.29054260253906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_thul_palace",
+      "display_name": "Thul Palace Storeroom"
     },
     {
       "name": "map_hub1_int_thul_political_building",
       "image": "maps/map_hub1_int_thul_political_building.png",
       "bounds": [
-        [
-          51.724037170410156,
-          142.22891235351562
-        ],
-        [
-          64.27178955078125,
-          154.77667236328125
-        ]
+        [51.724037170410156, 142.22891235351562],
+        [64.27178955078125, 154.77667236328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_thul_political_building",
+      "display_name": "Thul Chamber of Politics"
     },
     {
       "name": "map_hub1_malfus_encampment",
       "image": "maps/map_hub1_malfus_encampment.png",
       "bounds": [
-        [
-          61.449432373046875,
-          201.7262420654297
-        ],
-        [
-          65.98489379882812,
-          206.26170349121094
-        ]
+        [61.449432373046875, 201.7262420654297],
+        [65.98489379882812, 206.26170349121094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_malfus_encampment",
+      "display_name": "Savorin Malfus the Seventh's Encampment"
     },
     {
       "name": "map_hub1_rep_hangar_c",
       "image": "maps/map_hub1_rep_hangar_c.png",
       "bounds": [
-        [
-          -164.853759765625,
-          -163.61672973632812
-        ],
-        [
-          -116.55585479736328,
-          -115.3188247680664
-        ]
+        [-164.853759765625, -163.61672973632812],
+        [-116.55585479736328, -115.3188247680664]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_rep_hangar_c",
+      "display_name": "Alderaan: Pallista Spaceport Hangar J Cargo"
     },
     {
       "name": "map_hub1_rep_hangar_consular",
       "image": "maps/map_hub1_rep_hangar_consular.png",
       "bounds": [
-        [
-          -164.4368896484375,
-          -179.65499877929688
-        ],
-        [
-          -135.73641967773438,
-          -150.95449829101562
-        ]
+        [-164.4368896484375, -179.65499877929688],
+        [-135.73641967773438, -150.95449829101562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_rep_hangar_consular",
+      "display_name": "Alderaan: Pallista Spaceport Jedi Consular Hangar"
     },
     {
       "name": "map_hub1_rep_hangar_knight",
       "image": "maps/map_hub1_rep_hangar_knight.png",
       "bounds": [
-        [
-          -164.37713623046875,
-          -128.03726196289062
-        ],
-        [
-          -135.68670654296875,
-          -99.34684753417969
-        ]
+        [-164.37713623046875, -128.03726196289062],
+        [-135.68670654296875, -99.34684753417969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1rg_spaceport",
+      "display_name": "Alderaan: Pallista Spaceport Jedi Knight Hangar"
     },
     {
       "name": "map_hub1_rep_hangar_skavaks",
       "image": "maps/map_hub1_rep_hangar_skavaks.png",
       "bounds": [
-        [
-          -153.83468627929688,
-          -169.2133331298828
-        ],
-        [
-          -124.76025390625,
-          -140.13890075683594
-        ]
+        [-153.83468627929688, -169.2133331298828],
+        [-124.76025390625, -140.13890075683594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1rg_spaceport",
+      "display_name": "Alderaan: Pallista Spaceport Hangar RS-32"
     },
     {
       "name": "map_hub1_rep_hangar_smuggler",
       "image": "maps/map_hub1_rep_hangar_smuggler.png",
       "bounds": [
-        [
-          -164.38134765625,
-          -128.0359649658203
-        ],
-        [
-          -135.69219970703125,
-          -99.3468017578125
-        ]
+        [-164.38134765625, -128.0359649658203],
+        [-135.69219970703125, -99.3468017578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_rep_hangar_smuggler",
+      "display_name": "Alderaan: Pallista Spaceport Smuggler Hangar"
     },
     {
       "name": "map_hub1_rep_hangar_trooper",
       "image": "maps/map_hub1_rep_hangar_trooper.png",
       "bounds": [
-        [
-          -164.44049072265625,
-          -179.63975524902344
-        ],
-        [
-          -135.7537841796875,
-          -150.9530487060547
-        ]
+        [-164.44049072265625, -179.63975524902344],
+        [-135.7537841796875, -150.9530487060547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1rg_spaceport",
+      "display_name": "Alderaan: Pallista Spaceport Trooper Hangar"
     },
     {
       "name": "map_hub1_republic",
       "image": "maps/map_hub1_republic.png",
       "bounds": [
-        [
-          -185.148193359375,
-          -223.03399658203125
-        ],
-        [
-          -27.985572814941406,
-          -65.87139129638672
-        ]
+        [-185.148193359375, -223.03399658203125],
+        [-27.985572814941406, -65.87139129638672]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Apalis Coast"
     },
     {
       "name": "map_hub1_spaceport_imp_entrance",
       "image": "maps/map_hub1_spaceport_imp_entrance.png",
       "bounds": [
-        [
-          7.1632843017578125,
-          115.07310485839844
-        ],
-        [
-          32.61438751220703,
-          140.5242156982422
-        ]
+        [7.1632843017578125, 115.07310485839844],
+        [32.61438751220703, 140.5242156982422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_spaceport_imp_entrance",
+      "display_name": "Alderaan: Rhu Caenus Spaceport"
     },
     {
       "name": "map_hub1_spaceport_imp_entrance_top",
       "image": "maps/map_hub1_spaceport_imp_entrance_top.png",
       "bounds": [
-        [
-          16.462505340576172,
-          121.79573822021484
-        ],
-        [
-          23.28844451904297,
-          128.62167358398438
-        ]
+        [16.462505340576172, 121.79573822021484],
+        [23.28844451904297, 128.62167358398438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_spaceport_imp_entrance_top",
+      "display_name": "Alderaan: Rhu Caenus Spaceport Observation"
     },
     {
       "name": "map_hub1_ulgo_droid_factory",
       "image": "maps/map_hub1_ulgo_droid_factory.png",
       "bounds": [
-        [
-          223.08834838867188,
-          265.14215087890625
-        ],
-        [
-          256.0498046875,
-          298.10357666015625
-        ]
+        [223.08834838867188, 265.14215087890625],
+        [256.0498046875, 298.10357666015625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_ulgo_droid_factory",
+      "display_name": "Ulgo Droid Factory"
     },
     {
       "name": "map_hub1rg_spaceport",
       "image": "maps/map_hub1rg_spaceport.png",
       "bounds": [
-        [
-          -166.32167053222656,
-          -152.24575805664062
-        ],
-        [
-          -140.79649353027344,
-          -126.7205810546875
-        ]
+        [-166.32167053222656, -152.24575805664062],
+        [-140.79649353027344, -126.7205810546875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1rg_spaceport",
+      "display_name": "Alderaan: Pallista Spaceport"
     },
     {
       "name": "map_hub1rg_spaceport_upper",
       "image": "maps/map_hub1rg_spaceport_upper.png",
       "bounds": [
-        [
-          -159.66629028320312,
-          -142.87274169921875
-        ],
-        [
-          -152.90509033203125,
-          -136.111572265625
-        ]
+        [-159.66629028320312, -142.87274169921875],
+        [-152.90509033203125, -136.111572265625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1rg_spaceport_upper",
+      "display_name": "Alderaan: Pallista Spaceport Observation"
     },
     {
       "name": "map_hub2_house_balis_long",
       "image": "maps/map_hub2_house_balis_long.png",
       "bounds": [
-        [
-          95.29579162597656,
-          -218.760009765625
-        ],
-        [
-          101.51124572753906,
-          -212.5445556640625
-        ]
+        [95.29579162597656, -218.760009765625],
+        [101.51124572753906, -212.5445556640625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_house_balis_long",
+      "display_name": "House Baliss Manor"
     },
     {
       "name": "map_hub2_house_balis_west",
       "image": "maps/map_hub2_house_balis_west.png",
       "bounds": [
-        [
-          90.41592407226562,
-          -219.22549438476562
-        ],
-        [
-          96.83045959472656,
-          -212.81094360351562
-        ]
+        [90.41592407226562, -219.22549438476562],
+        [96.83045959472656, -212.81094360351562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_house_balis_west",
+      "display_name": "Baliss Manor West Wing"
     },
     {
       "name": "map_hub2_int_alde_house_00",
       "image": "maps/map_hub2_int_alde_house_00.png",
       "bounds": [
-        [
-          146.80099487304688,
-          -4.2580246925354
-        ],
-        [
-          156.16952514648438,
-          5.110519886016846
-        ]
+        [146.80099487304688, -4.2580246925354],
+        [156.16952514648438, 5.110519886016846]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_alde_house_00",
+      "display_name": "House Alde Library"
     },
     {
       "name": "map_hub2_int_alde_museum",
       "image": "maps/map_hub2_int_alde_museum.png",
       "bounds": [
-        [
-          173.58163452148438,
-          -4.3443403244018555
-        ],
-        [
-          177.43576049804688,
-          -0.4902005195617676
-        ]
+        [173.58163452148438, -4.3443403244018555],
+        [177.43576049804688, -0.4902005195617676]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_alde_museum",
+      "display_name": "House Alde Museum Upper Level"
     },
     {
       "name": "map_hub2_int_alde_museum_lower",
       "image": "maps/map_hub2_int_alde_museum_lower.png",
       "bounds": [
-        [
-          168.7063751220703,
-          -4.209192276000977
-        ],
-        [
-          182.1646270751953,
-          9.249059677124023
-        ]
+        [168.7063751220703, -4.209192276000977],
+        [182.1646270751953, 9.249059677124023]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_alde_museum_lower",
+      "display_name": "House Alde Museum"
     },
     {
       "name": "map_hub2_int_alde_overrun_mine_01",
       "image": "maps/map_hub2_int_alde_overrun_mine_01.png",
       "bounds": [
-        [
-          235.23043823242188,
-          11.493976593017578
-        ],
-        [
-          263.29840087890625,
-          39.56193923950195
-        ]
+        [235.23043823242188, 11.493976593017578],
+        [263.29840087890625, 39.56193923950195]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_alde_overrun_mine_01",
+      "display_name": "Lanthanide Mines"
     },
     {
       "name": "map_hub2_int_alde_warrior_02",
       "image": "maps/map_hub2_int_alde_warrior_02.png",
       "bounds": [
-        [
-          188.7198028564453,
-          8.701701164245605
-        ],
-        [
-          193.32325744628906,
-          13.30516529083252
-        ]
+        [188.7198028564453, 8.701701164245605],
+        [193.32325744628906, 13.30516529083252]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_alde_warrior_02",
+      "display_name": "Lady Renata's Estate"
     },
     {
       "name": "map_hub2_int_alde_warrior_02_level_02",
       "image": "maps/map_hub2_int_alde_warrior_02_level_02.png",
       "bounds": [
-        [
-          192.40103149414062,
-          -5.886875152587891
-        ],
-        [
-          202.82577514648438,
-          4.537860870361328
-        ]
+        [192.40103149414062, -5.886875152587891],
+        [202.82577514648438, 4.537860870361328]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_alde_warrior_02_level_02",
+      "display_name": "Lady Renata's Estate Level 2"
     },
     {
       "name": "map_hub2_int_anzaada_upper",
       "image": "maps/map_hub2_int_anzaada_upper.png",
       "bounds": [
-        [
-          182.39083862304688,
-          129.67828369140625
-        ],
-        [
-          200.56631469726562,
-          147.853759765625
-        ]
+        [182.39083862304688, 129.67828369140625],
+        [200.56631469726562, 147.853759765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_anzaada_upper",
+      "display_name": "Anzaada Cavern"
     },
     {
       "name": "map_hub2_int_imp_lerantha_dam",
       "image": "maps/map_hub2_int_imp_lerantha_dam.png",
       "bounds": [
-        [
-          171.4619140625,
-          219.36849975585938
-        ],
-        [
-          209.54608154296875,
-          257.45269775390625
-        ]
+        [171.4619140625, 219.36849975585938],
+        [209.54608154296875, 257.45269775390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_imp_lerantha_dam",
+      "display_name": "Lerantha Dam Underground"
     },
     {
       "name": "map_hub2_int_killik_burrows",
       "image": "maps/map_hub2_int_killik_burrows.png",
       "bounds": [
-        [
-          236.513671875,
-          -279.2391052246094
-        ],
-        [
-          297.5555419921875,
-          -218.19723510742188
-        ]
+        [236.513671875, -279.2391052246094],
+        [297.5555419921875, -218.19723510742188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_killik_burrows",
+      "display_name": "Ruur Killik Burrows"
     },
     {
       "name": "map_hub2_int_overrun_mine_2",
       "image": "maps/map_hub2_int_overrun_mine_2.png",
       "bounds": [
-        [
-          136.84222412109375,
-          151.49832153320312
-        ],
-        [
-          163.873046875,
-          178.52914428710938
-        ]
+        [136.84222412109375, 151.49832153320312],
+        [163.873046875, 178.52914428710938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_overrun_mine_2",
+      "display_name": "Organa Dig Site"
     },
     {
       "name": "map_hub2_int_overrun_mine_3",
       "image": "maps/map_hub2_int_overrun_mine_3.png",
       "bounds": [
-        [
-          200.0108642578125,
-          132.9348907470703
-        ],
-        [
-          236.8780517578125,
-          169.8020782470703
-        ]
+        [200.0108642578125, 132.9348907470703],
+        [236.8780517578125, 169.8020782470703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_overrun_mine_3",
+      "display_name": "Ukunuku Killik Nest"
     },
     {
       "name": "map_hub2_int_ulgo_tunnel_mount",
       "image": "maps/map_hub2_int_ulgo_tunnel_mount.png",
       "bounds": [
-        [
-          215.8456268310547,
-          109.06739807128906
-        ],
-        [
-          226.3322296142578,
-          119.55400085449219
-        ]
+        [215.8456268310547, 109.06739807128906],
+        [226.3322296142578, 119.55400085449219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_ulgo_tunnel_mount",
+      "display_name": "Mount Ulgo Tunnel"
     },
     {
       "name": "map_hub2_republic",
       "image": "maps/map_hub2_republic.png",
       "bounds": [
-        [
-          -50.255001068115234,
-          -281.32513427734375
-        ],
-        [
-          152.56097412109375,
-          -78.5091552734375
-        ]
+        [-50.255001068115234, -281.32513427734375],
+        [152.56097412109375, -78.5091552734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Alsakan Lowlands"
     },
     {
       "name": "map_hub2rg_house_balist",
       "image": "maps/map_hub2rg_house_balist.png",
       "bounds": [
-        [
-          107.29029846191406,
-          -199.76707458496094
-        ],
-        [
-          117.56584167480469,
-          -189.4915313720703
-        ]
+        [107.29029846191406, -199.76707458496094],
+        [117.56584167480469, -189.4915313720703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2rg_house_balist",
+      "display_name": "House Baliss Estate"
     },
     {
       "name": "map_hub3",
       "image": "maps/map_hub3.png",
       "bounds": [
-        [
-          9.135406494140625,
-          -159.52285766601562
-        ],
-        [
-          300.1600646972656,
-          131.50180053710938
-        ]
+        [9.135406494140625, -159.52285766601562],
+        [300.1600646972656, 131.50180053710938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Juran Mountains"
     },
     {
       "name": "map_hub3_alde",
       "image": "maps/map_hub3_alde.png",
       "bounds": [
-        [
-          181.39260864257812,
-          -34.436859130859375
-        ],
-        [
-          202.96023559570312,
-          -12.869230270385742
-        ]
+        [181.39260864257812, -34.436859130859375],
+        [202.96023559570312, -12.869230270385742]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_alde",
+      "display_name": "Imperial Staging Camp"
     },
     {
       "name": "map_hub3_int_alde_hangar_01",
       "image": "maps/map_hub3_int_alde_hangar_01.png",
       "bounds": [
-        [
-          131.15554809570312,
-          -27.020431518554688
-        ],
-        [
-          137.92178344726562,
-          -20.25421142578125
-        ]
+        [131.15554809570312, -27.020431518554688],
+        [137.92178344726562, -20.25421142578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_alde_hangar_01",
+      "display_name": "Private Hangar"
     },
     {
       "name": "map_hub3_int_alde_library",
       "image": "maps/map_hub3_int_alde_library.png",
       "bounds": [
-        [
-          166.74169921875,
-          -26.276514053344727
-        ],
-        [
-          171.56591796875,
-          -21.452280044555664
-        ]
+        [166.74169921875, -26.276514053344727],
+        [171.56591796875, -21.452280044555664]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_alde_library",
+      "display_name": "House Alde Library"
     },
     {
       "name": "map_hub3_int_alde_records",
       "image": "maps/map_hub3_int_alde_records.png",
       "bounds": [
-        [
-          196.03488159179688,
-          -6.059549808502197
-        ],
-        [
-          199.18533325195312,
-          -2.9090867042541504
-        ]
+        [196.03488159179688, -6.059549808502197],
+        [199.18533325195312, -2.9090867042541504]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_alde_records",
+      "display_name": "House Alde Record Room"
     },
     {
       "name": "map_hub3_int_baron_venar_retreat",
       "image": "maps/map_hub3_int_baron_venar_retreat.png",
       "bounds": [
-        [
-          94.91215515136719,
-          14.154728889465332
-        ],
-        [
-          118.56376647949219,
-          37.806339263916016
-        ]
+        [94.91215515136719, 14.154728889465332],
+        [118.56376647949219, 37.806339263916016]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_baron_venar_retreat",
+      "display_name": "Baron Venar's Hideaway"
     },
     {
       "name": "map_hub3_int_gengessell_base",
       "image": "maps/map_hub3_int_gengessell_base.png",
       "bounds": [
-        [
-          45.07435989379883,
-          -36.770164489746094
-        ],
-        [
-          51.913814544677734,
-          -29.930709838867188
-        ]
+        [45.07435989379883, -36.770164489746094],
+        [51.913814544677734, -29.930709838867188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_gengessell_base",
+      "display_name": "General Gesselle's Encampment"
     },
     {
       "name": "map_hub3_int_gengessell_base_lower",
       "image": "maps/map_hub3_int_gengessell_base_lower.png",
       "bounds": [
-        [
-          45.02436065673828,
-          -37.69014358520508
-        ],
-        [
-          51.38233947753906,
-          -31.332164764404297
-        ]
+        [45.02436065673828, -37.69014358520508],
+        [51.38233947753906, -31.332164764404297]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_gengessell_base_lower",
+      "display_name": "General Gesselle's Encampment Lower Level"
     },
     {
       "name": "map_hub3_int_hidden_rist_cave",
       "image": "maps/map_hub3_int_hidden_rist_cave.png",
       "bounds": [
-        [
-          91.88449096679688,
-          -40.557472229003906
-        ],
-        [
-          109.93782043457031,
-          -22.50414276123047
-        ]
+        [91.88449096679688, -40.557472229003906],
+        [109.93782043457031, -22.50414276123047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_hidden_rist_cave",
+      "display_name": "Drovis Cave"
     },
     {
       "name": "map_hub3_int_jamona",
       "image": "maps/map_hub3_int_jamona.png",
       "bounds": [
-        [
-          73.5304183959961,
-          32.339744567871094
-        ],
-        [
-          91.39669036865234,
-          50.206016540527344
-        ]
+        [73.5304183959961, 32.339744567871094],
+        [91.39669036865234, 50.206016540527344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_jamona",
+      "display_name": "Ruins of Jamona"
     },
     {
       "name": "map_hub3_int_mt_tessef_cave",
       "image": "maps/map_hub3_int_mt_tessef_cave.png",
       "bounds": [
-        [
-          146.4022979736328,
-          -142.44345092773438
-        ],
-        [
-          163.19007873535156,
-          -125.65567016601562
-        ]
+        [146.4022979736328, -142.44345092773438],
+        [163.19007873535156, -125.65567016601562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_mt_tessef_cave",
+      "display_name": "Mount Tessef Cave"
     },
     {
       "name": "map_hub3_int_thul_meeting_room",
       "image": "maps/map_hub3_int_thul_meeting_room.png",
       "bounds": [
-        [
-          106.2519760131836,
-          132.92337036132812
-        ],
-        [
-          118.70902252197266,
-          145.38040161132812
-        ]
+        [106.2519760131836, 132.92337036132812],
+        [118.70902252197266, 145.38040161132812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_thul_meeting_room",
+      "display_name": "Thul Compound"
     },
     {
       "name": "map_hub3_int_thul_meeting_room_02",
       "image": "maps/map_hub3_int_thul_meeting_room_02.png",
       "bounds": [
-        [
-          103.19792175292969,
-          122.26651000976562
-        ],
-        [
-          126.30982971191406,
-          145.37841796875
-        ]
+        [103.19792175292969, 122.26651000976562],
+        [126.30982971191406, 145.37841796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_thul_meeting_room_02",
+      "display_name": "Thul Compound Level 2"
     },
     {
       "name": "map_hub3_int_ulgo_fortress",
       "image": "maps/map_hub3_int_ulgo_fortress.png",
       "bounds": [
-        [
-          220.86175537109375,
-          74.837158203125
-        ],
-        [
-          232.05279541015625,
-          86.0281982421875
-        ]
+        [220.86175537109375, 74.837158203125],
+        [232.05279541015625, 86.0281982421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_ulgo_fortress",
+      "display_name": "Ulgo Fortress"
     },
     {
       "name": "map_hub3_int_ulgo_fortress_upper",
       "image": "maps/map_hub3_int_ulgo_fortress_upper.png",
       "bounds": [
-        [
-          222.7046356201172,
-          79.37892150878906
-        ],
-        [
-          230.4601593017578,
-          87.13444519042969
-        ]
+        [222.7046356201172, 79.37892150878906],
+        [230.4601593017578, 87.13444519042969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_ulgo_fortress_upper",
+      "display_name": "Ulgo Fortress Level 2"
     },
     {
       "name": "map_hub3_net_track_building",
       "image": "maps/map_hub3_net_track_building.png",
       "bounds": [
-        [
-          287.27130126953125,
-          -30.482757568359375
-        ],
-        [
-          295.12054443359375,
-          -22.633544921875
-        ]
+        [287.27130126953125, -30.482757568359375],
+        [295.12054443359375, -22.633544921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_net_track_building",
+      "display_name": "Marketplace Villa"
     },
     {
       "name": "map_hub3_shield_bunker_interior",
       "image": "maps/map_hub3_shield_bunker_interior.png",
       "bounds": [
-        [
-          162.5438232421875,
-          -89.51016998291016
-        ],
-        [
-          167.77734375,
-          -84.2766342163086
-        ]
+        [162.5438232421875, -89.51016998291016],
+        [167.77734375, -84.2766342163086]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_shield_bunker_interior",
+      "display_name": "Shield Bunker Level 1"
     },
     {
       "name": "map_hub3_ulgo_shipping",
       "image": "maps/map_hub3_ulgo_shipping.png",
       "bounds": [
-        [
-          249.023681640625,
-          -129.0194091796875
-        ],
-        [
-          289.5086669921875,
-          -88.53440856933594
-        ]
+        [249.023681640625, -129.0194091796875],
+        [289.5086669921875, -88.53440856933594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_ulgo_shipping",
+      "display_name": "Ulgo Shipping Facility"
     },
     {
       "name": "map_hub4",
       "image": "maps/map_hub4.png",
       "bounds": [
-        [
-          -265.33740234375,
-          -142.9676971435547
-        ],
-        [
-          74.87792205810547,
-          197.2476348876953
-        ]
+        [-265.33740234375, -142.9676971435547],
+        [74.87792205810547, 197.2476348876953]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Glarus Valley"
     },
     {
       "name": "map_hub4_elysium",
       "image": "maps/map_hub4_elysium.png",
       "bounds": [
-        [
-          -18.530872344970703,
-          16.203548431396484
-        ],
-        [
-          17.080425262451172,
-          51.81484603881836
-        ]
+        [-18.530872344970703, 16.203548431396484],
+        [17.080425262451172, 51.81484603881836]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_elysium",
+      "display_name": "The Elysium"
     },
     {
       "name": "map_hub4_elysium_heroic",
       "image": "maps/map_hub4_elysium_heroic.png",
       "bounds": [
-        [
-          -51.6273307800293,
-          0.986602783203125
-        ],
-        [
-          -14.510684967041016,
-          38.103248596191406
-        ]
+        [-51.6273307800293, 0.986602783203125],
+        [-14.510684967041016, 38.103248596191406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_elysium_heroic",
+      "display_name": "The Elysium"
     },
     {
       "name": "map_hub4_generator_facility",
       "image": "maps/map_hub4_generator_facility.png",
       "bounds": [
-        [
-          -5.2134833335876465,
-          74.31282043457031
-        ],
-        [
-          10.614282608032227,
-          90.14057922363281
-        ]
+        [-5.2134833335876465, 74.31282043457031],
+        [10.614282608032227, 90.14057922363281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_generator_facility",
+      "display_name": "Gearbox's Bunker"
     },
     {
       "name": "map_hub4_int_dasel_pass",
       "image": "maps/map_hub4_int_dasel_pass.png",
       "bounds": [
-        [
-          19.492408752441406,
-          -22.1090145111084
-        ],
-        [
-          53.58080291748047,
-          11.979379653930664
-        ]
+        [19.492408752441406, -22.1090145111084],
+        [53.58080291748047, 11.979379653930664]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_dasel_pass",
+      "display_name": "Dassel Pass"
     },
     {
       "name": "map_hub4_int_imp_techcave",
       "image": "maps/map_hub4_int_imp_techcave.png",
       "bounds": [
-        [
-          51.2562255859375,
-          95.98162841796875
-        ],
-        [
-          65.82989501953125,
-          110.5552978515625
-        ]
+        [51.2562255859375, 95.98162841796875],
+        [65.82989501953125, 110.5552978515625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_imp_techcave",
+      "display_name": "Imperial Bunker"
     },
     {
       "name": "map_hub4_int_lord_nefarid_hideout",
       "image": "maps/map_hub4_int_lord_nefarid_hideout.png",
       "bounds": [
-        [
-          64.18890380859375,
-          61.84906005859375
-        ],
-        [
-          89.87765502929688,
-          87.53781127929688
-        ]
+        [64.18890380859375, 61.84906005859375],
+        [89.87765502929688, 87.53781127929688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_lord_nefarid_hideout",
+      "display_name": "Lord Nefarid's Hideout"
     },
     {
       "name": "map_hub4_int_panteer",
       "image": "maps/map_hub4_int_panteer.png",
       "bounds": [
-        [
-          -255.31777954101562,
-          32.15788269042969
-        ],
-        [
-          -232.10516357421875,
-          55.37049865722656
-        ]
+        [-255.31777954101562, 32.15788269042969],
+        [-232.10516357421875, 55.37049865722656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer",
+      "display_name": "Castle Panteer"
     },
     {
       "name": "map_hub4_int_panteer_balcony",
       "image": "maps/map_hub4_int_panteer_balcony.png",
       "bounds": [
-        [
-          -252.220703125,
-          33.77300262451172
-        ],
-        [
-          -236.18310546875,
-          49.81060028076172
-        ]
+        [-252.220703125, 33.77300262451172],
+        [-236.18310546875, 49.81060028076172]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer_balcony",
+      "display_name": "Castle Panteer Mezzanine"
     },
     {
       "name": "map_hub4_int_panteer_holo",
       "image": "maps/map_hub4_int_panteer_holo.png",
       "bounds": [
-        [
-          -254.4972381591797,
-          48.83006286621094
-        ],
-        [
-          -230.00901794433594,
-          73.31826782226562
-        ]
+        [-254.4972381591797, 48.83006286621094],
+        [-230.00901794433594, 73.31826782226562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer",
+      "display_name": "Castle Panteer Holo Archives"
     },
     {
       "name": "map_hub4_int_panteer_lower",
       "image": "maps/map_hub4_int_panteer_lower.png",
       "bounds": [
-        [
-          -291.15130615234375,
-          20.706787109375
-        ],
-        [
-          -253.7962646484375,
-          58.06181335449219
-        ]
+        [-291.15130615234375, 20.706787109375],
+        [-253.7962646484375, 58.06181335449219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer",
+      "display_name": "Castle Panteer Throne Room"
     },
     {
       "name": "map_hub4_int_panteer_stairway",
       "image": "maps/map_hub4_int_panteer_stairway.png",
       "bounds": [
-        [
-          -249.56971740722656,
-          31.27881622314453
-        ],
-        [
-          -238.83375549316406,
-          42.01477813720703
-        ]
+        [-249.56971740722656, 31.27881622314453],
+        [-238.83375549316406, 42.01477813720703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer_stairway",
+      "display_name": "Castle Panteer Grand Stairway"
     },
     {
       "name": "map_hub4_int_panteer_upper",
       "image": "maps/map_hub4_int_panteer_upper.png",
       "bounds": [
-        [
-          -255.57693481445312,
-          39.55364227294922
-        ],
-        [
-          -235.32785034179688,
-          59.80271911621094
-        ]
+        [-255.57693481445312, 39.55364227294922],
+        [-235.32785034179688, 59.80271911621094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer_upper",
+      "display_name": "Castle Panteer Upper Level"
     },
     {
       "name": "map_hub4_int_thul_command_bunker",
       "image": "maps/map_hub4_int_thul_command_bunker.png",
       "bounds": [
-        [
-          53.47514724731445,
-          67.44096374511719
-        ],
-        [
-          58.4177360534668,
-          72.38356018066406
-        ]
+        [53.47514724731445, 67.44096374511719],
+        [58.4177360534668, 72.38356018066406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_thul_command_bunker",
+      "display_name": "Thul Command Bunker"
     },
     {
       "name": "map_hub4_jedi_ruins",
       "image": "maps/map_hub4_jedi_ruins.png",
       "bounds": [
-        [
-          -76.06227111816406,
-          46.89415740966797
-        ],
-        [
-          -47.08414840698242,
-          75.87227630615234
-        ]
+        [-76.06227111816406, 46.89415740966797],
+        [-47.08414840698242, 75.87227630615234]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_jedi_ruins",
+      "display_name": "Jedi Ruins"
     },
     {
       "name": "map_hub4_spaceport_courtyard",
       "image": "maps/map_hub4_spaceport_courtyard.png",
       "bounds": [
-        [
-          31.44805145263672,
-          108.90045166015625
-        ],
-        [
-          43.16735076904297,
-          120.6197509765625
-        ]
+        [31.44805145263672, 108.90045166015625],
+        [43.16735076904297, 120.6197509765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_spaceport_courtyard",
+      "display_name": "Rhu Caenus Spaceport Courtyard"
     },
     {
       "name": "map_hub4_summit_ruins",
       "image": "maps/map_hub4_summit_ruins.png",
       "bounds": [
-        [
-          -98.75736999511719,
-          26.994186401367188
-        ],
-        [
-          -59.5743293762207,
-          66.1772232055664
-        ]
+        [-98.75736999511719, 26.994186401367188],
+        [-59.5743293762207, 66.1772232055664]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_summit_ruins",
+      "display_name": "Sendoth Ruins"
     },
     {
       "name": "map_hub4_thul_courtyard",
       "image": "maps/map_hub4_thul_courtyard.png",
       "bounds": [
-        [
-          95.21798706054688,
-          106.82919311523438
-        ],
-        [
-          122.92575073242188,
-          134.53695678710938
-        ]
+        [95.21798706054688, 106.82919311523438],
+        [122.92575073242188, 134.53695678710938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_thul_courtyard",
+      "display_name": "Thul Palace Courtyard"
     },
     {
       "name": "map_hub5",
       "image": "maps/map_hub5.png",
       "bounds": [
-        [
-          110.31080627441406,
-          -274.76336669921875
-        ],
-        [
-          373.66229248046875,
-          -11.411895751953125
-        ]
+        [110.31080627441406, -274.76336669921875],
+        [373.66229248046875, -11.411895751953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "King's Pass"
     },
     {
       "name": "map_hub5_int_thul_cave",
       "image": "maps/map_hub5_int_thul_cave.png",
       "bounds": [
-        [
-          203.51303100585938,
-          -178.30667114257812
-        ],
-        [
-          223.83627319335938,
-          -157.98342895507812
-        ]
+        [203.51303100585938, -178.30667114257812],
+        [223.83627319335938, -157.98342895507812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub5_int_thul_cave",
+      "display_name": "Ulgo Raiding Camp"
     },
     {
       "name": "map_hub5_int_ulgo_torture",
       "image": "maps/map_hub5_int_ulgo_torture.png",
       "bounds": [
-        [
-          226.12911987304688,
-          -124.67178344726562
-        ],
-        [
-          245.11727905273438,
-          -105.68362426757812
-        ]
+        [226.12911987304688, -124.67178344726562],
+        [245.11727905273438, -105.68362426757812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub5_int_ulgo_torture",
+      "display_name": "Ulgo Torture Chamber"
     },
     {
       "name": "map_int_h4ir_chuva_sytrik",
       "image": "maps/map_int_h4ir_chuva_sytrik.png",
       "bounds": [
-        [
-          -155.02981567382812,
-          -24.95789909362793
-        ],
-        [
-          -138.74679565429688,
-          -8.674886703491211
-        ]
+        [-155.02981567382812, -24.95789909362793],
+        [-138.74679565429688, -8.674886703491211]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_h4ir_chuva_sytrik",
+      "display_name": "Panteer Hideout"
     },
     {
       "name": "map_shield_bunker",
       "image": "maps/map_shield_bunker.png",
       "bounds": [
-        [
-          144.83285522460938,
-          -91.74847412109375
-        ],
-        [
-          173.53555297851562,
-          -63.04576110839844
-        ]
+        [144.83285522460938, -91.74847412109375],
+        [173.53555297851562, -63.04576110839844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_shield_bunker",
+      "display_name": "Shield Bunker"
     }
-  ]
+  ],
+  "default_zoom": 0
 }

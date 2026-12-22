@@ -1,111 +1,254 @@
 const map = L.map("map", {
   crs: L.CRS.Simple,
-  zoomControl: false
+  zoomControl: false,
+  minZoom: -1
 });
-map.attributionControl.addAttribution("made by Sinrai");
+map.attributionControl.setPrefix(
+  '<a href="https://leafletjs.com" title="A JavaScript library for interactive maps">Leaflet</a>'
+);
+map.attributionControl.addAttribution(
+  '<span class="attribution-broadsword" title="Maps have been taken directly from the game">Broadsword</span> <span aria-hidden="true">|</span> made by Sinrai'
+);
+map.createPane("glowPane");
+map.getPane("glowPane").style.zIndex = 620;
 map.createPane("contentPane");
 map.getPane("contentPane").style.zIndex = 650;
+map.createPane("poiOverlayPane");
+map.getPane("poiOverlayPane").style.zIndex = 660;
 map.getPane("tooltipPane").style.zIndex = 700;
 
 const zoomControl = L.control.zoom({ position: "bottomright" });
 zoomControl.addTo(map);
-let levelControlContainer = null;
-let hasMultipleLevels = false;
+enableFixedWheelZoom(map);
 
 const urlParams = new URLSearchParams(window.location.search);
 const requestedZoom = Number.parseFloat(urlParams.get("zoom") ?? "");
-const requestedLevel = Number.parseInt(urlParams.get("level") ?? "", 10);
 const MAPNOTE_ICON_MAX = 32;
 const MAPNOTE_ANGLE_OFFSET_DEG = 0;
+const STANDARD_LAYERS = [
+  { id: "elite", name: "Elite Targets", color: "#f1c40f" },
+  { id: "beastmaster", name: "Beastmaster", color: "#2ecc71" },
+  { id: "loremaster", name: "Loremaster", color: "#9b59b6" },
+  { id: "venture", name: "Venture Targets", color: "#e67e22" }
+];
+const MODE_VALUES = new Set(["normal", "classic", "expert"]);
 
 const state = {
   zoneSlug: urlParams.get("zone") || "ryloth",
+  zoneAssetBase: "",
   showZoomDebug: urlParams.get("debug") === "1",
   requestedZoom: Number.isFinite(requestedZoom) ? requestedZoom : null,
-  requestedLevel: Number.isInteger(requestedLevel) ? requestedLevel : null,
+  defaultZoom: null,
   regionZoomThreshold: 0,
+  linkZoomThreshold: 0,
   worldMapName: "",
-  activeLevel: 0,
+  activeView: "outdoor",
   worldLayers: [],
-  regionalLayers: [],
+  outdoorLayers: [],
+  interiorLayers: [],
   contentLayers: [],
   mapnoteGroup: L.layerGroup(),
-  mapnoteMarkers: []
+  mapnoteMarkers: [],
+  contentGroup: L.layerGroup(),
+  interiorAnchorById: {},
+  filters: readFilterDefaults()
 };
+
+function parseBooleanParam(name, defaultValue) {
+  if (!urlParams.has(name)) {
+    return defaultValue;
+  }
+  const raw = String(urlParams.get(name) ?? "").trim().toLowerCase();
+  if (raw === "" || raw === "1" || raw === "true" || raw === "on" || raw === "yes") {
+    return true;
+  }
+  if (raw === "0" || raw === "false" || raw === "off" || raw === "no") {
+    return false;
+  }
+  return defaultValue;
+}
+
+function parseModeParam(defaultValue) {
+  const raw = String(urlParams.get("mode") ?? "").trim().toLowerCase().replaceAll("-", "_");
+  if (raw === "classic_venture") {
+    return "classic";
+  }
+  if (raw === "expert_venture") {
+    return "expert";
+  }
+  return MODE_VALUES.has(raw) ? raw : defaultValue;
+}
+
+function readFilterDefaults() {
+  const layers = {};
+  for (const layer of STANDARD_LAYERS) {
+    layers[layer.id] = parseBooleanParam(layer.id, false);
+  }
+  return {
+    imperial: parseBooleanParam("imperial", true),
+    republic: parseBooleanParam("republic", true),
+    mode: parseModeParam("normal"),
+    layers
+  };
+}
 
 function toLeafletBounds(bounds) {
   const [[minX, minY], [maxX, maxY]] = bounds;
   return L.latLngBounds(L.latLng(minY, minX), L.latLng(maxY, maxX));
 }
 
-function isRegionalMode() {
-  if (!state.worldMapName || state.worldLayers.length === 0) {
+function hasWorldMap() {
+  return Boolean(state.worldMapName) && state.worldLayers.length > 0;
+}
+
+function isInteriorView() {
+  return state.activeView !== "outdoor";
+}
+
+function isWorldView() {
+  if (isInteriorView() || !hasWorldMap()) {
+    return false;
+  }
+  return map.getZoom() <= state.regionZoomThreshold;
+}
+
+function isOutdoorView() {
+  return !isInteriorView() && !isWorldView();
+}
+
+function linksVisible() {
+  return map.getZoom() > state.linkZoomThreshold;
+}
+
+function setLayerVisible(layer, shouldShow) {
+  if (shouldShow) {
+    if (!map.hasLayer(layer)) {
+      layer.addTo(map);
+    }
+  } else if (map.hasLayer(layer)) {
+    map.removeLayer(layer);
+  }
+}
+
+function normalizeFaction(value) {
+  const raw = String(value || "").trim().toLowerCase();
+  if (raw === "imperial" || raw === "imp") {
+    return "imperial";
+  }
+  if (raw === "republic" || raw === "rep") {
+    return "republic";
+  }
+  if (raw === "shared" || raw === "both") {
+    return "shared";
+  }
+  return "";
+}
+
+function markerFactions(markerDef) {
+  if (Array.isArray(markerDef.factions)) {
+    const values = markerDef.factions.map(normalizeFaction).filter(Boolean);
+    if (values.includes("imperial") && values.includes("republic")) {
+      return "shared";
+    }
+    if (values.includes("imperial")) {
+      return "imperial";
+    }
+    if (values.includes("republic")) {
+      return "republic";
+    }
+  }
+  return normalizeFaction(markerDef.faction);
+}
+
+function markerModes(markerDef) {
+  const values = [];
+  if (Array.isArray(markerDef.modes)) {
+    values.push(...markerDef.modes);
+  }
+  if (markerDef.mode) {
+    values.push(markerDef.mode);
+  }
+  const modes = values
+    .map((value) => String(value || "").trim().toLowerCase().replaceAll("-", "_"))
+    .map((value) => (value === "classic_venture" ? "classic" : value === "expert_venture" ? "expert" : value))
+    .filter((value) => MODE_VALUES.has(value));
+  return modes.length > 0 ? modes : ["normal"];
+}
+
+function factionVisible(faction) {
+  if (faction === "imperial") {
+    return state.filters.imperial;
+  }
+  if (faction === "republic") {
+    return state.filters.republic;
+  }
+  if (faction === "shared") {
+    return state.filters.imperial || state.filters.republic;
+  }
+  return state.filters.imperial || state.filters.republic;
+}
+
+function layerEnabled(layerId) {
+  return state.filters.layers[layerId] === true;
+}
+
+function markerVisible(layerDef, markerDef) {
+  if (!layerEnabled(layerDef.id)) {
+    return false;
+  }
+  if (!markerModes(markerDef).includes(state.filters.mode)) {
+    return false;
+  }
+  return factionVisible(markerFactions(markerDef));
+}
+
+function mapnoteVisibleByFilter(mapnoteEntry) {
+  if (mapnoteEntry.type !== "quicktravel") {
     return true;
   }
-  return map.getZoom() > state.regionZoomThreshold;
+  const isVenture = mapnoteEntry.venture === true;
+  if (state.filters.mode === "normal" && isVenture) {
+    return false;
+  }
+  return factionVisible(mapnoteEntry.faction);
 }
 
 function updateLayerVisibility() {
-  const inRegionalMode = isRegionalMode();
-  const showWorldByZoom = !inRegionalMode;
-  const showRegionalsByZoom = inRegionalMode;
+  const worldView = isWorldView();
+  const outdoorView = isOutdoorView();
+  const interiorView = isInteriorView();
+  const showOutdoorSurface = outdoorView && state.outdoorLayers.length === 0;
 
   for (const layerDef of state.worldLayers) {
-    const shouldShow = showWorldByZoom;
-    if (shouldShow) {
-      layerDef.layer.addTo(map);
-    } else {
-      map.removeLayer(layerDef.layer);
-    }
+    setLayerVisible(layerDef.layer, worldView || showOutdoorSurface);
   }
 
-  for (const layerDef of state.regionalLayers) {
-    const shouldShow = showRegionalsByZoom && layerDef.level === state.activeLevel;
-    if (shouldShow) {
-      layerDef.layer.addTo(map);
-    } else {
-      map.removeLayer(layerDef.layer);
-    }
+  for (const layerDef of state.outdoorLayers) {
+    setLayerVisible(layerDef.layer, outdoorView);
   }
 
-  for (const contentLayer of state.contentLayers) {
-    if (contentLayer.enabled) {
-      let visibleMarkerCount = 0;
-      for (const markerEntry of contentLayer.markers) {
-        const shouldShowMarker = !inRegionalMode || markerEntry.level === state.activeLevel;
-        if (shouldShowMarker) {
-          if (!contentLayer.group.hasLayer(markerEntry.marker)) {
-            contentLayer.group.addLayer(markerEntry.marker);
-          }
-          visibleMarkerCount += 1;
-        } else if (contentLayer.group.hasLayer(markerEntry.marker)) {
-          contentLayer.group.removeLayer(markerEntry.marker);
-        }
-      }
-
-      if (visibleMarkerCount > 0) {
-        contentLayer.group.addTo(map);
-      } else {
-        map.removeLayer(contentLayer.group);
-      }
-
-      contentLayer.group.eachLayer((marker) => {
-        if (typeof marker.bringToFront === "function") {
-          marker.bringToFront();
-        }
-      });
-    } else {
-      map.removeLayer(contentLayer.group);
-    }
+  for (const layerDef of state.interiorLayers) {
+    setLayerVisible(layerDef.layer, interiorView && layerDef.interior === state.activeView);
   }
+
+  renderContentMarkers();
 
   let visibleMapnoteCount = 0;
   for (const mapnoteEntry of state.mapnoteMarkers) {
-    let shouldShowMapnote;
-    if (!inRegionalMode) {
+    let shouldShowMapnote = false;
+    if (worldView) {
       shouldShowMapnote = mapnoteEntry.type === "quicktravel";
-    } else {
-      shouldShowMapnote = mapnoteEntry.level === state.activeLevel;
+    } else if (mapnoteEntry.view === state.activeView) {
+      if (mapnoteEntry.type === "quicktravel") {
+        shouldShowMapnote = true;
+      } else if (mapnoteEntry.type === "maplink" || mapnoteEntry.type === "elevator") {
+        shouldShowMapnote = linksVisible();
+      } else {
+        shouldShowMapnote = true;
+      }
+    }
+    if (shouldShowMapnote && !mapnoteVisibleByFilter(mapnoteEntry)) {
+      shouldShowMapnote = false;
     }
     if (shouldShowMapnote) {
       if (!state.mapnoteGroup.hasLayer(mapnoteEntry.marker)) {
@@ -126,10 +269,6 @@ function updateLayerVisibility() {
     });
   } else {
     map.removeLayer(state.mapnoteGroup);
-  }
-
-  if (levelControlContainer) {
-    levelControlContainer.style.display = hasMultipleLevels && inRegionalMode ? "" : "none";
   }
 }
 
@@ -221,6 +360,84 @@ function createMapnoteIcon(type, angleDeg) {
   });
 }
 
+function visibleFactionGlow(faction) {
+  if (faction === "shared") {
+    if (state.filters.imperial && state.filters.republic) {
+      return "shared";
+    }
+    if (state.filters.imperial) {
+      return "imperial";
+    }
+    if (state.filters.republic) {
+      return "republic";
+    }
+    return "";
+  }
+  return faction;
+}
+
+function glowClassForFaction(faction) {
+  const visibleFaction = visibleFactionGlow(faction);
+  if (visibleFaction === "imperial" || visibleFaction === "republic" || visibleFaction === "shared") {
+    return visibleFaction;
+  }
+  return "";
+}
+
+function markerFillCss(colors) {
+  const safeColors = colors.map((color) => escapeHtml(color)).filter(Boolean);
+  if (safeColors.length <= 1) {
+    return `background:${safeColors[0] || "#ffffff"};`;
+  }
+  const slice = 100 / safeColors.length;
+  const stops = safeColors
+    .map((color, index) => `${color} ${index * slice}% ${(index + 1) * slice}%`)
+    .join(", ");
+  return `background:conic-gradient(${stops});`;
+}
+
+function createPoiIcon(colors, size, overlay) {
+  const fillCss = markerFillCss(Array.isArray(colors) ? colors : [colors]);
+  if (overlay) {
+    const box = MAPNOTE_ICON_MAX + 12;
+    const split = Array.isArray(colors) && colors.length > 1;
+    const ringStyle = split
+      ? fillCss
+      : `border-color:${escapeHtml(Array.isArray(colors) ? colors[0] : colors)};`;
+    return L.divIcon({
+      className: "poi-icon poi-icon-overlay",
+      html: `<div class="poi-marker poi-marker-overlay" style="width:${box}px;height:${box}px;"><span class="poi-ring${split ? " poi-ring-split" : ""}" style="${ringStyle}"></span></div>`,
+      iconSize: [box, box],
+      iconAnchor: [box / 2, box / 2]
+    });
+  }
+
+  const box = Math.max(22, size * 2 + 12);
+  return L.divIcon({
+    className: "poi-icon",
+    html: `<div class="poi-marker" style="width:${box}px;height:${box}px;"><span class="poi-dot" style="width:${size * 2}px;height:${size * 2}px;${fillCss}"></span></div>`,
+    iconSize: [box, box],
+    iconAnchor: [box / 2, box / 2]
+  });
+}
+
+function createGlowIcon(faction, overlay) {
+  const glowClass = glowClassForFaction(faction);
+  if (!glowClass) {
+    return null;
+  }
+  const box = overlay ? MAPNOTE_ICON_MAX + 28 : 36;
+  const glowBgHtml = glowClass === "republic" || glowClass === "shared"
+    ? `<span class="poi-glow poi-glow-bg ${glowClass}"></span>`
+    : "";
+  return L.divIcon({
+    className: "poi-icon poi-icon-glow",
+    html: `<div class="poi-marker${overlay ? " poi-marker-overlay" : ""}" style="width:${box}px;height:${box}px;">${glowBgHtml}<span class="poi-glow ${glowClass}"></span></div>`,
+    iconSize: [box, box],
+    iconAnchor: [box / 2, box / 2]
+  });
+}
+
 function createPopupHtml(markerDef, zoneAssetBase) {
   const x10 = Number(markerDef.coord[0]);
   const y10 = Number(markerDef.coord[1]);
@@ -248,48 +465,173 @@ function createPopupHtml(markerDef, zoneAssetBase) {
   `;
 }
 
-function createLegendControl(contentLayers) {
-  const LegendControl = L.Control.extend({
+function markerDisplayName(markerDef) {
+  return markerDef.name || markerDef.id || "Marker";
+}
+
+function uniqueEntryNames(entries) {
+  const names = [];
+  const seen = new Set();
+  for (const entry of entries) {
+    const name = markerDisplayName(entry.markerDef);
+    if (seen.has(name)) {
+      continue;
+    }
+    seen.add(name);
+    names.push(name);
+  }
+  return names;
+}
+
+function createGroupPopupHtml(markers) {
+  const items = uniqueEntryNames(markers)
+    .map((name) => `<div>${escapeHtml(name)}</div>`)
+    .join("");
+  return `
+    <div class="popup-content">
+      <div class="popup-title">Multiple</div>
+      ${items}
+    </div>
+  `;
+}
+
+function coordGroupKey(coord) {
+  return `${Number(coord[0]).toFixed(4)},${Number(coord[1]).toFixed(4)}`;
+}
+
+function addGroupedEntries(groups, key, entry, extra) {
+  if (!groups.has(key)) {
+    groups.set(key, { entries: [], ...extra });
+  }
+  groups.get(key).entries.push(entry);
+}
+
+function addEntriesMarker(latLng, entries, overlay) {
+  const first = entries[0];
+  const names = uniqueEntryNames(entries);
+  const multiple = names.length > 1;
+  addContentMarker(latLng, {
+    colors: combinedColors(entries),
+    size: Number(first.layerDef.marker?.size || 5),
+    faction: combinedFaction(entries),
+    overlay,
+    label: multiple ? "Multiple" : names[0],
+    showLabels: entries.some((entry) => entry.layerDef.showLabels),
+    popupHtml: multiple
+      ? createGroupPopupHtml(entries)
+      : createPopupHtml(first.markerDef, state.zoneAssetBase)
+  });
+}
+
+function layerCatalog() {
+  const byId = new Map(state.contentLayers.map((layer) => [layer.id, layer]));
+  const catalog = STANDARD_LAYERS.map((standard) => {
+    const existing = byId.get(standard.id);
+    return existing || {
+      id: standard.id,
+      name: standard.name,
+      marker: { type: "circle", size: 5, color: standard.color },
+      showLabels: true,
+      markers: []
+    };
+  });
+  for (const layer of state.contentLayers) {
+    if (!STANDARD_LAYERS.some((standard) => standard.id === layer.id)) {
+      catalog.push(layer);
+    }
+  }
+  return catalog;
+}
+
+function createLayerControl() {
+  const LayerControl = L.Control.extend({
     options: { position: "topright" },
     onAdd() {
-      const container = L.DomUtil.create("div", "swtor-control layer-legend");
-      const rows = contentLayers
-        .map((layer) => {
-          const color = escapeHtml(layer.marker?.color || "#ffffff");
-          const name = escapeHtml(layer.name || layer.id || "Layer");
-          const checked = layer.enabled ? "checked" : "";
-          return `
-            <div class="legend-row">
-              <input type="checkbox" class="legend-toggle" data-layer-id="${escapeHtml(layer.id || "")}" ${checked} />
-              <span class="legend-swatch" style="background:${color}"></span>
-              <span class="legend-name">${name}</span>
-            </div>
-          `;
-        })
+      const container = L.DomUtil.create("div", "swtor-control layer-panel");
+      const catalog = layerCatalog();
+      const extraRows = catalog
+        .filter((layer) => !STANDARD_LAYERS.some((standard) => standard.id === layer.id))
+        .map((layer) => layerToggleHtml(layer))
         .join("");
-      container.innerHTML = rows || "<div>No layers found</div>";
+      container.innerHTML = `
+        <button type="button" class="layers-btn" aria-expanded="false">Layers</button>
+        <div class="layers-menu" hidden>
+          <div class="layers-section">
+            <label><input type="checkbox" class="filter-faction" data-faction="imperial" ${state.filters.imperial ? "checked" : ""} /> Imperial</label>
+            <label><input type="checkbox" class="filter-faction" data-faction="republic" ${state.filters.republic ? "checked" : ""} /> Republic</label>
+          </div>
+          <div class="layers-section">
+            ${STANDARD_LAYERS.map((layer) => layerToggleHtml(catalog.find((entry) => entry.id === layer.id) || layer)).join("")}
+            ${extraRows}
+          </div>
+          <div class="layers-section">
+            <label><input type="radio" name="map-mode" class="filter-mode" value="normal" ${state.filters.mode === "normal" ? "checked" : ""} /> Normal</label>
+            <label><input type="radio" name="map-mode" class="filter-mode" value="classic" ${state.filters.mode === "classic" ? "checked" : ""} /> Classic Venture</label>
+            <label><input type="radio" name="map-mode" class="filter-mode" value="expert" ${state.filters.mode === "expert" ? "checked" : ""} /> Expert Venture</label>
+          </div>
+        </div>
+      `;
       L.DomEvent.disableClickPropagation(container);
+      L.DomEvent.disableScrollPropagation(container);
+
+      const button = container.querySelector(".layers-btn");
+      const menu = container.querySelector(".layers-menu");
+      button.addEventListener("click", () => {
+        const open = menu.hasAttribute("hidden");
+        if (open) {
+          menu.removeAttribute("hidden");
+        } else {
+          menu.setAttribute("hidden", "");
+        }
+        button.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+
+      container.querySelectorAll(".filter-faction").forEach((input) => {
+        input.addEventListener("change", () => {
+          state.filters[input.dataset.faction] = input.checked;
+          updateLayerVisibility();
+        });
+      });
+      container.querySelectorAll(".filter-layer").forEach((input) => {
+        input.addEventListener("change", () => {
+          state.filters.layers[input.dataset.layerId] = input.checked;
+          updateLayerVisibility();
+        });
+      });
+      container.querySelectorAll(".filter-mode").forEach((input) => {
+        input.addEventListener("change", () => {
+          if (input.checked) {
+            state.filters.mode = input.value;
+            updateLayerVisibility();
+          }
+        });
+      });
       return container;
     }
   });
 
-  const control = new LegendControl();
-  map.addControl(control);
+  map.addControl(new LayerControl());
+}
 
-  document.querySelectorAll(".legend-toggle").forEach((el) => {
-    el.addEventListener("change", (event) => {
-      const layerId = event.currentTarget.dataset.layerId;
-      const layer = state.contentLayers.find((entry) => entry.id === layerId);
-      if (!layer) {
-        return;
-      }
-      layer.enabled = event.currentTarget.checked;
-      updateLayerVisibility();
-    });
-  });
+function layerToggleHtml(layer) {
+  const color = escapeHtml(layer.marker?.color || layer.color || "#ffffff");
+  const name = escapeHtml(layer.name || layer.id || "Layer");
+  const checked = layerEnabled(layer.id) ? "checked" : "";
+  return `
+    <label class="legend-row">
+      <input type="checkbox" class="filter-layer" data-layer-id="${escapeHtml(layer.id || "")}" ${checked} />
+      <span class="legend-swatch" style="background:${color}"></span>
+      <span class="legend-name">${name}</span>
+    </label>
+  `;
+}
+
+function standardLayerDef(layerId) {
+  return STANDARD_LAYERS.find((layer) => layer.id === layerId) || null;
 }
 
 async function loadContentLayers(zoneAssetBase) {
+  state.contentLayers = [];
   try {
     const response = await fetch(`${zoneAssetBase}/layers.json`);
     if (!response.ok) {
@@ -307,63 +649,289 @@ async function loadContentLayers(zoneAssetBase) {
         continue;
       }
 
-      const markerSize = Number(layerDef.marker?.size || 8);
-      const markerColor = String(layerDef.marker?.color || "#ffffff");
-      const showLabels = layerDef.show_labels === true;
+      const layerId = String(layerDef.id || "");
+      const standard = standardLayerDef(layerId);
+      const markerColor = String(layerDef.marker?.color || standard?.color || "#ffffff");
       const markers = Array.isArray(layerDef.markers) ? layerDef.markers : [];
-      const group = L.layerGroup();
-      const markerEntries = [];
-
-      for (const markerDef of markers) {
-        if (!Array.isArray(markerDef.coord) || markerDef.coord.length < 2) {
-          continue;
-        }
-
-        const latLng = markerCoordsToLatLng(markerDef.coord);
-        const marker = L.circleMarker(latLng, {
-          radius: markerSize,
-          color: markerColor,
-          fillColor: markerColor,
-          fillOpacity: 0.95,
-          weight: 1,
-          pane: "contentPane"
-        });
-
-        marker.bindPopup(createPopupHtml(markerDef, zoneAssetBase));
-        if (showLabels) {
-          marker.bindTooltip(markerDef.name || markerDef.id || "Marker", {
-            permanent: true,
-            direction: "top",
-            className: "marker-label",
-            offset: [0, -markerSize]
-          });
-        }
-
-        const markerLevel = Number.isFinite(Number(markerDef.level))
-          ? Number(markerDef.level)
-          : 0;
-        markerEntries.push({
-          marker,
-          level: markerLevel
-        });
+      if (!(layerId in state.filters.layers)) {
+        state.filters.layers[layerId] = parseBooleanParam(layerId, false);
       }
 
       state.contentLayers.push({
-        id: String(layerDef.id || ""),
-        name: String(layerDef.name || layerDef.id || "Layer"),
-        marker: layerDef.marker || {},
-        enabled: layerDef.enabled !== false,
-        group,
-        markers: markerEntries
+        id: layerId,
+        name: String(layerDef.name || standard?.name || layerId || "Layer"),
+        marker: {
+          type: "circle",
+          size: Number(layerDef.marker?.size || 5),
+          color: markerColor
+        },
+        showLabels: layerDef.show_labels === true,
+        markers: markers.filter((markerDef) => Array.isArray(markerDef.coord) && markerDef.coord.length >= 2)
       });
-    }
-
-    if (state.contentLayers.length > 0) {
-      createLegendControl(state.contentLayers);
     }
   } catch (error) {
     console.warn("Failed to load layers.json, skipping content layers:", error);
   }
+}
+
+function interiorIdOf(markerDef) {
+  return String(markerDef.interior || "").trim();
+}
+
+function groupKeyForAnchor(anchor, interiorId) {
+  if (anchor?.position) {
+    return `${anchor.position[0].toFixed(4)},${anchor.position[1].toFixed(4)}`;
+  }
+  return `interior:${interiorId}`;
+}
+
+function combinedFaction(entries) {
+  const factions = new Set(entries.map((entry) => markerFactions(entry.markerDef)).filter(Boolean));
+  if (factions.has("shared") || (factions.has("imperial") && factions.has("republic"))) {
+    return "shared";
+  }
+  if (factions.has("imperial")) {
+    return "imperial";
+  }
+  if (factions.has("republic")) {
+    return "republic";
+  }
+  return "";
+}
+
+function combinedColors(entries) {
+  const colors = [];
+  const seen = new Set();
+  const ordered = [];
+  for (const standard of STANDARD_LAYERS) {
+    for (const entry of entries) {
+      if (entry.layerDef.id === standard.id) {
+        ordered.push(entry);
+      }
+    }
+  }
+  for (const entry of entries) {
+    if (!STANDARD_LAYERS.some((standard) => standard.id === entry.layerDef.id)) {
+      ordered.push(entry);
+    }
+  }
+  for (const entry of ordered) {
+    const color = String(entry.layerDef.marker.color || "");
+    if (!color || seen.has(color)) {
+      continue;
+    }
+    seen.add(color);
+    colors.push(color);
+  }
+  return colors;
+}
+
+function addContentMarker(latLng, options) {
+  const glowIcon = createGlowIcon(options.faction, options.overlay);
+  if (glowIcon) {
+    const glowMarker = L.marker(latLng, {
+      icon: glowIcon,
+      pane: "glowPane",
+      interactive: false,
+      keyboard: false
+    });
+    state.contentGroup.addLayer(glowMarker);
+  }
+
+  const marker = L.marker(latLng, {
+    icon: createPoiIcon(options.colors, options.size, options.overlay),
+    pane: options.overlay ? "poiOverlayPane" : "contentPane",
+    interactive: !options.overlay,
+    keyboard: !options.overlay,
+    title: options.label
+  });
+  if (!options.overlay && options.popupHtml) {
+    marker.bindPopup(options.popupHtml);
+  }
+  if (options.showLabels && options.label) {
+    marker.bindTooltip(options.label, {
+      permanent: true,
+      direction: "top",
+      className: "marker-label",
+      offset: [0, options.overlay ? -(MAPNOTE_ICON_MAX / 2) : -options.size]
+    });
+  }
+  state.contentGroup.addLayer(marker);
+}
+
+function renderContentMarkers() {
+  state.contentGroup.clearLayers();
+  const interiorView = isInteriorView();
+  const outdoorOrWorld = !interiorView;
+  const outdoorGroups = new Map();
+  const interiorGroups = new Map();
+  const entranceGroups = new Map();
+
+  for (const layerDef of layerCatalog()) {
+    for (const markerDef of layerDef.markers) {
+      if (!markerVisible(layerDef, markerDef)) {
+        continue;
+      }
+      const interiorId = interiorIdOf(markerDef);
+      const entry = { layerDef, markerDef };
+      if (interiorView) {
+        if (interiorId !== state.activeView) {
+          continue;
+        }
+        addGroupedEntries(interiorGroups, coordGroupKey(markerDef.coord), entry);
+        continue;
+      }
+
+      if (!interiorId) {
+        addGroupedEntries(outdoorGroups, coordGroupKey(markerDef.coord), entry);
+        continue;
+      }
+
+      if (!outdoorOrWorld) {
+        continue;
+      }
+      const anchor = state.interiorAnchorById[interiorId];
+      addGroupedEntries(entranceGroups, groupKeyForAnchor(anchor, interiorId), entry, { anchor, interiorId });
+    }
+  }
+
+  for (const group of outdoorGroups.values()) {
+    addEntriesMarker(markerCoordsToLatLng(group.entries[0].markerDef.coord), group.entries, false);
+  }
+  for (const group of interiorGroups.values()) {
+    addEntriesMarker(markerCoordsToLatLng(group.entries[0].markerDef.coord), group.entries, false);
+  }
+
+  const showLinkCircle = !isWorldView() && linksVisible();
+  for (const group of entranceGroups.values()) {
+    const first = group.entries[0];
+    const latLng = group.anchor?.position
+      ? mapnotePositionToLatLng(group.anchor.position)
+      : markerCoordsToLatLng(first.markerDef.coord);
+    addEntriesMarker(latLng, group.entries, showLinkCircle);
+  }
+
+  if (state.contentGroup.getLayers().length > 0) {
+    state.contentGroup.addTo(map);
+  } else {
+    map.removeLayer(state.contentGroup);
+  }
+}
+
+function unionLayerBounds(layerDefs) {
+  let combined = null;
+  for (const layerDef of layerDefs) {
+    if (!combined) {
+      combined = L.latLngBounds(layerDef.bounds.getSouthWest(), layerDef.bounds.getNorthEast());
+    } else {
+      combined.extend(layerDef.bounds);
+    }
+  }
+  return combined;
+}
+
+function outdoorSurfaceLayers() {
+  return state.outdoorLayers.length > 0 ? state.outdoorLayers : state.worldLayers;
+}
+
+function boundsForView(viewId) {
+  const layers = viewId === "outdoor"
+    ? outdoorSurfaceLayers()
+    : state.interiorLayers.filter((layerDef) => layerDef.interior === viewId);
+  return unionLayerBounds(layers);
+}
+
+function initialFitBounds() {
+  if (state.worldLayers.length > 0) {
+    return unionLayerBounds(state.worldLayers);
+  }
+  return boundsForView("outdoor") || unionLayerBounds(state.interiorLayers);
+}
+
+function outdoorMaxBounds() {
+  const layers = state.worldLayers.concat(state.outdoorLayers);
+  return unionLayerBounds(layers.length > 0 ? layers : state.interiorLayers);
+}
+
+function targetLatLng(targetPosition) {
+  if (!Array.isArray(targetPosition) || targetPosition.length < 2) {
+    return null;
+  }
+  const x = Number(targetPosition[0]);
+  const z = Number(targetPosition[1]);
+  if (!Number.isFinite(x) || !Number.isFinite(z)) {
+    return null;
+  }
+  return mapnotePositionToLatLng(targetPosition);
+}
+
+function elevatorArrivalOutsideView(targetPosition) {
+  const arrival = targetLatLng(targetPosition);
+  return Boolean(arrival) && !map.getBounds().contains(arrival);
+}
+
+function maxBoundsForView(nextView) {
+  const viewBounds = boundsForView(nextView);
+  if (!viewBounds) {
+    return null;
+  }
+  if (nextView !== "outdoor") {
+    return viewBounds.pad(0.45);
+  }
+  return (outdoorMaxBounds() || viewBounds).pad(0.35);
+}
+
+function openView(targetView, targetPosition, options = {}) {
+  const nextView = targetView || "outdoor";
+  const preserveView = options.preserveView === true;
+  const recenter = options.recenter === true;
+  const previousCenter = map.getCenter();
+  const previousZoom = map.getZoom();
+  const previousBounds = map.getBounds();
+
+  state.activeView = nextView;
+  updateLayerVisibility();
+
+  let maxBounds = maxBoundsForView(nextView);
+  if (preserveView && maxBounds) {
+    maxBounds = maxBounds.extend(previousBounds);
+  }
+  if (maxBounds) {
+    map.setMaxBounds(maxBounds);
+  }
+
+  if (preserveView) {
+    map.setView(previousCenter, previousZoom, { animate: false });
+    return;
+  }
+
+  if (recenter) {
+    const arrival = targetLatLng(targetPosition);
+    map.setView(arrival || previousCenter, previousZoom, { animate: false });
+  }
+}
+
+function buildInteriorAnchors(entries) {
+  const links = entries.filter((entry) => (entry.type === "maplink" || entry.type === "elevator") && entry.targetView);
+  const anchors = {};
+
+  for (const link of links) {
+    if (link.view === "outdoor" && link.targetView !== "outdoor" && !anchors[link.targetView]) {
+      anchors[link.targetView] = { position: link.position, view: link.view };
+    }
+  }
+
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const link of links) {
+      if (link.view !== "outdoor" && link.targetView && link.targetView !== "outdoor" && anchors[link.view] && !anchors[link.targetView]) {
+        anchors[link.targetView] = anchors[link.view];
+        changed = true;
+      }
+    }
+  }
+  return anchors;
 }
 
 async function loadMapnotes(zoneAssetBase) {
@@ -393,10 +961,8 @@ async function loadMapnotes(zoneAssetBase) {
 
       const type = String(entry.type || "maplink");
       const angle = Number.isFinite(Number(entry.angle)) ? Number(entry.angle) : 0;
-      const level = Number.isFinite(Number(entry.level)) ? Number(entry.level) : 0;
-      const targetLevel = Number.isFinite(Number(entry.target_level))
-        ? Number(entry.target_level)
-        : null;
+      const view = String(entry.view || "outdoor");
+      const targetView = entry.target_view ? String(entry.target_view) : "";
       const name = String(entry.display_name || entry.name || "");
 
       const latLng = mapnotePositionToLatLng(pos);
@@ -404,7 +970,8 @@ async function loadMapnotes(zoneAssetBase) {
       const marker = L.marker(latLng, {
         icon,
         pane: "contentPane",
-        interactive: true
+        interactive: true,
+        title: name || type
       });
 
       const label = name || "Mapnote";
@@ -424,8 +991,8 @@ async function loadMapnotes(zoneAssetBase) {
           popupHtml += `<div class="popup-coords">${escapeHtml(details.join(" · "))}</div>`;
         }
       }
-      if (targetLevel !== null) {
-        popupHtml += `<div class="popup-coords">to layer ${escapeHtml(String(targetLevel))}</div>`;
+      if (debug && targetView) {
+        popupHtml += `<div class="popup-coords">to ${escapeHtml(targetView)}</div>`;
       }
       if (debug) {
         popupHtml += `<div class="popup-coords">${escapeHtml(coordSubtitle)}</div>`;
@@ -433,63 +1000,106 @@ async function loadMapnotes(zoneAssetBase) {
       popupHtml += `</div>`;
       marker.bindPopup(popupHtml);
 
-      if ((type === "maplink" || type === "elevator") && targetLevel !== null) {
+      if ((type === "maplink" || type === "elevator") && targetView) {
         marker.on("click", () => {
-          setActiveLevel(targetLevel);
+          if (type === "elevator" && elevatorArrivalOutsideView(entry.target_position)) {
+            openView(targetView, entry.target_position, { recenter: true });
+            return;
+          }
+          openView(targetView, entry.target_position, { preserveView: true });
         });
       }
 
-      state.mapnoteMarkers.push({ marker, level, type, targetLevel });
+      state.mapnoteMarkers.push({
+        marker,
+        view,
+        type,
+        targetView,
+        position: [x, z],
+        faction: normalizeFaction(entry.faction),
+        venture: entry.venture === true
+      });
       state.mapnoteGroup.addLayer(marker);
     }
+
+    state.interiorAnchorById = buildInteriorAnchors(state.mapnoteMarkers);
   } catch (error) {
     console.warn("Failed to load mapnotes.json, skipping mapnotes overlay:", error);
   }
 }
 
-function setActiveLevel(level) {
-  const nextLevel = Number(level);
-  const available = new Set(state.regionalLayers.map((layerDef) => layerDef.level));
-  if (!available.has(nextLevel)) {
+function applyDefaultWorldView() {
+  state.activeView = "outdoor";
+  updateLayerVisibility();
+
+  const fitBounds = initialFitBounds();
+  const maxBounds = outdoorMaxBounds() || fitBounds;
+  if (!fitBounds || !maxBounds) {
     return;
   }
-  state.activeLevel = nextLevel;
-  document.querySelectorAll(".level-btn").forEach((button) => {
-    button.classList.toggle(
-      "is-active",
-      Number(button.dataset.level) === state.activeLevel
-    );
-  });
-  updateLayerVisibility();
+
+  map.setMaxBounds(maxBounds.pad(0.35));
+  map.fitBounds(fitBounds, { padding: [20, 20], animate: false });
+  if (Number.isFinite(state.defaultZoom)) {
+    map.setZoom(state.defaultZoom, { animate: false });
+  } else if (hasWorldMap() && map.getZoom() > state.regionZoomThreshold) {
+    map.setZoom(state.regionZoomThreshold, { animate: false });
+  }
 }
 
-function createLevelControl(levels) {
-  const sortedLevels = [...levels].sort((a, b) => b - a);
-  const LevelControl = L.Control.extend({
-    options: { position: "topleft" },
-    onAdd() {
-      const container = L.DomUtil.create("div", "swtor-control level-switcher center-left");
-      const rows = sortedLevels
-        .map((level) => {
-          const activeClass = level === state.activeLevel ? "is-active" : "";
-          return `<button type="button" class="level-btn ${activeClass}" data-level="${level}">${level}</button>`;
-        })
-        .join("");
+function createHomeControl() {
+  const zoomContainer = document.querySelector(".leaflet-control-zoom");
+  if (!zoomContainer || zoomContainer.querySelector(".home-btn")) {
+    return;
+  }
 
-      container.innerHTML = `<div class="level-switcher-panel">${rows || "<div>No levels found</div>"}</div>`;
-      L.DomEvent.disableClickPropagation(container);
-      levelControlContainer = container;
-      return container;
-    }
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "home-btn";
+  button.title = "World map";
+  button.setAttribute("aria-label", "World map");
+  button.textContent = "⌂";
+  L.DomEvent.disableClickPropagation(button);
+  L.DomEvent.on(button, "click", () => {
+    applyDefaultWorldView();
   });
+  zoomContainer.appendChild(button);
+}
 
-  const control = new LevelControl();
-  map.addControl(control);
+function enableFixedWheelZoom(mapInstance) {
+  mapInstance.scrollWheelZoom.disable();
 
-  document.querySelectorAll(".level-btn").forEach((el) => {
-    el.addEventListener("click", (event) => {
-      setActiveLevel(Number(event.currentTarget.dataset.level));
-    });
+  let wheelTimer = null;
+  let wheelDelta = 0;
+  let wheelEvent = null;
+
+  L.DomEvent.on(mapInstance.getContainer(), "wheel", (event) => {
+    const delta = L.DomEvent.getWheelDelta(event);
+    L.DomEvent.preventDefault(event);
+    L.DomEvent.stopPropagation(event);
+    if (!delta) {
+      return;
+    }
+
+    wheelDelta = delta;
+    wheelEvent = event;
+    if (wheelTimer !== null) {
+      return;
+    }
+
+    wheelTimer = window.setTimeout(() => {
+      wheelTimer = null;
+      const zoom = mapInstance.getZoom();
+      const nextZoom = Math.max(
+        mapInstance.getMinZoom(),
+        Math.min(mapInstance.getMaxZoom(), zoom + (wheelDelta > 0 ? 1 : -1))
+      );
+      wheelDelta = 0;
+      if (nextZoom === zoom || !wheelEvent) {
+        return;
+      }
+      mapInstance.setZoomAround(mapInstance.mouseEventToContainerPoint(wheelEvent), nextZoom);
+    }, mapInstance.options.wheelDebounceTime || 40);
   });
 }
 
@@ -527,6 +1137,7 @@ async function loadZone() {
   const status = showStatus(`Loading zone: ${state.zoneSlug}`);
   try {
     const zoneAssetBase = `assets/${state.zoneSlug}`;
+    state.zoneAssetBase = zoneAssetBase;
     const response = await fetch(`${zoneAssetBase}/zone.json`, { cache: "no-store" });
     if (!response.ok) {
       throw new Error(`Could not load zone.json for "${state.zoneSlug}"`);
@@ -534,6 +1145,9 @@ async function loadZone() {
 
     const zoneData = await response.json();
     state.regionZoomThreshold = Number(zoneData.region_zoom_threshold ?? 0);
+    state.linkZoomThreshold = Number(
+      zoneData.link_zoom_threshold ?? zoneData.region_zoom_threshold ?? 0
+    );
     if (Object.prototype.hasOwnProperty.call(zoneData, "world_map")) {
       state.worldMapName = zoneData.world_map ? String(zoneData.world_map) : "";
     } else {
@@ -545,7 +1159,6 @@ async function loadZone() {
       throw new Error("zone.json has no maps.");
     }
 
-    let combinedBounds = null;
     for (const mapDef of maps) {
       if (mapDef.hidden === true) {
         continue;
@@ -561,55 +1174,46 @@ async function loadZone() {
       });
       overlay.setZIndex(1000 + Number(mapDef.draw_priority || 0));
 
+      const role = String(mapDef.role || (mapDef.name === state.worldMapName ? "world" : "outdoor"));
       const layerDef = {
         name: mapDef.name,
         layer: overlay,
-        level: Number(mapDef.level || 0),
+        role,
+        interior: mapDef.interior || null,
         bounds
       };
 
-      if (!combinedBounds) {
-        combinedBounds = L.latLngBounds(bounds.getSouthWest(), bounds.getNorthEast());
-      } else {
-        combinedBounds.extend(bounds);
-      }
-      if (state.worldMapName && mapDef.name === state.worldMapName) {
+      if (role === "world" || (state.worldMapName && mapDef.name === state.worldMapName)) {
         state.worldLayers.push(layerDef);
+      } else if (role === "interior") {
+        state.interiorLayers.push(layerDef);
       } else {
-        state.regionalLayers.push(layerDef);
+        state.outdoorLayers.push(layerDef);
       }
     }
 
-    state.regionalLayers.sort((a, b) => a.level - b.level);
+    state.outdoorLayers.sort((a, b) => a.name.localeCompare(b.name));
+    state.activeView = "outdoor";
 
-    const regionalLevels = Array.from(
-      new Set(state.regionalLayers.map((layerDef) => layerDef.level))
-    ).sort((a, b) => a - b);
-    hasMultipleLevels = regionalLevels.length > 1;
-
-    state.activeLevel = regionalLevels.includes(0) ? 0 : (regionalLevels[0] ?? 0);
-    if (
-      state.requestedLevel !== null &&
-      regionalLevels.includes(state.requestedLevel)
-    ) {
-      state.activeLevel = state.requestedLevel;
+    const fitBounds = initialFitBounds();
+    const maxBounds = outdoorMaxBounds() || fitBounds;
+    if (!fitBounds || !maxBounds) {
+      throw new Error("zone.json has no visible map bounds.");
     }
-
-    map.fitBounds(combinedBounds, { padding: [20, 20] });
-    map.setMaxBounds(combinedBounds.pad(0.35));
     const zoneDefaultZoom = Number(zoneData.default_zoom);
+    state.defaultZoom = Number.isFinite(zoneDefaultZoom) ? zoneDefaultZoom : null;
+    applyDefaultWorldView();
     if (state.requestedZoom !== null) {
       map.setZoom(state.requestedZoom);
-    } else if (Number.isFinite(zoneDefaultZoom)) {
-      map.setZoom(zoneDefaultZoom);
     }
 
     createCoordsControl();
     createZoomDebugControl();
-    createLevelControl(regionalLevels);
+    createHomeControl();
     createFullscreenControl();
-    await loadContentLayers(zoneAssetBase);
     await loadMapnotes(zoneAssetBase);
+    await loadContentLayers(zoneAssetBase);
+    createLayerControl();
 
     map.on("zoomend", () => {
       updateLayerVisibility();

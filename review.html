@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outdoor Map Review</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="review.css" />
+</head>
+<body>
+  <aside id="sidebar">
+    <header class="sidebar-header">
+      <div>
+        <h1>Outdoor review</h1>
+        <p class="sidebar-subtitle">Compare the current outdoor surface with each candidate map</p>
+      </div>
+      <a class="viewer-link" href="./" target="_blank" rel="noopener noreferrer">Viewer</a>
+    </header>
+
+    <label class="field">
+      <span>Zone</span>
+      <select id="zoneSelect"></select>
+    </label>
+
+    <label class="field">
+      <span>Show</span>
+      <select id="statusFilter">
+        <option value="pending">Pending</option>
+        <option value="all">All</option>
+        <option value="accept">Accepted</option>
+        <option value="reject">Rejected</option>
+      </select>
+    </label>
+
+    <div class="progress" id="progressText">Loading…</div>
+    <div id="itemList" class="item-list"></div>
+
+    <section class="panel inspector">
+      <h2>Current map</h2>
+      <div id="currentName" class="current-name">Select a map</div>
+      <div id="currentMeta" class="muted"></div>
+      <p id="currentNote" class="note"></p>
+
+      <div class="mode-switch">
+        <button type="button" class="mode-btn is-active" id="beforeBtn">Before</button>
+        <button type="button" class="mode-btn" id="afterBtn">After</button>
+      </div>
+
+      <label class="check-row">
+        <input type="checkbox" id="worldMapToggle" checked />
+        Show world map underneath
+      </label>
+      <label class="check-row">
+        <input type="checkbox" id="acceptedToggle" checked />
+        Include already accepted maps in After
+      </label>
+
+      <div class="decision-actions">
+        <button type="button" class="accept-btn" id="acceptBtn">Accept</button>
+        <button type="button" class="reject-btn" id="rejectBtn">Reject</button>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="secondary-btn" id="prevBtn">Previous</button>
+        <button type="button" class="secondary-btn" id="nextBtn">Next</button>
+      </div>
+      <p class="hint">Space swaps before/after. A accepts, R rejects, arrows move.</p>
+    </section>
+
+    <footer class="sidebar-footer">
+      <div id="statusText" class="status-text">Loading…</div>
+    </footer>
+  </aside>
+
+  <div id="map"></div>
+  <div id="modeBadge" class="mode-badge">Before</div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="review.js"></script>
+</body>
+</html>

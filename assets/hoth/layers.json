@@ -1,9 +1,9 @@
 {
   "layers": [
     {
-      "id": "imperial_expert_venture_targets",
-      "name": "Imperial Expert Venture Targets",
-      "enabled": true,
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
       "marker": {
         "type": "circle",
         "size": 5,
@@ -12,40 +12,352 @@
       "show_labels": true,
       "markers": [
         {
-          "id": "zakxon_gewchi",
-          "name": "Zakxon Gewchi",
-          "coord": [-1582, 795],
-          "level": 0
+          "id": "kazianna_alvamma",
+          "name": "Kazianna Alvamma",
+          "coord": [1172, -952],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
         },
         {
           "id": "legendary_wampa",
           "name": "Legendary Wampa",
-          "coord": [-744, 78],
-          "level": 0
+          "coord": [-746, 65],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
         },
         {
           "id": "trevor_kirieleison",
           "name": "Tre'vor Kirieleison",
-          "coord": [-1052, 486],
-          "level": 0
+          "coord": [-1044, 485],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
         },
         {
           "id": "x39_r32",
           "name": "X39-R32",
-          "coord": [-684, 10],
-          "level": 0
+          "coord": [-691, 9],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"],
+          "interior": "map_hub2_int_white_maw_mining"
         },
         {
-          "id": "talz_taskmaster",
-          "name": "Talz Taskmaster",
-          "coord": [-2795, 1946],
-          "level": 0
+          "id": "zakxon_gewchi",
+          "name": "Zakxon Gewchi",
+          "coord": [-1575, 789],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
         },
         {
-          "id": "kazianna_alvamma",
+          "id": "doota_mu_bacha",
+          "name": "Doota Mu Bacha",
+          "coord": [-3056, 1351],
+          "level": 0,
+          "faction": "imperial",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "jon_brygies",
+          "name": "Jon Brygies",
+          "coord": [2792, -561],
+          "level": 0,
+          "faction": "imperial",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "stev_brygies",
+          "name": "Stev Brygies",
+          "coord": [2792, -561],
+          "level": 0,
+          "faction": "imperial",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "xesh_squad_commander",
+          "name": "Xesh Squad Commander",
+          "coord": [-3884, -231],
+          "level": 0,
+          "faction": "imperial",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "commander_gosular",
+          "name": "Commander Gosular",
+          "coord": [-3090, -765],
+          "level": 0,
+          "faction": "republic",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "sith_master_assassin",
+          "name": "Sith Master Assassin",
+          "coord": [2374, 1217],
+          "level": 0,
+          "faction": "republic",
+          "modes": ["normal", "classic", "expert"]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "icetromper",
+          "name": "Icetromper",
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "pantran_whitefang",
+          "name": "Pantran Whitefang",
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "skel",
+          "name": "Skel",
+          "level": 0,
+          "faction": "republic",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "tauntaun",
+          "name": "Tauntaun",
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "wampa",
+          "name": "Wampa",
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "caught_between_two_foes",
+          "name": "Caught Between Two Foes",
+          "coord": [-1216, -197],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "hoth_no_place_for_vehicles",
+          "name": "Hoth: No Place for Vehicles",
+          "coord": [-1233, 861],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "imperial_war_strategy_quagmires",
+          "name": "Imperial War Strategy: Quagmires",
+          "level": 0,
+          "faction": "imperial",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "keeping_warm",
+          "name": "Keeping Warm: Do's and Don'ts",
+          "coord": [-1863, 1337],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "salvaging_starships",
+          "name": "Salvaging Starships",
+          "coord": [2350, -539],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        },
+        {
+          "id": "battle_of_hoth",
+          "name": "The Battle of Hoth",
+          "coord": [1906, -271],
+          "level": 0,
+          "faction": "shared",
+          "modes": ["normal", "classic", "expert"]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_zakxon_gewchi_camp",
+          "name": "Zakxon Gewchi's Hidden Camp",
+          "coord": [-1575, 789],
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic"
+        },
+        {
+          "id": "classic_nerf_datapad",
+          "name": "Nerf Datapad",
+          "coord": [79, -1074],
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic"
+        },
+        {
+          "id": "expert_imperial_zakxon_gewchi",
+          "name": "Zakxon Gewchi",
+          "coord": [-1575, 789],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_legendary_wampa",
+          "name": "Legendary Wampa",
+          "coord": [-746, 65],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_trevor_kirieleison",
+          "name": "Tre'vor Kirieleison",
+          "coord": [-1044, 485],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_x39_r32",
+          "name": "X39-R32",
+          "coord": [-691, 9],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "interior": "map_hub2_int_white_maw_mining"
+        },
+        {
+          "id": "expert_imperial_kazianna_alvamma",
           "name": "Kazianna Alvamma",
-          "coord": [1165, -967],
-          "level": 0
+          "coord": [1172, -952],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_talz_taskmaster",
+          "name": "Talz Taskmaster",
+          "coord": [-2794, 1952],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_xesh_squad_commander",
+          "name": "Xesh Squad Commander",
+          "coord": [-3884, -231],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_brig_stomper_war_master",
+          "name": "Brig Stomper War Master",
+          "coord": [535, 1012],
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_zakxon_gewchi",
+          "name": "Zakxon Gewchi",
+          "coord": [-1575, 789],
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_legendary_wampa",
+          "name": "Legendary Wampa",
+          "coord": [-746, 65],
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_trevor_kirieleison",
+          "name": "Tre'vor Kirieleison",
+          "coord": [-1044, 485],
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_x39_r32",
+          "name": "X39-R32",
+          "coord": [-691, 9],
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "interior": "map_hub2_int_white_maw_mining"
+        },
+        {
+          "id": "expert_republic_kazianna_alvamma",
+          "name": "Kazianna Alvamma",
+          "coord": [1172, -952],
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_frostclaws_lair",
+          "name": "Frostclaw's Lair",
+          "coord": [-3154, 11],
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "interior": "map_hub2_red_int_ice_cave_a"
+        },
+        {
+          "id": "expert_republic_ujookus_lair",
+          "name": "Ujooku's Lair",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
         }
       ]
     }

@@ -1,8 +1,16 @@
 const map = L.map("map", {
   crs: L.CRS.Simple,
-  zoomControl: false
+  zoomControl: false,
+  minZoom: -1
 });
+map.attributionControl.setPrefix(
+  '<a href="https://leafletjs.com" title="A JavaScript library for interactive maps">Leaflet</a>'
+);
+map.attributionControl.addAttribution(
+  '<span class="attribution-broadsword" title="Maps have been taken directly from the game">Broadsword</span>'
+);
 L.control.zoom({ position: "bottomright" }).addTo(map);
+enableFixedWheelZoom(map);
 map.createPane("contentPane");
 map.getPane("contentPane").style.zIndex = 650;
 
@@ -18,17 +26,54 @@ const state = {
   originalMapnotesText: "",
   activeTab: "regions",
   filter: "",
+  listFilter: "all",
   selected: null,
-  activeLevel: 0,
-  worldMapDisplay: "always",
+  selectedMaps: new Set(),
+  activeView: "outdoor",
   overlays: [],
   mapnoteMarkers: [],
   highlight: null,
   dirty: false,
-  levelControl: null,
   undoStack: [],
   savedSnapshot: ""
 };
+
+function enableFixedWheelZoom(mapInstance) {
+  mapInstance.scrollWheelZoom.disable();
+
+  let wheelTimer = null;
+  let wheelDelta = 0;
+  let wheelEvent = null;
+
+  L.DomEvent.on(mapInstance.getContainer(), "wheel", (event) => {
+    const delta = L.DomEvent.getWheelDelta(event);
+    L.DomEvent.preventDefault(event);
+    L.DomEvent.stopPropagation(event);
+    if (!delta) {
+      return;
+    }
+
+    wheelDelta = delta;
+    wheelEvent = event;
+    if (wheelTimer !== null) {
+      return;
+    }
+
+    wheelTimer = window.setTimeout(() => {
+      wheelTimer = null;
+      const zoom = mapInstance.getZoom();
+      const nextZoom = Math.max(
+        mapInstance.getMinZoom(),
+        Math.min(mapInstance.getMaxZoom(), zoom + (wheelDelta > 0 ? 1 : -1))
+      );
+      wheelDelta = 0;
+      if (nextZoom === zoom || !wheelEvent) {
+        return;
+      }
+      mapInstance.setZoomAround(mapInstance.mouseEventToContainerPoint(wheelEvent), nextZoom);
+    }, mapInstance.options.wheelDebounceTime || 40);
+  });
+}
 
 function toLeafletBounds(bounds) {
   const [[minX, minY], [maxX, maxY]] = bounds;
@@ -46,6 +91,13 @@ function escapeHtml(value) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#39;");
+}
+
+function interiorIdFor(mapName) {
+  return String(mapName || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "_")
+    .replace(/^_|_$/g, "") || "interior";
 }
 
 function setStatus(message) {
@@ -80,6 +132,13 @@ function pendingZoneSettingsDiffer() {
   if (Number.isFinite(threshold) && Number(state.zoneData.region_zoom_threshold ?? 0) !== threshold) {
     return true;
   }
+  const linkThreshold = Number(document.getElementById("linkZoomThresholdInput").value);
+  if (
+    Number.isFinite(linkThreshold) &&
+    Number(state.zoneData.link_zoom_threshold ?? state.zoneData.region_zoom_threshold ?? 0) !== linkThreshold
+  ) {
+    return true;
+  }
   const defaultZoom = readDefaultZoomInput();
   const currentDefault = Number(state.zoneData.default_zoom);
   if (defaultZoom.empty) {
@@ -97,12 +156,17 @@ function applyZoneSettingsFromInputs() {
   if (Number.isFinite(threshold)) {
     state.zoneData.region_zoom_threshold = threshold;
   }
+  const linkThreshold = Number(document.getElementById("linkZoomThresholdInput").value);
+  if (Number.isFinite(linkThreshold)) {
+    state.zoneData.link_zoom_threshold = linkThreshold;
+  }
   const defaultZoom = readDefaultZoomInput();
   if (defaultZoom.empty) {
     delete state.zoneData.default_zoom;
   } else if (defaultZoom.value !== null) {
     state.zoneData.default_zoom = defaultZoom.value;
   }
+  syncWorldMapRoles();
 }
 
 function refreshDirtyState() {
@@ -123,7 +187,8 @@ function pushUndo() {
     zoneData: structuredClone(state.zoneData),
     mapnotes: structuredClone(state.mapnotes),
     selected: state.selected ? { ...state.selected } : null,
-    activeLevel: state.activeLevel
+    selectedMaps: Array.from(state.selectedMaps),
+    activeView: state.activeView
   });
   if (state.undoStack.length > 100) {
     state.undoStack.shift();
@@ -147,7 +212,8 @@ function undoLastChange() {
   state.zoneData = previous.zoneData;
   state.mapnotes = previous.mapnotes;
   state.selected = previous.selected;
-  state.activeLevel = previous.activeLevel;
+  state.selectedMaps = new Set(previous.selectedMaps || []);
+  state.activeView = previous.activeView || "outdoor";
   restoreEditorView();
 }
 
@@ -157,6 +223,50 @@ function isTypingTarget(target) {
   }
   const tag = target.tagName;
   return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || target.isContentEditable;
+}
+
+function currentMaps() {
+  return Array.isArray(state.zoneData?.maps) ? state.zoneData.maps : [];
+}
+
+function mapView(mapDef) {
+  if (mapDef?.role === "interior" && mapDef.interior) {
+    return String(mapDef.interior);
+  }
+  return "outdoor";
+}
+
+function availableViews() {
+  const views = ["outdoor"];
+  const seen = new Set(views);
+  for (const mapDef of currentMaps()) {
+    if (mapDef.role === "interior" && mapDef.interior && !seen.has(mapDef.interior)) {
+      seen.add(mapDef.interior);
+      views.push(mapDef.interior);
+    }
+  }
+  return views;
+}
+
+function syncWorldMapRoles() {
+  const worldMap = state.zoneData?.world_map || null;
+  for (const mapDef of currentMaps()) {
+    if (worldMap && mapDef.name === worldMap) {
+      mapDef.role = "world";
+      mapDef.interior = null;
+    } else if (mapDef.role === "world") {
+      mapDef.role = "outdoor";
+      mapDef.interior = null;
+    }
+  }
+}
+
+function isUnpairedLink(note) {
+  return (note.type === "maplink" || note.type === "elevator") && !note.target_view;
+}
+
+function isMissingInterior(mapDef) {
+  return mapDef.role === "interior" && !mapDef.interior;
 }
 
 function removeSelectedItem() {
@@ -173,6 +283,7 @@ function removeSelectedItem() {
       state.zoneData.world_map = null;
     }
     state.zoneData.maps.splice(state.selected.index, 1);
+    state.selectedMaps.delete(state.selected.index);
   } else {
     if (!state.mapnotes[state.selected.index]) {
       return;
@@ -182,30 +293,6 @@ function removeSelectedItem() {
   }
   state.selected = null;
   restoreEditorView();
-}
-
-function currentMaps() {
-  return Array.isArray(state.zoneData?.maps) ? state.zoneData.maps : [];
-}
-
-function availableLevels() {
-  const levels = new Set();
-  for (const mapDef of currentMaps()) {
-    if (mapDef.name === state.zoneData.world_map) {
-      continue;
-    }
-    levels.add(Number(mapDef.level || 0));
-  }
-  for (const note of state.mapnotes) {
-    levels.add(Number(note.level || 0));
-    if (Number.isFinite(Number(note.target_level))) {
-      levels.add(Number(note.target_level));
-    }
-  }
-  if (levels.size === 0) {
-    levels.add(0);
-  }
-  return Array.from(levels).sort((a, b) => a - b);
 }
 
 function createMapnoteIcon(type, angleDeg, selected) {
@@ -234,17 +321,6 @@ function clearMapLayers() {
   state.mapnoteMarkers = [];
 }
 
-function hasWorldMap() {
-  return Boolean(state.zoneData?.world_map);
-}
-
-function inViewerWorldMode() {
-  if (!hasWorldMap() || state.worldMapDisplay !== "viewer" || !state.zoneData) {
-    return false;
-  }
-  return map.getZoom() <= Number(state.zoneData.region_zoom_threshold ?? 0);
-}
-
 function setLayerVisible(layer, shouldShow) {
   if (shouldShow) {
     if (!map.hasLayer(layer)) {
@@ -255,46 +331,27 @@ function setLayerVisible(layer, shouldShow) {
   }
 }
 
-function updateEditorVisibility() {
-  const viewerWorldMode = inViewerWorldMode();
-  const alwaysOn = hasWorldMap() && state.worldMapDisplay === "always";
-  const followViewer = hasWorldMap() && state.worldMapDisplay === "viewer";
+function outdoorMaps() {
+  return currentMaps().filter((mapDef) => mapDef.role === "outdoor" && mapDef.hidden !== true);
+}
 
+function updateEditorVisibility() {
+  const outdoorMapsPresent = outdoorMaps().length > 0;
   for (const overlay of state.overlays) {
-    const level = Number(overlay.mapDef.level || 0);
-    let shouldShow;
-    if (overlay.isWorld) {
-      shouldShow = alwaysOn || viewerWorldMode;
-      overlay.layer.setOpacity(alwaysOn && !viewerWorldMode ? 0.45 : 1);
-    } else if (followViewer) {
-      shouldShow = !viewerWorldMode && level === state.activeLevel;
+    const role = overlay.mapDef.role || "outdoor";
+    let shouldShow = false;
+    if (state.activeView === "outdoor") {
+      shouldShow = role === "outdoor" || (role === "world" && !outdoorMapsPresent);
     } else {
-      shouldShow = level === state.activeLevel;
+      shouldShow = role === "interior" && overlay.mapDef.interior === state.activeView;
     }
-    setLayerVisible(overlay.layer, shouldShow);
+    setLayerVisible(overlay.layer, shouldShow && overlay.mapDef.hidden !== true);
   }
 
   for (const entry of state.mapnoteMarkers) {
     const note = state.mapnotes[entry.index];
-    if (!note) {
-      setLayerVisible(entry.marker, false);
-      continue;
-    }
-    const level = Number(note.level || 0);
-    let shouldShow;
-    if (state.worldMapDisplay === "viewer" && viewerWorldMode) {
-      shouldShow = String(note.type || "") === "quicktravel";
-    } else {
-      shouldShow = level === state.activeLevel;
-    }
+    const shouldShow = Boolean(note) && String(note.view || "outdoor") === state.activeView;
     setLayerVisible(entry.marker, shouldShow);
-  }
-
-  if (state.levelControl) {
-    const container = state.levelControl.getContainer();
-    if (container) {
-      container.style.display = viewerWorldMode ? "none" : "";
-    }
   }
 }
 
@@ -304,19 +361,16 @@ function renderMap() {
     return;
   }
 
-  const worldMapName = state.zoneData.world_map || "";
   let combinedBounds = null;
-
   for (const mapDef of currentMaps()) {
-    const isWorld = worldMapName && mapDef.name === worldMapName;
     const bounds = toLeafletBounds(mapDef.bounds);
     const imageUrl = `assets/${state.zoneSlug}/${String(mapDef.image || "").replace(/^\/+/, "")}`;
     const overlay = L.imageOverlay(imageUrl, bounds, {
       opacity: 1,
       interactive: false
     });
-    overlay.setZIndex(isWorld ? 200 : 1000 + Number(mapDef.draw_priority || 0));
-    state.overlays.push({ mapDef, layer: overlay, bounds, isWorld });
+    overlay.setZIndex(mapDef.role === "world" ? 200 : 1000 + Number(mapDef.draw_priority || 0));
+    state.overlays.push({ mapDef, layer: overlay, bounds });
 
     if (!combinedBounds) {
       combinedBounds = L.latLngBounds(bounds.getSouthWest(), bounds.getNorthEast());
@@ -342,7 +396,21 @@ function renderMap() {
   });
 
   if (combinedBounds && !map._loadedOnce) {
-    map.fitBounds(combinedBounds, { padding: [20, 20] });
+    const outdoorPresent = outdoorMaps().length > 0;
+    let previewBounds = null;
+    for (const overlay of state.overlays) {
+      const role = overlay.mapDef.role || "outdoor";
+      const include = outdoorPresent ? role === "outdoor" : role === "world" || role === "outdoor";
+      if (!include || overlay.mapDef.hidden === true) {
+        continue;
+      }
+      if (!previewBounds) {
+        previewBounds = L.latLngBounds(overlay.bounds.getSouthWest(), overlay.bounds.getNorthEast());
+      } else {
+        previewBounds.extend(overlay.bounds);
+      }
+    }
+    map.fitBounds(previewBounds || combinedBounds, { padding: [20, 20] });
     map.setMaxBounds(combinedBounds.pad(0.5));
     const defaultZoom = Number(state.zoneData.default_zoom);
     if (Number.isFinite(defaultZoom)) {
@@ -353,8 +421,6 @@ function renderMap() {
 
   updateEditorVisibility();
   updateHighlight();
-  updateLevelControl();
-  updateEditorVisibility();
 }
 
 function updateHighlight() {
@@ -377,47 +443,24 @@ function updateHighlight() {
   }).addTo(map);
 }
 
-function updateLevelControl() {
-  if (state.levelControl) {
-    map.removeControl(state.levelControl);
-    state.levelControl = null;
-  }
-  const levels = availableLevels();
-  if (!levels.includes(state.activeLevel)) {
-    state.activeLevel = levels.includes(0) ? 0 : levels[0];
-  }
-
-  const LevelControl = L.Control.extend({
-    options: { position: "topleft" },
-    onAdd() {
-      const container = L.DomUtil.create("div", "level-switcher");
-      container.id = "editorLevelControl";
-      const rows = [...levels]
-        .sort((a, b) => b - a)
-        .map((level) => {
-          const activeClass = level === state.activeLevel ? "is-active" : "";
-          return `<button type="button" class="level-btn ${activeClass}" data-level="${level}">${level}</button>`;
-        })
-        .join("");
-      container.innerHTML = `<div class="level-switcher-panel">${rows}</div>`;
-      L.DomEvent.disableClickPropagation(container);
-      container.querySelectorAll(".level-btn").forEach((button) => {
-        button.addEventListener("click", () => {
-          state.activeLevel = Number(button.dataset.level);
-          renderMap();
-          renderList();
-        });
-      });
-      return container;
-    }
-  });
-  state.levelControl = new LevelControl();
-  map.addControl(state.levelControl);
-}
-
 function matchesFilter(text) {
   const filter = state.filter.trim().toLowerCase();
   return !filter || String(text).toLowerCase().includes(filter);
+}
+
+function renderViewSelect() {
+  const select = document.getElementById("viewSelect");
+  const views = availableViews();
+  if (!views.includes(state.activeView)) {
+    state.activeView = "outdoor";
+  }
+  select.innerHTML = views
+    .map((view) => {
+      const selected = view === state.activeView ? " selected" : "";
+      const label = view === "outdoor" ? "Outdoor" : view;
+      return `<option value="${escapeHtml(view)}"${selected}>${escapeHtml(label)}</option>`;
+    })
+    .join("");
 }
 
 function renderList() {
@@ -426,13 +469,24 @@ function renderList() {
     const rows = currentMaps()
       .map((mapDef, index) => ({ mapDef, index }))
       .filter(({ mapDef }) => matchesFilter(mapDef.name))
+      .filter(({ mapDef }) => state.listFilter !== "missing-interior" || isMissingInterior(mapDef) || (mapDef.role === "interior" && !mapDef.interior))
       .map(({ mapDef, index }) => {
         const selected = state.selected?.kind === "region" && state.selected.index === index;
         const world = mapDef.name === state.zoneData.world_map ? " · world map" : "";
+        const interior = mapDef.role === "interior" ? ` · ${mapDef.interior || "no interior"}` : "";
+        const checked = state.selectedMaps.has(index) ? " checked" : "";
+        const checkbox = mapDef.role === "interior"
+          ? `<input type="checkbox" class="map-select" data-index="${index}"${checked} />`
+          : `<span></span>`;
         return `
           <button type="button" class="item-row${selected ? " is-selected" : ""}" data-kind="region" data-index="${index}">
-            <span class="item-name">${escapeHtml(mapDef.name)}</span>
-            <span class="item-meta">layer ${Number(mapDef.level || 0)} · draw ${Number(mapDef.draw_priority || 0)}${world}</span>
+            <span class="item-row-main">
+              ${checkbox}
+              <span>
+                <span class="item-name">${escapeHtml(mapDef.name)}</span>
+                <span class="item-meta">${escapeHtml(mapDef.role || "outdoor")}${interior}${world}</span>
+              </span>
+            </span>
           </button>
         `;
       })
@@ -441,18 +495,18 @@ function renderList() {
   } else {
     const rows = state.mapnotes
       .map((note, index) => ({ note, index }))
-      .filter(({ note }) => matchesFilter(`${note.display_name || ""} ${note.name || ""} ${note.type || ""} ${note.faction || ""}`))
+      .filter(({ note }) => matchesFilter(`${note.display_name || ""} ${note.name || ""} ${note.type || ""} ${note.faction || ""} ${note.view || ""} ${note.target_view || ""}`))
+      .filter(({ note }) => state.listFilter !== "unpaired" || isUnpairedLink(note))
       .map(({ note, index }) => {
         const selected = state.selected?.kind === "mapnote" && state.selected.index === index;
-        const target = Number.isFinite(Number(note.target_level))
-          ? ` · to ${Number(note.target_level)}`
-          : "";
+        const target = note.target_view ? ` · to ${note.target_view}` : "";
+        const unpaired = isUnpairedLink(note) ? " · unpaired" : "";
         const faction = note.faction ? ` · ${note.faction}` : "";
         const venture = note.venture === true ? " · venture" : "";
         return `
           <button type="button" class="item-row${selected ? " is-selected" : ""}" data-kind="mapnote" data-index="${index}">
             <span class="item-name">${escapeHtml(note.display_name || note.name || "Mapnote")}</span>
-            <span class="item-meta">${escapeHtml(note.type || "maplink")} · layer ${Number(note.level || 0)}${target}${escapeHtml(faction)}${venture}</span>
+            <span class="item-meta">${escapeHtml(note.type || "maplink")} · ${escapeHtml(note.view || "outdoor")}${escapeHtml(target)}${unpaired}${escapeHtml(faction)}${venture}</span>
           </button>
         `;
       })
@@ -461,14 +515,29 @@ function renderList() {
   }
 
   list.querySelectorAll(".item-row[data-kind]").forEach((row) => {
-    row.addEventListener("click", () => {
+    row.addEventListener("click", (event) => {
+      if (event.target.classList.contains("map-select")) {
+        return;
+      }
       selectItem(row.dataset.kind, Number(row.dataset.index));
+    });
+  });
+  list.querySelectorAll(".map-select").forEach((checkbox) => {
+    checkbox.addEventListener("click", (event) => {
+      event.stopPropagation();
+    });
+    checkbox.addEventListener("change", (event) => {
+      const index = Number(event.currentTarget.dataset.index);
+      if (event.currentTarget.checked) {
+        state.selectedMaps.add(index);
+      } else {
+        state.selectedMaps.delete(index);
+      }
     });
   });
 }
 
-function levelOptions(selectedValue, includeBlank) {
-  const levels = availableLevels();
+function viewOptions(selectedValue, includeBlank) {
   const selected = selectedValue === "" || selectedValue === null || selectedValue === undefined
     ? ""
     : String(selectedValue);
@@ -476,12 +545,13 @@ function levelOptions(selectedValue, includeBlank) {
   if (includeBlank) {
     options.push(`<option value=""${selected === "" ? " selected" : ""}>None</option>`);
   }
-  const values = new Set(levels.map(String));
+  const values = new Set(availableViews());
   if (selected !== "" && !values.has(selected)) {
     values.add(selected);
   }
-  for (const value of Array.from(values).sort((a, b) => Number(a) - Number(b))) {
-    options.push(`<option value="${value}"${value === selected ? " selected" : ""}>${value}</option>`);
+  for (const value of values) {
+    const label = value === "outdoor" ? "Outdoor" : value;
+    options.push(`<option value="${escapeHtml(value)}"${value === selected ? " selected" : ""}>${escapeHtml(label)}</option>`);
   }
   return options.join("");
 }
@@ -505,42 +575,96 @@ function renderInspector() {
       <h2>Region</h2>
       <div class="item-name">${escapeHtml(mapDef.name)}</div>
       <label class="field">
-        <span>Layer</span>
-        <input id="regionLevelInput" type="number" step="1" value="${Number(mapDef.level || 0)}" />
+        <span>Role</span>
+        <select id="regionRoleSelect">
+          <option value="world"${mapDef.role === "world" ? " selected" : ""}>World</option>
+          <option value="outdoor"${mapDef.role === "outdoor" ? " selected" : ""}>Outdoor</option>
+          <option value="interior"${mapDef.role === "interior" ? " selected" : ""}>Interior</option>
+        </select>
       </label>
       <label class="field">
-        <span>Draw order</span>
-        <input id="regionDrawInput" type="number" step="1" value="${Number(mapDef.draw_priority || 0)}" />
+        <span>Interior</span>
+        <input id="regionInteriorInput" type="text" value="${escapeHtml(mapDef.interior || "")}" ${mapDef.role === "interior" ? "" : "disabled"} />
       </label>
       <div class="inspector-actions">
         <button type="button" class="secondary-btn" id="setWorldBtn">${isWorld ? "World map" : "Set as world map"}</button>
+        <button type="button" class="secondary-btn" id="splitInteriorBtn">Split to own interior</button>
         <button type="button" class="danger-btn" id="removeRegionBtn">Remove region</button>
       </div>
     `;
-    document.getElementById("regionLevelInput").addEventListener("change", (event) => {
+    document.getElementById("regionRoleSelect").addEventListener("change", (event) => {
       pushUndo();
-      mapDef.level = Number.parseInt(event.currentTarget.value, 10) || 0;
-      state.activeLevel = mapDef.level;
+      const role = event.currentTarget.value;
+      mapDef.role = role;
+      if (role === "world") {
+        state.zoneData.world_map = mapDef.name;
+        mapDef.interior = null;
+        syncWorldMapRoles();
+      } else if (role === "outdoor") {
+        if (state.zoneData.world_map === mapDef.name) {
+          state.zoneData.world_map = null;
+        }
+        mapDef.interior = null;
+      } else {
+        if (state.zoneData.world_map === mapDef.name) {
+          state.zoneData.world_map = null;
+        }
+        mapDef.interior = mapDef.interior || interiorIdFor(mapDef.name);
+      }
+      state.activeView = mapView(mapDef);
       markDirty();
       renderWorldMapSelect();
+      renderViewSelect();
       renderList();
       renderMap();
+      renderInspector();
     });
-    document.getElementById("regionDrawInput").addEventListener("change", (event) => {
+    document.getElementById("regionInteriorInput").addEventListener("change", (event) => {
       pushUndo();
-      mapDef.draw_priority = Number.parseInt(event.currentTarget.value, 10) || 0;
+      const value = event.currentTarget.value.trim();
+      mapDef.interior = value || interiorIdFor(mapDef.name);
+      mapDef.role = "interior";
+      state.activeView = mapDef.interior;
       markDirty();
+      renderViewSelect();
       renderList();
       renderMap();
     });
     document.getElementById("setWorldBtn").addEventListener("click", () => {
       pushUndo();
       state.zoneData.world_map = mapDef.name;
+      syncWorldMapRoles();
       markDirty();
       renderWorldMapSelect();
+      renderViewSelect();
       renderList();
       renderMap();
       renderInspector();
+    });
+    document.getElementById("splitInteriorBtn").addEventListener("click", () => {
+      if (mapDef.role !== "interior") {
+        setStatus("Only interior maps can be split.");
+        return;
+      }
+      pushUndo();
+      const oldInterior = mapDef.interior;
+      const nextInterior = interiorIdFor(mapDef.name);
+      mapDef.interior = nextInterior;
+      const bounds = toLeafletBounds(mapDef.bounds);
+      for (const note of state.mapnotes) {
+        if (String(note.view || "") !== String(oldInterior || "")) {
+          continue;
+        }
+        if (!Array.isArray(note.position) || note.position.length < 2) {
+          continue;
+        }
+        if (bounds.contains(mapnotePositionToLatLng(note.position))) {
+          note.view = nextInterior;
+        }
+      }
+      state.activeView = nextInterior;
+      markDirty();
+      restoreEditorView();
     });
     document.getElementById("removeRegionBtn").addEventListener("click", () => {
       if (!window.confirm(`Remove region "${mapDef.name}" from zone.json?`)) {
@@ -563,14 +687,14 @@ function renderInspector() {
     <div class="item-name">${escapeHtml(note.display_name || note.name || "Mapnote")}</div>
     <div class="item-meta">${escapeHtml(note.type || "maplink")}${note.faction ? ` · ${escapeHtml(note.faction)}` : ""}${note.venture === true ? " · venture" : ""}</div>
     <label class="field">
-      <span>Layer</span>
-      <input id="noteLevelInput" type="number" step="1" value="${Number(note.level || 0)}" />
+      <span>View</span>
+      <select id="noteViewSelect">${viewOptions(note.view || "outdoor", false)}</select>
     </label>
     ${
       canLink
         ? `<label class="field">
-            <span>Link to layer</span>
-            <select id="noteTargetSelect">${levelOptions(note.target_level, true)}</select>
+            <span>Target view</span>
+            <select id="noteTargetSelect">${viewOptions(note.target_view, true)}</select>
           </label>`
         : ""
     }
@@ -578,10 +702,12 @@ function renderInspector() {
       <button type="button" class="danger-btn" id="removeNoteBtn">Remove mapnote</button>
     </div>
   `;
-  document.getElementById("noteLevelInput").addEventListener("change", (event) => {
+  document.getElementById("noteViewSelect").addEventListener("change", (event) => {
     pushUndo();
-    note.level = Number.parseInt(event.currentTarget.value, 10) || 0;
+    note.view = event.currentTarget.value || "outdoor";
+    state.activeView = note.view;
     markDirty();
+    renderViewSelect();
     renderList();
     renderMap();
   });
@@ -591,9 +717,10 @@ function renderInspector() {
       pushUndo();
       const value = event.currentTarget.value;
       if (value === "") {
-        delete note.target_level;
+        delete note.target_view;
+        delete note.target_position;
       } else {
-        note.target_level = Number.parseInt(value, 10);
+        note.target_view = value;
       }
       markDirty();
       renderList();
@@ -611,22 +738,63 @@ function selectItem(kind, index) {
   state.selected = { kind, index };
   if (kind === "region") {
     const mapDef = currentMaps()[index];
-    if (mapDef && mapDef.name !== state.zoneData.world_map) {
-      state.activeLevel = Number(mapDef.level || 0);
-    }
     if (mapDef) {
+      state.activeView = mapView(mapDef);
       map.fitBounds(toLeafletBounds(mapDef.bounds), { padding: [40, 40], maxZoom: 4 });
     }
   } else {
     const note = state.mapnotes[index];
     if (note) {
-      state.activeLevel = Number(note.level || 0);
+      state.activeView = String(note.view || "outdoor");
       map.panTo(mapnotePositionToLatLng(note.position));
     }
   }
+  renderViewSelect();
   renderList();
   renderInspector();
   renderMap();
+}
+
+function mergeSelectedInteriors() {
+  const indexes = Array.from(state.selectedMaps).filter((index) => currentMaps()[index]?.role === "interior");
+  if (indexes.length < 2) {
+    setStatus("Select at least two interior maps to merge.");
+    return;
+  }
+  const maps = indexes.map((index) => currentMaps()[index]);
+  const oldIds = new Set(maps.map((mapDef) => mapDef.interior).filter(Boolean));
+  const nextInterior = maps[0].interior || interiorIdFor(maps[0].name);
+  const deleteConnecting = window.confirm(
+    "Merge these interiors? Connecting notes between them can be deleted next."
+  );
+  if (!deleteConnecting && !window.confirm("Merge without deleting connecting notes?")) {
+    return;
+  }
+  const removeNotes = deleteConnecting
+    ? window.confirm("Delete notes that only connect the merged interiors?")
+    : false;
+  pushUndo();
+  for (const mapDef of maps) {
+    mapDef.role = "interior";
+    mapDef.interior = nextInterior;
+  }
+  for (const note of state.mapnotes) {
+    if (oldIds.has(note.view)) {
+      note.view = nextInterior;
+    }
+    if (oldIds.has(note.target_view)) {
+      note.target_view = nextInterior;
+    }
+  }
+  if (removeNotes) {
+    state.mapnotes = state.mapnotes.filter(
+      (note) => !(note.view === nextInterior && note.target_view === nextInterior)
+    );
+  }
+  state.selectedMaps = new Set();
+  state.selected = null;
+  state.activeView = nextInterior;
+  restoreEditorView();
 }
 
 function renderWorldMapSelect() {
@@ -642,8 +810,12 @@ function renderWorldMapSelect() {
 
 function renderZoneSettings() {
   renderWorldMapSelect();
+  renderViewSelect();
   document.getElementById("zoomThresholdInput").value = String(
     Number(state.zoneData?.region_zoom_threshold ?? 0)
+  );
+  document.getElementById("linkZoomThresholdInput").value = String(
+    Number(state.zoneData?.link_zoom_threshold ?? state.zoneData?.region_zoom_threshold ?? 0)
   );
   const defaultZoom = Number(state.zoneData?.default_zoom);
   document.getElementById("defaultZoomInput").value = Number.isFinite(defaultZoom)
@@ -744,8 +916,13 @@ async function loadZone(slug) {
   if (!Array.isArray(state.mapnotes)) {
     state.mapnotes = [];
   }
+  if (state.zoneData.link_zoom_threshold === undefined) {
+    state.zoneData.link_zoom_threshold = Number(state.zoneData.region_zoom_threshold ?? 0);
+  }
+  syncWorldMapRoles();
   state.selected = null;
-  state.activeLevel = 0;
+  state.selectedMaps = new Set();
+  state.activeView = "outdoor";
   state.dirty = false;
   state.undoStack = [];
   state.savedSnapshot = currentSnapshot();
@@ -769,6 +946,7 @@ function bindUi() {
   document.getElementById("worldMapSelect").addEventListener("change", (event) => {
     pushUndo();
     state.zoneData.world_map = event.currentTarget.value || null;
+    syncWorldMapRoles();
     markDirty();
     renderList();
     renderMap();
@@ -781,11 +959,14 @@ function bindUi() {
     pushUndo();
     state.zoneData.region_zoom_threshold = Number(event.currentTarget.value);
     markDirty();
-    updateEditorVisibility();
   });
-  document.getElementById("worldMapDisplaySelect").addEventListener("change", (event) => {
-    state.worldMapDisplay = event.currentTarget.value === "viewer" ? "viewer" : "always";
-    updateEditorVisibility();
+  document.getElementById("linkZoomThresholdInput").addEventListener("input", () => {
+    refreshDirtyState();
+  });
+  document.getElementById("linkZoomThresholdInput").addEventListener("change", (event) => {
+    pushUndo();
+    state.zoneData.link_zoom_threshold = Number(event.currentTarget.value);
+    markDirty();
   });
   document.getElementById("defaultZoomInput").addEventListener("input", () => {
     refreshDirtyState();
@@ -806,9 +987,20 @@ function bindUi() {
     document.getElementById("defaultZoomInput").value = String(state.zoneData.default_zoom);
     markDirty();
   });
+  document.getElementById("viewSelect").addEventListener("change", (event) => {
+    state.activeView = event.currentTarget.value || "outdoor";
+    renderMap();
+  });
   document.getElementById("filterInput").addEventListener("input", (event) => {
     state.filter = event.currentTarget.value;
     renderList();
+  });
+  document.getElementById("listFilterSelect").addEventListener("change", (event) => {
+    state.listFilter = event.currentTarget.value;
+    renderList();
+  });
+  document.getElementById("mergeInteriorsBtn").addEventListener("click", () => {
+    mergeSelectedInteriors();
   });
   document.querySelectorAll(".tab-btn").forEach((button) => {
     button.addEventListener("click", () => {
@@ -822,12 +1014,9 @@ function bindUi() {
   document.getElementById("saveBtn").addEventListener("click", () => {
     saveChanges();
   });
-  map.on("zoomend", () => {
-    updateEditorVisibility();
-  });
   map.on("click", (event) => {
     const hits = state.overlays
-      .filter((overlay) => !overlay.isWorld && map.hasLayer(overlay.layer) && overlay.bounds.contains(event.latlng))
+      .filter((overlay) => map.hasLayer(overlay.layer) && overlay.bounds.contains(event.latlng))
       .sort((a, b) => Number(b.mapDef.draw_priority || 0) - Number(a.mapDef.draw_priority || 0));
     if (hits[0]) {
       const index = currentMaps().indexOf(hits[0].mapDef);

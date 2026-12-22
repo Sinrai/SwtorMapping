@@ -1,0 +1,743 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "master_suz_anz",
+          "name": "Master Suz-Anz",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1320,
+            -1737
+          ]
+        },
+        {
+          "id": "nigh_kris",
+          "name": "Nigh Kris",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2856,
+            -2737
+          ],
+          "interior": "map_hesk_estate_guest_house"
+        },
+        {
+          "id": "j_virgo_n_yen",
+          "name": "J'virgo N'yen",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2856,
+            -2737
+          ],
+          "interior": "map_hesk_estate_guest_house"
+        },
+        {
+          "id": "cc_121",
+          "name": "CC-121",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            3710,
+            1939
+          ]
+        },
+        {
+          "id": "bilinguis",
+          "name": "Bilinguis",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            4105,
+            -151
+          ]
+        },
+        {
+          "id": "tumble_weed",
+          "name": "Tumble Weed",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1277,
+            2284
+          ]
+        },
+        {
+          "id": "ka_pkar",
+          "name": "Ka'pkar",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2248,
+            2900
+          ]
+        },
+        {
+          "id": "rg_l8r",
+          "name": "RG-L8R",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3955,
+            -1943
+          ]
+        },
+        {
+          "id": "grim_tooth",
+          "name": "Grim Tooth",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1047,
+            4440
+          ]
+        },
+        {
+          "id": "l_raak",
+          "name": "L'raak",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -759,
+            2481
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "subteroth",
+          "name": "Subteroth",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "pterathki",
+          "name": "Pterathki",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "isotope_5_droids",
+          "name": "Isotope-5 Droids",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "underwalker",
+          "name": "Underwalker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "exoboar",
+          "name": "Exoboar",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "vrake",
+          "name": "Vrake",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "yara",
+          "name": "Yara",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "makrin_creeper",
+          "name": "Makrin Creeper",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "barbed_ginx",
+          "name": "Barbed Ginx",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "mining_on_makeb",
+          "name": "Mining on Makeb",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -838,
+            2121
+          ],
+          "interior": "map_communications_bunker_33"
+        },
+        {
+          "id": "isotope_5",
+          "name": "Isotope-5",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "disaster_on_makeb",
+          "name": "Disaster on Makeb",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_ark",
+          "name": "The Ark",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "history_of_makeb",
+          "name": "History of Makeb",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3275,
+            -75
+          ]
+        },
+        {
+          "id": "state_of_the_war_imperial_retrenchment",
+          "name": "State of the War: Imperial Retrenchment",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "gravity_hooks",
+          "name": "Gravity Hooks",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3291,
+            -125
+          ]
+        },
+        {
+          "id": "atmosphere_of_makeb",
+          "name": "Atmosphere of Makeb",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3283,
+            -135
+          ],
+          "interior": "map_gravity_hook_7_service_level"
+        },
+        {
+          "id": "the_hutt_cartel_alliance",
+          "name": "The Hutt Cartel Alliance",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_hutt_conquest_of_makeb",
+          "name": "The Hutt Conquest of Makeb",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3180,
+            -2440
+          ]
+        },
+        {
+          "id": "makeb_s_mysterious_survival",
+          "name": "Makeb's Mysterious Survival",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "alien_initiatives",
+          "name": "Alien Initiatives",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "operational_briefing_makeb_strike_team",
+          "name": "Operational Briefing: Makeb Strike Team",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "expert_imperial_master_suz_anz",
+          "name": "Master Suz-Anz",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1320,
+            -1737
+          ]
+        },
+        {
+          "id": "expert_republic_master_suz_anz",
+          "name": "Master Suz-Anz",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1320,
+            -1737
+          ]
+        },
+        {
+          "id": "expert_imperial_nigh_kris",
+          "name": "Nigh Kris",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2856,
+            -2737
+          ],
+          "interior": "map_hesk_estate_guest_house"
+        },
+        {
+          "id": "expert_republic_nigh_kris",
+          "name": "Nigh Kris",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2856,
+            -2737
+          ],
+          "interior": "map_hesk_estate_guest_house"
+        },
+        {
+          "id": "expert_imperial_j_virgo_n_yen",
+          "name": "J'virgo N'yen",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2856,
+            -2737
+          ],
+          "interior": "map_hesk_estate_guest_house"
+        },
+        {
+          "id": "expert_republic_j_virgo_n_yen",
+          "name": "J'virgo N'yen",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2856,
+            -2737
+          ],
+          "interior": "map_hesk_estate_guest_house"
+        },
+        {
+          "id": "expert_imperial_cc_121",
+          "name": "CC-121",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            3710,
+            1939
+          ]
+        },
+        {
+          "id": "expert_republic_cc_121",
+          "name": "CC-121",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            3710,
+            1939
+          ]
+        },
+        {
+          "id": "expert_imperial_bilinguis",
+          "name": "Bilinguis",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            4105,
+            -151
+          ]
+        },
+        {
+          "id": "expert_republic_bilinguis",
+          "name": "Bilinguis",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            4105,
+            -151
+          ]
+        },
+        {
+          "id": "expert_imperial_tumble_weed",
+          "name": "Tumble Weed",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1277,
+            2284
+          ]
+        },
+        {
+          "id": "expert_republic_tumble_weed",
+          "name": "Tumble Weed",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1277,
+            2284
+          ]
+        },
+        {
+          "id": "expert_imperial_ka_pkar",
+          "name": "Ka'pkar",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2248,
+            2900
+          ]
+        },
+        {
+          "id": "expert_republic_ka_pkar",
+          "name": "Ka'pkar",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2248,
+            2900
+          ]
+        },
+        {
+          "id": "expert_imperial_rg_l8r",
+          "name": "RG-L8R",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -3955,
+            -1943
+          ]
+        },
+        {
+          "id": "expert_republic_rg_l8r",
+          "name": "RG-L8R",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -3955,
+            -1943
+          ]
+        },
+        {
+          "id": "expert_imperial_grim_tooth",
+          "name": "Grim Tooth",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1047,
+            4440
+          ]
+        },
+        {
+          "id": "expert_republic_grim_tooth",
+          "name": "Grim Tooth",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1047,
+            4440
+          ]
+        },
+        {
+          "id": "expert_imperial_l_raak",
+          "name": "L'raak",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -759,
+            2481
+          ]
+        },
+        {
+          "id": "expert_republic_l_raak",
+          "name": "L'raak",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -759,
+            2481
+          ]
+        },
+        {
+          "id": "expert_imperial_ratcatcher_s_chamber_found",
+          "name": "Ratcatcher's Chamber Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -3464,
+            3124
+          ],
+          "interior": "map_gravity_hook_4_docking_ring"
+        },
+        {
+          "id": "expert_imperial_varelo_mesa_supply_solution_found",
+          "name": "Varelo Mesa Supply Solution Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -3562,
+            -284
+          ]
+        },
+        {
+          "id": "expert_republic_communications_terminal_found",
+          "name": "Communications Terminal Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            3839,
+            1443
+          ],
+          "interior": "map_communications_hub"
+        },
+        {
+          "id": "expert_republic_historical_records_discovered",
+          "name": "Historical Records Discovered",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            4664,
+            -159
+          ],
+          "interior": "map_hutt_embassy"
+        }
+      ]
+    }
+  ]
+}

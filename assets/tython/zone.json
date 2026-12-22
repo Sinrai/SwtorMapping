@@ -1,433 +1,335 @@
 {
   "zone_name": "Tython",
   "zone_slug": "tython",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 2,
+  "link_zoom_threshold": 3,
   "world_map": "map_overworld",
   "maps": [
     {
       "name": "map_ancient_shrine",
       "image": "maps/map_ancient_shrine.png",
       "bounds": [
-        [
-          -82.86524963378906,
-          7.138648986816406
-        ],
-        [
-          -60.138946533203125,
-          29.864952087402344
-        ]
+        [-82.86524963378906, 7.138648986816406],
+        [-60.138946533203125, 29.864952087402344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Ancient Shrine"
     },
     {
       "name": "map_forge_knight",
       "image": "maps/map_forge_knight.png",
       "bounds": [
-        [
-          -41.39849853515625,
-          -166.0800018310547
-        ],
-        [
-          -5.321502685546875,
-          -130.0030059814453
-        ]
+        [-41.39849853515625, -166.0800018310547],
+        [-5.321502685546875, -130.0030059814453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Ancient Forge"
     },
     {
       "name": "map_forge_wizard",
       "image": "maps/map_forge_wizard.png",
       "bounds": [
-        [
-          -12.471199035644531,
-          -166.0800018310547
-        ],
-        [
-          28.604598999023438,
-          -125.00419616699219
-        ]
+        [-12.471199035644531, -166.0800018310547],
+        [28.604598999023438, -125.00419616699219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Ancient Forge"
     },
     {
       "name": "map_garage_republic_consular",
       "image": "maps/map_garage_republic_consular.png",
       "bounds": [
-        [
-          -101.01133728027344,
-          -20.472198486328125
-        ],
-        [
-          -88.98326110839844,
-          -8.444120407104492
-        ]
+        [-101.01133728027344, -20.472198486328125],
+        [-88.98326110839844, -8.444120407104492]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_consular",
+      "display_name": "Tython: Republic Orbital Station Jedi Consular Airlock"
     },
     {
       "name": "map_garage_republic_knight",
       "image": "maps/map_garage_republic_knight.png",
       "bounds": [
-        [
-          -111.01183319091797,
-          -20.470308303833008
-        ],
-        [
-          -98.98336029052734,
-          -8.441831588745117
-        ]
+        [-111.01183319091797, -20.470308303833008],
+        [-98.98336029052734, -8.441831588745117]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_knight",
+      "display_name": "Tython: Republic Orbital Station Jedi Knight Airlock"
     },
     {
       "name": "map_garage_republic_lobby",
       "image": "maps/map_garage_republic_lobby.png",
       "bounds": [
-        [
-          -113.05841827392578,
-          -8.05508041381836
-        ],
-        [
-          -86.95528411865234,
-          18.048049926757812
-        ]
+        [-113.05841827392578, -8.05508041381836],
+        [-86.95528411865234, 18.048049926757812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_lobby",
+      "display_name": "Tython: Republic Orbital Station"
     },
     {
       "name": "map_garage_republic_smuggler",
       "image": "maps/map_garage_republic_smuggler.png",
       "bounds": [
-        [
-          -120.42329406738281,
-          -7.397143840789795
-        ],
-        [
-          -108.42741394042969,
-          4.598743915557861
-        ]
+        [-120.42329406738281, -7.397143840789795],
+        [-108.42741394042969, 4.598743915557861]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_smuggler",
+      "display_name": "Tython: Republic Orbital Station Smuggler Airlock"
     },
     {
       "name": "map_garage_republic_trooper",
       "image": "maps/map_garage_republic_trooper.png",
       "bounds": [
-        [
-          -91.5670166015625,
-          -7.39544153213501
-        ],
-        [
-          -79.57614135742188,
-          4.5954413414001465
-        ]
+        [-91.5670166015625, -7.39544153213501],
+        [-79.57614135742188, 4.5954413414001465]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_trooper",
+      "display_name": "Tython: Republic Orbital Station Trooper Airlock"
     },
     {
       "name": "map_int_fleshraider_cave01",
       "image": "maps/map_int_fleshraider_cave01.png",
       "bounds": [
-        [
-          16.91799545288086,
-          -60.418025970458984
-        ],
-        [
-          50.83131790161133,
-          -26.504703521728516
-        ]
+        [16.91799545288086, -60.418025970458984],
+        [50.83131790161133, -26.504703521728516]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_fleshraider_cave01",
+      "display_name": "Flesh Raider Cave"
     },
     {
       "name": "map_int_fleshraider_jkcave01",
       "image": "maps/map_int_fleshraider_jkcave01.png",
       "bounds": [
-        [
-          17.440156936645508,
-          18.293594360351562
-        ],
-        [
-          46.41163635253906,
-          47.26507568359375
-        ]
+        [17.440156936645508, 18.293594360351562],
+        [46.41163635253906, 47.26507568359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_fleshraider_jkcave01",
+      "display_name": "Upper Hollows"
     },
     {
       "name": "map_int_forge_approach_acropolis",
       "image": "maps/map_int_forge_approach_acropolis.png",
       "bounds": [
-        [
-          -17.64150047302246,
-          -100.30282592773438
-        ],
-        [
-          8.734590530395508,
-          -73.92672729492188
-        ]
+        [-17.64150047302246, -100.30282592773438],
+        [8.734590530395508, -73.92672729492188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_forge_approach_acropolis",
+      "display_name": "Ruined Acropolis"
     },
     {
       "name": "map_int_forge_approach_cave01",
       "image": "maps/map_int_forge_approach_cave01.png",
       "bounds": [
-        [
-          -10.652841567993164,
-          -129.25418090820312
-        ],
-        [
-          17.289945602416992,
-          -101.31138610839844
-        ]
+        [-10.652841567993164, -129.25418090820312],
+        [17.289945602416992, -101.31138610839844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_forge_approach_cave01",
+      "display_name": "Forge Entrance"
     },
     {
       "name": "map_int_forge_approach_cave02",
       "image": "maps/map_int_forge_approach_cave02.png",
       "bounds": [
-        [
-          -24.311582565307617,
-          -131.02146911621094
-        ],
-        [
-          -7.788885116577148,
-          -114.49876403808594
-        ]
+        [-24.311582565307617, -131.02146911621094],
+        [-7.788885116577148, -114.49876403808594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_forge_approach_cave02",
+      "display_name": "Forge Entrance"
     },
     {
       "name": "map_int_gnarls_cave01",
       "image": "maps/map_int_gnarls_cave01.png",
       "bounds": [
-        [
-          26.85396957397461,
-          71.30181121826172
-        ],
-        [
-          46.40163040161133,
-          90.8494644165039
-        ]
+        [26.85396957397461, 71.30181121826172],
+        [46.40163040161133, 90.8494644165039]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gnarls_cave01",
+      "display_name": "Gnarls Cavern"
     },
     {
       "name": "map_int_gnarls_retreat",
       "image": "maps/map_int_gnarls_retreat.png",
       "bounds": [
-        [
-          -65.78504943847656,
-          119.1947021484375
-        ],
-        [
-          -50.39069366455078,
-          134.58905029296875
-        ]
+        [-65.78504943847656, 119.1947021484375],
+        [-50.39069366455078, 134.58905029296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gnarls_retreat",
+      "display_name": "Masters' Retreat"
     },
     {
       "name": "map_int_jedi_temple_floor01",
       "image": "maps/map_int_jedi_temple_floor01.png",
       "bounds": [
-        [
-          -52.367958068847656,
-          30.580760955810547
-        ],
-        [
-          -24.8321533203125,
-          58.1165657043457
-        ]
+        [-52.367958068847656, 30.580760955810547],
+        [-24.8321533203125, 58.1165657043457]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jedi_temple_floor01",
+      "display_name": "Jedi Temple"
     },
     {
       "name": "map_int_jedi_temple_floor02",
       "image": "maps/map_int_jedi_temple_floor02.png",
       "bounds": [
-        [
-          -53.660133361816406,
-          30.898727416992188
-        ],
-        [
-          -26.82927703857422,
-          57.729583740234375
-        ]
+        [-53.660133361816406, 30.898727416992188],
+        [-26.82927703857422, 57.729583740234375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jedi_temple_floor02",
+      "display_name": "Jedi Temple Level 2"
     },
     {
       "name": "map_int_kaleth_cave01",
       "image": "maps/map_int_kaleth_cave01.png",
       "bounds": [
-        [
-          -108.54424285888672,
-          -27.855688095092773
-        ],
-        [
-          -75.31107330322266,
-          5.377481460571289
-        ]
+        [-108.54424285888672, -27.855688095092773],
+        [-75.31107330322266, 5.377481460571289]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaleth_cave01",
+      "display_name": "Chamber of Speech"
     },
     {
       "name": "map_int_kaleth_cave02",
       "image": "maps/map_int_kaleth_cave02.png",
       "bounds": [
-        [
-          -50.88106918334961,
-          -37.36526870727539
-        ],
-        [
-          -32.16031265258789,
-          -18.644512176513672
-        ]
+        [-50.88106918334961, -37.36526870727539],
+        [-32.16031265258789, -18.644512176513672]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaleth_cave02",
+      "display_name": "Forsaken Den"
     },
     {
       "name": "map_int_kaleth_jkcave01",
       "image": "maps/map_int_kaleth_jkcave01.png",
       "bounds": [
-        [
-          -60.56212615966797,
-          9.245744705200195
-        ],
-        [
-          -47.285316467285156,
-          22.522558212280273
-        ]
+        [-60.56212615966797, 9.245744705200195],
+        [-47.285316467285156, 22.522558212280273]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaleth_jkcave01",
+      "display_name": "Meditation Tunnel"
     },
     {
       "name": "map_int_lower_hollows",
       "image": "maps/map_int_lower_hollows.png",
       "bounds": [
-        [
-          48.144432067871094,
-          -2.3935632705688477
-        ],
-        [
-          70.8290023803711,
-          20.291004180908203
-        ]
+        [48.144432067871094, -2.3935632705688477],
+        [70.8290023803711, 20.291004180908203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_lower_hollows",
+      "display_name": "Nalen's Camp"
     },
     {
       "name": "map_int_matriarch_building",
       "image": "maps/map_int_matriarch_building.png",
       "bounds": [
-        [
-          9.733894348144531,
-          40.868553161621094
-        ],
-        [
-          14.30523681640625,
-          45.43989562988281
-        ]
+        [9.733894348144531, 40.868553161621094],
+        [14.30523681640625, 45.43989562988281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_matriarch_building",
+      "display_name": "Matriarch's Building"
     },
     {
       "name": "map_int_river_valley_cave01",
       "image": "maps/map_int_river_valley_cave01.png",
       "bounds": [
-        [
-          -19.289691925048828,
-          -50.35929489135742
-        ],
-        [
-          9.591251373291016,
-          -21.478351593017578
-        ]
+        [-19.289691925048828, -50.35929489135742],
+        [9.591251373291016, -21.478351593017578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_river_valley_cave01",
+      "display_name": "Waterfall Cave"
     },
     {
       "name": "map_int_river_valley_mountain_pass",
       "image": "maps/map_int_river_valley_mountain_pass.png",
       "bounds": [
-        [
-          -9.947149276733398,
-          -1.233077049255371
-        ],
-        [
-          0.7206759452819824,
-          9.434747695922852
-        ]
+        [-9.947149276733398, -1.233077049255371],
+        [0.7206759452819824, 9.434747695922852]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_river_valley_mountain_pass",
+      "display_name": "Mountain Pass"
     },
     {
       "name": "map_overworld",
       "image": "maps/map_overworld.png",
       "bounds": [
-        [
-          -159.28341674804688,
-          -116.31221008300781
-        ],
-        [
-          109.05460357666016,
-          152.0258026123047
-        ]
+        [-159.28341674804688, -116.31221008300781],
+        [109.05460357666016, 152.0258026123047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Tython"
     }
-  ]
+  ],
+  "default_zoom": 1
 }

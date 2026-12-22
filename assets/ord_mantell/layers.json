@@ -1,0 +1,284 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "champion_jax_stog",
+          "name": "Champion Jax Stog",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -95,
+            -79
+          ]
+        },
+        {
+          "id": "demolition_chief_vash_taggen",
+          "name": "Demolition Chief Vash Taggen",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -291,
+            -145
+          ]
+        },
+        {
+          "id": "separatist_base_captain",
+          "name": "Separatist Base Captain",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            645,
+            290
+          ]
+        },
+        {
+          "id": "captain_ethen_remak",
+          "name": "Captain Ethen Remak",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            692,
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "gapillian_grazer",
+          "name": "Gapillian Grazer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "razoronn",
+          "name": "Razoronn",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "savrip",
+          "name": "Savrip",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "ruled_by_corruption",
+          "name": "Ruled by Corruption",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "split_by_rebellion",
+          "name": "Split by Rebellion",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "underworld_influences",
+          "name": "Underworld Influences",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "refugees_of_war",
+          "name": "Refugees of War",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            238,
+            -49
+          ],
+          "interior": "map_int_garnik_warehouse_01_floor_01"
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_republic_separatist_stronghold_found_mount_avilatan",
+          "name": "Separatist Stronghold Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            -619,
+            174
+          ],
+          "interior": "map_int_volcano_base_floor_00"
+        },
+        {
+          "id": "classic_republic_separatist_base_mannett_point",
+          "name": "Separatist Base",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            895,
+            282
+          ]
+        },
+        {
+          "id": "expert_republic_demolition_chief_vash_taggen",
+          "name": "Demolition Chief Vash Taggen",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -291,
+            -145
+          ]
+        },
+        {
+          "id": "expert_republic_captain_ethen_remak",
+          "name": "Captain Ethen Remak",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            692,
+            144
+          ]
+        },
+        {
+          "id": "expert_republic_imperial_commander",
+          "name": "Imperial Commander",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -156,
+            -910
+          ]
+        },
+        {
+          "id": "expert_republic_savrip_champion",
+          "name": "Savrip Champion",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -655,
+            -519
+          ]
+        },
+        {
+          "id": "expert_republic_savrip_isle_pinnacle_reached",
+          "name": "Savrip Isle Pinnacle Reached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_security_checkpoint_found",
+          "name": "Security Checkpoint Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            221,
+            152
+          ],
+          "interior": "map_fort_garnik"
+        }
+      ]
+    }
+  ]
+}

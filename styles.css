@@ -104,6 +104,7 @@ body {
   font-weight: 600;
 }
 
+.home-btn,
 .fullscreen-btn {
   background: rgba(32, 32, 36, 0.9);
   color: #f3f3f3;
@@ -116,6 +117,12 @@ body {
   display: block;
   text-align: center;
   border-top: 1px solid #555;
+}
+
+.home-btn:hover,
+.fullscreen-btn:hover {
+  background: #4a4f54;
+  color: #ffffff;
 }
 
 .leaflet-control-zoom a {
@@ -134,8 +141,45 @@ body {
   color: rgba(255, 255, 255, 0.6);
 }
 
-.layer-legend {
-  min-width: 160px;
+.attribution-broadsword {
+  cursor: help;
+}
+
+.layer-panel {
+  min-width: auto;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.layers-btn {
+  display: block;
+  margin-left: auto;
+  appearance: none;
+  border: 0;
+  background: rgba(32, 32, 36, 0.9);
+  color: #f3f3f3;
+  padding: 8px 12px;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.layers-menu {
+  margin-top: 6px;
+  min-width: 190px;
+  background: rgba(32, 32, 36, 0.94);
+  color: #f3f3f3;
+  padding: 8px 10px;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.layers-section + .layers-section {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .legend-row {
@@ -143,10 +187,6 @@ body {
   align-items: center;
   gap: 8px;
   margin: 4px 0;
-}
-
-.legend-toggle {
-  margin: 0;
 }
 
 .legend-swatch {
@@ -159,6 +199,123 @@ body {
 
 .legend-name {
   font-size: 12px;
+}
+
+.poi-icon {
+  background: transparent;
+  border: none;
+}
+
+.poi-icon-overlay,
+.poi-icon-overlay .poi-marker,
+.poi-icon-glow,
+.poi-icon-glow .poi-marker,
+.leaflet-tooltip.marker-label {
+  pointer-events: none;
+}
+
+.poi-icon-glow,
+.poi-icon-glow .poi-marker {
+  overflow: visible;
+}
+
+.poi-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.poi-dot {
+  position: relative;
+  z-index: 2;
+  border-radius: 50%;
+  border: 0;
+  box-sizing: border-box;
+}
+
+.poi-ring {
+  position: relative;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid;
+  box-sizing: border-box;
+  background: transparent;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+.poi-ring-split {
+  border: 0;
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+}
+
+.poi-glow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  filter: blur(4px);
+  opacity: 0.95;
+  z-index: 1;
+}
+
+.poi-glow-bg {
+  width: 24px;
+  height: 24px;
+  filter: blur(5px);
+  opacity: 0.9;
+  z-index: 0;
+}
+
+.poi-glow-bg.republic {
+  background: #fff;
+}
+
+.poi-glow-bg.shared {
+  background: linear-gradient(90deg, transparent 50%, #fff 50%);
+}
+
+.poi-marker:not(.poi-marker-overlay) .poi-glow:not(.poi-glow-bg) {
+  width: 22px;
+  height: 22px;
+  filter: blur(5px);
+  opacity: 1;
+}
+
+.poi-marker-overlay .poi-glow {
+  width: 40px;
+  height: 40px;
+}
+
+.poi-marker-overlay .poi-glow-bg {
+  width: 48px;
+  height: 48px;
+}
+
+.poi-glow.imperial {
+  background: #e74c3c;
+  opacity: 0.72;
+}
+
+.poi-glow.republic {
+  background: #3498db;
+}
+
+.poi-glow.shared {
+  background: linear-gradient(90deg, rgba(231, 76, 60, 0.72) 50%, #3498db 50%);
+}
+
+.poi-marker:not(.poi-marker-overlay) .poi-glow.imperial {
+  width: 20px;
+  height: 20px;
+  filter: blur(4px);
+  opacity: 0.72;
 }
 
 .popup-content {

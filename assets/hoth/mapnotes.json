@@ -4,1784 +4,2019 @@
     "type": "maplink",
     "position": [-337.080413818, -130.003204346],
     "angle": -1.01854,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_green_imperial_room_10_lower.mpn",
-    "type": "maplink",
-    "position": [-284.887207031, 205.787597656],
-    "angle": -89.089203,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_green_imperial_room_10.mpn",
-    "type": "maplink",
-    "position": [-284.656707764, 205.864593506],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_arek_base",
+    "target_position": [-337.113708496, -130.44619751],
+    "display_name": "Aurek Base Command Bunker"
   },
   {
     "name": "to_hub1_green_imperial_room_10.mpn",
     "type": "maplink",
     "position": [-276.960113525, 205.790802002],
     "angle": -89.8144,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_rm_10",
+    "target_position": [-277.484710693, 205.796798706],
+    "display_name": "Chiss Zero Station"
   },
   {
     "name": "to_hub1_republic_storage_facility.mpn",
     "type": "maplink",
     "position": [-350.428588867, -64.1295013428],
     "angle": -90.088402,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_storage_facility",
+    "target_position": [-350.798187256, -64.135597229],
+    "display_name": "Republic Storage Depot AB-119"
   },
   {
     "name": "to_hub1_green_imperial_room_14.mpn",
     "type": "maplink",
     "position": [-153.698394775, 155.377807617],
     "angle": 89.771797,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_rm_14",
+    "target_position": [-153.075302124, 155.387298584],
+    "display_name": "Armageddon Battalion Post"
   },
   {
     "name": "to_hub1_green_imperial_room_4.mpn",
     "type": "maplink",
     "position": [-347.076202393, 74.550201416],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_rm_4",
+    "target_position": [-347.056213379, 75.1831970215],
+    "display_name": "Drift Hills Imperial Outpost Command Center"
   },
   {
     "name": "to_hub1_green_imperial_room_4.mpn",
     "type": "maplink",
     "position": [-336.922485352, 96.0113983154],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_rm_4",
+    "target_position": [-337.612304688, 96.0495986938],
+    "display_name": "Drift Hills Imperial Outpost Command Center"
   },
   {
     "name": "to_hub1_green_imperial_room_6.mpn",
     "type": "maplink",
     "position": [-319.402709961, 131.293197632],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_rm_6",
+    "target_position": [-319.396911621, 131.67640686],
+    "display_name": "Overrun Power Station"
   },
   {
     "name": "to_hub1_green_imperial_room_7.mpn",
     "type": "maplink",
     "position": [-296.389892578, 153.040802002],
     "angle": 89.339798,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_rm_7",
+    "target_position": [-295.736907959, 153.059906006],
+    "display_name": "Expedition Launching Point"
   },
   {
     "name": "to_hub1_green_republic_upper.mpn",
     "type": "maplink",
     "position": [-229.420501709, -39.8837013245],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_int_rep_upper",
+    "target_position": [-229.957901001, -39.8275985718],
+    "display_name": "Crescent Canyon Monitoring Station"
   },
   {
     "name": "to_hub1_green_republic_room_8.mpn",
     "type": "maplink",
     "position": [-225.401596069, -27.9689998627],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_int_rep_room_8",
+    "target_position": [-225.30329895, -27.4297008514],
+    "display_name": "Crescent Canyon Laboratory"
   },
   {
     "name": "to_hub1_green_republic_room_10_upper.mpn",
     "type": "maplink",
     "position": [-275.920501709, -42.8037986755],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_int_rep_rm_10_upper",
+    "target_position": [-275.887390137, -43.1983985901],
+    "display_name": "Crescent Canyon Mine"
   },
   {
     "name": "to_hub1_imperial_cave.mpn",
     "type": "maplink",
     "position": [-204.154602051, 118.103797913],
     "angle": -90.341301,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imp_cave",
+    "target_position": [-204.749694824, 118.098701477],
+    "display_name": "Ice Behemoth Cave"
   },
   {
     "name": "to_hub1_imperial_excavation_site.mpn",
     "type": "maplink",
     "position": [-206.81300354, 175.723403931],
     "angle": -148.727997,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imp_excavation_site",
+    "target_position": [-207.050094604, 176.24420166],
+    "display_name": "Drellik's Excavation Site"
   },
   {
     "name": "to_hub1_mechanical_lab.mpn",
     "type": "maplink",
     "position": [-238.692398071, -80.0933990479],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_mechanical_lab",
+    "target_position": [-238.745605469, -80.7837982178],
+    "display_name": "Abandoned Ortolan Outpost"
   },
   {
     "name": "to_hub1_republic_room_6.mpn",
     "type": "maplink",
     "position": [-201.399093628, -104.796798706],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rep_room_6",
+    "target_position": [-202.114501953, -104.76360321],
+    "display_name": "Outpost Cresh Command Bunker"
   },
   {
     "name": "to_hub1_republic_room_6.mpn",
     "type": "maplink",
     "position": [-208.788101196, -104.800102234],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rep_room_6",
+    "target_position": [-208.308303833, -104.793502808],
+    "display_name": "Outpost Cresh Command Bunker"
   },
   {
     "name": "to_hub1_red_overrun_republic_pow.mpn",
     "type": "maplink",
     "position": [-306.925811768, 59.4781990051],
     "angle": 88.894402,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_red_overrun_rep_pow",
+    "target_position": [-306.12020874, 59.4719009399],
+    "display_name": "Drift Hills Prison Camp"
   },
   {
     "name": "to_hub1_red_wampa_cave.mpn",
     "type": "maplink",
     "position": [-351.781799316, 16.0121002197],
     "angle": -90.4058,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_red_wampa_cave",
+    "target_position": [-352.08190918, 15.9856004715],
+    "display_name": "Ice Claw Wampa Den"
   },
   {
     "name": "to_hub1_talzbase_landing.mpn",
     "type": "maplink",
     "position": [-201.36529541, 97.0093994141],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_int_talzbase_lower",
+    "target_view": "map_hub1_int_talzbase_landing",
+    "target_position": [-201.620803833, 97.0311965942],
+    "display_name": "Frostbite Redoubt"
   },
   {
     "name": "to_hub2_crashed_ship_salvage.mpn",
     "type": "maplink",
     "position": [-116.034698486, -43.5479011536],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_crashed_ship_salvage",
+    "target_position": [-115.522399902, -43.5451011658],
+    "display_name": "Enforcer Salvage Crash Site"
   },
   {
     "name": "to_hub2_green_ortolan_pit_mine.mpn",
     "type": "maplink",
     "position": [-79.5656967163, -97.1248016357],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_green_int_ortolan_pit_mine",
+    "target_position": [-79.174697876, -97.1417999268],
+    "display_name": "Outpost Senth Command Bunker"
   },
   {
     "name": "to_hub2_imperial_inner.mpn",
     "type": "maplink",
     "position": [-85.682800293, 91.9121017456],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_inner",
+    "target_position": [-85.119102478, 91.9686965942],
+    "display_name": "Leth Outpost Command Center"
   },
   {
     "name": "to_hub2_pirate_cave.mpn",
     "type": "maplink",
     "position": [-192.378692627, -82.6647033691],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_pirate_cave",
+    "target_position": [-192.380996704, -83.3477020264],
+    "display_name": "Bala D'ur Slaver Camps"
   },
   {
     "name": "to_hub2_whitemaw_geothermal_plant.mpn",
     "type": "maplink",
     "position": [-101.26260376, 35.2672996521],
     "angle": 178.923004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_white_maw_geothermal_plant",
+    "target_position": [-101.345703125, 35.8266983032],
+    "display_name": "Tromper Crags Geothermal Plant"
   },
   {
     "name": "to_hub2_whitemaw_mining.mpn",
     "type": "maplink",
     "position": [-93.9349975586, 10.3673000336],
     "angle": 88.368698,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_white_maw_mining",
+    "target_position": [-93.2294006348, 10.3599996567],
+    "display_name": "Tromper Crags Mineral Mine"
   },
   {
     "name": "to_hub2_red_ice_cave_a.mpn",
     "type": "maplink",
     "position": [-292.86138916, 1.05320000648],
     "angle": -89.849197,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_red_int_ice_cave_a",
+    "target_position": [-293.289611816, 1.03910005093],
+    "display_name": "Frostclaw's Den"
   },
   {
     "name": "to_hub2_red_ortolan_camp.mpn",
     "type": "maplink",
     "position": [-160.566101074, -1.26900005341],
     "angle": -85.987801,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_red_int_ortolan_camp",
+    "target_position": [-161.047302246, -1.29309999943],
+    "display_name": "Ortolan Expeditionary Camp"
   },
   {
     "name": "to_hub2_red_shared.mpn",
     "type": "maplink",
     "position": [-194.913299561, -11.861700058],
     "angle": -90.183502,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_red_shared",
+    "target_position": [-195.577194214, -11.8275995255],
+    "display_name": "Crescent Cavern"
   },
   {
     "name": "to_hub2_shared_tech_cave.mpn",
     "type": "maplink",
     "position": [-110.345199585, -26.6833992004],
     "angle": 90.277496,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_shared_techcave6",
+    "target_position": [-109.759101868, -26.6615009308],
+    "display_name": "Deference Crash Site"
   },
   {
     "name": "to_hub2_talz_commando_cave.mpn",
     "type": "maplink",
     "position": [-159.836196899, -29.0844993591],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_talz_commando_cave",
+    "target_position": [-159.814697266, -29.4913005829],
+    "display_name": "Talz Commando Cave"
   },
   {
     "name": "to_hub2_pleasureden_caveroom.mpn",
     "type": "maplink",
     "position": [-169.789001465, 43.5887985229],
     "angle": -87.447899,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_pleasureden_caveroom",
+    "target_position": [-170.226303101, 43.5854988098],
+    "display_name": "Shai Tenna's Pleasure Den"
   },
   {
     "name": "to_hub3_white_maw_base_hall.mpn",
     "type": "maplink",
     "position": [-19.5650005341, 105.702903748],
     "angle": 179.511002,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_whitemawbase_hall",
+    "target_position": [-19.5606002808, 106.073799133],
+    "display_name": "Tromper Crags White Maw Base"
   },
   {
     "name": "to_hub3_green_assassin_temple.mpn",
     "type": "maplink",
     "position": [83.1661987305, 7.09749984741],
     "angle": 91.102303,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_assassin_temple",
+    "target_position": [83.706199646, 7.06209993362],
+    "display_name": "Sadow'een Temple Ruins"
   },
   {
     "name": "to_hub3_green_black_market.mpn",
     "type": "maplink",
     "position": [3.27189993858, -7.83260011673],
     "angle": -90.774902,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_black_market",
+    "target_position": [2.79830002785, -7.7810997963],
+    "display_name": "Black Market Compound"
   },
   {
     "name": "to_hub3_green_crashed_ship_salvage.mpn",
     "type": "maplink",
     "position": [-17.6644001007, -46.5736999512],
     "angle": -89.044502,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_int_crashed_ship_salvage",
+    "target_position": [-18.0685997009, -46.5805015564],
+    "display_name": "Storm Fire Crash Site"
   },
   {
     "name": "to_hub3_green_poi_16.mpn",
     "type": "maplink",
     "position": [96.4607009888, -67.4915008545],
     "angle": 92.002502,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_poi16",
+    "target_position": [97.0936965942, -67.5328979492],
+    "display_name": "Monument Cave"
   },
   {
     "name": "to_hub3_sis_outpost.mpn",
     "type": "maplink",
     "position": [90.5178985596, 49.8291015625],
     "angle": 90.379501,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_green_white_maw_pow.mpn",
-    "type": "maplink",
-    "position": [52.4865989685, 4.0314002037],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_green_white_maw_pow_lower.mpn",
-    "type": "maplink",
-    "position": [52.3586997986, 3.92580008507],
-    "angle": 179.701004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_shared_int_sis_outpost",
+    "target_position": [91.1680984497, 49.8759994507],
+    "display_name": "The Vault"
   },
   {
     "name": "to_hub3_room_15.mpn",
     "type": "maplink",
     "position": [8.31169986725, -82.7850036621],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_room_15",
+    "target_position": [8.40489959717, -83.2253036499],
+    "display_name": "Ransacked Scavenger Camp"
   },
   {
     "name": "to_hub3_room_18.mpn",
     "type": "maplink",
     "position": [116.687301636, 54.751701355],
     "angle": 89.102997,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_room18",
+    "target_position": [117.2684021, 54.7164001465],
+    "display_name": "Frostwake Outpost Command Center"
   },
   {
     "name": "to_hub3_red_1_genoharadan_base_a.mpn",
     "type": "maplink",
     "position": [-3.49690008163, 114.517997742],
     "angle": -89.531303,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_imperial_outpost_cave_lower.mpn",
-    "type": "maplink",
-    "position": [-59.9224014282, 26.1303005219],
-    "angle": -89.887497,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_red1_int_genoharadan_base_a",
+    "target_position": [-4.08109998703, 114.528297424],
+    "display_name": "Abandoned Facility"
   },
   {
     "name": "to_hub3_imperial_outpost_cave_upper.mpn",
     "type": "maplink",
     "position": [-45.4071998596, 26.454000473],
     "angle": -89.531799,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_imperial_outpost_cave_upper.mpn",
-    "type": "maplink",
-    "position": [-59.914100647, 26.205499649],
-    "angle": 89.964897,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_impoutpostcave_upper",
+    "target_position": [-45.8138999939, 26.4440994263],
+    "display_name": "Thesh Outpost Command Center"
   },
   {
     "name": "to_hub4_crashed_ship_top.mpn",
     "type": "maplink",
     "position": [193.076507568, 32.1347007751],
     "angle": -179.848007,
-    "level": 0
+    "view": "map_hub4_crashed_ship_int_bottom",
+    "target_view": "map_hub4_crashed_ship_int_top",
+    "target_position": [193.171096802, 32.7132987976],
+    "display_name": "Vehement Sword Wreckage Bow Section"
   },
   {
     "name": "to_hub4_crashed_ship_bottom.mpn",
     "type": "maplink",
     "position": [193.171096802, 32.7132987976],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_crashed_ship_int_top",
+    "target_view": "map_hub4_crashed_ship_int_bottom",
+    "target_position": [193.076507568, 32.1347007751],
+    "display_name": "Vehement Sword Wreckage Aft Section"
   },
   {
     "name": "to_hub4_crashed_ship_bottom.mpn",
     "type": "maplink",
     "position": [196.737197876, 26.8377990723],
     "angle": 179.863998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_crashed_ship_int_bottom",
+    "target_position": [196.686294556, 27.2649002075],
+    "display_name": "Vehement Sword Wreckage Aft Section"
   },
   {
     "name": "to_hub4_green_dreadnought_aft.mpn",
     "type": "maplink",
     "position": [300.874786377, -13.5410003662],
     "angle": 90.357498,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_green_dreadnought_aft",
+    "target_position": [301.133911133, -13.5242004395],
+    "display_name": "Star of Coruscant Aft Section"
   },
   {
     "name": "to_hub4_green_dreadnought_fore.mpn",
     "type": "maplink",
     "position": [300.990386963, 46.5390014648],
     "angle": 89.676804,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_green_dreadnought_fore",
+    "target_position": [301.513214111, 46.529499054],
+    "display_name": "Star of Coruscant Fore Section"
   },
   {
     "name": "to_hub1_green_main_hall.mpn",
     "type": "maplink",
     "position": [-267.560913086, 84.3641967773],
     "angle": -89.785896,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Dorn Base Command Center",
+    "target_view": "map_hub1_green_mainhall",
+    "target_position": [-269.850585938, 84.3432998657]
   },
   {
     "name": "to_hub1_green_main_hall.mpn",
     "type": "maplink",
     "position": [-255.841903687, 84.2912979126],
     "angle": 90.493202,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Dorn Base Command Center",
+    "target_view": "map_hub1_green_mainhall",
+    "target_position": [-269.850585938, 84.3432998657]
   },
   {
     "name": "to_hub3_green_crashed_ship.mpn",
     "type": "maplink",
     "position": [10.0057001114, -29.1168994904],
     "angle": 133.809998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_int_crashed_ship",
+    "target_position": [10.4517002106, -28.664899826],
+    "display_name": "Indignation Salvage Crash Site"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [301.133911133, -13.5242004395],
     "angle": -89.426598,
-    "level": 0
+    "view": "map_hub4_green_dreadnought_aft",
+    "target_view": "outdoor",
+    "target_position": [300.874786377, -13.5410003662],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [301.513214111, 46.529499054],
     "angle": -89.946404,
-    "level": 0
+    "view": "map_hub4_green_dreadnought_fore",
+    "target_view": "outdoor",
+    "target_position": [300.990386963, 46.5390014648],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [117.2684021, 54.7164001465],
     "angle": -90.563797,
-    "level": 0
+    "view": "map_hub3_int_room18",
+    "target_view": "outdoor",
+    "target_position": [116.687301636, 54.751701355],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-79.174697876, -97.1417999268],
     "angle": -90.275398,
-    "level": 0
+    "view": "map_hub2_green_int_ortolan_pit_mine",
+    "target_view": "outdoor",
+    "target_position": [-79.5656967163, -97.1248016357],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [8.40489959717, -83.2253036499],
     "angle": -179.682007,
-    "level": 0
+    "view": "map_hub3_int_room_15",
+    "target_view": "outdoor",
+    "target_position": [8.31169986725, -82.7850036621],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [97.0936965942, -67.5328979492],
     "angle": -90.227798,
-    "level": 0
+    "view": "map_hub3_green_poi16",
+    "target_view": "outdoor",
+    "target_position": [96.4607009888, -67.4915008545],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-18.0685997009, -46.5805015564],
     "angle": 88.874397,
-    "level": 0
+    "view": "map_hub3_green_int_crashed_ship_salvage",
+    "target_view": "outdoor",
+    "target_position": [-17.6644001007, -46.5736999512],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [10.4517002106, -28.664899826],
     "angle": -42.555901,
-    "level": 0
+    "view": "map_hub3_green_int_crashed_ship",
+    "target_view": "outdoor",
+    "target_position": [10.0057001114, -29.1168994904],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [2.79830002785, -7.7810997963],
     "angle": 90.758003,
-    "level": 0
+    "view": "map_hub3_green_black_market",
+    "target_view": "outdoor",
+    "target_position": [3.27189993858, -7.83260011673],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [55.6380996704, -0.938399970531],
     "angle": 88.340202,
-    "level": 0
+    "view": "map_hub3_green_white_maw_pow",
+    "target_view": "outdoor",
+    "target_position": [56.1223983765, -0.947600007057],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [83.706199646, 7.06209993362],
     "angle": -88.397301,
-    "level": 0
+    "view": "map_hub3_green_assassin_temple",
+    "target_view": "outdoor",
+    "target_position": [83.1661987305, 7.09749984741],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [91.1680984497, 49.8759994507],
     "angle": -90.633499,
-    "level": 0
+    "view": "map_hub3_green_shared_int_sis_outpost",
+    "target_view": "outdoor",
+    "target_position": [90.5178985596, 49.8291015625],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [60.8620986938, 76.4033966064],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_green_int_shared_room_10_access",
+    "target_view": "outdoor",
+    "target_position": [60.8643989563, 75.9881973267],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-19.5606002808, 106.073799133],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_whitemawbase_hall",
+    "target_view": "outdoor",
+    "target_position": [-19.5650005341, 105.702903748],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-66.2351989746, 85.5102005005],
     "angle": 89.388199,
-    "level": 0
+    "view": "map_hub2_imp_inner",
+    "target_view": "outdoor",
+    "target_position": [-65.6079025269, 85.508102417],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-45.8138999939, 26.4440994263],
     "angle": 89.790398,
-    "level": 0
+    "view": "map_hub3_int_impoutpostcave_upper",
+    "target_view": "outdoor",
+    "target_position": [-45.4071998596, 26.454000473],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-202.114501953, -104.76360321],
     "angle": 89.818604,
-    "level": 0
+    "view": "map_hub1_int_rep_room_6",
+    "target_view": "outdoor",
+    "target_position": [-201.399093628, -104.796798706],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-115.522399902, -43.5451011658],
     "angle": -89.4851,
-    "level": 0
+    "view": "map_hub2_crashed_ship_salvage",
+    "target_view": "outdoor",
+    "target_position": [-116.034698486, -43.5479011536],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-109.759101868, -26.6615009308],
     "angle": -91.185997,
-    "level": 0
+    "view": "map_hub2_shared_techcave6",
+    "target_view": "outdoor",
+    "target_position": [-110.345199585, -26.6833992004],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-159.814697266, -29.4913005829],
     "angle": 179.063004,
-    "level": 0
+    "view": "map_hub2_talz_commando_cave",
+    "target_view": "outdoor",
+    "target_position": [-159.836196899, -29.0844993591],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-161.047302246, -1.29309999943],
     "angle": 90.641998,
-    "level": 0
+    "view": "map_hub2_red_int_ortolan_camp",
+    "target_view": "outdoor",
+    "target_position": [-160.566101074, -1.26900005341],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-93.2294006348, 10.3599996567],
     "angle": -91.714996,
-    "level": 0
+    "view": "map_hub2_int_white_maw_mining",
+    "target_view": "outdoor",
+    "target_position": [-93.9349975586, 10.3673000336],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-101.345703125, 35.8266983032],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_int_white_maw_geothermal_plant",
+    "target_view": "outdoor",
+    "target_position": [-101.26260376, 35.2672996521],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-170.226303101, 43.5854988098],
     "angle": 89.682701,
-    "level": 0
+    "view": "map_hub2_pleasureden_caveroom",
+    "target_view": "outdoor",
+    "target_position": [-169.789001465, 43.5887985229],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-85.119102478, 91.9686965942],
     "angle": -88.825996,
-    "level": 0
+    "view": "map_hub2_imp_inner",
+    "target_view": "outdoor",
+    "target_position": [-85.682800293, 91.9121017456],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-192.380996704, -83.3477020264],
     "angle": -179.522995,
-    "level": 0
+    "view": "map_hub2_int_pirate_cave",
+    "target_view": "outdoor",
+    "target_position": [-192.378692627, -82.6647033691],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-195.577194214, -11.8275995255],
     "angle": 89.484596,
-    "level": 0
+    "view": "map_hub2_red_shared",
+    "target_view": "outdoor",
+    "target_position": [-194.913299561, -11.861700058],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-269.850585938, 84.3432998657],
     "angle": -90.462898,
-    "level": 0
+    "view": "map_hub1_green_mainhall",
+    "target_view": "outdoor",
+    "target_position": [-267.560913086, 84.3641967773],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-253.507003784, 84.2939987183],
     "angle": 90.334801,
-    "level": 0
+    "view": "map_hub1_green_mainhall",
+    "target_view": "outdoor",
+    "target_position": [-267.560913086, 84.3641967773],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-153.075302124, 155.387298584],
     "angle": -89.462898,
-    "level": 0
+    "view": "map_hub1_green_imp_rm_14",
+    "target_view": "outdoor",
+    "target_position": [-153.698394775, 155.377807617],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-204.749694824, 118.098701477],
     "angle": 90.9468,
-    "level": 0
+    "view": "map_hub1_imp_cave",
+    "target_view": "outdoor",
+    "target_position": [-204.154602051, 118.103797913],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-207.050094604, 176.24420166],
     "angle": 30.642599,
-    "level": 0
+    "view": "map_hub1_imp_excavation_site",
+    "target_view": "outdoor",
+    "target_position": [-206.81300354, 175.723403931],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-337.612304688, 96.0495986938],
     "angle": 89.464302,
-    "level": 0
+    "view": "map_hub1_green_imp_rm_4",
+    "target_view": "outdoor",
+    "target_position": [-336.922485352, 96.0113983154],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-319.396911621, 131.67640686],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_green_imp_rm_6",
+    "target_view": "outdoor",
+    "target_position": [-319.402709961, 131.293197632],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-277.484710693, 205.796798706],
     "angle": 89.950699,
-    "level": 0
+    "view": "map_hub1_green_imp_rm_10",
+    "target_view": "outdoor",
+    "target_position": [-276.960113525, 205.790802002],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-295.736907959, 153.059906006],
     "angle": -90.054604,
-    "level": 0
+    "view": "map_hub1_green_imp_rm_7",
+    "target_view": "outdoor",
+    "target_position": [-296.389892578, 153.040802002],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-347.056213379, 75.1831970215],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_green_imp_rm_4",
+    "target_view": "outdoor",
+    "target_position": [-347.076202393, 74.550201416],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-208.308303833, -104.793502808],
     "angle": -90.336502,
-    "level": 0
+    "view": "map_hub1_int_rep_room_6",
+    "target_view": "outdoor",
+    "target_position": [-208.788101196, -104.800102234],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [122.356399536, -20.9351997375],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_green_int_shared_inner",
+    "target_view": "outdoor",
+    "target_position": [122.365097046, -21.321100235],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [196.686294556, 27.2649002075],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_crashed_ship_int_bottom",
+    "target_view": "outdoor",
+    "target_position": [196.737197876, 26.8377990723],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-229.957901001, -39.8275985718],
     "angle": 91.6586,
-    "level": 0
+    "view": "map_hub1_green_int_rep_upper",
+    "target_view": "outdoor",
+    "target_position": [-229.420501709, -39.8837013245],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-225.30329895, -27.4297008514],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_green_int_rep_room_8",
+    "target_view": "outdoor",
+    "target_position": [-225.401596069, -27.9689998627],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-251.792297363, -117.398803711],
     "angle": -89.695,
-    "level": 0
+    "view": "map_hub1_techcave_3",
+    "target_view": "outdoor",
+    "target_position": [-252.210403442, -117.403900146],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-275.887390137, -43.1983985901],
     "angle": 178.593002,
-    "level": 0
+    "view": "map_hub1_green_int_rep_rm_10_upper",
+    "target_view": "outdoor",
+    "target_position": [-275.920501709, -42.8037986755],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-293.289611816, 1.03910005093],
     "angle": 91.0354,
-    "level": 0
+    "view": "map_hub2_red_int_ice_cave_a",
+    "target_view": "outdoor",
+    "target_position": [-292.86138916, 1.05320000648],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-306.12020874, 59.4719009399],
     "angle": -89.847504,
-    "level": 0
+    "view": "map_hub1_red_overrun_rep_pow",
+    "target_view": "outdoor",
+    "target_position": [-306.925811768, 59.4781990051],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-337.113708496, -130.44619751],
     "angle": -178.860992,
-    "level": 0
+    "view": "map_hub1_arek_base",
+    "target_view": "outdoor",
+    "target_position": [-337.080413818, -130.003204346],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-337.149200439, -126.600097656],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_arek_base",
+    "target_view": "outdoor",
+    "target_position": [-337.080413818, -130.003204346],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [35.2769012451, 36.6367988586],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_green_white_smelting",
+    "target_view": "outdoor",
+    "target_position": [35.2459983826, 36.0746002197],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-350.798187256, -64.135597229],
     "angle": 89.573097,
-    "level": 0
+    "view": "map_hub1_rep_storage_facility",
+    "target_view": "outdoor",
+    "target_position": [-350.428588867, -64.1295013428],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-352.08190918, 15.9856004715],
     "angle": 90.358704,
-    "level": 0
+    "view": "map_hub1_red_wampa_cave",
+    "target_view": "outdoor",
+    "target_position": [-351.781799316, 16.0121002197],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-4.08109998703, 114.528297424],
     "angle": 90.077599,
-    "level": 0
+    "view": "map_hub3_red1_int_genoharadan_base_a",
+    "target_view": "outdoor",
+    "target_position": [-3.49690008163, 114.517997742],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-242.613098145, 175.533401489],
     "angle": -179.975006,
-    "level": 0
+    "view": "map_hub1_green_imp_whitemaw_stronghold",
+    "target_view": "outdoor",
+    "target_position": [-242.584701538, 175.95300293],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_green_imperial_whitemaw_stronghold.mpn",
     "type": "maplink",
     "position": [-242.584701538, 175.95300293],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_green_imp_whitemaw_stronghold",
+    "target_position": [-242.613098145, 175.533401489],
+    "display_name": "Drift Hills Stronghold"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-238.745605469, -80.7837982178],
     "angle": -179.225006,
-    "level": 0
+    "view": "map_hub1_int_mechanical_lab",
+    "target_view": "outdoor",
+    "target_position": [-238.692398071, -80.0933990479],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub1_talzbase_lower.mpn",
     "type": "maplink",
     "position": [-201.620803833, 97.0311965942],
     "angle": 89.839203,
-    "level": 0
+    "view": "map_hub1_int_talzbase_landing",
+    "target_view": "map_hub1_int_talzbase_lower",
+    "target_position": [-201.36529541, 97.0093994141],
+    "display_name": "Frostbite Redoubt Level 2"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-218.55090332, 103.358100891],
     "angle": -90.039803,
-    "level": 0
+    "view": "map_hub1_int_talzbase_landing",
+    "target_view": "outdoor",
+    "target_position": [-219.058197021, 103.380401611],
+    "display_name": "Icefall Plains"
   },
   {
     "name": "to_hub1_talzbase_landing.mpn",
     "type": "maplink",
     "position": [-219.058197021, 103.380401611],
     "angle": 89.330002,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_talzbase_landing",
+    "target_position": [-218.55090332, 103.358100891],
+    "display_name": "Frostbite Redoubt"
   },
   {
     "name": "to_hub2_imperial_inner.mpn",
     "type": "maplink",
     "position": [-65.6079025269, 85.508102417],
     "angle": -89.508102,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_inner",
+    "target_position": [-66.2351989746, 85.5102005005],
+    "display_name": "Leth Outpost Command Center"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [255.219497681, -70.3195037842],
     "angle": 179.936005,
-    "level": 0
+    "view": "map_hub4_red2_int_loramarr_vault",
+    "target_view": "outdoor",
+    "target_position": [255.211700439, -69.7695007324],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub4_red_2_loramarr_vault.mpn",
     "type": "maplink",
     "position": [255.211700439, -69.7695007324],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_int_loramarr_vault",
+    "target_position": [255.219497681, -70.3195037842],
+    "display_name": "Loramarr"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [252.67199707, 62.8121986389],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_red1_null_cannon_cave",
+    "target_view": "outdoor",
+    "target_position": [252.655105591, 62.4542999268],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub4_red_2_lord_koth_cave.mpn",
     "type": "maplink",
     "position": [-291.162414551, -35.9009017944],
     "angle": -91.487999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_int_lord_koth_cave",
+    "target_position": [-291.795196533, -35.923500061],
+    "display_name": "Sith Training Ground"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-291.795196533, -35.923500061],
     "angle": 89.2864,
-    "level": 0
+    "view": "map_hub4_red2_int_lord_koth_cave",
+    "target_view": "outdoor",
+    "target_position": [-291.162414551, -35.9009017944],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub5_sith_cave.mpn",
     "type": "maplink",
     "position": [-233.020095825, 76.2857971191],
     "angle": -179.054001,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub5_sith_cave",
+    "target_position": [-233.010192871, 76.8759994507],
+    "display_name": "Jagged Plains Cavern"
   },
   {
     "name": "to_hub3_ice_palace_crypt.mpn",
     "type": "maplink",
     "position": [40.401599884, 9.65900039673],
     "angle": 89.669197,
-    "level": 0
+    "view": "map_hub3_ice_palace",
+    "target_view": "map_hub3_ice_palace_crypt",
+    "target_position": [41.1861000061, 9.65330028534],
+    "display_name": "Chilling Death Spire Crypt"
   },
   {
     "name": "to_hub3_ice_palace.mpn",
     "type": "maplink",
     "position": [41.1861000061, 9.65330028534],
     "angle": -89.651299,
-    "level": 0
+    "view": "map_hub3_ice_palace_crypt",
+    "target_view": "map_hub3_ice_palace",
+    "target_position": [40.401599884, 9.65900039673],
+    "display_name": "Chilling Death Spire"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [21.8971996307, -14.2354001999],
     "angle": -63.254101,
-    "level": 0
+    "view": "map_hub3_ice_palace",
+    "target_view": "outdoor",
+    "target_position": [21.3603992462, -14.5489997864],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3_ice_palace.mpn",
     "type": "maplink",
     "position": [21.3603992462, -14.5489997864],
     "angle": 123.25,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_ice_palace",
+    "target_position": [21.8971996307, -14.2354001999],
+    "display_name": "Chilling Death Spire"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-219.007598877, -125.467498779],
     "angle": 179.223007,
-    "level": 0
+    "view": "map_hub1_int_rep_room_4",
+    "target_view": "outdoor",
+    "target_position": [-218.982299805, -124.87789917],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub1_green_republic_room_4.mpn",
     "type": "maplink",
     "position": [-218.982299805, -124.87789917],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rep_room_4",
+    "target_position": [-219.007598877, -125.467498779],
+    "display_name": "Sergeant Yuun's Workshop"
   },
   {
     "name": "to_hub1_techcave_03.mpn",
     "type": "maplink",
     "position": [-252.210403442, -117.403900146],
     "angle": 88.262604,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_techcave_3",
+    "target_position": [-251.792297363, -117.398803711],
+    "display_name": "Crescent Canyon Tech Depot"
   },
   {
     "name": "to_hub1_techcave_03_lab_elevator.mpn",
     "type": "maplink",
     "position": [-219.136306763, -49.7458992004],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_techcave_3_lab_elevator",
+    "target_position": [-219.143798828, -50.1940994263],
+    "display_name": "Crescent Canyon Research Station"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-219.143798828, -50.1940994263],
     "angle": -179.977997,
-    "level": 0
+    "view": "map_hub1_techcave_3_lab_elevator",
+    "target_view": "outdoor",
+    "target_position": [-219.136306763, -49.7458992004],
+    "display_name": "Whiterock Wastes"
   },
   {
     "name": "to_hub3_green_shared_inner.mpn",
     "type": "maplink",
     "position": [122.365097046, -21.321100235],
     "angle": -179.746002,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_int_shared_inner",
+    "target_position": [122.356399536, -20.9351997375],
+    "display_name": "Outpost Zerek Command Bunker"
   },
   {
     "name": "to_hub4_coldstone_canyon.mpn",
     "type": "maplink",
     "position": [347.559509277, 193.575805664],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_green_shared_poi21_int",
+    "target_view": "map_hub4_green_coldstone_canyon",
+    "target_position": [347.537811279, 192.853500366],
+    "display_name": "Coldstone Canyon"
   },
   {
     "name": "to_hub4_poi_21.mpn",
     "type": "maplink",
     "position": [347.537811279, 192.853500366],
     "angle": -179.990005,
-    "level": 0
+    "view": "map_hub4_green_coldstone_canyon",
+    "target_view": "map_hub4_green_shared_poi21_int",
+    "target_position": [347.559509277, 193.575805664],
+    "display_name": "White Maw Convocation"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-403.458099365, -9.98849964142],
     "angle": -179.923004,
-    "level": 0
+    "view": "map_hub5_republic_hangar",
+    "target_view": "outdoor",
+    "target_position": [-403.454101563, -9.36260032654],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub5_republic_hangar.mpn",
     "type": "maplink",
     "position": [-403.454101563, -9.36260032654],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub5_republic_hangar",
+    "target_position": [-403.458099365, -9.98849964142],
+    "display_name": "Drift Hills Republic Hangar"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-46.1318016052, 8.27460002899],
     "angle": 90.129402,
-    "level": 0
+    "view": "map_hub3_agent_wampa_cave",
+    "target_view": "outdoor",
+    "target_position": [-45.7771987915, 8.27910041809],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3_agent_wampa.mpn",
     "type": "maplink",
     "position": [-45.7771987915, 8.27910041809],
     "angle": -89.494598,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_agent_wampa_cave",
+    "target_position": [-46.1318016052, 8.27460002899],
+    "display_name": "The Bone Pits"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-179.367294312, -107.924697876],
     "angle": -89.273903,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_ice_spine_lab.mpn",
-    "type": "maplink",
-    "position": [60.7804985046, 90.7108001709],
-    "angle": 179.557007,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_aft.mpn",
-    "type": "maplink",
-    "position": [320.297912598, -19.5471992493],
-    "angle": 179.720001,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_warrior.mpn",
-    "type": "maplink",
-    "position": [320.290313721, -18.8206996918],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_consular",
+    "target_view": "outdoor",
+    "target_position": [-175.840194702, -107.886497498],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub4_green_dreadnought_bounty.mpn",
     "type": "maplink",
     "position": [322.894287109, -17.5223007202],
     "angle": 90.490402,
-    "level": 0
+    "view": "map_hub4_green_dreadnought_aft",
+    "target_view": "map_hub4_green_dreadnought_bounty",
+    "target_position": [323.227294922, -17.5270996094],
+    "display_name": "Star of Coruscant Command Center"
   },
   {
     "name": "to_hub4_green_dreadnought_aft.mpn",
     "type": "maplink",
     "position": [323.227294922, -17.5270996094],
     "angle": -89.2164,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_aft.mpn",
-    "type": "maplink",
-    "position": [327.467407227, -10.4748001099],
-    "angle": -90.825798,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_agent.mpn",
-    "type": "maplink",
-    "position": [327.131500244, -10.4542999268],
-    "angle": 89.497498,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_aft.mpn",
-    "type": "maplink",
-    "position": [325.822814941, -8.73840045929],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_inquisitor.mpn",
-    "type": "maplink",
-    "position": [325.808288574, -9.20829963684],
-    "angle": -179.867004,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_fore.mpn",
-    "type": "maplink",
-    "position": [318.269500732, 40.327999115],
-    "angle": -179.800995,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_consular.mpn",
-    "type": "maplink",
-    "position": [318.246185303, 41.0503005981],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_fore.mpn",
-    "type": "maplink",
-    "position": [318.308288574, 52.8637008667],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_trooper.mpn",
-    "type": "maplink",
-    "position": [318.292297363, 52.3468017578],
-    "angle": 179.656006,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_fore.mpn",
-    "type": "maplink",
-    "position": [327.285614014, 42.2186012268],
-    "angle": 179.949005,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_smuggler.mpn",
-    "type": "maplink",
-    "position": [327.274291992, 42.9295005798],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_fore.mpn",
-    "type": "maplink",
-    "position": [327.298309326, 50.6731987],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_green_dreadnought_knight.mpn",
-    "type": "maplink",
-    "position": [327.296203613, 50.2532997131],
-    "angle": -179.449005,
-    "level": 0
+    "view": "map_hub4_green_dreadnought_bounty",
+    "target_view": "map_hub4_green_dreadnought_aft",
+    "target_position": [322.894287109, -17.5223007202],
+    "display_name": "Star of Coruscant Aft Section"
   },
   {
     "name": "to_hub3_crashed_ship.mpn",
     "type": "maplink",
     "position": [50.9949989319, -84.2900009155],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_crashed_ship",
+    "target_position": [51.0965995789, -84.8653030396],
+    "display_name": "Ambria's Fury"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [51.0965995789, -84.8653030396],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub3_int_crashed_ship",
+    "target_view": "outdoor",
+    "target_position": [50.9949989319, -84.2900009155],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub2_pleasureden_wampa_cave.mpn",
     "type": "maplink",
     "position": [-179.29649353, 43.3512001038],
     "angle": -179.509003,
-    "level": 0
+    "view": "map_hub2_pleasureden_caveroom",
+    "target_view": "map_hub2_pleasureden_wampa_cave",
+    "target_position": [-179.362701416, 43.7893981934],
+    "display_name": "Shai Tenna's Pleasure Den Wampa Cave"
   },
   {
     "name": "to_hub2_pleasureden_caveroom.mpn",
     "type": "maplink",
     "position": [-179.362701416, 43.7893981934],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_pleasureden_wampa_cave",
+    "target_view": "map_hub2_pleasureden_caveroom",
+    "target_position": [-179.29649353, 43.3512001038],
+    "display_name": "Shai Tenna's Pleasure Den"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-180.882202148, 65.1001968384],
     "angle": 90.079102,
-    "level": 0
+    "view": "map_hub2_pleasureden_wampa_cave",
+    "target_view": "outdoor",
+    "target_position": [-116.034698486, -43.5479011536],
+    "display_name": "Highmount Ridge"
   },
   {
     "name": "to_hub3_red_2_poi_a4.mpn",
     "type": "maplink",
     "position": [105.375801086, -103.284896851],
     "angle": 161.048004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_red2_poi_a4",
+    "target_position": [105.580497742, -102.550498962],
+    "display_name": "Terror Brigade Compound Access Tunnels"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [105.580497742, -102.550498962],
     "angle": -18.258301,
-    "level": 0
+    "view": "map_hub3_red2_poi_a4",
+    "target_view": "outdoor",
+    "target_position": [105.375801086, -103.284896851],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [111.509002686, -86.3423995972],
     "angle": 158.721191,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_whitemaw_geothermal_plant.mpn",
-    "type": "maplink",
-    "position": [-73.8102035522, 61.4142990112],
-    "angle": -90.290802,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_whitemaw_geothermal_bounty.mpn",
-    "type": "maplink",
-    "position": [-74.1345977783, 61.3996009827],
-    "angle": 89.940598,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_whitemaw_geothermal_consular.mpn",
-    "type": "maplink",
-    "position": [-86.8805007935, 61.2900009155],
-    "angle": -88.9086,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_whitemaw_geothermal_plant.mpn",
-    "type": "maplink",
-    "position": [-87.1305007935, 61.2846984863],
-    "angle": 90.573196,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_whitemaw_geothermal_plant.mpn",
-    "type": "maplink",
-    "position": [-70.6145019531, 39.0396995544],
-    "angle": -90.561096,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_whitemaw_geothermal_world.mpn",
-    "type": "maplink",
-    "position": [-70.9691009521, 39.0539016724],
-    "angle": 89.814903,
-    "level": 0
+    "view": "map_hub3_red2_poi_a4",
+    "target_view": "outdoor",
+    "target_position": [105.375801086, -103.284896851],
+    "display_name": "Glacial Fissure"
   },
   {
     "name": "to_hub3_green_white_maw_pow.mpn",
     "type": "maplink",
     "position": [56.1223983765, -0.947600007057],
     "angle": -90.3116,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_white_maw_pow",
+    "target_position": [55.6380996704, -0.938399970531],
+    "display_name": "Firefrost Reactor Facility"
   },
   {
     "name": "to_hub4_green_dreadnought_fore_upper.mpn",
     "type": "maplink",
     "position": [328.633605957, 46.5007019043],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub4_green_dreadnought_fore",
+    "target_view": "map_hub4_green_dreadnought_fore_upper",
+    "target_position": [328.724487305, 46.4836006165],
+    "display_name": "Star of Coruscant Fore Catwalks"
   },
   {
     "name": "wnkdest_world_imp_coldstone_canyon_2.mpn",
     "type": "elevator",
     "position": [335.26739502, 180.568496704],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_green_coldstone_canyon",
+    "target_view": "outdoor",
+    "target_position": [217.527999878, -2.21909999847],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "wnkdest_world_imp_coldstone_canyon_2_starship_graveyard.mpn",
     "type": "elevator",
     "position": [217.527999878, -2.21909999847],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_green_coldstone_canyon",
+    "target_position": [335.26739502, 180.568496704],
+    "display_name": "Coldstone Canyon"
   },
   {
     "name": "to_hub4_green_dreadnought_fore.mpn",
     "type": "maplink",
     "position": [328.724487305, 46.4836006165],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub4_green_dreadnought_fore_upper",
+    "target_view": "map_hub4_green_dreadnought_fore",
+    "target_position": [328.633605957, 46.5007019043],
+    "display_name": "Star of Coruscant Fore Section"
   },
   {
     "name": "to_hub4_red_1_null_cannon_cave.mpn",
     "type": "maplink",
     "position": [252.655105591, 62.4542999268],
     "angle": 179.498993,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-311.187103271, -49.7556991577],
-    "angle": 23.361799,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-310.89440918, -50.5224990845],
-    "angle": -161.367004,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-345.208892822, 83.3426971436],
-    "angle": -179.363007,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-345.230285645, 83.6343002319],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_green_white_smelting.mpn",
-    "type": "maplink",
-    "position": [28.896900177, 48.3348007202],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red1_null_cannon_cave",
+    "target_position": [252.67199707, 62.8121986389],
+    "display_name": "Null Cannon Installation"
   },
   {
     "name": "to_hub3_green_white_smelting.mpn",
     "type": "maplink",
     "position": [35.2459983826, 36.0746002197],
     "angle": 179.766998,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_green_white_smelting_lower.mpn",
-    "type": "maplink",
-    "position": [28.8600006104, 48.186000824],
-    "angle": 179.619995,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_green_shared_room_10_access.mpn",
-    "type": "maplink",
-    "position": [60.8168983459, 90.6544036865],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_white_smelting",
+    "target_position": [35.2769012451, 36.6367988586],
+    "display_name": "Firefrost Lavaworks"
   },
   {
     "name": "to_hub3_green_shared_room_10_access.mpn",
     "type": "maplink",
     "position": [60.8643989563, 75.9881973267],
     "angle": -179.141006,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_green_int_shared_room_10_access",
+    "target_position": [60.8620986938, 76.4033966064],
+    "display_name": "Ice Spine Lab Access"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-233.010192871, 76.8759994507],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_hidden_submap_taxi_aurek.mpn",
-    "type": "maplink",
-    "position": [-328.702606201, -135.418701172],
-    "angle": -89.964302,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_hidden.mpn",
-    "type": "maplink",
-    "position": [-328.963592529, -135.421707153],
-    "angle": 90.492798,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_hidden_submap_taxi_cresh.mpn",
-    "type": "maplink",
-    "position": [-222.617996216, -112.822097778],
-    "angle": -178.789993,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_hidden.mpn",
-    "type": "maplink",
-    "position": [-222.619094849, -112.54650116],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden_submap_taxi_drifthills_republic.mpn",
-    "type": "maplink",
-    "position": [-312.247192383, -26.3967990875],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden.mpn",
-    "type": "maplink",
-    "position": [-312.248901367, -26.6217002869],
-    "angle": 179.990997,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden_submap_taxi_jagged_republic.mpn",
-    "type": "maplink",
-    "position": [-271.2059021, 33.1599006653],
-    "angle": 90.062599,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden.mpn",
-    "type": "maplink",
-    "position": [-270.967498779, 33.1599006653],
-    "angle": -89.705803,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden.mpn",
-    "type": "maplink",
-    "position": [-344.825592041, 70.2640991211],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden_submap_taxi_drifthills_imperial.mpn",
-    "type": "maplink",
-    "position": [-344.826812744, 70.0072021484],
-    "angle": 179.587006,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden.mpn",
-    "type": "maplink",
-    "position": [-221.644195557, 0.466899991035],
-    "angle": -166.100998,
-    "level": 0
-  },
-  {
-    "name": "to_hub5_hidden_submap_taxi_jagged_imperial.mpn",
-    "type": "maplink",
-    "position": [-221.710098267, 0.909900009632],
-    "angle": 15.9233,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_hidden.mpn",
-    "type": "maplink",
-    "position": [-264.773986816, 92.0177001953],
-    "angle": 178.753998,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_hidden_submap_taxi_dorn.mpn",
-    "type": "maplink",
-    "position": [-264.768188477, 92.2702026367],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_hidden.mpn",
-    "type": "maplink",
-    "position": [-225.226593018, 151.175704956],
-    "angle": 179.632004,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_hidden_submap_taxi_forward.mpn",
-    "type": "maplink",
-    "position": [-225.229400635, 151.453598022],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub5_sith_cave",
+    "target_view": "outdoor",
+    "target_position": [-233.020095825, 76.2857971191],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub2_consular.mpn",
     "type": "maplink",
     "position": [-175.840194702, -107.886497498],
     "angle": -90.151703,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Outpost Onith",
+    "target_view": "map_hub2_consular",
+    "target_position": [-179.367294312, -107.924697876]
   },
   {
     "name": "wnkdest_spy_speeder_coldstone_south_starship_graveyard.mpn",
     "type": "elevator",
     "position": [103.811798096, 55.4919013977],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_green_coldstone_canyon_south",
+    "target_position": [348.200408936, 232.993499756],
+    "display_name": "Coldstone Canyon"
   },
   {
     "name": "wnkdest_spy_speeder_coldstone_south.mpn",
     "type": "elevator",
     "position": [348.200408936, 232.993499756],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_green_coldstone_canyon_south",
+    "target_view": "outdoor",
+    "target_position": [103.811798096, 55.4919013977],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "wnkdest_republic_garage_smuggler_lobby.mpn",
     "type": "elevator",
     "position": [-106.168296814, 1.40299999714],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_lobby",
+    "target_view": "map_garage_republic_airlock_smuggler",
+    "target_position": [-108.863998413, 1.41700005531],
+    "display_name": "Hoth: Republic Orbital Station Smuggler Airlock"
   },
   {
     "name": "wnkdest_republic_garage_smuggler.mpn",
     "type": "elevator",
     "position": [-108.863998413, 1.41700005531],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_airlock_smuggler",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [-106.168296814, 1.40299999714],
+    "display_name": "Hoth: Republic Orbital Station"
   },
   {
     "name": "wnkdest_republic_garage_knight_lobby.mpn",
     "type": "elevator",
     "position": [-101.698799133, 7.6578001976],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_lobby",
+    "target_view": "map_garage_republic_airlock_knight",
+    "target_position": [-104.995300293, 8.81869983673],
+    "display_name": "Hoth: Republic Orbital Station Jedi Knight Airlock"
   },
   {
     "name": "wnkdest_republic_garage_knight.mpn",
     "type": "elevator",
     "position": [-104.995300293, 8.81869983673],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_airlock_knight",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [-101.698799133, 7.6578001976],
+    "display_name": "Hoth: Republic Orbital Station"
   },
   {
     "name": "wnkdest_republic_garage_consular_lobby.mpn",
     "type": "elevator",
     "position": [-98.3054962158, 7.71309995651],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_lobby",
+    "target_view": "map_garage_republic_airlock_consular",
+    "target_position": [-94.9928970337, 8.80169963837],
+    "display_name": "Hoth: Republic Orbital Station Jedi Consular Airlock"
   },
   {
     "name": "wnkdest_republic_garage_consular.mpn",
     "type": "elevator",
     "position": [-94.9928970337, 8.80169963837],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_airlock_consular",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [-98.3054962158, 7.71309995651],
+    "display_name": "Hoth: Republic Orbital Station"
   },
   {
     "name": "wnkdest_republic_garage_trooper_lobby.mpn",
     "type": "elevator",
     "position": [-93.8154983521, 1.41199994087],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_lobby",
+    "target_view": "map_garage_republic_airlock_trooper",
+    "target_position": [-91.2238998413, 1.40729999542],
+    "display_name": "Hoth: Republic Orbital Station Trooper Airlock"
   },
   {
     "name": "wnkdest_republic_garage_trooper.mpn",
     "type": "elevator",
     "position": [-91.2238998413, 1.40729999542],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_airlock_trooper",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [-93.8154983521, 1.41199994087],
+    "display_name": "Hoth: Republic Orbital Station"
   },
   {
     "name": "wnkdest_republic_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [-99.8666000366, -13.3870000839],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_lobby",
+    "target_view": "map_hub1_arek_base",
+    "target_position": [-363.118011475, -136.331298828],
+    "display_name": "Aurek Base Command Bunker"
   },
   {
     "name": "wnkdest_republic_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [-363.118011475, -136.331298828],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_arek_base",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [-99.8666000366, -13.3870000839],
+    "display_name": "Hoth: Republic Orbital Station"
   },
   {
     "name": "wnkdest_imperial_garage_warrior_lobby.mpn",
     "type": "elevator",
     "position": [98.2895965576, 7.69430017471],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "map_garage_imperial_airlock_warrior",
+    "target_position": [95.0059967041, 8.86590003967],
+    "display_name": "Hoth: Adamas Space Station Sith Warrior Airlock"
   },
   {
     "name": "wnkdest_imperial_garage_warrior.mpn",
     "type": "elevator",
     "position": [95.0059967041, 8.86590003967],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_airlock_warrior",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [98.2895965576, 7.69430017471],
+    "display_name": "Hoth: Adamas Space Station"
   },
   {
     "name": "wnkdest_imperial_garage_inquisitor_lobby.mpn",
     "type": "elevator",
     "position": [101.695098877, 7.74079990387],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "map_garage_imperial_airlock_inquisitor",
+    "target_position": [105.003997803, 8.76290035248],
+    "display_name": "Hoth: Adamas Space Station Sith Inquisitor Airlock"
   },
   {
     "name": "wnkdest_imperial_garage_inquisitor.mpn",
     "type": "elevator",
     "position": [105.003997803, 8.76290035248],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_airlock_inquisitor",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [101.695098877, 7.74079990387],
+    "display_name": "Hoth: Adamas Space Station"
   },
   {
     "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
     "type": "elevator",
     "position": [106.203102112, 1.40670001507],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "map_garage_imperial_airlock_bounty",
+    "target_position": [108.803901672, 1.40950000286],
+    "display_name": "Hoth: Adamas Space Station Bounty Hunter Airlock"
   },
   {
     "name": "wnkdest_imperial_garage_bounty.mpn",
     "type": "elevator",
     "position": [108.803901672, 1.40950000286],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_airlock_bounty",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [106.203102112, 1.40670001507],
+    "display_name": "Hoth: Adamas Space Station"
   },
   {
     "name": "wnkdest_imperial_garage_agent_lobby.mpn",
     "type": "elevator",
     "position": [93.8259963989, 1.40330004692],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "map_garage_imperial_airlock_agent",
+    "target_position": [91.2221984863, 1.41240000725],
+    "display_name": "Hoth: Adamas Space Station Imperial Agent Airlock"
   },
   {
     "name": "wnkdest_imperial_garage_agent.mpn",
     "type": "elevator",
     "position": [91.2221984863, 1.41240000725],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_airlock_agent",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [93.8259963989, 1.40330004692],
+    "display_name": "Hoth: Adamas Space Station"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [99.6781997681, -12.2290000916],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "map_hub1_green_mainhall",
+    "target_position": [-260.152313232, 69.8087005615],
+    "display_name": "Dorn Base Command Center"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [-260.152313232, 69.8087005615],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_terror_brigade_compound_holdout.mpn",
-    "type": "elevator",
-    "position": [103.444297791, -93.4841003418],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_terror_brigade_compound_access.mpn",
-    "type": "elevator",
-    "position": [104.098602295, -93.8028030396],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_crescent_canyon_mine.mpn",
-    "type": "elevator",
-    "position": [-275.614685059, -55.542301178],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_crescent_canyon_mine_lower.mpn",
-    "type": "elevator",
-    "position": [-276.194793701, -58.9365005493],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_crescent_canyon_research_station_level2.mpn",
-    "type": "elevator",
-    "position": [-214.345397949, -106.593299866],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_crescent_canyon_research_station.mpn",
-    "type": "elevator",
-    "position": [-218.774993896, -54.8816986084],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_green_mainhall",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [99.6781997681, -12.2290000916],
+    "display_name": "Hoth: Adamas Space Station"
   },
   {
     "name": "to_hub5.mpn",
     "type": "maplink",
     "position": [-417.19140625, 28.4538993835],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub5_shield_bunker_interior",
+    "target_view": "outdoor",
+    "target_position": [-233.020095825, 76.2857971191],
+    "display_name": "Clabburn Tundra"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [207.235107422, -58.3740005493],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub4_red2_int_ugnaught_salvage_camp",
+    "target_view": "outdoor",
+    "target_position": [207.240097046, -58.035900116],
+    "display_name": "The Starship Graveyard"
   },
   {
     "name": "to_hub4_red_2_ugnaught_salvage_camp.mpn",
     "type": "maplink",
     "position": [207.240097046, -58.035900116],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps_rep.mpn",
-    "type": "maplink",
-    "position": [-92.7818984985, -91.3932037354],
-    "angle": 45.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_no_minimaps_rep.mpn",
-    "type": "maplink",
-    "position": [-92.3845977783, -91.7855987549],
-    "angle": -135.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps_rep.mpn",
-    "type": "maplink",
-    "position": [100.352096558, -33.8903999329],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_no_minimaps_rep.mpn",
-    "type": "maplink",
-    "position": [99.4489974976, -33.8494987488],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps_imp.mpn",
-    "type": "maplink",
-    "position": [96.1386032104, 37.4127006531],
-    "angle": -45.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps_imp.mpn",
-    "type": "maplink",
-    "position": [81.2316970825, 73.1847000122],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_no_minimaps_imp.mpn",
-    "type": "maplink",
-    "position": [80.8795013428, 73.1486968994],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_no_minimaps_imp.mpn",
-    "type": "maplink",
-    "position": [94.8275985718, 36.1842002869],
-    "angle": 135.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_no_minimaps_imp.mpn",
-    "type": "maplink",
-    "position": [-149.907806396, 96.6601028442],
-    "angle": 45.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_imp_only.mpn",
-    "type": "maplink",
-    "position": [-149.286895752, 95.8514022827],
-    "angle": -135.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spy_dreadnought_shuttle_coldstone.mpn",
-    "type": "elevator",
-    "position": [345.891204834, 231.592102051],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spy_dreadnought_shuttle_star_of_coruscant.mpn",
-    "type": "elevator",
-    "position": [352.741485596, -38.6160011292],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_int_ugnaught_salvage_camp",
+    "target_position": [207.235107422, -58.3740005493],
+    "display_name": "Ugnaught Salvage Camp"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [-242.484695435, 202.592803955],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.imp.bind_points.bind_point_1",
     "display_name": "Glasswater Run",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-161.383102417, 126.848197937],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.imp.bind_points.bind_point_2",
     "display_name": "Frozen Footpath",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [32.2559013367, 21.9223003387],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.imp.bind_points.bind_point_3",
     "display_name": "Chilling Death Spire",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [280.080810547, 6.67999982834],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.imp.bind_points.bind_point_4",
     "display_name": "Star of Coruscant",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [32.4440002441, -43.1767997742],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.rep.bind_points.bind_point_1",
     "display_name": "Graveyard Road",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [17.6693000793, 77.1675033569],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.rep.bind_points.bind_point_2",
     "display_name": "Snow Hills Pass",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [281.330413818, 16.6774997711],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.hoth.rep.bind_points.bind_point_3",
     "display_name": "Star of Coruscant",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
+  },
+  {
+    "name": "taxi_h1_r1_poi01_aurek_base_rep.mpn",
+    "type": "quicktravel",
+    "position": [-329.614807129, -134.817901611],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h1_r1_poi01_aurek_base_rep",
+    "venture": false,
+    "display_name": "Aurek Base Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h2_r1_poi11_outpost_cresh_rep.mpn",
+    "type": "quicktravel",
+    "position": [-222.544799805, -112.013702393],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h2_r1_poi11_outpost_cresh_rep",
+    "venture": false,
+    "display_name": "Outpost Cresh Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h3_r1_poi17_outpost_senth_rep.mpn",
+    "type": "quicktravel",
+    "position": [-87.6605987549, -93.0362014771],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h3_r1_poi17_outpost_senth_rep",
+    "venture": false,
+    "display_name": "Outpost Senth Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h4_r1_poi31_outpost_zerek_rep.mpn",
+    "type": "quicktravel",
+    "position": [124.332298279, -30.0338993073],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h4_r1_poi31_outpost_zerek_rep",
+    "venture": false,
+    "display_name": "Outpost Zerek Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h1_e1_poi02_forward_bunker_emp.mpn",
+    "type": "quicktravel",
+    "position": [-224.911407471, 150.906402588],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h1_e1_poi02_forward_bunker_emp",
+    "venture": false,
+    "display_name": "Forward Bunker Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_e1_poi01_dorn_base_emp.mpn",
+    "type": "quicktravel",
+    "position": [-264.493408203, 91.4257965088],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h1_e1_poi01_dorn_base_emp",
+    "venture": false,
+    "display_name": "Dorn Base Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h2_e1_poi25_leth_outpost_emp.mpn",
+    "type": "quicktravel",
+    "position": [-90.0028991699, 87.7987976074],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h2_e1_poi25_leth_outpost_emp",
+    "venture": false,
+    "display_name": "Leth Outpost Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h3_e1_poi33_thesh_outpost_emp.mpn",
+    "type": "quicktravel",
+    "position": [-39.8788986206, 24.5531005859],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h3_e1_poi33_thesh_outpost_emp",
+    "venture": false,
+    "display_name": "Thesh Outpost Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h4_e1_poi34_frostwake_outpost_emp.mpn",
+    "type": "quicktravel",
+    "position": [104.100601196, 54.7122001648],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h4_e1_poi34_frostwake_outpost_emp",
+    "venture": false,
+    "display_name": "Frostwake Outpost Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h5_s1_poi01_drift_hills_republic_depot_rep.mpn",
+    "type": "quicktravel",
+    "position": [-312.761291504, -27.2451000214],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h5_s1_poi01_drift_hills_republic_depot_rep",
+    "venture": false,
+    "display_name": "Drift Hills Republic Depot Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h5_r1_poi19_jagged_hills_republic_outpost_rep.mpn",
+    "type": "quicktravel",
+    "position": [-270.710998535, 33.3170013428],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h5_r1_poi19_jagged_hills_republic_outpost_rep",
+    "venture": false,
+    "display_name": "Jagged Hills Republic Outpost Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h5_e1_poi20_jagged_hills_imperial_garrison_emp.mpn",
+    "type": "quicktravel",
+    "position": [-221.792694092, -0.104400001466],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h5_e1_poi20_jagged_hills_imperial_garrison_emp",
+    "venture": false,
+    "display_name": "Jagged Hills Imperial Garrison Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h5_s1_poi09_drift_hills_imperial_outpost_emp.mpn",
+    "type": "quicktravel",
+    "position": [-344.608612061, 70.3963012695],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.hoth.taxi.taxi_h5_s1_poi09_drift_hills_imperial_outpost_emp",
+    "venture": false,
+    "display_name": "Drift Hills Imperial Outpost Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "wnkdest_crescent_canyon_research_station_level2.mpn",
+    "type": "elevator",
+    "position": [-214.345397949, -106.593299866],
+    "angle": 0.0,
+    "view": "map_hub1_techcave_3_lower_lab",
+    "target_view": "map_hub1_techcave_3_lab_elevator",
+    "target_position": [-218.774993896, -54.8816986084],
+    "display_name": "Crescent Canyon Research Station"
+  },
+  {
+    "name": "wnkdest_crescent_canyon_research_station.mpn",
+    "type": "elevator",
+    "position": [-218.774993896, -54.8816986084],
+    "angle": 0.0,
+    "view": "map_hub1_techcave_3_lab_elevator",
+    "target_view": "map_hub1_techcave_3_lower_lab",
+    "target_position": [-214.345397949, -106.593299866],
+    "display_name": "Crescent Canyon Research Station Level 2"
+  },
+  {
+    "name": "wnkdest_spy_dreadnought_shuttle_coldstone.mpn",
+    "type": "elevator",
+    "position": [345.891204834, 231.592102051],
+    "angle": 0.0,
+    "view": "map_hub4_green_coldstone_canyon_south",
+    "target_view": "map_hub4_green_dreadnought_aft",
+    "target_position": [352.741485596, -38.6160011292],
+    "display_name": "Star of Coruscant Aft Section"
+  },
+  {
+    "name": "wnkdest_spy_dreadnought_shuttle_star_of_coruscant.mpn",
+    "type": "elevator",
+    "position": [352.741485596, -38.6160011292],
+    "angle": 0.0,
+    "view": "map_hub4_green_dreadnought_aft",
+    "target_view": "map_hub4_green_coldstone_canyon_south",
+    "target_position": [345.891204834, 231.592102051],
+    "display_name": "Coldstone Canyon"
   }
 ]

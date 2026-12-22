@@ -4,560 +4,575 @@
     "type": "maplink",
     "position": [-13.8325004578, 55.1440010071],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_crystal_mine",
+    "target_position": [-14.4575996399, 55.170501709],
+    "display_name": "Relacite Crystal Mines"
   },
   {
     "name": "to_lord_loyat.mpn",
     "type": "maplink",
     "position": [-29.7415008545, 51.1931991577],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_kaleesh_crystal_mines.mpn",
-    "type": "maplink",
-    "position": [-58.4583015442, -59.8148002625],
-    "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_lord_loyat",
+    "target_position": [-29.6725997925, 51.6800003052],
+    "display_name": "Lord Loyat's Stronghold"
   },
   {
     "name": "to_mine.mpn",
     "type": "maplink",
     "position": [19.4286994934, 95.6262969971],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_mine",
+    "target_position": [19.3999996185, 96.5599975586],
+    "display_name": "Mephite Crystal Mines"
   },
   {
     "name": "to_outpost.mpn",
     "type": "maplink",
     "position": [46.0539016724, -40.6212997437],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_republic_base.mpn",
-    "type": "maplink",
-    "position": [69.9587020874, 10.3684997559],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_outpost",
+    "target_position": [46.7999992371, -40.6399993896],
+    "display_name": "Imperial Base Camp"
   },
   {
     "name": "to_temple_escape_tunnel.mpn",
     "type": "maplink",
     "position": [69.0745010376, -36.221698761],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_temple_escape_tunnel",
+    "target_position": [69.8000030518, -36.0541992188],
+    "display_name": "Jedi Temple Escape Tunnel"
   },
   {
     "name": "to_outpost.mpn",
     "type": "maplink",
     "position": [50.5870018005, -37.4376983643],
     "angle": 179.996002,
-    "level": 0
+    "view": "map_outpost_lower",
+    "target_view": "map_outpost",
+    "target_position": [50.5847015381, -37.5606994629],
+    "display_name": "Imperial Base Camp"
   },
   {
     "name": "to_imperial_outpost_lower.mpn",
     "type": "maplink",
     "position": [50.5847015381, -37.5606994629],
     "angle": -179.932007,
-    "level": 0
+    "view": "map_outpost",
+    "target_view": "map_outpost_lower",
+    "target_position": [50.5870018005, -37.4376983643],
+    "display_name": "Imperial Base Camp Lower Level"
   },
   {
     "name": "to_republic_outpost.mpn",
     "type": "maplink",
     "position": [52.3932991028, 49.3851013184],
     "angle": 0.0,
-    "level": 0
+    "view": "map_republic_outpost_lower",
+    "target_view": "map_republic_outpost",
+    "target_position": [52.3908004761, 49.386100769],
+    "display_name": "Republic Base Camp"
   },
   {
     "name": "to_republic_outpost_lower.mpn",
     "type": "maplink",
     "position": [52.3908004761, 49.386100769],
     "angle": 0.0,
-    "level": 0
+    "view": "map_republic_outpost",
+    "target_view": "map_republic_outpost_lower",
+    "target_position": [52.3932991028, 49.3851013184],
+    "display_name": "Republic Base Camp Lower Level"
   },
   {
     "name": "to_republic_outpost.mpn",
     "type": "maplink",
     "position": [57.7002983093, 56.8312988281],
     "angle": -90.372597,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_republic_outpost",
+    "target_position": [56.8282012939, 56.8179016113],
+    "display_name": "Republic Base Camp"
   },
   {
     "name": "to_republic_outpost.mpn",
     "type": "maplink",
     "position": [48.5192985535, 56.9710006714],
     "angle": 90.139503,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_republic_outpost",
+    "target_position": [48.9399986267, 56.9199981689],
+    "display_name": "Republic Base Camp"
   },
   {
     "name": "to_prison_camp.mpn",
     "type": "maplink",
     "position": [49.9510002136, 120.291603088],
     "angle": -179.306,
-    "level": 0
-  },
-  {
-    "name": "to_temple_escape_tunnel.mpn",
-    "type": "maplink",
-    "position": [105.346099854, -38.1902008057],
-    "angle": 89.494003,
-    "level": 0
-  },
-  {
-    "name": "to_jedi_temple.mpn",
-    "type": "maplink",
-    "position": [105.805099487, -38.2178001404],
-    "angle": -89.979301,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_prison_camp",
+    "target_position": [49.9399986267, 121.620002747],
+    "display_name": "Imperial Prison Camp"
   },
   {
     "name": "to_republic_research_facility.mpn",
     "type": "maplink",
     "position": [-20.8169994354, 0.51130002737],
     "angle": -179.136993,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_republic_research",
+    "target_position": [-20.8199996948, 1.0],
+    "display_name": "Republic Research Facility"
   },
   {
     "name": "to_republic_waystation.mpn",
     "type": "maplink",
     "position": [2.53819990158, 15.8767004013],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_cross_shelf_corridor.mpn",
-    "type": "maplink",
-    "position": [-97.9051971436, -0.161899998784],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_cross_shelf_corridor.mpn",
-    "type": "maplink",
-    "position": [-123.0, 0.0],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_western_shelf.mpn",
-    "type": "maplink",
-    "position": [-122.199996948, -0.0952000021935],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_eastern_shelf.mpn",
-    "type": "maplink",
-    "position": [-98.4658966064, -0.112000003457],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_eastern_shelf.mpn",
-    "type": "maplink",
-    "position": [-59.3625984192, -59.6763000488],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_republic_waystation",
+    "target_position": [2.53999996185, 14.8599996567],
+    "display_name": "Republic Waystation"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [46.7999992371, -40.6399993896],
     "angle": -90.0,
-    "level": 0
+    "view": "map_outpost",
+    "target_view": "outdoor",
+    "target_position": [46.0539016724, -40.6212997437],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [69.8000030518, -36.0541992188],
     "angle": -90.0,
-    "level": 0
+    "view": "map_temple_escape_tunnel",
+    "target_view": "outdoor",
+    "target_position": [69.0745010376, -36.221698761],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [-20.8199996948, 1.0],
     "angle": 0.0,
-    "level": 0
+    "view": "map_republic_research",
+    "target_view": "outdoor",
+    "target_position": [-20.8169994354, 0.51130002737],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [2.53999996185, 14.8599996567],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_eastern_shelf.mpn",
-    "type": "maplink",
-    "position": [70.6800003052, 10.4399995804],
-    "angle": -90.0,
-    "level": 0
+    "view": "map_republic_waystation",
+    "target_view": "outdoor",
+    "target_position": [2.53819990158, 15.8767004013],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [-29.6725997925, 51.6800003052],
     "angle": 0.0,
-    "level": 0
+    "view": "map_lord_loyat",
+    "target_view": "outdoor",
+    "target_position": [-29.7415008545, 51.1931991577],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [-14.4575996399, 55.170501709],
     "angle": 90.0,
-    "level": 0
+    "view": "map_crystal_mine",
+    "target_view": "outdoor",
+    "target_position": [-13.8325004578, 55.1440010071],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [48.9399986267, 56.9199981689],
     "angle": -90.0,
-    "level": 0
+    "view": "map_republic_outpost",
+    "target_view": "outdoor",
+    "target_position": [48.5192985535, 56.9710006714],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [19.3999996185, 96.5599975586],
     "angle": 0.0,
-    "level": 0
+    "view": "map_mine",
+    "target_view": "outdoor",
+    "target_position": [19.4286994934, 95.6262969971],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [49.9399986267, 121.620002747],
     "angle": 0.0,
-    "level": 0
+    "view": "map_prison_camp",
+    "target_view": "outdoor",
+    "target_position": [49.9510002136, 120.291603088],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [16.8610992432, -58.7944984436],
     "angle": 165.0,
-    "level": 0
+    "view": "map_kaedans_camp",
+    "target_view": "outdoor",
+    "target_position": [17.0400009155, -58.2000007629],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_kaedans_camp.mpn",
     "type": "maplink",
     "position": [17.0400009155, -58.2000007629],
     "angle": -20.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_agent_lobby.mpn",
-    "type": "elevator",
-    "position": [93.7571029663, 1.40520000458],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_agent.mpn",
-    "type": "elevator",
-    "position": [91.2157974243, 1.40999996662],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_warrior_lobby.mpn",
-    "type": "elevator",
-    "position": [98.3006973267, 7.73210000992],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_warrior.mpn",
-    "type": "elevator",
-    "position": [95.0012969971, 8.79669952393],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_inquisitor_lobby.mpn",
-    "type": "elevator",
-    "position": [101.701400757, 7.7501001358],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_inquisitor.mpn",
-    "type": "elevator",
-    "position": [104.999900818, 8.78590011597],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
-    "type": "elevator",
-    "position": [106.224601746, 1.40960001945],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_bounty.mpn",
-    "type": "elevator",
-    "position": [108.759902954, 1.40439999104],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_kaedans_camp",
+    "target_position": [16.8610992432, -58.7944984436],
+    "display_name": "Master Kaedan's Camp"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [100.414100647, -12.1436004639],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "outdoor",
+    "target_position": [39.5043983459, -48.7186012268],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [39.5043983459, -48.7186012268],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_trooper_lobby.mpn",
-    "type": "elevator",
-    "position": [-93.8160018921, 1.40719997883],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_trooper.mpn",
-    "type": "elevator",
-    "position": [-91.2098999023, 1.40869998932],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_consular_lobby.mpn",
-    "type": "elevator",
-    "position": [-98.2974014282, 7.72480010986],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_consular.mpn",
-    "type": "elevator",
-    "position": [-95.0025024414, 8.78699970245],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_knight_lobby.mpn",
-    "type": "elevator",
-    "position": [-101.699302673, 7.70200014114],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_knight.mpn",
-    "type": "elevator",
-    "position": [-105.000297546, 8.81000041962],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_smuggler_lobby.mpn",
-    "type": "elevator",
-    "position": [-106.192901611, 1.40610003471],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_smuggler.mpn",
-    "type": "elevator",
-    "position": [-108.772399902, 1.41359996796],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Ilum: Imperial Orbital Station",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [100.414100647, -12.1436004639]
   },
   {
     "name": "wnkdest_republic_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [-99.5297012329, -12.4186000824],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_republic_lobby",
+    "target_view": "outdoor",
+    "target_position": [73.591003418, 54.2644996643],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "wnkdest_republic_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [73.591003418, 54.2644996643],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_eastern_shelf_hidden.mpn",
-    "type": "maplink",
-    "position": [53.826499939, 86.2758026123],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Ilum: Republic Orbital Station",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [-99.5297012329, -12.4186000824]
   },
   {
     "name": "to_eastern_shelf_submap_republic_base_camp.mpn",
     "type": "maplink",
     "position": [56.8282012939, 56.8179016113],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_eastern_shelf_submap_republic_base_camp_hidden.mpn",
-    "type": "maplink",
-    "position": [53.3881988525, 86.2686004639],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_republic_outpost",
+    "target_view": "outdoor",
+    "target_position": [57.7002983093, 56.8312988281],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "rep_to_ship.mpn",
     "type": "elevator",
     "position": [-195.397293091, -121.255996704],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gray_secant",
+    "target_position": [-202.253692627, -105.246696472],
+    "display_name": "The Gray Secant"
   },
   {
     "name": "rep_to_ship_dummy.mpn",
     "type": "elevator",
     "position": [-202.253692627, -105.246696472],
     "angle": 0.0,
-    "level": 0
+    "view": "map_gray_secant",
+    "target_view": "outdoor",
+    "target_position": [-195.397293091, -121.255996704],
+    "display_name": "Western Ice Shelf"
   },
   {
     "name": "imp_to_ship_dummy.mpn",
     "type": "elevator",
     "position": [-205.697296143, -105.139602661],
     "angle": 0.0,
-    "level": 0
+    "view": "map_gray_secant",
+    "target_view": "outdoor",
+    "target_position": [-204.697494507, -121.208702087],
+    "display_name": "Western Ice Shelf"
   },
   {
     "name": "rep_from_ship.mpn",
     "type": "elevator",
     "position": [-211.337097168, -129.355804443],
     "angle": 0.0,
-    "level": 0
+    "view": "map_gray_secant",
+    "target_view": "outdoor",
+    "target_position": [-195.164093018, -121.206100464],
+    "display_name": "Western Ice Shelf"
   },
   {
     "name": "imp_from_ship.mpn",
     "type": "elevator",
     "position": [-196.454605103, -129.347900391],
     "angle": 0.0,
-    "level": 0
+    "view": "map_gray_secant",
+    "target_view": "outdoor",
+    "target_position": [-204.516403198, -121.221099854],
+    "display_name": "Western Ice Shelf"
   },
   {
     "name": "imp_to_ship.mpn",
     "type": "elevator",
     "position": [-204.697494507, -121.208702087],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gray_secant",
+    "target_position": [-205.697296143, -105.139602661],
+    "display_name": "The Gray Secant"
   },
   {
     "name": "rep_from_ship_dummy.mpn",
     "type": "elevator",
     "position": [-195.164093018, -121.206100464],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gray_secant",
+    "target_position": [-211.337097168, -129.355804443],
+    "display_name": "The Gray Secant"
   },
   {
     "name": "imp_from_ship_dummy.mpn",
     "type": "elevator",
     "position": [-204.516403198, -121.221099854],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gray_secant",
+    "target_position": [-196.454605103, -129.347900391],
+    "display_name": "The Gray Secant"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [15.0152997971, -90.1364974976],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.ilum.rep.bind_points.bind_point_1",
     "display_name": "Northern Jedi Ruins",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [43.2677001953, 37.4051017761],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.ilum.imp.bind_points.bind_point_1",
     "display_name": "Chillwater Crag",
     "faction": "imperial",
-    "venture": true
-  },
-  {
-    "name": "wnkdest_excavation_dreadguard_hideout_level_2.mpn",
-    "type": "elevator",
-    "position": [-86.2974014282, 32.1244010925],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_excavation_dreadguard_hideout.mpn",
-    "type": "elevator",
-    "position": [109.106399536, -31.607000351],
-    "angle": 0.0,
-    "level": 0
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "to_eastern_shelf.mpn",
     "type": "maplink",
     "position": [-82.4709014893, 31.3043994904],
     "angle": 90.0,
-    "level": 0
+    "view": "map_dreadguard_hideout",
+    "target_view": "outdoor",
+    "target_position": [-82.1099014282, 31.2994003296],
+    "display_name": "Eastern Ice Shelf"
   },
   {
     "name": "to_dreadguard_hideout.mpn",
     "type": "maplink",
     "position": [-82.1099014282, 31.2994003296],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_dreadguard_hideout",
+    "target_position": [-82.4709014893, 31.3043994904],
+    "display_name": "Corrupted Jedi Temple Entryway"
   },
   {
     "name": "comlink_droid.mpn",
     "type": "maplink",
     "position": [-199.962600708, -114.520500183],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Western Ice Shelf"
   },
   {
     "name": "to_western_ice_shelf_snowdrift_cave.mpn",
     "type": "maplink",
     "position": [-162.160995483, -78.5594024658],
     "angle": -90.0,
-    "level": 0
+    "view": "map_snowdrift_cave",
+    "target_view": "outdoor",
+    "target_position": [-162.527496338, -78.5596008301],
+    "display_name": "Western Ice Shelf"
   },
   {
     "name": "to_snowdrift_cave.mpn",
     "type": "maplink",
     "position": [-162.527496338, -78.5596008301],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_snowdrift_cave",
+    "target_position": [-162.160995483, -78.5594024658],
+    "display_name": "Snowdrift Cave"
   },
   {
     "name": "to_icefall_cavern.mpn",
     "type": "maplink",
     "position": [-243.745101929, -95.2230987549],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_icefall_cavern",
+    "target_position": [-244.005203247, -95.2240982056],
+    "display_name": "Icefall Cavern"
   },
   {
     "name": "to_western_ice_shelf_icefall_cavern.mpn",
     "type": "maplink",
     "position": [-244.005203247, -95.2240982056],
     "angle": 90.0,
-    "level": 0
+    "view": "map_icefall_cavern",
+    "target_view": "outdoor",
+    "target_position": [-243.745101929, -95.2230987549],
+    "display_name": "Western Ice Shelf"
+  },
+  {
+    "name": "taxi_poi28_imperial_waystation_emp.mpn",
+    "type": "quicktravel",
+    "position": [-29.7928009033, -20.7957992554],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.ilum.taxi.taxi_poi28_imperial_waystation_emp",
+    "venture": false,
+    "display_name": "Imperial Waystation Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi01_republic_base_camp_rep.mpn",
+    "type": "quicktravel",
+    "position": [70.9346008301, 54.881401062],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.ilum.taxi.taxi_poi01_republic_base_camp_rep",
+    "venture": false,
+    "display_name": "Republic Base Camp Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_poi13_imperial_base_camp_emp.mpn",
+    "type": "quicktravel",
+    "position": [37.4793014526, -45.7999992371],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.ilum.taxi.taxi_poi13_imperial_base_camp_emp",
+    "venture": false,
+    "display_name": "Imperial Base Camp Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi05_republic_waystation_rep.mpn",
+    "type": "quicktravel",
+    "position": [0.733399987221, 21.9165000916],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.ilum.taxi.taxi_poi05_republic_waystation_rep",
+    "venture": false,
+    "display_name": "Republic Waystation Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_poi00_republic_pvp_rep.mpn",
+    "type": "quicktravel",
+    "position": [-234.668197632, -54.0527992249],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.ilum.taxi.taxi_poi00_republic_pvp_rep",
+    "venture": false,
+    "display_name": "Republic Recon Post Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_poi00_empire_pvp_emp.mpn",
+    "type": "quicktravel",
+    "position": [-170.856796265, -56.0997009277],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.ilum.taxi.taxi_poi00_empire_pvp_emp",
+    "venture": false,
+    "display_name": "Imperial Firebase 3 Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "wnkdest_excavation_dreadguard_hideout_level_2.mpn",
+    "type": "elevator",
+    "position": [-86.2974014282, 32.1244010925],
+    "angle": 0.0,
+    "view": "map_dreadguard_hideout",
+    "target_view": "map_dreadguard_hideout_level_2",
+    "target_position": [109.106399536, -31.607000351],
+    "display_name": "Corrupted Jedi Temple Great Halls"
+  },
+  {
+    "name": "wnkdest_excavation_dreadguard_hideout.mpn",
+    "type": "elevator",
+    "position": [109.106399536, -31.607000351],
+    "angle": 0.0,
+    "view": "map_dreadguard_hideout_level_2",
+    "target_view": "map_dreadguard_hideout",
+    "target_position": [-86.2974014282, 32.1244010925],
+    "display_name": "Corrupted Jedi Temple Entryway"
   },
   {
     "name": "to_mining_foreman_camp.mpn",
     "type": "maplink",
     "position": [-106.764099121, -4.67980003357],
     "angle": 67.456299,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_mining_foreman_camp",
+    "target_position": [-106.410102844, -4.84210014343],
+    "display_name": "Mining Foreman's Camp"
   },
   {
     "name": "to_cross_shelf_corridor.mpn",
     "type": "maplink",
     "position": [-106.410102844, -4.84210014343],
     "angle": -113.904999,
-    "level": 0
+    "view": "map_mining_foreman_camp",
+    "target_view": "outdoor",
+    "target_position": [-106.764099121, -4.67980003357],
+    "display_name": "Cross-Shelf Corridor"
   }
 ]

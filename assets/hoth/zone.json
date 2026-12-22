@@ -1,1895 +1,1453 @@
 {
   "zone_name": "Hoth",
   "zone_slug": "hoth",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 1,
+  "link_zoom_threshold": 2,
   "world_map": "map_hoth",
   "maps": [
     {
       "name": "map_garage_imperial_airlock_agent",
       "image": "maps/map_garage_imperial_airlock_agent.png",
       "bounds": [
-        [
-          79.5670166015625,
-          -7.424604892730713
-        ],
-        [
-          91.56863403320312,
-          4.577004909515381
-        ]
+        [79.5670166015625, -7.424604892730713],
+        [91.56863403320312, 4.577004909515381]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_airlock_agent",
+      "display_name": "Hoth: Adamas Space Station Imperial Agent Airlock"
     },
     {
       "name": "map_garage_imperial_airlock_bounty",
       "image": "maps/map_garage_imperial_airlock_bounty.png",
       "bounds": [
-        [
-          108.45889282226562,
-          -7.404775142669678
-        ],
-        [
-          120.4322509765625,
-          4.568575382232666
-        ]
+        [108.45889282226562, -7.404775142669678],
+        [120.4322509765625, 4.568575382232666]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_airlock_bounty",
+      "display_name": "Hoth: Adamas Space Station Bounty Hunter Airlock"
     },
     {
       "name": "map_garage_imperial_airlock_inquisitor",
       "image": "maps/map_garage_imperial_airlock_inquisitor.png",
       "bounds": [
-        [
-          98.98843383789062,
-          -20.427446365356445
-        ],
-        [
-          110.96136474609375,
-          -8.454519271850586
-        ]
+        [98.98843383789062, -20.427446365356445],
+        [110.96136474609375, -8.454519271850586]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_airlock_inquisitor",
+      "display_name": "Hoth: Adamas Space Station Sith Inquisitor Airlock"
     },
     {
       "name": "map_garage_imperial_airlock_warrior",
       "image": "maps/map_garage_imperial_airlock_warrior.png",
       "bounds": [
-        [
-          88.97904205322266,
-          -20.441944122314453
-        ],
-        [
-          100.9727554321289,
-          -8.448230743408203
-        ]
+        [88.97904205322266, -20.441944122314453],
+        [100.9727554321289, -8.448230743408203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_airlock_warrior",
+      "display_name": "Hoth: Adamas Space Station Sith Warrior Airlock"
     },
     {
       "name": "map_garage_imperial_lobby",
       "image": "maps/map_garage_imperial_lobby.png",
       "bounds": [
-        [
-          86.70671081542969,
-          -8.089990615844727
-        ],
-        [
-          113.28439331054688,
-          18.487699508666992
-        ]
+        [86.70671081542969, -8.089990615844727],
+        [113.28439331054688, 18.487699508666992]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Hoth: Adamas Space Station"
     },
     {
       "name": "map_garage_republic_airlock_consular",
       "image": "maps/map_garage_republic_airlock_consular.png",
       "bounds": [
-        [
-          -101.03628540039062,
-          -20.43988037109375
-        ],
-        [
-          -89.04071044921875,
-          -8.44430923461914
-        ]
+        [-101.03628540039062, -20.43988037109375],
+        [-89.04071044921875, -8.44430923461914]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_airlock_consular",
+      "display_name": "Hoth: Republic Orbital Station Jedi Consular Airlock"
     },
     {
       "name": "map_garage_republic_airlock_knight",
       "image": "maps/map_garage_republic_airlock_knight.png",
       "bounds": [
-        [
-          -111.03091430664062,
-          -20.439048767089844
-        ],
-        [
-          -99.04408264160156,
-          -8.45220947265625
-        ]
+        [-111.03091430664062, -20.439048767089844],
+        [-99.04408264160156, -8.45220947265625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_airlock_knight",
+      "display_name": "Hoth: Republic Orbital Station Jedi Knight Airlock"
     },
     {
       "name": "map_garage_republic_airlock_smuggler",
       "image": "maps/map_garage_republic_airlock_smuggler.png",
       "bounds": [
-        [
-          -120.43875122070312,
-          -7.401590347290039
-        ],
-        [
-          -108.44476318359375,
-          4.592390060424805
-        ]
+        [-120.43875122070312, -7.401590347290039],
+        [-108.44476318359375, 4.592390060424805]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_airlock_smuggler",
+      "display_name": "Hoth: Republic Orbital Station Smuggler Airlock"
     },
     {
       "name": "map_garage_republic_airlock_trooper",
       "image": "maps/map_garage_republic_airlock_trooper.png",
       "bounds": [
-        [
-          -91.55441284179688,
-          -7.416909217834473
-        ],
-        [
-          -79.51840209960938,
-          4.619109153747559
-        ]
+        [-91.55441284179688, -7.416909217834473],
+        [-79.51840209960938, 4.619109153747559]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_airlock_trooper",
+      "display_name": "Hoth: Republic Orbital Station Trooper Airlock"
     },
     {
       "name": "map_garage_republic_lobby",
       "image": "maps/map_garage_republic_lobby.png",
       "bounds": [
-        [
-          -113.30670166015625,
-          -8.070789337158203
-        ],
-        [
-          -86.72900390625,
-          18.506900787353516
-        ]
+        [-113.30670166015625, -8.070789337158203],
+        [-86.72900390625, 18.506900787353516]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_republic_lobby",
+      "display_name": "Hoth: Republic Orbital Station"
     },
     {
       "name": "map_hoth",
       "image": "maps/map_hoth.png",
       "bounds": [
-        [
-          -428.0953369140625,
-          -400.108154296875
-        ],
-        [
-          317.45574951171875,
-          345.44293212890625
-        ]
+        [-428.0953369140625, -400.108154296875],
+        [317.45574951171875, 345.44293212890625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Hoth"
     },
     {
       "name": "map_hub1_arek_base",
       "image": "maps/map_hub1_arek_base.png",
       "bounds": [
-        [
-          -368.85888671875,
-          111.60066986083984
-        ],
-        [
-          -334.87896728515625,
-          145.58059692382812
-        ]
+        [-368.85888671875, 111.60066986083984],
+        [-334.87896728515625, 145.58059692382812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_arek_base",
+      "display_name": "Aurek Base Command Bunker"
     },
     {
       "name": "map_hub1_green_imp_rm_10",
       "image": "maps/map_hub1_green_imp_rm_10.png",
       "bounds": [
-        [
-          -285.4291076660156,
-          -209.93783569335938
-        ],
-        [
-          -277.3783874511719,
-          -201.88711547851562
-        ]
+        [-285.4291076660156, -209.93783569335938],
+        [-277.3783874511719, -201.88711547851562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_rm_10",
+      "display_name": "Chiss Zero Station"
     },
     {
       "name": "map_hub1_green_imp_rm_10_lower",
       "image": "maps/map_hub1_green_imp_rm_10_lower.png",
       "bounds": [
-        [
-          -296.02691650390625,
-          -212.6869354248047
-        ],
-        [
-          -283.77459716796875,
-          -200.4346466064453
-        ]
+        [-296.02691650390625, -212.6869354248047],
+        [-283.77459716796875, -200.4346466064453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_rm_10",
+      "display_name": "Chiss Zero Station Level 2"
     },
     {
       "name": "map_hub1_green_imp_rm_14",
       "image": "maps/map_hub1_green_imp_rm_14.png",
       "bounds": [
-        [
-          -156.7270965576172,
-          -156.91757202148438
-        ],
-        [
-          -136.8997344970703,
-          -137.0902099609375
-        ]
+        [-156.7270965576172, -156.91757202148438],
+        [-136.8997344970703, -137.0902099609375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_rm_14",
+      "display_name": "Armageddon Battalion Post"
     },
     {
       "name": "map_hub1_green_imp_rm_4",
       "image": "maps/map_hub1_green_imp_rm_4.png",
       "bounds": [
-        [
-          -354.5335388183594,
-          -97.75779724121094
-        ],
-        [
-          -331.5260314941406,
-          -74.75032043457031
-        ]
+        [-354.5335388183594, -97.75779724121094],
+        [-331.5260314941406, -74.75032043457031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_rm_4",
+      "display_name": "Drift Hills Imperial Outpost Command Center"
     },
     {
       "name": "map_hub1_green_imp_rm_6",
       "image": "maps/map_hub1_green_imp_rm_6.png",
       "bounds": [
-        [
-          -346.80621337890625,
-          -173.7445526123047
-        ],
-        [
-          -304.58367919921875,
-          -131.5220184326172
-        ]
+        [-346.80621337890625, -173.7445526123047],
+        [-304.58367919921875, -131.5220184326172]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_rm_6",
+      "display_name": "Overrun Power Station"
     },
     {
       "name": "map_hub1_green_imp_rm_7",
       "image": "maps/map_hub1_green_imp_rm_7.png",
       "bounds": [
-        [
-          -297.5840148925781,
-          -154.5213623046875
-        ],
-        [
-          -281.7698669433594,
-          -138.70721435546875
-        ]
+        [-297.5840148925781, -154.5213623046875],
+        [-281.7698669433594, -138.70721435546875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_rm_7",
+      "display_name": "Expedition Launching Point"
     },
     {
       "name": "map_hub1_green_imp_whitemaw_stronghold",
       "image": "maps/map_hub1_green_imp_whitemaw_stronghold.png",
       "bounds": [
-        [
-          -246.56460571289062,
-          -181.1990203857422
-        ],
-        [
-          -227.50491333007812,
-          -162.1393280029297
-        ]
+        [-246.56460571289062, -181.1990203857422],
+        [-227.50491333007812, -162.1393280029297]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_imp_whitemaw_stronghold",
+      "display_name": "Drift Hills Stronghold"
     },
     {
       "name": "map_hub1_green_int_rep_rm_10",
       "image": "maps/map_hub1_green_int_rep_rm_10.png",
       "bounds": [
-        [
-          -287.9325866699219,
-          55.400455474853516
-        ],
-        [
-          -271.1109924316406,
-          72.2220458984375
-        ]
+        [-287.9325866699219, 55.400455474853516],
+        [-271.1109924316406, 72.2220458984375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_int_rep_rm_10_upper",
+      "display_name": "Crescent Canyon Mine Lower Mines"
     },
     {
       "name": "map_hub1_green_int_rep_rm_10_upper",
       "image": "maps/map_hub1_green_int_rep_rm_10_upper.png",
       "bounds": [
-        [
-          -283.905029296875,
-          43.068050384521484
-        ],
-        [
-          -271.19189453125,
-          55.78121566772461
-        ]
+        [-283.905029296875, 43.068050384521484],
+        [-271.19189453125, 55.78121566772461]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_int_rep_rm_10_upper",
+      "display_name": "Crescent Canyon Mine"
     },
     {
       "name": "map_hub1_green_int_rep_room_8",
       "image": "maps/map_hub1_green_int_rep_room_8.png",
       "bounds": [
-        [
-          -240.3653106689453,
-          18.344051361083984
-        ],
-        [
-          -221.92222595214844,
-          36.78713607788086
-        ]
+        [-240.3653106689453, 18.344051361083984],
+        [-221.92222595214844, 36.78713607788086]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_int_rep_room_8",
+      "display_name": "Crescent Canyon Laboratory"
     },
     {
       "name": "map_hub1_green_int_rep_upper",
       "image": "maps/map_hub1_green_int_rep_upper.png",
       "bounds": [
-        [
-          -240.01309204101562,
-          38.29876708984375
-        ],
-        [
-          -227.68057250976562,
-          50.63127899169922
-        ]
+        [-240.01309204101562, 38.29876708984375],
+        [-227.68057250976562, 50.63127899169922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_int_rep_upper",
+      "display_name": "Crescent Canyon Monitoring Station"
     },
     {
       "name": "map_hub1_green_mainhall",
       "image": "maps/map_hub1_green_mainhall.png",
       "bounds": [
-        [
-          -274.7770690917969,
-          -96.21742248535156
-        ],
-        [
-          -244.08767700195312,
-          -65.52804565429688
-        ]
+        [-274.7770690917969, -96.21742248535156],
+        [-244.08767700195312, -65.52804565429688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_green_mainhall",
+      "display_name": "Dorn Base Command Center"
     },
     {
       "name": "map_hub1_imp_cave",
       "image": "maps/map_hub1_imp_cave.png",
       "bounds": [
-        [
-          -255.44839477539062,
-          -145.05496215820312
-        ],
-        [
-          -204.46444702148438,
-          -94.0710220336914
-        ]
+        [-255.44839477539062, -145.05496215820312],
+        [-204.46444702148438, -94.0710220336914]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_imp_cave",
+      "display_name": "Ice Behemoth Cave"
     },
     {
       "name": "map_hub1_imp_excavation_site",
       "image": "maps/map_hub1_imp_excavation_site.png",
       "bounds": [
-        [
-          -214.5041961669922,
-          -205.56161499023438
-        ],
-        [
-          -182.4514923095703,
-          -173.5089111328125
-        ]
+        [-214.5041961669922, -205.56161499023438],
+        [-182.4514923095703, -173.5089111328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_imp_excavation_site",
+      "display_name": "Drellik's Excavation Site"
     },
     {
       "name": "map_hub1_imperial",
       "image": "maps/map_hub1_imperial.png",
       "bounds": [
-        [
-          -424.90283203125,
-          -300.953125
-        ],
-        [
-          -125.26033020019531,
-          -1.310638427734375
-        ]
+        [-424.90283203125, -300.953125],
+        [-125.26033020019531, -1.310638427734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Icefall Plains"
     },
     {
       "name": "map_hub1_int_mechanical_lab",
       "image": "maps/map_hub1_int_mechanical_lab.png",
       "bounds": [
-        [
-          -245.03848266601562,
-          80.52748107910156
-        ],
-        [
-          -226.25564575195312,
-          99.31031799316406
-        ]
+        [-245.03848266601562, 80.52748107910156],
+        [-226.25564575195312, 99.31031799316406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_mechanical_lab",
+      "display_name": "Abandoned Ortolan Outpost"
     },
     {
       "name": "map_hub1_int_rep_room_4",
       "image": "maps/map_hub1_int_rep_room_4.png",
       "bounds": [
-        [
-          -225.55999755859375,
-          125.276611328125
-        ],
-        [
-          -215.82879638671875,
-          135.0078125
-        ]
+        [-225.55999755859375, 125.276611328125],
+        [-215.82879638671875, 135.0078125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_rep_room_4",
+      "display_name": "Sergeant Yuun's Workshop"
     },
     {
       "name": "map_hub1_int_rep_room_6",
       "image": "maps/map_hub1_int_rep_room_6.png",
       "bounds": [
-        [
-          -209.34597778320312,
-          98.05329132080078
-        ],
-        [
-          -201.08181762695312,
-          106.31746673583984
-        ]
+        [-209.34597778320312, 98.05329132080078],
+        [-201.08181762695312, 106.31746673583984]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_rep_room_6",
+      "display_name": "Outpost Cresh Command Bunker"
     },
     {
       "name": "map_hub1_int_talzbase_landing",
       "image": "maps/map_hub1_int_talzbase_landing.png",
       "bounds": [
-        [
-          -218.82623291015625,
-          -109.36531066894531
-        ],
-        [
-          -200.47683715820312,
-          -91.01591491699219
-        ]
+        [-218.82623291015625, -109.36531066894531],
+        [-200.47683715820312, -91.01591491699219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_talzbase_landing",
+      "display_name": "Frostbite Redoubt"
     },
     {
       "name": "map_hub1_int_talzbase_lower",
       "image": "maps/map_hub1_int_talzbase_lower.png",
       "bounds": [
-        [
-          -223.267333984375,
-          -103.58448791503906
-        ],
-        [
-          -200.478515625,
-          -80.79566955566406
-        ]
+        [-223.267333984375, -103.58448791503906],
+        [-200.478515625, -80.79566955566406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_int_talzbase_lower",
+      "display_name": "Frostbite Redoubt Level 2"
     },
     {
       "name": "map_hub1_red_overrun_rep_pow",
       "image": "maps/map_hub1_red_overrun_rep_pow.png",
       "bounds": [
-        [
-          -359.6989440917969,
-          -90.16089630126953
-        ],
-        [
-          -300.0105285644531,
-          -30.47248077392578
-        ]
+        [-359.6989440917969, -90.16089630126953],
+        [-300.0105285644531, -30.47248077392578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_red_overrun_rep_pow",
+      "display_name": "Drift Hills Prison Camp"
     },
     {
       "name": "map_hub1_red_wampa_cave",
       "image": "maps/map_hub1_red_wampa_cave.png",
       "bounds": [
-        [
-          -386.2255859375,
-          -49.51630401611328
-        ],
-        [
-          -351.3681640625,
-          -14.658882141113281
-        ]
+        [-386.2255859375, -49.51630401611328],
+        [-351.3681640625, -14.658882141113281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_red_wampa_cave",
+      "display_name": "Ice Claw Wampa Den"
     },
     {
       "name": "map_hub1_rep_storage_facility",
       "image": "maps/map_hub1_rep_storage_facility.png",
       "bounds": [
-        [
-          -399.2464599609375,
-          39.859031677246094
-        ],
-        [
-          -350.677978515625,
-          88.42748260498047
-        ]
+        [-399.2464599609375, 39.859031677246094],
+        [-350.677978515625, 88.42748260498047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_rep_storage_facility",
+      "display_name": "Republic Storage Depot AB-119"
     },
     {
       "name": "map_hub1_republic",
       "image": "maps/map_hub1_republic.png",
       "bounds": [
-        [
-          -369.86785888671875,
-          5.9102020263671875
-        ],
-        [
-          -191.8995361328125,
-          183.87850952148438
-        ]
+        [-369.86785888671875, 5.9102020263671875],
+        [-191.8995361328125, 183.87850952148438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Whiterock Wastes"
     },
     {
       "name": "map_hub1_techcave_3",
       "image": "maps/map_hub1_techcave_3.png",
       "bounds": [
-        [
-          -251.96224975585938,
-          84.90917205810547
-        ],
-        [
-          -213.99765014648438,
-          122.87378692626953
-        ]
+        [-251.96224975585938, 84.90917205810547],
+        [-213.99765014648438, 122.87378692626953]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_techcave_3",
+      "display_name": "Crescent Canyon Tech Depot"
     },
     {
       "name": "map_hub1_techcave_3_lab_elevator",
       "image": "maps/map_hub1_techcave_3_lab_elevator.png",
       "bounds": [
-        [
-          -221.5446319580078,
-          50.09394073486328
-        ],
-        [
-          -216.6617889404297,
-          54.976783752441406
-        ]
+        [-221.5446319580078, 50.09394073486328],
+        [-216.6617889404297, 54.976783752441406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_techcave_3_lab_elevator",
+      "display_name": "Crescent Canyon Research Station"
     },
     {
       "name": "map_hub1_techcave_3_lower_lab",
       "image": "maps/map_hub1_techcave_3_lower_lab.png",
       "bounds": [
-        [
-          -214.44598388671875,
-          97.67430877685547
-        ],
-        [
-          -183.0963134765625,
-          129.02398681640625
-        ]
+        [-214.44598388671875, 97.67430877685547],
+        [-183.0963134765625, 129.02398681640625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub1_techcave_3_lower_lab",
+      "display_name": "Crescent Canyon Research Station Level 2"
     },
     {
       "name": "map_hub2",
       "image": "maps/map_hub2.png",
       "bounds": [
-        [
-          -285.8656921386719,
-          -184.206787109375
-        ],
-        [
-          28.168426513671875,
-          129.82733154296875
-        ]
+        [-285.8656921386719, -184.206787109375],
+        [28.168426513671875, 129.82733154296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Highmount Ridge"
     },
     {
       "name": "map_hub2_consular",
       "image": "maps/map_hub2_consular.png",
       "bounds": [
-        [
-          -181.3975067138672,
-          106.39506530761719
-        ],
-        [
-          -170.3775177001953,
-          117.41505432128906
-        ]
+        [-181.3975067138672, 106.39506530761719],
+        [-170.3775177001953, 117.41505432128906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_consular",
+      "display_name": "Outpost Onith"
     },
     {
       "name": "map_hub2_crashed_ship_salvage",
       "image": "maps/map_hub2_crashed_ship_salvage.png",
       "bounds": [
-        [
-          -115.66516876220703,
-          24.298179626464844
-        ],
-        [
-          -83.0481185913086,
-          56.91522979736328
-        ]
+        [-115.66516876220703, 24.298179626464844],
+        [-83.0481185913086, 56.91522979736328]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_crashed_ship_salvage",
+      "display_name": "Enforcer Salvage Crash Site"
     },
     {
       "name": "map_hub2_green_int_ortolan_pit_mine",
       "image": "maps/map_hub2_green_int_ortolan_pit_mine.png",
       "bounds": [
-        [
-          -83.45175170898438,
-          74.7561264038086
-        ],
-        [
-          -59.5985107421875,
-          98.60936737060547
-        ]
+        [-83.45175170898438, 74.7561264038086],
+        [-59.5985107421875, 98.60936737060547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_green_int_ortolan_pit_mine",
+      "display_name": "Outpost Senth Command Bunker"
     },
     {
       "name": "map_hub2_imp_inner",
       "image": "maps/map_hub2_imp_inner.png",
       "bounds": [
-        [
-          -85.40853118896484,
-          -100.71198272705078
-        ],
-        [
-          -65.88736724853516,
-          -81.1908187866211
-        ]
+        [-85.40853118896484, -100.71198272705078],
+        [-65.88736724853516, -81.1908187866211]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_imp_inner",
+      "display_name": "Leth Outpost Command Center"
     },
     {
       "name": "map_hub2_int_pirate_cave",
       "image": "maps/map_hub2_int_pirate_cave.png",
       "bounds": [
-        [
-          -194.23114013671875,
-          81.33940887451172
-        ],
-        [
-          -168.25958251953125,
-          107.31095123291016
-        ]
+        [-194.23114013671875, 81.33940887451172],
+        [-168.25958251953125, 107.31095123291016]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_pirate_cave",
+      "display_name": "Bala D'ur Slaver Camps"
     },
     {
       "name": "map_hub2_int_white_maw_geothermal_bounty",
       "image": "maps/map_hub2_int_white_maw_geothermal_bounty.png",
       "bounds": [
-        [
-          -78.6451416015625,
-          -80.38496398925781
-        ],
-        [
-          -58.102970123291016,
-          -59.84279251098633
-        ]
+        [-78.6451416015625, -80.38496398925781],
+        [-58.102970123291016, -59.84279251098633]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_white_maw_geothermal_plant",
+      "display_name": "Tromper Crags Geothermal Plant Excavation Wing"
     },
     {
       "name": "map_hub2_int_white_maw_geothermal_consular",
       "image": "maps/map_hub2_int_white_maw_geothermal_consular.png",
       "bounds": [
-        [
-          -96.35382080078125,
-          -77.65859985351562
-        ],
-        [
-          -79.33236694335938,
-          -60.637149810791016
-        ]
+        [-96.35382080078125, -77.65859985351562],
+        [-79.33236694335938, -60.637149810791016]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_white_maw_geothermal_plant",
+      "display_name": "Tromper Crags Geothermal Plant Heat Exchanger"
     },
     {
       "name": "map_hub2_int_white_maw_geothermal_plant",
       "image": "maps/map_hub2_int_white_maw_geothermal_plant.png",
       "bounds": [
-        [
-          -107.73431396484375,
-          -70.54067993164062
-        ],
-        [
-          -70.94752502441406,
-          -33.75389099121094
-        ]
+        [-107.73431396484375, -70.54067993164062],
+        [-70.94752502441406, -33.75389099121094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_white_maw_geothermal_plant",
+      "display_name": "Tromper Crags Geothermal Plant"
     },
     {
       "name": "map_hub2_int_white_maw_geothermal_world",
       "image": "maps/map_hub2_int_white_maw_geothermal_world.png",
       "bounds": [
-        [
-          -76.51040649414062,
-          -59.58074188232422
-        ],
-        [
-          -51.64604187011719,
-          -34.71637725830078
-        ]
+        [-76.51040649414062, -59.58074188232422],
+        [-51.64604187011719, -34.71637725830078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_white_maw_geothermal_plant",
+      "display_name": "Tromper Crags Geothermal Plant Reactor Wing"
     },
     {
       "name": "map_hub2_int_white_maw_mining",
       "image": "maps/map_hub2_int_white_maw_mining.png",
       "bounds": [
-        [
-          -102.04861450195312,
-          -20.574195861816406
-        ],
-        [
-          -50.47565841674805,
-          30.998764038085938
-        ]
+        [-102.04861450195312, -20.574195861816406],
+        [-50.47565841674805, 30.998764038085938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_int_white_maw_mining",
+      "display_name": "Tromper Crags Mineral Mine"
     },
     {
       "name": "map_hub2_pleasureden_caveroom",
       "image": "maps/map_hub2_pleasureden_caveroom.png",
       "bounds": [
-        [
-          -190.74900817871094,
-          -47.82237243652344
-        ],
-        [
-          -170.12071228027344,
-          -27.194076538085938
-        ]
+        [-190.74900817871094, -47.82237243652344],
+        [-170.12071228027344, -27.194076538085938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_pleasureden_caveroom",
+      "display_name": "Shai Tenna's Pleasure Den"
     },
     {
       "name": "map_hub2_pleasureden_wampa_cave",
       "image": "maps/map_hub2_pleasureden_wampa_cave.png",
       "bounds": [
-        [
-          -196.5568084716797,
-          -66.46690368652344
-        ],
-        [
-          -173.56935119628906,
-          -43.47944641113281
-        ]
+        [-196.5568084716797, -66.46690368652344],
+        [-173.56935119628906, -43.47944641113281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_pleasureden_wampa_cave",
+      "display_name": "Shai Tenna's Pleasure Den Wampa Cave"
     },
     {
       "name": "map_hub2_red_int_ice_cave_a",
       "image": "maps/map_hub2_red_int_ice_cave_a.png",
       "bounds": [
-        [
-          -358.3572082519531,
-          -24.640275955200195
-        ],
-        [
-          -293.0994567871094,
-          40.61747741699219
-        ]
+        [-358.3572082519531, -24.640275955200195],
+        [-293.0994567871094, 40.61747741699219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_red_int_ice_cave_a",
+      "display_name": "Frostclaw's Den"
     },
     {
       "name": "map_hub2_red_int_ortolan_camp",
       "image": "maps/map_hub2_red_int_ortolan_camp.png",
       "bounds": [
-        [
-          -176.36582946777344,
-          -13.683140754699707
-        ],
-        [
-          -159.9999542236328,
-          2.682745933532715
-        ]
+        [-176.36582946777344, -13.683140754699707],
+        [-159.9999542236328, 2.682745933532715]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_red_int_ortolan_camp",
+      "display_name": "Ortolan Expeditionary Camp"
     },
     {
       "name": "map_hub2_red_shared",
       "image": "maps/map_hub2_red_shared.png",
       "bounds": [
-        [
-          -217.76150512695312,
-          -3.8434300422668457
-        ],
-        [
-          -195.38742065429688,
-          18.530654907226562
-        ]
+        [-217.76150512695312, -3.8434300422668457],
+        [-195.38742065429688, 18.530654907226562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_red_shared",
+      "display_name": "Crescent Cavern"
     },
     {
       "name": "map_hub2_shared_techcave6",
       "image": "maps/map_hub2_shared_techcave6.png",
       "bounds": [
-        [
-          -110.01255798339844,
-          20.428447723388672
-        ],
-        [
-          -84.26678466796875,
-          46.17422103881836
-        ]
+        [-110.01255798339844, 20.428447723388672],
+        [-84.26678466796875, 46.17422103881836]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_shared_techcave6",
+      "display_name": "Deference Crash Site"
     },
     {
       "name": "map_hub2_talz_commando_cave",
       "image": "maps/map_hub2_talz_commando_cave.png",
       "bounds": [
-        [
-          -182.063720703125,
-          29.321523666381836
-        ],
-        [
-          -143.26812744140625,
-          68.11710357666016
-        ]
+        [-182.063720703125, 29.321523666381836],
+        [-143.26812744140625, 68.11710357666016]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub2_talz_commando_cave",
+      "display_name": "Talz Commando Cave"
     },
     {
       "name": "map_hub3",
       "image": "maps/map_hub3.png",
       "bounds": [
-        [
-          -155.4126739501953,
-          -196.1195068359375
-        ],
-        [
-          170.72813415527344,
-          130.02130126953125
-        ]
+        [-155.4126739501953, -196.1195068359375],
+        [170.72813415527344, 130.02130126953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Glacial Fissure"
     },
     {
       "name": "map_hub3_agent_wampa_cave",
       "image": "maps/map_hub3_agent_wampa_cave.png",
       "bounds": [
-        [
-          -69.49835205078125,
-          -17.785350799560547
-        ],
-        [
-          -45.68527603149414,
-          6.027720928192139
-        ]
+        [-69.49835205078125, -17.785350799560547],
+        [-45.68527603149414, 6.027720928192139]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_agent_wampa_cave",
+      "display_name": "The Bone Pits"
     },
     {
       "name": "map_hub3_green_assassin_temple",
       "image": "maps/map_hub3_green_assassin_temple.png",
       "bounds": [
-        [
-          83.59492492675781,
-          -13.294057846069336
-        ],
-        [
-          116.96560668945312,
-          20.076623916625977
-        ]
+        [83.59492492675781, -13.294057846069336],
+        [116.96560668945312, 20.076623916625977]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_assassin_temple",
+      "display_name": "Sadow'een Temple Ruins"
     },
     {
       "name": "map_hub3_green_black_market",
       "image": "maps/map_hub3_green_black_market.png",
       "bounds": [
-        [
-          -42.08460998535156,
-          -22.546390533447266
-        ],
-        [
-          2.901641845703125,
-          22.439861297607422
-        ]
+        [-42.08460998535156, -22.546390533447266],
+        [2.901641845703125, 22.439861297607422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_black_market",
+      "display_name": "Black Market Compound"
     },
     {
       "name": "map_hub3_green_int_crashed_ship",
       "image": "maps/map_hub3_green_int_crashed_ship.png",
       "bounds": [
-        [
-          6.959543228149414,
-          0.13405990600585938
-        ],
-        [
-          36.70287322998047,
-          29.877391815185547
-        ]
+        [6.959543228149414, 0.13405990600585938],
+        [36.70287322998047, 29.877391815185547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_int_crashed_ship",
+      "display_name": "Indignation Salvage Crash Site"
     },
     {
       "name": "map_hub3_green_int_crashed_ship_salvage",
       "image": "maps/map_hub3_green_int_crashed_ship_salvage.png",
       "bounds": [
-        [
-          -36.54710388183594,
-          37.406105041503906
-        ],
-        [
-          -17.92352294921875,
-          56.029685974121094
-        ]
+        [-36.54710388183594, 37.406105041503906],
+        [-17.92352294921875, 56.029685974121094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_int_crashed_ship_salvage",
+      "display_name": "Storm Fire Crash Site"
     },
     {
       "name": "map_hub3_green_int_shared_inner",
       "image": "maps/map_hub3_green_int_shared_inner.png",
       "bounds": [
-        [
-          110.58541870117188,
-          -7.773471355438232
-        ],
-        [
-          139.42735290527344,
-          21.068470001220703
-        ]
+        [110.58541870117188, -7.773471355438232],
+        [139.42735290527344, 21.068470001220703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_int_shared_inner",
+      "display_name": "Outpost Zerek Command Bunker"
     },
     {
       "name": "map_hub3_green_int_shared_room_10",
       "image": "maps/map_hub3_green_int_shared_room_10.png",
       "bounds": [
-        [
-          49.344757080078125,
-          -107.5369873046875
-        ],
-        [
-          69.1623764038086,
-          -87.7193603515625
-        ]
+        [49.344757080078125, -107.5369873046875],
+        [69.1623764038086, -87.7193603515625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_int_shared_room_10_access",
+      "display_name": "Ice Spine Lab"
     },
     {
       "name": "map_hub3_green_int_shared_room_10_access",
       "image": "maps/map_hub3_green_int_shared_room_10_access.png",
       "bounds": [
-        [
-          53.30366134643555,
-          -91.4308090209961
-        ],
-        [
-          68.48854064941406,
-          -76.24593353271484
-        ]
+        [53.30366134643555, -91.4308090209961],
+        [68.48854064941406, -76.24593353271484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_int_shared_room_10_access",
+      "display_name": "Ice Spine Lab Access"
     },
     {
       "name": "map_hub3_green_poi16",
       "image": "maps/map_hub3_green_poi16.png",
       "bounds": [
-        [
-          96.87676239013672,
-          60.568626403808594
-        ],
-        [
-          116.8022689819336,
-          80.49413299560547
-        ]
+        [96.87676239013672, 60.568626403808594],
+        [116.8022689819336, 80.49413299560547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_poi16",
+      "display_name": "Monument Cave"
     },
     {
       "name": "map_hub3_green_shared_int_sis_outpost",
       "image": "maps/map_hub3_green_shared_int_sis_outpost.png",
       "bounds": [
-        [
-          89.95169830322266,
-          -70.98617553710938
-        ],
-        [
-          118.54964447021484,
-          -42.38822937011719
-        ]
+        [89.95169830322266, -70.98617553710938],
+        [118.54964447021484, -42.38822937011719]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_shared_int_sis_outpost",
+      "display_name": "The Vault"
     },
     {
       "name": "map_hub3_green_white_maw_pow",
       "image": "maps/map_hub3_green_white_maw_pow.png",
       "bounds": [
-        [
-          44.58783721923828,
-          -4.753495216369629
-        ],
-        [
-          57.13928985595703,
-          7.797956466674805
-        ]
+        [44.58783721923828, -4.753495216369629],
+        [57.13928985595703, 7.797956466674805]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_white_maw_pow",
+      "display_name": "Firefrost Reactor Facility"
     },
     {
       "name": "map_hub3_green_white_maw_pow_lower",
       "image": "maps/map_hub3_green_white_maw_pow_lower.png",
       "bounds": [
-        [
-          15.618997573852539,
-          -22.268686294555664
-        ],
-        [
-          57.11012268066406,
-          19.222436904907227
-        ]
+        [15.618997573852539, -22.268686294555664],
+        [57.11012268066406, 19.222436904907227]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_white_maw_pow",
+      "display_name": "Firefrost Reactor Facility Level 2"
     },
     {
       "name": "map_hub3_green_white_smelting",
       "image": "maps/map_hub3_green_white_smelting.png",
       "bounds": [
-        [
-          25.66487693786621,
-          -49.031646728515625
-        ],
-        [
-          38.305747985839844,
-          -36.390777587890625
-        ]
+        [25.66487693786621, -49.031646728515625],
+        [38.305747985839844, -36.390777587890625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_white_smelting",
+      "display_name": "Firefrost Lavaworks"
     },
     {
       "name": "map_hub3_green_white_smelting_lower",
       "image": "maps/map_hub3_green_white_smelting_lower.png",
       "bounds": [
-        [
-          16.8994197845459,
-          -89.3792495727539
-        ],
-        [
-          58.912742614746094,
-          -47.365928649902344
-        ]
+        [16.8994197845459, -89.3792495727539],
+        [58.912742614746094, -47.365928649902344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_green_white_smelting",
+      "display_name": "Firefrost Lavaworks Lower Level"
     },
     {
       "name": "map_hub3_ice_palace",
       "image": "maps/map_hub3_ice_palace.png",
       "bounds": [
-        [
-          15.224552154541016,
-          -15.105874061584473
-        ],
-        [
-          51.67058181762695,
-          21.34015655517578
-        ]
+        [15.224552154541016, -15.105874061584473],
+        [51.67058181762695, 21.34015655517578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_ice_palace",
+      "display_name": "Chilling Death Spire"
     },
     {
       "name": "map_hub3_ice_palace_crypt",
       "image": "maps/map_hub3_ice_palace_crypt.png",
       "bounds": [
-        [
-          37.89884948730469,
-          -11.230382919311523
-        ],
-        [
-          53.456695556640625,
-          4.327462673187256
-        ]
+        [37.89884948730469, -11.230382919311523],
+        [53.456695556640625, 4.327462673187256]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_ice_palace_crypt",
+      "display_name": "Chilling Death Spire Crypt"
     },
     {
       "name": "map_hub3_int_crashed_ship",
       "image": "maps/map_hub3_int_crashed_ship.png",
       "bounds": [
-        [
-          16.653472900390625,
-          71.255126953125
-        ],
-        [
-          54.581634521484375,
-          109.18328857421875
-        ]
+        [16.653472900390625, 71.255126953125],
+        [54.581634521484375, 109.18328857421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_crashed_ship",
+      "display_name": "Ambria's Fury"
     },
     {
       "name": "map_hub3_int_impoutpostcave_lower",
       "image": "maps/map_hub3_int_impoutpostcave_lower.png",
       "bounds": [
-        [
-          -76.3089370727539,
-          -34.09601593017578
-        ],
-        [
-          -56.97974395751953,
-          -14.766823768615723
-        ]
+        [-76.3089370727539, -34.09601593017578],
+        [-56.97974395751953, -14.766823768615723]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_impoutpostcave_upper",
+      "display_name": "Thesh Outpost Command Center Level 2"
     },
     {
       "name": "map_hub3_int_impoutpostcave_upper",
       "image": "maps/map_hub3_int_impoutpostcave_upper.png",
       "bounds": [
-        [
-          -60.732566833496094,
-          -33.8004150390625
-        ],
-        [
-          -45.67743682861328,
-          -18.745283126831055
-        ]
+        [-60.732566833496094, -33.8004150390625],
+        [-45.67743682861328, -18.745283126831055]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_impoutpostcave_upper",
+      "display_name": "Thesh Outpost Command Center"
     },
     {
       "name": "map_hub3_int_room18",
       "image": "maps/map_hub3_int_room18.png",
       "bounds": [
-        [
-          117.0902099609375,
-          -68.1408920288086
-        ],
-        [
-          137.47479248046875,
-          -47.756309509277344
-        ]
+        [117.0902099609375, -68.1408920288086],
+        [137.47479248046875, -47.756309509277344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_room18",
+      "display_name": "Frostwake Outpost Command Center"
     },
     {
       "name": "map_hub3_int_room_15",
       "image": "maps/map_hub3_int_room_15.png",
       "bounds": [
-        [
-          2.4483776092529297,
-          83.10455322265625
-        ],
-        [
-          28.422597885131836,
-          109.07876586914062
-        ]
+        [2.4483776092529297, 83.10455322265625],
+        [28.422597885131836, 109.07876586914062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_int_room_15",
+      "display_name": "Ransacked Scavenger Camp"
     },
     {
       "name": "map_hub3_red1_int_genoharadan_base_a",
       "image": "maps/map_hub3_red1_int_genoharadan_base_a.png",
       "bounds": [
-        [
-          -35.262550354003906,
-          -149.19241333007812
-        ],
-        [
-          3.2156524658203125,
-          -110.71420288085938
-        ]
+        [-35.262550354003906, -149.19241333007812],
+        [3.2156524658203125, -110.71420288085938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_red1_int_genoharadan_base_a",
+      "display_name": "Abandoned Facility"
     },
     {
       "name": "map_hub3_red2_pirate_dungeon",
       "image": "maps/map_hub3_red2_pirate_dungeon.png",
       "bounds": [
-        [
-          54.978668212890625,
-          76.64553833007812
-        ],
-        [
-          103.54959106445312,
-          125.21646118164062
-        ]
+        [54.978668212890625, 76.64553833007812],
+        [103.54959106445312, 125.21646118164062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_red2_poi_a4",
+      "display_name": "Terror Brigade Compound Pirate Holdout"
     },
     {
       "name": "map_hub3_red2_poi_a4",
       "image": "maps/map_hub3_red2_poi_a4.png",
       "bounds": [
-        [
-          99.73785400390625,
-          85.81689453125
-        ],
-        [
-          116.9833984375,
-          103.06243896484375
-        ]
+        [99.73785400390625, 85.81689453125],
+        [116.9833984375, 103.06243896484375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_red2_poi_a4",
+      "display_name": "Terror Brigade Compound Access Tunnels"
     },
     {
       "name": "map_hub3_whitemawbase_hall",
       "image": "maps/map_hub3_whitemawbase_hall.png",
       "bounds": [
-        [
-          -43.976871490478516,
-          -130.02468872070312
-        ],
-        [
-          -18.00448226928711,
-          -104.05229949951172
-        ]
+        [-43.976871490478516, -130.02468872070312],
+        [-18.00448226928711, -104.05229949951172]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub3_whitemawbase_hall",
+      "display_name": "Tromper Crags White Maw Base"
     },
     {
       "name": "map_hub4",
       "image": "maps/map_hub4.png",
       "bounds": [
-        [
-          80.14253997802734,
-          -132.2183837890625
-        ],
-        [
-          308.6441955566406,
-          96.28327941894531
-        ]
+        [80.14253997802734, -132.2183837890625],
+        [308.6441955566406, 96.28327941894531]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Starship Graveyard"
     },
     {
       "name": "map_hub4_crashed_ship_int_bottom",
       "image": "maps/map_hub4_crashed_ship_int_bottom.png",
       "bounds": [
-        [
-          180.4975128173828,
-          -62.17334747314453
-        ],
-        [
-          215.74525451660156,
-          -26.925607681274414
-        ]
+        [180.4975128173828, -62.17334747314453],
+        [215.74525451660156, -26.925607681274414]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_crashed_ship_int_bottom",
+      "display_name": "Vehement Sword Wreckage Aft Section"
     },
     {
       "name": "map_hub4_crashed_ship_int_top",
       "image": "maps/map_hub4_crashed_ship_int_top.png",
       "bounds": [
-        [
-          179.9158172607422,
-          -62.60860061645508
-        ],
-        [
-          215.5807647705078,
-          -26.943653106689453
-        ]
+        [179.9158172607422, -62.60860061645508],
+        [215.5807647705078, -26.943653106689453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_crashed_ship_int_top",
+      "display_name": "Vehement Sword Wreckage Bow Section"
     },
     {
       "name": "map_hub4_green_coldstone_canyon",
       "image": "maps/map_hub4_green_coldstone_canyon.png",
       "bounds": [
-        [
-          324.30126953125,
-          -212.16595458984375
-        ],
-        [
-          361.09014892578125,
-          -175.37704467773438
-        ]
+        [324.30126953125, -212.16595458984375],
+        [361.09014892578125, -175.37704467773438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_coldstone_canyon",
+      "display_name": "Coldstone Canyon"
     },
     {
       "name": "map_hub4_green_coldstone_canyon_south",
       "image": "maps/map_hub4_green_coldstone_canyon_south.png",
       "bounds": [
-        [
-          327.43096923828125,
-          -242.6195526123047
-        ],
-        [
-          357.96044921875,
-          -212.0900421142578
-        ]
+        [327.43096923828125, -242.6195526123047],
+        [357.96044921875, -212.0900421142578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_coldstone_canyon_south",
+      "display_name": "Coldstone Canyon"
     },
     {
       "name": "map_hub4_green_dreadnought_aft",
       "image": "maps/map_hub4_green_dreadnought_aft.png",
       "bounds": [
-        [
-          301.05401611328125,
-          0.423370361328125
-        ],
-        [
-          327.3592529296875,
-          26.728607177734375
-        ]
+        [301.05401611328125, 0.423370361328125],
+        [327.3592529296875, 26.728607177734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_aft",
+      "display_name": "Star of Coruscant Aft Section"
     },
     {
       "name": "map_hub4_green_dreadnought_agent",
       "image": "maps/map_hub4_green_dreadnought_agent.png",
       "bounds": [
-        [
-          326.816162109375,
-          9.186111450195312
-        ],
-        [
-          363.3692626953125,
-          45.73919677734375
-        ]
+        [326.816162109375, 9.186111450195312],
+        [363.3692626953125, 45.73919677734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_aft",
+      "display_name": "Star of Coruscant Shuttle Bay"
     },
     {
       "name": "map_hub4_green_dreadnought_bounty",
       "image": "maps/map_hub4_green_dreadnought_bounty.png",
       "bounds": [
-        [
-          316.30303955078125,
-          17.069576263427734
-        ],
-        [
-          343.01568603515625,
-          43.78221130371094
-        ]
+        [316.30303955078125, 17.069576263427734],
+        [343.01568603515625, 43.78221130371094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_bounty",
+      "display_name": "Star of Coruscant Command Center"
     },
     {
       "name": "map_hub4_green_dreadnought_consular",
       "image": "maps/map_hub4_green_dreadnought_consular.png",
       "bounds": [
-        [
-          298.2543640136719,
-          -40.60794448852539
-        ],
-        [
-          326.8926086425781,
-          -11.969677925109863
-        ]
+        [298.2543640136719, -40.60794448852539],
+        [326.8926086425781, -11.969677925109863]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_fore",
+      "display_name": "Star of Coruscant Crew Quarters"
     },
     {
       "name": "map_hub4_green_dreadnought_fore",
       "image": "maps/map_hub4_green_dreadnought_fore.png",
       "bounds": [
-        [
-          301.26947021484375,
-          -60.93349838256836
-        ],
-        [
-          329.9031982421875,
-          -32.29977035522461
-        ]
+        [301.26947021484375, -60.93349838256836],
+        [329.9031982421875, -32.29977035522461]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_fore",
+      "display_name": "Star of Coruscant Fore Section"
     },
     {
       "name": "map_hub4_green_dreadnought_fore_upper",
       "image": "maps/map_hub4_green_dreadnought_fore_upper.png",
       "bounds": [
-        [
-          313.76861572265625,
-          -54.55712127685547
-        ],
-        [
-          329.90252685546875,
-          -38.423179626464844
-        ]
+        [313.76861572265625, -54.55712127685547],
+        [329.90252685546875, -38.423179626464844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_fore_upper",
+      "display_name": "Star of Coruscant Fore Catwalks"
     },
     {
       "name": "map_hub4_green_dreadnought_inquisitor",
       "image": "maps/map_hub4_green_dreadnought_inquisitor.png",
       "bounds": [
-        [
-          324.3101806640625,
-          -22.088199615478516
-        ],
-        [
-          361.4482421875,
-          15.049891471862793
-        ]
+        [324.3101806640625, -22.088199615478516],
+        [361.4482421875, 15.049891471862793]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_aft",
+      "display_name": "Star of Coruscant Cargo Bay"
     },
     {
       "name": "map_hub4_green_dreadnought_knight",
       "image": "maps/map_hub4_green_dreadnought_knight.png",
       "bounds": [
-        [
-          325.86236572265625,
-          -69.21529388427734
-        ],
-        [
-          348.83306884765625,
-          -46.24456024169922
-        ]
+        [325.86236572265625, -69.21529388427734],
+        [348.83306884765625, -46.24456024169922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_fore",
+      "display_name": "Star of Coruscant Hangar Bay"
     },
     {
       "name": "map_hub4_green_dreadnought_smuggler",
       "image": "maps/map_hub4_green_dreadnought_smuggler.png",
       "bounds": [
-        [
-          325.84197998046875,
-          -64.89938354492188
-        ],
-        [
-          367.25970458984375,
-          -23.481693267822266
-        ]
+        [325.84197998046875, -64.89938354492188],
+        [367.25970458984375, -23.481693267822266]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_fore",
+      "display_name": "Star of Coruscant Brig"
     },
     {
       "name": "map_hub4_green_dreadnought_trooper",
       "image": "maps/map_hub4_green_dreadnought_trooper.png",
       "bounds": [
-        [
-          299.7881164550781,
-          -90.25714111328125
-        ],
-        [
-          337.4145202636719,
-          -52.63076400756836
-        ]
+        [299.7881164550781, -90.25714111328125],
+        [337.4145202636719, -52.63076400756836]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_fore",
+      "display_name": "Star of Coruscant Maintenance Bay"
     },
     {
       "name": "map_hub4_green_dreadnought_warrior",
       "image": "maps/map_hub4_green_dreadnought_warrior.png",
       "bounds": [
-        [
-          309.7520446777344,
-          19.147537231445312
-        ],
-        [
-          360.9093322753906,
-          70.3048095703125
-        ]
+        [309.7520446777344, 19.147537231445312],
+        [360.9093322753906, 70.3048095703125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_dreadnought_aft",
+      "display_name": "Star of Coruscant Excavation Site"
     },
     {
       "name": "map_hub4_green_shared_poi21_int",
       "image": "maps/map_hub4_green_shared_poi21_int.png",
       "bounds": [
-        [
-          345.56787109375,
-          -223.9054718017578
-        ],
-        [
-          377.8934326171875,
-          -191.5798797607422
-        ]
+        [345.56787109375, -223.9054718017578],
+        [377.8934326171875, -191.5798797607422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_green_shared_poi21_int",
+      "display_name": "White Maw Convocation"
     },
     {
       "name": "map_hub4_red1_null_cannon_cave",
       "image": "maps/map_hub4_red1_null_cannon_cave.png",
       "bounds": [
-        [
-          225.5652313232422,
-          -124.98670959472656
-        ],
-        [
-          287.9266357421875,
-          -62.62528991699219
-        ]
+        [225.5652313232422, -124.98670959472656],
+        [287.9266357421875, -62.62528991699219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_red1_null_cannon_cave",
+      "display_name": "Null Cannon Installation"
     },
     {
       "name": "map_hub4_red2_int_loramarr_vault",
       "image": "maps/map_hub4_red2_int_loramarr_vault.png",
       "bounds": [
-        [
-          204.93359375,
-          62.350921630859375
-        ],
-        [
-          260.7703857421875,
-          118.18771362304688
-        ]
+        [204.93359375, 62.350921630859375],
+        [260.7703857421875, 118.18771362304688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_red2_int_loramarr_vault",
+      "display_name": "Loramarr"
     },
     {
       "name": "map_hub4_red2_int_lord_koth_cave",
       "image": "maps/map_hub4_red2_int_lord_koth_cave.png",
       "bounds": [
-        [
-          -325.13427734375,
-          29.939979553222656
-        ],
-        [
-          -291.60296630859375,
-          63.471290588378906
-        ]
+        [-325.13427734375, 29.939979553222656],
+        [-291.60296630859375, 63.471290588378906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_red2_int_lord_koth_cave",
+      "display_name": "Sith Training Ground"
     },
     {
       "name": "map_hub4_red2_int_ugnaught_salvage_camp",
       "image": "maps/map_hub4_red2_int_ugnaught_salvage_camp.png",
       "bounds": [
-        [
-          202.38265991210938,
-          55.05314636230469
-        ],
-        [
-          224.76644897460938,
-          77.43695068359375
-        ]
+        [202.38265991210938, 55.05314636230469],
+        [224.76644897460938, 77.43695068359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_red2_int_ugnaught_salvage_camp",
+      "display_name": "Ugnaught Salvage Camp"
     },
     {
       "name": "map_hub5",
       "image": "maps/map_hub5.png",
       "bounds": [
-        [
-          -424.945556640625,
-          -122.45718383789062
-        ],
-        [
-          -179.991455078125,
-          122.49691772460938
-        ]
+        [-424.945556640625, -122.45718383789062],
+        [-179.991455078125, 122.49691772460938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Clabburn Tundra"
     },
     {
       "name": "map_hub5_republic_hangar",
       "image": "maps/map_hub5_republic_hangar.png",
       "bounds": [
-        [
-          -406.7275085449219,
-          9.690000534057617
-        ],
-        [
-          -400.0470886230469,
-          16.370399475097656
-        ]
+        [-406.7275085449219, 9.690000534057617],
+        [-400.0470886230469, 16.370399475097656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub5_republic_hangar",
+      "display_name": "Drift Hills Republic Hangar"
     },
     {
       "name": "map_hub5_shield_bunker_interior",
       "image": "maps/map_hub5_shield_bunker_interior.png",
       "bounds": [
-        [
-          -420.730224609375,
-          -30.400686264038086
-        ],
-        [
-          -416.8890380859375,
-          -26.55951499938965
-        ]
+        [-420.730224609375, -30.400686264038086],
+        [-416.8890380859375, -26.55951499938965]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub5_shield_bunker_interior",
+      "display_name": "Shield Bunker Level 1"
     },
     {
       "name": "map_hub5_sith_cave",
       "image": "maps/map_hub5_sith_cave.png",
       "bounds": [
-        [
-          -234.39549255371094,
-          -99.07931518554688
-        ],
-        [
-          -209.00523376464844,
-          -73.68905639648438
-        ]
+        [-234.39549255371094, -99.07931518554688],
+        [-209.00523376464844, -73.68905639648438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub5_sith_cave",
+      "display_name": "Jagged Plains Cavern"
     },
     {
       "name": "map_shield_bunker",
       "image": "maps/map_shield_bunker.png",
       "bounds": [
-        [
-          -436.1220397949219,
-          -30.578868865966797
-        ],
-        [
-          -407.4193420410156,
-          -1.8761568069458008
-        ]
+        [-436.1220397949219, -30.578868865966797],
+        [-407.4193420410156, -1.8761568069458008]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_shield_bunker",
+      "display_name": "Shield Bunker"
     },
     {
       "name": "uprising_firefrost",
       "image": "maps/uprising_firefrost.png",
       "bounds": [
-        [
-          -2.043543577194214,
-          -55.23164749145508
-        ],
-        [
-          6.637143135070801,
-          -46.550960540771484
-        ]
+        [-2.043543577194214, -55.23164749145508],
+        [6.637143135070801, -46.550960540771484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "uprising_firefrost",
+      "display_name": "Firefrost Lavaworks"
     },
     {
       "name": "uprising_firefrost_lower",
       "image": "maps/uprising_firefrost_lower.png",
       "bounds": [
-        [
-          -11.246918678283691,
-          -95.57914733886719
-        ],
-        [
-          30.76630401611328,
-          -53.5659294128418
-        ]
+        [-11.246918678283691, -95.57914733886719],
+        [30.76630401611328, -53.5659294128418]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "uprising_firefrost_lower",
+      "display_name": "Firefrost Lavaworks Lower Level"
     }
-  ]
+  ],
+  "default_zoom": 0
 }

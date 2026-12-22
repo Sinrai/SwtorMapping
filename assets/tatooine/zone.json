@@ -1,2507 +1,1921 @@
 {
   "zone_name": "Tatooine",
   "zone_slug": "tatooine",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 1,
+  "link_zoom_threshold": 2,
   "world_map": "map_tatooine_main",
   "maps": [
     {
       "name": "map_anchor_spaceport_hangar_02_level_1",
       "image": "maps/map_anchor_spaceport_hangar_02_level_1.png",
       "bounds": [
-        [
-          165.44381713867188,
-          312.9651794433594
-        ],
-        [
-          194.07009887695312,
-          341.5914611816406
-        ]
+        [165.44381713867188, 312.9651794433594],
+        [194.07009887695312, 341.5914611816406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_hangar_02_level_1",
+      "display_name": "Tatooine: Anchorhead Spaceport Hangar 21"
     },
     {
       "name": "map_anchor_spaceport_hangar_02_level_2",
       "image": "maps/map_anchor_spaceport_hangar_02_level_2.png",
       "bounds": [
-        [
-          165.44381713867188,
-          312.9652099609375
-        ],
-        [
-          194.07009887695312,
-          341.59149169921875
-        ]
+        [165.44381713867188, 312.9652099609375],
+        [194.07009887695312, 341.59149169921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_main_level_1",
+      "display_name": "Tatooine: Anchorhead Spaceport Hangar 28"
     },
     {
       "name": "map_anchor_spaceport_jedi_consular_hangar",
       "image": "maps/map_anchor_spaceport_jedi_consular_hangar.png",
       "bounds": [
-        [
-          154.8974609375,
-          302.408935546875
-        ],
-        [
-          183.56002807617188,
-          331.071533203125
-        ]
+        [154.8974609375, 302.408935546875],
+        [183.56002807617188, 331.071533203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_main_level_1",
+      "display_name": "Tatooine: Anchorhead Spaceport Jedi Consular Hangar"
     },
     {
       "name": "map_anchor_spaceport_jedi_knight_hangar",
       "image": "maps/map_anchor_spaceport_jedi_knight_hangar.png",
       "bounds": [
-        [
-          154.83474731445312,
-          353.9753112792969
-        ],
-        [
-          183.53421020507812,
-          382.6747741699219
-        ]
+        [154.83474731445312, 353.9753112792969],
+        [183.53421020507812, 382.6747741699219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_main_level_1",
+      "display_name": "Tatooine: Anchorhead Spaceport Jedi Knight Hangar"
     },
     {
       "name": "map_anchor_spaceport_main_level_1",
       "image": "maps/map_anchor_spaceport_main_level_1.png",
       "bounds": [
-        [
-          152.84674072265625,
-          329.7560119628906
-        ],
-        [
-          178.35345458984375,
-          355.2627258300781
-        ]
+        [152.84674072265625, 329.7560119628906],
+        [178.35345458984375, 355.2627258300781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_main_level_1",
+      "display_name": "Tatooine: Anchorhead Spaceport"
     },
     {
       "name": "map_anchor_spaceport_main_level_2",
       "image": "maps/map_anchor_spaceport_main_level_2.png",
       "bounds": [
-        [
-          159.35504150390625,
-          338.9359436035156
-        ],
-        [
-          166.57354736328125,
-          346.1544494628906
-        ]
+        [159.35504150390625, 338.9359436035156],
+        [166.57354736328125, 346.1544494628906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_main_level_2",
+      "display_name": "Tatooine: Anchorhead Spaceport Observation"
     },
     {
       "name": "map_anchor_spaceport_smuggler_hangar",
       "image": "maps/map_anchor_spaceport_smuggler_hangar.png",
       "bounds": [
-        [
-          154.81387329101562,
-          353.9335632324219
-        ],
-        [
-          183.55508422851562,
-          382.6747741699219
-        ]
+        [154.81387329101562, 353.9335632324219],
+        [183.55508422851562, 382.6747741699219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_smuggler_hangar",
+      "display_name": "Tatooine: Anchorhead Spaceport Smuggler Hangar"
     },
     {
       "name": "map_anchor_spaceport_trooper_hangar",
       "image": "maps/map_anchor_spaceport_trooper_hangar.png",
       "bounds": [
-        [
-          154.78773498535156,
-          302.3550720214844
-        ],
-        [
-          183.6353302001953,
-          331.2026672363281
-        ]
+        [154.78773498535156, 302.3550720214844],
+        [183.6353302001953, 331.2026672363281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchor_spaceport_trooper_hangar",
+      "display_name": "Tatooine: Anchorhead Spaceport Trooper Hangar"
     },
     {
       "name": "map_anchorhead",
       "image": "maps/map_anchorhead.png",
       "bounds": [
-        [
-          129.61788940429688,
-          303.4859924316406
-        ],
-        [
-          252.42190551757812,
-          426.2900085449219
-        ]
+        [129.61788940429688, 303.4859924316406],
+        [252.42190551757812, 426.2900085449219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Anchorhead"
     },
     {
       "name": "map_anchorhead_rep_heroic",
       "image": "maps/map_anchorhead_rep_heroic.png",
       "bounds": [
-        [
-          213.77194213867188,
-          340.40472412109375
-        ],
-        [
-          217.34091186523438,
-          343.97369384765625
-        ]
+        [213.77194213867188, 340.40472412109375],
+        [217.34091186523438, 343.97369384765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchorhead_rep_heroic",
+      "display_name": "Mandalorian Bunker"
     },
     {
       "name": "map_anchorhead_rep_heroic_lower",
       "image": "maps/map_anchorhead_rep_heroic_lower.png",
       "bounds": [
-        [
-          197.1929473876953,
-          310.2928466796875
-        ],
-        [
-          228.1168670654297,
-          341.216796875
-        ]
+        [197.1929473876953, 310.2928466796875],
+        [228.1168670654297, 341.216796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_anchorhead_rep_heroic",
+      "display_name": "Mandalorian Bunker Lower Level"
     },
     {
       "name": "map_dunesea",
       "image": "maps/map_dunesea.png",
       "bounds": [
-        [
-          -275.18231201171875,
-          -34.803192138671875
-        ],
-        [
-          -11.808349609375,
-          228.57077026367188
-        ]
+        [-275.18231201171875, -34.803192138671875],
+        [-11.808349609375, 228.57077026367188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Dune Sea"
     },
     {
       "name": "map_int_anchorhead_butcher_level_1",
       "image": "maps/map_int_anchorhead_butcher_level_1.png",
       "bounds": [
-        [
-          209.92715454101562,
-          393.6794128417969
-        ],
-        [
-          230.18582153320312,
-          413.9380798339844
-        ]
+        [209.92715454101562, 393.6794128417969],
+        [230.18582153320312, 413.9380798339844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_butcher_level_1",
+      "display_name": "Rogun the Butcher's Private Fortress"
     },
     {
       "name": "map_int_anchorhead_butcher_level_2",
       "image": "maps/map_int_anchorhead_butcher_level_2.png",
       "bounds": [
-        [
-          198.9412384033203,
-          387.89794921875
-        ],
-        [
-          225.82151794433594,
-          414.7781982421875
-        ]
+        [198.9412384033203, 387.89794921875],
+        [225.82151794433594, 414.7781982421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_butcher_level_2",
+      "display_name": "Rogun the Butcher's Private Fortress Level 2"
     },
     {
       "name": "map_int_anchorhead_cantina_01_level_01",
       "image": "maps/map_int_anchorhead_cantina_01_level_01.png",
       "bounds": [
-        [
-          220.298828125,
-          362.9930725097656
-        ],
-        [
-          229.01470947265625,
-          371.7089538574219
-        ]
+        [220.298828125, 362.9930725097656],
+        [229.01470947265625, 371.7089538574219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_cantina_01_level_01",
+      "display_name": "Anchorhead Cantina"
     },
     {
       "name": "map_int_anchorhead_cantina_01_level_02",
       "image": "maps/map_int_anchorhead_cantina_01_level_02.png",
       "bounds": [
-        [
-          222.19070434570312,
-          363.05877685546875
-        ],
-        [
-          230.30874633789062,
-          371.17681884765625
-        ]
+        [222.19070434570312, 363.05877685546875],
+        [230.30874633789062, 371.17681884765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_cantina_01_level_02",
+      "display_name": "Anchorhead Cantina Level 2"
     },
     {
       "name": "map_int_anchorhead_house_01",
       "image": "maps/map_int_anchorhead_house_01.png",
       "bounds": [
-        [
-          206.16929626464844,
-          370.343017578125
-        ],
-        [
-          210.87550354003906,
-          375.04925537109375
-        ]
+        [206.16929626464844, 370.343017578125],
+        [210.87550354003906, 375.04925537109375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_house_01",
+      "display_name": "Anchorhead Homestead"
     },
     {
       "name": "map_int_anchorhead_mayor_office",
       "image": "maps/map_int_anchorhead_mayor_office.png",
       "bounds": [
-        [
-          206.6711883544922,
-          367.5347900390625
-        ],
-        [
-          208.5032196044922,
-          369.3668212890625
-        ]
+        [206.6711883544922, 367.5347900390625],
+        [208.5032196044922, 369.3668212890625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_mayor_office",
+      "display_name": "Mayor Klerren's Office"
     },
     {
       "name": "map_int_anchorhead_techcave_01_lower_level",
       "image": "maps/map_int_anchorhead_techcave_01_lower_level.png",
       "bounds": [
-        [
-          235.9222412109375,
-          374.0776672363281
-        ],
-        [
-          248.3856201171875,
-          386.5410461425781
-        ]
+        [235.9222412109375, 374.0776672363281],
+        [248.3856201171875, 386.5410461425781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_techcave_01_lower_level",
+      "display_name": "SIS Safehouse Lower Level"
     },
     {
       "name": "map_int_anchorhead_techcave_01_main",
       "image": "maps/map_int_anchorhead_techcave_01_main.png",
       "bounds": [
-        [
-          242.81610107421875,
-          379.1366271972656
-        ],
-        [
-          248.31768798828125,
-          384.6382141113281
-        ]
+        [242.81610107421875, 379.1366271972656],
+        [248.31768798828125, 384.6382141113281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_techcave_01_main",
+      "display_name": "Republic Embassy"
     },
     {
       "name": "map_int_anchorhead_warehouse_01_level_01",
       "image": "maps/map_int_anchorhead_warehouse_01_level_01.png",
       "bounds": [
-        [
-          235.69802856445312,
-          364.48358154296875
-        ],
-        [
-          247.109619140625,
-          375.89520263671875
-        ]
+        [235.69802856445312, 364.48358154296875],
+        [247.109619140625, 375.89520263671875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_warehouse_01_level_01",
+      "display_name": "Anchorhead Eastern Warehouse"
     },
     {
       "name": "map_int_anchorhead_warehouse_01_level_02",
       "image": "maps/map_int_anchorhead_warehouse_01_level_02.png",
       "bounds": [
-        [
-          237.39903259277344,
-          362.81353759765625
-        ],
-        [
-          245.10218811035156,
-          370.51666259765625
-        ]
+        [237.39903259277344, 362.81353759765625],
+        [245.10218811035156, 370.51666259765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_warehouse_01_level_02",
+      "display_name": "Anchorhead Eastern Warehouse Level 2"
     },
     {
       "name": "map_int_anchorhead_warehouse_02_level_01",
       "image": "maps/map_int_anchorhead_warehouse_02_level_01.png",
       "bounds": [
-        [
-          168.8664093017578,
-          360.8091735839844
-        ],
-        [
-          180.2780303955078,
-          372.2207946777344
-        ]
+        [168.8664093017578, 360.8091735839844],
+        [180.2780303955078, 372.2207946777344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_warehouse_02_level_01",
+      "display_name": "Anchorhead Western Warehouse"
     },
     {
       "name": "map_int_anchorhead_warehouse_02_level_02",
       "image": "maps/map_int_anchorhead_warehouse_02_level_02.png",
       "bounds": [
-        [
-          167.19630432128906,
-          362.8166198730469
-        ],
-        [
-          174.8994903564453,
-          370.5198059082031
-        ]
+        [167.19630432128906, 362.8166198730469],
+        [174.8994903564453, 370.5198059082031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_anchorhead_warehouse_02_level_02",
+      "display_name": "Anchorhead Western Warehouse Level 2"
     },
     {
       "name": "map_int_gamorean_bunker_level_01",
       "image": "maps/map_int_gamorean_bunker_level_01.png",
       "bounds": [
-        [
-          146.2032470703125,
-          -17.762094497680664
-        ],
-        [
-          159.169677734375,
-          -4.795652866363525
-        ]
+        [146.2032470703125, -17.762094497680664],
+        [159.169677734375, -4.795652866363525]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gamorean_bunker_level_01",
+      "display_name": "Gamorean Bunker"
     },
     {
       "name": "map_int_gamorean_bunker_level_02",
       "image": "maps/map_int_gamorean_bunker_level_02.png",
       "bounds": [
-        [
-          148.95343017578125,
-          -14.203475952148438
-        ],
-        [
-          158.66317749023438,
-          -4.4937286376953125
-        ]
+        [148.95343017578125, -14.203475952148438],
+        [158.66317749023438, -4.4937286376953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gamorean_bunker_level_02",
+      "display_name": "Gamorean Bunker Level 2"
     },
     {
       "name": "map_int_hub1imp_camp_canali",
       "image": "maps/map_int_hub1imp_camp_canali.png",
       "bounds": [
-        [
-          116.57577514648438,
-          -364.49981689453125
-        ],
-        [
-          138.11480712890625,
-          -342.96075439453125
-        ]
+        [116.57577514648438, -364.49981689453125],
+        [138.11480712890625, -342.96075439453125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1imp_camp_canali",
+      "display_name": "Camp Can'ali"
     },
     {
       "name": "map_int_hub1imp_cave_01",
       "image": "maps/map_int_hub1imp_cave_01.png",
       "bounds": [
-        [
-          104.36083984375,
-          -350.93731689453125
-        ],
-        [
-          130.16152954101562,
-          -325.13665771484375
-        ]
+        [104.36083984375, -350.93731689453125],
+        [130.16152954101562, -325.13665771484375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1imp_cave_01",
+      "display_name": "Baba Voza Cavern"
     },
     {
       "name": "map_int_hub1imp_house_01",
       "image": "maps/map_int_hub1imp_house_01.png",
       "bounds": [
-        [
-          96.98063659667969,
-          -263.3795166015625
-        ],
-        [
-          101.68421936035156,
-          -258.6759033203125
-        ]
+        [96.98063659667969, -263.3795166015625],
+        [101.68421936035156, -258.6759033203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1imp_house_01",
+      "display_name": "Izzeebowe Jeef's Hut"
     },
     {
       "name": "map_int_hub1imp_techcave_01",
       "image": "maps/map_int_hub1imp_techcave_01.png",
       "bounds": [
-        [
-          87.3038330078125,
-          -247.06787109375
-        ],
-        [
-          120.84335327148438,
-          -213.52835083007812
-        ]
+        [87.3038330078125, -247.06787109375],
+        [120.84335327148438, -213.52835083007812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1imp_techcave_01",
+      "display_name": "Sons of Palawa Scrapyards"
     },
     {
       "name": "map_int_hub2imp_cantina_01_level_01",
       "image": "maps/map_int_hub2imp_cantina_01_level_01.png",
       "bounds": [
-        [
-          58.984657287597656,
-          -71.40205383300781
-        ],
-        [
-          67.7010726928711,
-          -62.685638427734375
-        ]
+        [58.984657287597656, -71.40205383300781],
+        [67.7010726928711, -62.685638427734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_cantina_01_level_01",
+      "display_name": "Varath Cantina"
     },
     {
       "name": "map_int_hub2imp_cantina_01_level_02",
       "image": "maps/map_int_hub2imp_cantina_01_level_02.png",
       "bounds": [
-        [
-          60.095481872558594,
-          -70.54336547851562
-        ],
-        [
-          67.0903091430664,
-          -63.54853820800781
-        ]
+        [60.095481872558594, -70.54336547851562],
+        [67.0903091430664, -63.54853820800781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_cantina_01_level_02",
+      "display_name": "Varath Cantina Level 2"
     },
     {
       "name": "map_int_hub2imp_cave_01",
       "image": "maps/map_int_hub2imp_cave_01.png",
       "bounds": [
-        [
-          165.38034057617188,
-          -46.967140197753906
-        ],
-        [
-          187.95565795898438,
-          -24.391807556152344
-        ]
+        [165.38034057617188, -46.967140197753906],
+        [187.95565795898438, -24.391807556152344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_cave_01",
+      "display_name": "Chieftain's Cave"
     },
     {
       "name": "map_int_hub2imp_cave_02",
       "image": "maps/map_int_hub2imp_cave_02.png",
       "bounds": [
-        [
-          187.17807006835938,
-          -98.80508422851562
-        ],
-        [
-          208.07730102539062,
-          -77.90586853027344
-        ]
+        [187.17807006835938, -98.80508422851562],
+        [208.07730102539062, -77.90586853027344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_cave_02",
+      "display_name": "Joroshe's Spirit Cave"
     },
     {
       "name": "map_int_hub2imp_cave_03",
       "image": "maps/map_int_hub2imp_cave_03.png",
       "bounds": [
-        [
-          207.93338012695312,
-          -61.13261413574219
-        ],
-        [
-          243.27243041992188,
-          -25.79357147216797
-        ]
+        [207.93338012695312, -61.13261413574219],
+        [243.27243041992188, -25.79357147216797]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_cave_03",
+      "display_name": "Bloodgouge's Lair"
     },
     {
       "name": "map_int_hub2imp_cave_tunnel_01",
       "image": "maps/map_int_hub2imp_cave_tunnel_01.png",
       "bounds": [
-        [
-          126.67581176757812,
-          -64.33688354492188
-        ],
-        [
-          145.19692993164062,
-          -45.815773010253906
-        ]
+        [126.67581176757812, -64.33688354492188],
+        [145.19692993164062, -45.815773010253906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_cave_tunnel_01",
+      "display_name": "Shattered Basin Tunnel"
     },
     {
       "name": "map_int_hub2imp_hangar_01",
       "image": "maps/map_int_hub2imp_hangar_01.png",
       "bounds": [
-        [
-          109.4690170288086,
-          72.44169616699219
-        ],
-        [
-          116.34595489501953,
-          79.31863403320312
-        ]
+        [109.4690170288086, 72.44169616699219],
+        [116.34595489501953, 79.31863403320312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_hangar_01",
+      "display_name": "Rogue Mandalorian War Camp"
     },
     {
       "name": "map_int_hub2imp_house_01",
       "image": "maps/map_int_hub2imp_house_01.png",
       "bounds": [
-        [
-          75.09490203857422,
-          -73.43726348876953
-        ],
-        [
-          80.07361602783203,
-          -68.45854949951172
-        ]
+        [75.09490203857422, -73.43726348876953],
+        [80.07361602783203, -68.45854949951172]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_01",
+      "display_name": "Varath Household"
     },
     {
       "name": "map_int_hub2imp_house_02",
       "image": "maps/map_int_hub2imp_house_02.png",
       "bounds": [
-        [
-          120.58710479736328,
-          -14.641305923461914
-        ],
-        [
-          125.37728118896484,
-          -9.851129531860352
-        ]
+        [120.58710479736328, -14.641305923461914],
+        [125.37728118896484, -9.851129531860352]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_02",
+      "display_name": "Rennar Household"
     },
     {
       "name": "map_int_hub2imp_house_03",
       "image": "maps/map_int_hub2imp_house_03.png",
       "bounds": [
-        [
-          120.52899932861328,
-          -6.666623115539551
-        ],
-        [
-          125.24268341064453,
-          -1.9529340267181396
-        ]
+        [120.52899932861328, -6.666623115539551],
+        [125.24268341064453, -1.9529340267181396]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_03",
+      "display_name": "Rennar Outpost"
     },
     {
       "name": "map_int_hub2imp_house_04",
       "image": "maps/map_int_hub2imp_house_04.png",
       "bounds": [
-        [
-          121.0960464477539,
-          -0.7249512672424316
-        ],
-        [
-          125.09915924072266,
-          3.278158664703369
-        ]
+        [121.0960464477539, -0.7249512672424316],
+        [125.09915924072266, 3.278158664703369]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_04",
+      "display_name": "Rennar Barracks"
     },
     {
       "name": "map_int_hub2imp_house_05",
       "image": "maps/map_int_hub2imp_house_05.png",
       "bounds": [
-        [
-          150.3345184326172,
-          -0.14996671676635742
-        ],
-        [
-          155.30311584472656,
-          4.818631649017334
-        ]
+        [150.3345184326172, -0.14996671676635742],
+        [155.30311584472656, 4.818631649017334]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_05",
+      "display_name": "Latarl Farmstead"
     },
     {
       "name": "map_int_hub2imp_house_06",
       "image": "maps/map_int_hub2imp_house_06.png",
       "bounds": [
-        [
-          172.69268798828125,
-          11.37971305847168
-        ],
-        [
-          177.40438842773438,
-          16.091413497924805
-        ]
+        [172.69268798828125, 11.37971305847168],
+        [177.40438842773438, 16.091413497924805]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_06",
+      "display_name": "Ma'alin Farmstead"
     },
     {
       "name": "map_int_hub2imp_house_07",
       "image": "maps/map_int_hub2imp_house_07.png",
       "bounds": [
-        [
-          161.44383239746094,
-          57.622528076171875
-        ],
-        [
-          166.12574768066406,
-          62.30442810058594
-        ]
+        [161.44383239746094, 57.622528076171875],
+        [166.12574768066406, 62.30442810058594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_07",
+      "display_name": "Ridgeside Sentry Post Command Center"
     },
     {
       "name": "map_int_hub2imp_house_09",
       "image": "maps/map_int_hub2imp_house_09.png",
       "bounds": [
-        [
-          84.04924774169922,
-          8.575847625732422
-        ],
-        [
-          88.75057220458984,
-          13.277172088623047
-        ]
+        [84.04924774169922, 8.575847625732422],
+        [88.75057220458984, 13.277172088623047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_09",
+      "display_name": "Reclamation Service Abandoned Barracks"
     },
     {
       "name": "map_int_hub2imp_house_10",
       "image": "maps/map_int_hub2imp_house_10.png",
       "bounds": [
-        [
-          66.05282592773438,
-          7.376121520996094
-        ],
-        [
-          71.49917602539062,
-          12.822471618652344
-        ]
+        [66.05282592773438, 7.376121520996094],
+        [71.49917602539062, 12.822471618652344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_10",
+      "display_name": "Reclamation Service Abandoned Outpost"
     },
     {
       "name": "map_int_hub2imp_house_11",
       "image": "maps/map_int_hub2imp_house_11.png",
       "bounds": [
-        [
-          46.264183044433594,
-          78.78628540039062
-        ],
-        [
-          51.097618103027344,
-          83.61972045898438
-        ]
+        [46.264183044433594, 78.78628540039062],
+        [51.097618103027344, 83.61972045898438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_house_11",
+      "display_name": "Twin Suns Storage Facility"
     },
     {
       "name": "map_int_hub2imp_krayt_cave_01",
       "image": "maps/map_int_hub2imp_krayt_cave_01.png",
       "bounds": [
-        [
-          134.92630004882812,
-          -116.5078125
-        ],
-        [
-          165.24130249023438,
-          -86.19282531738281
-        ]
+        [134.92630004882812, -116.5078125],
+        [165.24130249023438, -86.19282531738281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_krayt_cave_01",
+      "display_name": "Sand Demon's Cave"
     },
     {
       "name": "map_int_hub2imp_medbay_01",
       "image": "maps/map_int_hub2imp_medbay_01.png",
       "bounds": [
-        [
-          57.81219482421875,
-          -79.16635131835938
-        ],
-        [
-          63.86885070800781,
-          -73.10969543457031
-        ]
+        [57.81219482421875, -79.16635131835938],
+        [63.86885070800781, -73.10969543457031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_medbay_01",
+      "display_name": "Varath Medical Ward"
     },
     {
       "name": "map_int_hub2imp_warehouse_01_level_01",
       "image": "maps/map_int_hub2imp_warehouse_01_level_01.png",
       "bounds": [
-        [
-          158.82318115234375,
-          -73.84300231933594
-        ],
-        [
-          169.96099853515625,
-          -62.70518112182617
-        ]
+        [158.82318115234375, -73.84300231933594],
+        [169.96099853515625, -62.70518112182617]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_warehouse_01_level_01",
+      "display_name": "Wind Farm Warehouse"
     },
     {
       "name": "map_int_hub2imp_warehouse_01_level_02",
       "image": "maps/map_int_hub2imp_warehouse_01_level_02.png",
       "bounds": [
-        [
-          160.6772918701172,
-          -69.0544662475586
-        ],
-        [
-          168.3514862060547,
-          -61.380271911621094
-        ]
+        [160.6772918701172, -69.0544662475586],
+        [168.3514862060547, -61.380271911621094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2imp_warehouse_01_level_02",
+      "display_name": "Wind Farm Warehouse Level 2"
     },
     {
       "name": "map_int_hub2rep_blacksun_cave_01",
       "image": "maps/map_int_hub2rep_blacksun_cave_01.png",
       "bounds": [
-        [
-          68.66676330566406,
-          190.53057861328125
-        ],
-        [
-          83.63703918457031,
-          205.5008544921875
-        ]
+        [68.66676330566406, 190.53057861328125],
+        [83.63703918457031, 205.5008544921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_blacksun_cave_01",
+      "display_name": "Abandoned Czerka Facility"
     },
     {
       "name": "map_int_hub2rep_cantina_01_level_01",
       "image": "maps/map_int_hub2rep_cantina_01_level_01.png",
       "bounds": [
-        [
-          58.91382598876953,
-          167.7174072265625
-        ],
-        [
-          67.55133819580078,
-          176.35491943359375
-        ]
+        [58.91382598876953, 167.7174072265625],
+        [67.55133819580078, 176.35491943359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_cantina_01_level_01",
+      "display_name": "Tookreek Cantina"
     },
     {
       "name": "map_int_hub2rep_cantina_01_level_02",
       "image": "maps/map_int_hub2rep_cantina_01_level_02.png",
       "bounds": [
-        [
-          57.58979034423828,
-          168.27517700195312
-        ],
-        [
-          65.70940399169922,
-          176.39480590820312
-        ]
+        [57.58979034423828, 168.27517700195312],
+        [65.70940399169922, 176.39480590820312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_cantina_01_level_02",
+      "display_name": "Tookreek Cantina Level 2"
     },
     {
       "name": "map_int_hub2rep_grommik",
       "image": "maps/map_int_hub2rep_grommik.png",
       "bounds": [
-        [
-          93.63894653320312,
-          233.5914306640625
-        ],
-        [
-          107.28717041015625,
-          247.23965454101562
-        ]
+        [93.63894653320312, 233.5914306640625],
+        [107.28717041015625, 247.23965454101562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_grommik",
+      "display_name": "Grommik's Residence"
     },
     {
       "name": "map_int_hub2rep_house_02",
       "image": "maps/map_int_hub2rep_house_02.png",
       "bounds": [
-        [
-          64.06165313720703,
-          154.93814086914062
-        ],
-        [
-          68.7598648071289,
-          159.6363525390625
-        ]
+        [64.06165313720703, 154.93814086914062],
+        [68.7598648071289, 159.6363525390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_house_02",
+      "display_name": "Dreviad Barracks"
     },
     {
       "name": "map_int_hub2rep_house_06",
       "image": "maps/map_int_hub2rep_house_06.png",
       "bounds": [
-        [
-          119.70089721679688,
-          196.17396545410156
-        ],
-        [
-          124.93960571289062,
-          201.4126739501953
-        ]
+        [119.70089721679688, 196.17396545410156],
+        [124.93960571289062, 201.4126739501953]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_house_06",
+      "display_name": "Ransacked Bak'arap Farmstead"
     },
     {
       "name": "map_int_hub2rep_house_07",
       "image": "maps/map_int_hub2rep_house_07.png",
       "bounds": [
-        [
-          33.622955322265625,
-          96.4091567993164
-        ],
-        [
-          39.06285095214844,
-          101.84905242919922
-        ]
+        [33.622955322265625, 96.4091567993164],
+        [39.06285095214844, 101.84905242919922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_house_07",
+      "display_name": "Twin Suns Water Shelter"
     },
     {
       "name": "map_int_hub2rep_house_09",
       "image": "maps/map_int_hub2rep_house_09.png",
       "bounds": [
-        [
-          154.67190551757812,
-          185.19952392578125
-        ],
-        [
-          159.25888061523438,
-          189.7864990234375
-        ]
+        [154.67190551757812, 185.19952392578125],
+        [159.25888061523438, 189.7864990234375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_house_09",
+      "display_name": "Rinnas Edu's Farmhouse"
     },
     {
       "name": "map_int_hub2rep_house_10",
       "image": "maps/map_int_hub2rep_house_10.png",
       "bounds": [
-        [
-          193.50143432617188,
-          155.25857543945312
-        ],
-        [
-          198.73745727539062,
-          160.49459838867188
-        ]
+        [193.50143432617188, 155.25857543945312],
+        [198.73745727539062, 160.49459838867188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_house_10",
+      "display_name": "Militia Barricade"
     },
     {
       "name": "map_int_hub2rep_house_11",
       "image": "maps/map_int_hub2rep_house_11.png",
       "bounds": [
-        [
-          129.21160888671875,
-          117.47286224365234
-        ],
-        [
-          133.83526611328125,
-          122.09650421142578
-        ]
+        [129.21160888671875, 117.47286224365234],
+        [133.83526611328125, 122.09650421142578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_house_11",
+      "display_name": "Twin Suns Hideout"
     },
     {
       "name": "map_int_hub2rep_medical_02",
       "image": "maps/map_int_hub2rep_medical_02.png",
       "bounds": [
-        [
-          171.28671264648438,
-          108.04074096679688
-        ],
-        [
-          177.25857543945312,
-          114.01260375976562
-        ]
+        [171.28671264648438, 108.04074096679688],
+        [177.25857543945312, 114.01260375976562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_medical_02",
+      "display_name": "Outpost Largona Medical Center"
     },
     {
       "name": "map_int_hub2rep_rowan_delks_hut",
       "image": "maps/map_int_hub2rep_rowan_delks_hut.png",
       "bounds": [
-        [
-          80.96987915039062,
-          157.7379913330078
-        ],
-        [
-          83.26251220703125,
-          160.03062438964844
-        ]
+        [80.96987915039062, 157.7379913330078],
+        [83.26251220703125, 160.03062438964844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_rowan_delks_hut",
+      "display_name": "Dreviad Medcenter"
     },
     {
       "name": "map_int_hub2rep_smuggler_techcave_01",
       "image": "maps/map_int_hub2rep_smuggler_techcave_01.png",
       "bounds": [
-        [
-          37.44587707519531,
-          251.08096313476562
-        ],
-        [
-          76.10054016113281,
-          289.7356262207031
-        ]
+        [37.44587707519531, 251.08096313476562],
+        [76.10054016113281, 289.7356262207031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_smuggler_techcave_01",
+      "display_name": "Abandoned Czerka Mining Complex"
     },
     {
       "name": "map_int_hub2rep_warehouse_02_level_01",
       "image": "maps/map_int_hub2rep_warehouse_02_level_01.png",
       "bounds": [
-        [
-          66.56230163574219,
-          268.2336730957031
-        ],
-        [
-          77.75852966308594,
-          279.4299011230469
-        ]
+        [66.56230163574219, 268.2336730957031],
+        [77.75852966308594, 279.4299011230469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_warehouse_02_level_01",
+      "display_name": "Geonosian North Warehouse"
     },
     {
       "name": "map_int_hub2rep_warehouse_02_level_02",
       "image": "maps/map_int_hub2rep_warehouse_02_level_02.png",
       "bounds": [
-        [
-          68.48554229736328,
-          273.45086669921875
-        ],
-        [
-          76.1182632446289,
-          281.08355712890625
-        ]
+        [68.48554229736328, 273.45086669921875],
+        [76.1182632446289, 281.08355712890625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_warehouse_02_level_02",
+      "display_name": "Geonosian North Warehouse Level 2"
     },
     {
       "name": "map_int_hub2rep_warehouse_03_level_01",
       "image": "maps/map_int_hub2rep_warehouse_03_level_01.png",
       "bounds": [
-        [
-          29.7696533203125,
-          251.00094604492188
-        ],
-        [
-          40.87962341308594,
-          262.1109313964844
-        ]
+        [29.7696533203125, 251.00094604492188],
+        [40.87962341308594, 262.1109313964844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_warehouse_03_level_01",
+      "display_name": "Geonosian South Warehouse"
     },
     {
       "name": "map_int_hub2rep_warehouse_03_level_02",
       "image": "maps/map_int_hub2rep_warehouse_03_level_02.png",
       "bounds": [
-        [
-          31.529462814331055,
-          249.4280242919922
-        ],
-        [
-          39.11474609375,
-          257.0133056640625
-        ]
+        [31.529462814331055, 249.4280242919922],
+        [39.11474609375, 257.0133056640625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2rep_warehouse_03_level_02",
+      "display_name": "Geonosian South Warehouse Level 2"
     },
     {
       "name": "map_int_hub3_cave_01_level_01",
       "image": "maps/map_int_hub3_cave_01_level_01.png",
       "bounds": [
-        [
-          -9.504064559936523,
-          243.22824096679688
-        ],
-        [
-          3.105008840560913,
-          255.83731079101562
-        ]
+        [-9.504064559936523, 243.22824096679688],
+        [3.105008840560913, 255.83731079101562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_01_level_01",
+      "display_name": "Twin Suns Mine"
     },
     {
       "name": "map_int_hub3_cave_01_level_02",
       "image": "maps/map_int_hub3_cave_01_level_02.png",
       "bounds": [
-        [
-          -17.80928611755371,
-          237.44528198242188
-        ],
-        [
-          0.5651760101318359,
-          255.81973266601562
-        ]
+        [-17.80928611755371, 237.44528198242188],
+        [0.5651760101318359, 255.81973266601562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_01_level_02",
+      "display_name": "Twin Suns Mine Level 2"
     },
     {
       "name": "map_int_hub3_cave_02",
       "image": "maps/map_int_hub3_cave_02.png",
       "bounds": [
-        [
-          -25.274871826171875,
-          199.93551635742188
-        ],
-        [
-          -16.028732299804688,
-          209.18167114257812
-        ]
+        [-25.274871826171875, 199.93551635742188],
+        [-16.028732299804688, 209.18167114257812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_02",
+      "display_name": "Esus Mesa Cave"
     },
     {
       "name": "map_int_hub3_cave_03",
       "image": "maps/map_int_hub3_cave_03.png",
       "bounds": [
-        [
-          3.8396053314208984,
-          179.87171936035156
-        ],
-        [
-          22.28371810913086,
-          198.3158416748047
-        ]
+        [3.8396053314208984, 179.87171936035156],
+        [22.28371810913086, 198.3158416748047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_03",
+      "display_name": "Hidden Cave"
     },
     {
       "name": "map_int_hub3_cave_04",
       "image": "maps/map_int_hub3_cave_04.png",
       "bounds": [
-        [
-          -30.681529998779297,
-          188.69290161132812
-        ],
-        [
-          -12.136653900146484,
-          207.23776245117188
-        ]
+        [-30.681529998779297, 188.69290161132812],
+        [-12.136653900146484, 207.23776245117188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_04",
+      "display_name": "Vision Cave"
     },
     {
       "name": "map_int_hub3_cave_05",
       "image": "maps/map_int_hub3_cave_05.png",
       "bounds": [
-        [
-          -62.457069396972656,
-          137.4552764892578
-        ],
-        [
-          -41.381309509277344,
-          158.5310516357422
-        ]
+        [-62.457069396972656, 137.4552764892578],
+        [-41.381309509277344, 158.5310516357422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_05",
+      "display_name": "Dune Sea Tunnel"
     },
     {
       "name": "map_int_hub3_cave_06",
       "image": "maps/map_int_hub3_cave_06.png",
       "bounds": [
-        [
-          -58.41402816772461,
-          4.01876163482666
-        ],
-        [
-          -31.762592315673828,
-          30.67020034790039
-        ]
+        [-58.41402816772461, 4.01876163482666],
+        [-31.762592315673828, 30.67020034790039]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_06",
+      "display_name": "Tribal Settlement Cave"
     },
     {
       "name": "map_int_hub3_cave_07",
       "image": "maps/map_int_hub3_cave_07.png",
       "bounds": [
-        [
-          -70.86206817626953,
-          -70.29532623291016
-        ],
-        [
-          -26.468984603881836,
-          -25.90224266052246
-        ]
+        [-70.86206817626953, -70.29532623291016],
+        [-26.468984603881836, -25.90224266052246]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_07",
+      "display_name": "The Oasis"
     },
     {
       "name": "map_int_hub3_cave_08_level_01",
       "image": "maps/map_int_hub3_cave_08_level_01.png",
       "bounds": [
-        [
-          -2.836484909057617,
-          72.46145629882812
-        ],
-        [
-          10.737459182739258,
-          86.035400390625
-        ]
+        [-2.836484909057617, 72.46145629882812],
+        [10.737459182739258, 86.035400390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_08_level_01",
+      "display_name": "Old Stygium Crystal Mine"
     },
     {
       "name": "map_int_hub3_cave_08_level_02",
       "image": "maps/map_int_hub3_cave_08_level_02.png",
       "bounds": [
-        [
-          -14.285036087036133,
-          72.46151733398438
-        ],
-        [
-          22.30634880065918,
-          109.05290222167969
-        ]
+        [-14.285036087036133, 72.46151733398438],
+        [22.30634880065918, 109.05290222167969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_08_level_02",
+      "display_name": "Old Stygium Crystal Mine Level 2"
     },
     {
       "name": "map_int_hub3_czerka_techcave_01_level_01",
       "image": "maps/map_int_hub3_czerka_techcave_01_level_01.png",
       "bounds": [
-        [
-          -36.39421081542969,
-          133.69207763671875
-        ],
-        [
-          -23.391189575195312,
-          146.69509887695312
-        ]
+        [-36.39421081542969, 133.69207763671875],
+        [-23.391189575195312, 146.69509887695312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_czerka_techcave_01_level_01",
+      "display_name": "Cloaked Installation"
     },
     {
       "name": "map_int_hub3_czerka_techcave_01_level_02",
       "image": "maps/map_int_hub3_czerka_techcave_01_level_02.png",
       "bounds": [
-        [
-          -48.40947723388672,
-          133.33795166015625
-        ],
-        [
-          -10.912376403808594,
-          170.83505249023438
-        ]
+        [-48.40947723388672, 133.33795166015625],
+        [-10.912376403808594, 170.83505249023438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_czerka_techcave_01_level_02",
+      "display_name": "Czerka Listening Outpost Level 2"
     },
     {
       "name": "map_int_hub3_esus_mesa",
       "image": "maps/map_int_hub3_esus_mesa.png",
       "bounds": [
-        [
-          -38.53324890136719,
-          208.2456512451172
-        ],
-        [
-          -15.154556274414062,
-          231.6243438720703
-        ]
+        [-38.53324890136719, 208.2456512451172],
+        [-15.154556274414062, 231.6243438720703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_cave_02",
+      "display_name": "Esus Mesa"
     },
     {
       "name": "map_int_hub3_hangar_01",
       "image": "maps/map_int_hub3_hangar_01.png",
       "bounds": [
-        [
-          62.311363220214844,
-          24.13456153869629
-        ],
-        [
-          69.29625701904297,
-          31.119455337524414
-        ]
+        [62.311363220214844, 24.13456153869629],
+        [69.29625701904297, 31.119455337524414]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_hangar_01",
+      "display_name": "Exchange Spice Warehouse"
     },
     {
       "name": "map_int_hub3_house_01",
       "image": "maps/map_int_hub3_house_01.png",
       "bounds": [
-        [
-          25.043075561523438,
-          218.6685791015625
-        ],
-        [
-          29.787124633789062,
-          223.41262817382812
-        ]
+        [25.043075561523438, 218.6685791015625],
+        [29.787124633789062, 223.41262817382812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_01",
+      "display_name": "Shock Drum Facility Barracks"
     },
     {
       "name": "map_int_hub3_house_02",
       "image": "maps/map_int_hub3_house_02.png",
       "bounds": [
-        [
-          12.82951545715332,
-          218.2735137939453
-        ],
-        [
-          17.41713523864746,
-          222.8611297607422
-        ]
+        [12.82951545715332, 218.2735137939453],
+        [17.41713523864746, 222.8611297607422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_02",
+      "display_name": "Shock Drum Facility Quarters"
     },
     {
       "name": "map_int_hub3_house_03",
       "image": "maps/map_int_hub3_house_03.png",
       "bounds": [
-        [
-          3.082000732421875,
-          221.9403076171875
-        ],
-        [
-          7.089599609375,
-          225.94790649414062
-        ]
+        [3.082000732421875, 221.9403076171875],
+        [7.089599609375, 225.94790649414062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_03",
+      "display_name": "Twin Suns Station"
     },
     {
       "name": "map_int_hub3_house_04",
       "image": "maps/map_int_hub3_house_04.png",
       "bounds": [
-        [
-          -0.25706005096435547,
-          173.35032653808594
-        ],
-        [
-          4.6409196853637695,
-          178.24830627441406
-        ]
+        [-0.25706005096435547, 173.35032653808594],
+        [4.6409196853637695, 178.24830627441406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_04",
+      "display_name": "SIS Forward Outpost"
     },
     {
       "name": "map_int_hub3_house_05",
       "image": "maps/map_int_hub3_house_05.png",
       "bounds": [
-        [
-          3.6831798553466797,
-          162.79039001464844
-        ],
-        [
-          8.508649826049805,
-          167.61585998535156
-        ]
+        [3.6831798553466797, 162.79039001464844],
+        [8.508649826049805, 167.61585998535156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_05",
+      "display_name": "Salara Command Center"
     },
     {
       "name": "map_int_hub3_house_06",
       "image": "maps/map_int_hub3_house_06.png",
       "bounds": [
-        [
-          6.337488174438477,
-          -38.912506103515625
-        ],
-        [
-          11.038961410522461,
-          -34.211029052734375
-        ]
+        [6.337488174438477, -38.912506103515625],
+        [11.038961410522461, -34.211029052734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_06",
+      "display_name": "Mos Anek Command Center"
     },
     {
       "name": "map_int_hub3_house_07",
       "image": "maps/map_int_hub3_house_07.png",
       "bounds": [
-        [
-          4.420825004577637,
-          -24.506214141845703
-        ],
-        [
-          9.11333179473877,
-          -19.813709259033203
-        ]
+        [4.420825004577637, -24.506214141845703],
+        [9.11333179473877, -19.813709259033203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_07",
+      "display_name": "Mos Anek Outpost"
     },
     {
       "name": "map_int_hub3_house_08",
       "image": "maps/map_int_hub3_house_08.png",
       "bounds": [
-        [
-          11.952583312988281,
-          -30.148900985717773
-        ],
-        [
-          15.987361907958984,
-          -26.11412239074707
-        ]
+        [11.952583312988281, -30.148900985717773],
+        [15.987361907958984, -26.11412239074707]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_08",
+      "display_name": "Mos Anek Homestead"
     },
     {
       "name": "map_int_hub3_house_09",
       "image": "maps/map_int_hub3_house_09.png",
       "bounds": [
-        [
-          19.617122650146484,
-          -43.7315788269043
-        ],
-        [
-          23.660083770751953,
-          -39.68861770629883
-        ]
+        [19.617122650146484, -43.7315788269043],
+        [23.660083770751953, -39.68861770629883]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_09",
+      "display_name": "Milosh Varta's Estate"
     },
     {
       "name": "map_int_hub3_house_10",
       "image": "maps/map_int_hub3_house_10.png",
       "bounds": [
-        [
-          -57.13888168334961,
-          -90.79408264160156
-        ],
-        [
-          -53.09592056274414,
-          -86.75111389160156
-        ]
+        [-57.13888168334961, -90.79408264160156],
+        [-53.09592056274414, -86.75111389160156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_10",
+      "display_name": "Exchange Barracks"
     },
     {
       "name": "map_int_hub3_house_11",
       "image": "maps/map_int_hub3_house_11.png",
       "bounds": [
-        [
-          2.105447292327881,
-          209.88079833984375
-        ],
-        [
-          6.789880275726318,
-          214.56524658203125
-        ]
+        [2.105447292327881, 209.88079833984375],
+        [6.789880275726318, 214.56524658203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_house_11",
+      "display_name": "Twin Suns Mining Outpost"
     },
     {
       "name": "map_int_hub3_medbay_01",
       "image": "maps/map_int_hub3_medbay_01.png",
       "bounds": [
-        [
-          -39.60039520263672,
-          193.44223022460938
-        ],
-        [
-          -33.59282684326172,
-          199.44979858398438
-        ]
+        [-39.60039520263672, 193.44223022460938],
+        [-33.59282684326172, 199.44979858398438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_medbay_01",
+      "display_name": "Diago Hixan's Private Lounge"
     },
     {
       "name": "map_int_hub3_techcave_01",
       "image": "maps/map_int_hub3_techcave_01.png",
       "bounds": [
-        [
-          -51.298912048339844,
-          -12.297225952148438
-        ],
-        [
-          -32.46820831298828,
-          6.533474445343018
-        ]
+        [-51.298912048339844, -12.297225952148438],
+        [-32.46820831298828, 6.533474445343018]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_techcave_01",
+      "display_name": "Reclamation Service Forward Outpost"
     },
     {
       "name": "map_int_hub3_techcave_02",
       "image": "maps/map_int_hub3_techcave_02.png",
       "bounds": [
-        [
-          -7.89277458190918,
-          -65.33819580078125
-        ],
-        [
-          14.249452590942383,
-          -43.19596862792969
-        ]
+        [-7.89277458190918, -65.33819580078125],
+        [14.249452590942383, -43.19596862792969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_techcave_02",
+      "display_name": "Lady of Pain's Compound"
     },
     {
       "name": "map_int_hub3_techcave_03",
       "image": "maps/map_int_hub3_techcave_03.png",
       "bounds": [
-        [
-          -32.883514404296875,
-          -86.7103500366211
-        ],
-        [
-          -22.075759887695312,
-          -75.90259552001953
-        ]
+        [-32.883514404296875, -86.7103500366211],
+        [-22.075759887695312, -75.90259552001953]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_techcave_03",
+      "display_name": "Wilkes' Base"
     },
     {
       "name": "map_int_hub3_warehouse_01_level_01",
       "image": "maps/map_int_hub3_warehouse_01_level_01.png",
       "bounds": [
-        [
-          14.434274673461914,
-          225.0305633544922
-        ],
-        [
-          26.46917152404785,
-          237.06544494628906
-        ]
+        [14.434274673461914, 225.0305633544922],
+        [26.46917152404785, 237.06544494628906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_warehouse_01_level_01",
+      "display_name": "Shock Drum Facility"
     },
     {
       "name": "map_int_hub3_warehouse_01_level_02",
       "image": "maps/map_int_hub3_warehouse_01_level_02.png",
       "bounds": [
-        [
-          18.566448211669922,
-          227.40977478027344
-        ],
-        [
-          26.48834228515625,
-          235.33168029785156
-        ]
+        [18.566448211669922, 227.40977478027344],
+        [26.48834228515625, 235.33168029785156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_warehouse_01_level_02",
+      "display_name": "Shock Drum Facility Level 2"
     },
     {
       "name": "map_int_hub3_warehouse_02_level_01",
       "image": "maps/map_int_hub3_warehouse_02_level_01.png",
       "bounds": [
-        [
-          -5.79362678527832,
-          250.20736694335938
-        ],
-        [
-          7.504087448120117,
-          263.5050964355469
-        ]
+        [-5.79362678527832, 250.20736694335938],
+        [7.504087448120117, 263.5050964355469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_warehouse_02_level_01",
+      "display_name": "Baroban Warehouse"
     },
     {
       "name": "map_int_hub3_warehouse_02_level_02",
       "image": "maps/map_int_hub3_warehouse_02_level_02.png",
       "bounds": [
-        [
-          -4.614456653594971,
-          255.4694366455078
-        ],
-        [
-          4.211258411407471,
-          264.295166015625
-        ]
+        [-4.614456653594971, 255.4694366455078],
+        [4.211258411407471, 264.295166015625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_warehouse_02_level_02",
+      "display_name": "Baroban Warehouse Level 2"
     },
     {
       "name": "map_int_hub3_warehouse_03_level_01",
       "image": "maps/map_int_hub3_warehouse_03_level_01.png",
       "bounds": [
-        [
-          71.82959747314453,
-          23.1319580078125
-        ],
-        [
-          83.47286224365234,
-          34.77522277832031
-        ]
+        [71.82959747314453, 23.1319580078125],
+        [83.47286224365234, 34.77522277832031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_warehouse_03_level_01",
+      "display_name": "Exchange Smuggling Base"
     },
     {
       "name": "map_int_hub3_warehouse_03_level_02",
       "image": "maps/map_int_hub3_warehouse_03_level_02.png",
       "bounds": [
-        [
-          73.89132690429688,
-          28.56143569946289
-        ],
-        [
-          81.52987670898438,
-          36.19998550415039
-        ]
+        [73.89132690429688, 28.56143569946289],
+        [81.52987670898438, 36.19998550415039]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_warehouse_03_level_02",
+      "display_name": "Exchange Smuggling Base Level 2"
     },
     {
       "name": "map_int_hub4_cave_01",
       "image": "maps/map_int_hub4_cave_01.png",
       "bounds": [
-        [
-          -62.502288818359375,
-          104.02520751953125
-        ],
-        [
-          -41.77659606933594,
-          124.75090026855469
-        ]
+        [-62.502288818359375, 104.02520751953125],
+        [-41.77659606933594, 124.75090026855469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_cave_01",
+      "display_name": "Vossan's Lab"
     },
     {
       "name": "map_int_hub4_cave_02",
       "image": "maps/map_int_hub4_cave_02.png",
       "bounds": [
-        [
-          -122.93707275390625,
-          81.03605651855469
-        ],
-        [
-          -82.30076599121094,
-          121.67236328125
-        ]
+        [-122.93707275390625, 81.03605651855469],
+        [-82.30076599121094, 121.67236328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_cave_02",
+      "display_name": "Sand Demon's Lair"
     },
     {
       "name": "map_int_hub4_cave_03",
       "image": "maps/map_int_hub4_cave_03.png",
       "bounds": [
-        [
-          -147.9349822998047,
-          110.66799926757812
-        ],
-        [
-          -125.19996643066406,
-          133.40301513671875
-        ]
+        [-147.9349822998047, 110.66799926757812],
+        [-125.19996643066406, 133.40301513671875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_cave_03",
+      "display_name": "Lightspring Caverns"
     },
     {
       "name": "map_int_hub4_house_02",
       "image": "maps/map_int_hub4_house_02.png",
       "bounds": [
-        [
-          -91.99981689453125,
-          126.92454528808594
-        ],
-        [
-          -87.26870727539062,
-          131.65565490722656
-        ]
+        [-91.99981689453125, 126.92454528808594],
+        [-87.26870727539062, 131.65565490722656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_house_02",
+      "display_name": "Farmers' Barricade"
     },
     {
       "name": "map_int_hub4_house_03",
       "image": "maps/map_int_hub4_house_03.png",
       "bounds": [
-        [
-          -117.74617004394531,
-          127.8620376586914
-        ],
-        [
-          -113.00045776367188,
-          132.60775756835938
-        ]
+        [-117.74617004394531, 127.8620376586914],
+        [-113.00045776367188, 132.60775756835938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_house_03",
+      "display_name": "Thorazan Outpost Shelter"
     },
     {
       "name": "map_int_hub4_house_04",
       "image": "maps/map_int_hub4_house_04.png",
       "bounds": [
-        [
-          -206.8603057861328,
-          131.1164093017578
-        ],
-        [
-          -201.89659118652344,
-          136.0801239013672
-        ]
+        [-206.8603057861328, 131.1164093017578],
+        [-201.89659118652344, 136.0801239013672]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_house_04",
+      "display_name": "Kalarath Forward Outpost"
     },
     {
       "name": "map_int_hub4_landing_pad",
       "image": "maps/map_int_hub4_landing_pad.png",
       "bounds": [
-        [
-          -71.17935180664062,
-          92.6092529296875
-        ],
-        [
-          -26.226642608642578,
-          137.56195068359375
-        ]
+        [-71.17935180664062, 92.6092529296875],
+        [-26.226642608642578, 137.56195068359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_landing_pad",
+      "display_name": "Tyresius Lokai's Landing Site"
     },
     {
       "name": "map_int_hub4_republic_tunnel",
       "image": "maps/map_int_hub4_republic_tunnel.png",
       "bounds": [
-        [
-          -70.27401733398438,
-          67.97164916992188
-        ],
-        [
-          -41.71862030029297,
-          96.52705383300781
-        ]
+        [-70.27401733398438, 67.97164916992188],
+        [-41.71862030029297, 96.52705383300781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_republic_tunnel",
+      "display_name": "Bantha Drifts Tunnel"
     },
     {
       "name": "map_int_hub4_shield_bunker_interior",
       "image": "maps/map_int_hub4_shield_bunker_interior.png",
       "bounds": [
-        [
-          152.1892547607422,
-          80.10376739501953
-        ],
-        [
-          157.2111358642578,
-          85.12564849853516
-        ]
+        [152.1892547607422, 80.10376739501953],
+        [157.2111358642578, 85.12564849853516]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_shield_bunker_interior",
+      "display_name": "Shield Bunker Level 1"
     },
     {
       "name": "map_int_hub4_techcave_01",
       "image": "maps/map_int_hub4_techcave_01.png",
       "bounds": [
-        [
-          -202.61009216308594,
-          133.25221252441406
-        ],
-        [
-          -161.8538055419922,
-          174.0084991455078
-        ]
+        [-202.61009216308594, 133.25221252441406],
+        [-161.8538055419922, 174.0084991455078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_techcave_01",
+      "display_name": "Kalarath Imperial Base"
     },
     {
       "name": "map_int_hub4_techcave_01_room_01_level_02",
       "image": "maps/map_int_hub4_techcave_01_room_01_level_02.png",
       "bounds": [
-        [
-          -195.08718872070312,
-          158.26651000976562
-        ],
-        [
-          -189.89840698242188,
-          163.45529174804688
-        ]
+        [-195.08718872070312, 158.26651000976562],
+        [-189.89840698242188, 163.45529174804688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_techcave_01_room_01_level_02",
+      "display_name": "Kalarath Imperial Base Control Room"
     },
     {
       "name": "map_int_hub4_techcave_01_room_02_level_02",
       "image": "maps/map_int_hub4_techcave_01_room_02_level_02.png",
       "bounds": [
-        [
-          -192.27288818359375,
-          142.67620849609375
-        ],
-        [
-          -187.99310302734375,
-          146.95599365234375
-        ]
+        [-192.27288818359375, 142.67620849609375],
+        [-187.99310302734375, 146.95599365234375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_techcave_01_room_02_level_02",
+      "display_name": "Kalarath Imperial Base Tech Center"
     },
     {
       "name": "map_int_hub4_techcave_02_level_01",
       "image": "maps/map_int_hub4_techcave_02_level_01.png",
       "bounds": [
-        [
-          -256.0288391113281,
-          14.588420867919922
-        ],
-        [
-          -231.80575561523438,
-          38.811492919921875
-        ]
+        [-256.0288391113281, 14.588420867919922],
+        [-231.80575561523438, 38.811492919921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_techcave_02_level_01",
+      "display_name": "Czerka Dig Site"
     },
     {
       "name": "map_int_hub4_techcave_02_level_02",
       "image": "maps/map_int_hub4_techcave_02_level_02.png",
       "bounds": [
-        [
-          -221.65890502929688,
-          18.166547775268555
-        ],
-        [
-          -190.46502685546875,
-          49.36041259765625
-        ]
+        [-221.65890502929688, 18.166547775268555],
+        [-190.46502685546875, 49.36041259765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_techcave_02_level_02",
+      "display_name": "Czerka Dig Site Central Laboratory"
     },
     {
       "name": "map_int_jundland_safehouse",
       "image": "maps/map_int_jundland_safehouse.png",
       "bounds": [
-        [
-          179.14453125,
-          201.00611877441406
-        ],
-        [
-          183.810791015625,
-          205.67237854003906
-        ]
+        [179.14453125, 201.00611877441406],
+        [183.810791015625, 205.67237854003906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jundland_safehouse",
+      "display_name": "Jundland Safehouse"
     },
     {
       "name": "map_int_militia_watchpost",
       "image": "maps/map_int_militia_watchpost.png",
       "bounds": [
-        [
-          168.47561645507812,
-          214.59957885742188
-        ],
-        [
-          173.17959594726562,
-          219.30355834960938
-        ]
+        [168.47561645507812, 214.59957885742188],
+        [173.17959594726562, 219.30355834960938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_militia_watchpost",
+      "display_name": "Militia Watchpost"
     },
     {
       "name": "map_int_mosisla_cantina_01_level_01",
       "image": "maps/map_int_mosisla_cantina_01_level_01.png",
       "bounds": [
-        [
-          73.39520263671875,
-          -341.51763916015625
-        ],
-        [
-          82.14752197265625,
-          -332.76531982421875
-        ]
+        [73.39520263671875, -341.51763916015625],
+        [82.14752197265625, -332.76531982421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_cantina_01_level_01",
+      "display_name": "Siltshift Cantina"
     },
     {
       "name": "map_int_mosisla_cantina_01_level_02",
       "image": "maps/map_int_mosisla_cantina_01_level_02.png",
       "bounds": [
-        [
-          73.84329986572266,
-          -341.8414306640625
-        ],
-        [
-          81.29866790771484,
-          -334.38604736328125
-        ]
+        [73.84329986572266, -341.8414306640625],
+        [81.29866790771484, -334.38604736328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_cantina_01_level_02",
+      "display_name": "Siltshift Cantina Level 2"
     },
     {
       "name": "map_int_mosisla_house_01",
       "image": "maps/map_int_mosisla_house_01.png",
       "bounds": [
-        [
-          63.706329345703125,
-          -300.2356262207031
-        ],
-        [
-          69.83860778808594,
-          -294.1033630371094
-        ]
+        [63.706329345703125, -300.2356262207031],
+        [69.83860778808594, -294.1033630371094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_house_01",
+      "display_name": "Mos Ila Medical Ward"
     },
     {
       "name": "map_int_mosisla_house_02",
       "image": "maps/map_int_mosisla_house_02.png",
       "bounds": [
-        [
-          55.09583282470703,
-          -331.7271728515625
-        ],
-        [
-          59.09296417236328,
-          -327.73004150390625
-        ]
+        [55.09583282470703, -331.7271728515625],
+        [59.09296417236328, -327.73004150390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_house_02",
+      "display_name": "Mos Ila Household"
     },
     {
       "name": "map_int_mosisla_house_03",
       "image": "maps/map_int_mosisla_house_03.png",
       "bounds": [
-        [
-          64.35015106201172,
-          -327.1427307128906
-        ],
-        [
-          69.06261444091797,
-          -322.4302673339844
-        ]
+        [64.35015106201172, -327.1427307128906],
+        [69.06261444091797, -322.4302673339844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_house_03",
+      "display_name": "Mos Ila Reclamation Service Base"
     },
     {
       "name": "map_int_mosisla_menace_house",
       "image": "maps/map_int_mosisla_menace_house.png",
       "bounds": [
-        [
-          83.82801818847656,
-          -326.9479064941406
-        ],
-        [
-          88.53843688964844,
-          -322.2375183105469
-        ]
+        [83.82801818847656, -326.9479064941406],
+        [88.53843688964844, -322.2375183105469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_menace_house",
+      "display_name": "The Menace's House"
     },
     {
       "name": "map_int_mosisla_warehouse_02_level_01",
       "image": "maps/map_int_mosisla_warehouse_02_level_01.png",
       "bounds": [
-        [
-          45.54239273071289,
-          -286.24188232421875
-        ],
-        [
-          56.779605865478516,
-          -275.00469970703125
-        ]
+        [45.54239273071289, -286.24188232421875],
+        [56.779605865478516, -275.00469970703125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_warehouse_02_level_01",
+      "display_name": "Mos Ila Warehouse"
     },
     {
       "name": "map_int_mosisla_warehouse_02_level_02",
       "image": "maps/map_int_mosisla_warehouse_02_level_02.png",
       "bounds": [
-        [
-          47.40602493286133,
-          -281.18280029296875
-        ],
-        [
-          55.02677536010742,
-          -273.56207275390625
-        ]
+        [47.40602493286133, -281.18280029296875],
+        [55.02677536010742, -273.56207275390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_mosisla_warehouse_02_level_02",
+      "display_name": "Mos Ila Warehouse Level 2"
     },
     {
       "name": "map_int_overrun_militia_shelter_level_1",
       "image": "maps/map_int_overrun_militia_shelter_level_1.png",
       "bounds": [
-        [
-          205.8114471435547,
-          147.82261657714844
-        ],
-        [
-          218.5976104736328,
-          160.60877990722656
-        ]
+        [205.8114471435547, 147.82261657714844],
+        [218.5976104736328, 160.60877990722656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_overrun_militia_shelter_level_1",
+      "display_name": "Overrun Militia Shelter"
     },
     {
       "name": "map_int_overrun_militia_shelter_level_2",
       "image": "maps/map_int_overrun_militia_shelter_level_2.png",
       "bounds": [
-        [
-          209.3616943359375,
-          152.1147003173828
-        ],
-        [
-          218.30709838867188,
-          161.0601043701172
-        ]
+        [209.3616943359375, 152.1147003173828],
+        [218.30709838867188, 161.0601043701172]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_overrun_militia_shelter_level_2",
+      "display_name": "Overrun Militia Shelter Level 2"
     },
     {
       "name": "map_int_overrun_militia_warehouse_level_1",
       "image": "maps/map_int_overrun_militia_warehouse_level_1.png",
       "bounds": [
-        [
-          195.10305786132812,
-          133.61123657226562
-        ],
-        [
-          207.89834594726562,
-          146.40652465820312
-        ]
+        [195.10305786132812, 133.61123657226562],
+        [207.89834594726562, 146.40652465820312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_overrun_militia_warehouse_level_1",
+      "display_name": "Overrun Militia Warehouse"
     },
     {
       "name": "map_int_overrun_militia_warehouse_level_2",
       "image": "maps/map_int_overrun_militia_warehouse_level_2.png",
       "bounds": [
-        [
-          198.3645477294922,
-          133.96743774414062
-        ],
-        [
-          208.27687072753906,
-          143.8797607421875
-        ]
+        [198.3645477294922, 133.96743774414062],
+        [208.27687072753906, 143.8797607421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_overrun_militia_warehouse_level_2",
+      "display_name": "Overrun Militia Warehouse Level 2"
     },
     {
       "name": "map_int_twin_sun_pirates_den",
       "image": "maps/map_int_twin_sun_pirates_den.png",
       "bounds": [
-        [
-          121.08659362792969,
-          99.88603210449219
-        ],
-        [
-          125.89646911621094,
-          104.69590759277344
-        ]
+        [121.08659362792969, 99.88603210449219],
+        [125.89646911621094, 104.69590759277344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_twin_sun_pirates_den",
+      "display_name": "Twin Sun Pirates Den"
     },
     {
       "name": "map_jundland",
       "image": "maps/map_jundland.png",
       "bounds": [
-        [
-          -103.365478515625,
-          -92.79000854492188
-        ],
-        [
-          294.4327392578125,
-          305.0082092285156
-        ]
+        [-103.365478515625, -92.79000854492188],
+        [294.4327392578125, 305.0082092285156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Jundland"
     },
     {
       "name": "map_mosisla",
       "image": "maps/map_mosisla.png",
       "bounds": [
-        [
-          22.465370178222656,
-          -365.72509765625
-        ],
-        [
-          153.41543579101562,
-          -234.7750244140625
-        ]
+        [22.465370178222656, -365.72509765625],
+        [153.41543579101562, -234.7750244140625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Mos Ila"
     },
     {
       "name": "map_mosisla_spaceport_bounty_hunter_hangar",
       "image": "maps/map_mosisla_spaceport_bounty_hunter_hangar.png",
       "bounds": [
-        [
-          31.36109161376953,
-          -360.63580322265625
-        ],
-        [
-          59.996620178222656,
-          -332.00030517578125
-        ]
+        [31.36109161376953, -360.63580322265625],
+        [59.996620178222656, -332.00030517578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_bounty_hunter_hangar",
+      "display_name": "Tatooine: Mos Ila Spaceport Bounty Hunter Hangar"
     },
     {
       "name": "map_mosisla_spaceport_hangar_03_level_1",
       "image": "maps/map_mosisla_spaceport_hangar_03_level_1.png",
       "bounds": [
-        [
-          72.30168151855469,
-          -371.16375732421875
-        ],
-        [
-          100.96072387695312,
-          -342.50469970703125
-        ]
+        [72.30168151855469, -371.16375732421875],
+        [100.96072387695312, -342.50469970703125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_main_level_1",
+      "display_name": "Tatooine: Mos Ila Spaceport Docking Bay 64"
     },
     {
       "name": "map_mosisla_spaceport_hangar_03_level_2",
       "image": "maps/map_mosisla_spaceport_hangar_03_level_2.png",
       "bounds": [
-        [
-          72.20223236083984,
-          -371.21356201171875
-        ],
-        [
-          100.9607925415039,
-          -342.45501708984375
-        ]
+        [72.20223236083984, -371.21356201171875],
+        [100.9607925415039, -342.45501708984375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_hangar_03_level_2",
+      "display_name": "Tatooine: Mos Ila Spaceport Docking Bay 73"
     },
     {
       "name": "map_mosisla_spaceport_imperial_agent_hangar",
       "image": "maps/map_mosisla_spaceport_imperial_agent_hangar.png",
       "bounds": [
-        [
-          31.36113739013672,
-          -360.6357421875
-        ],
-        [
-          59.99657440185547,
-          -332.00030517578125
-        ]
+        [31.36113739013672, -360.6357421875],
+        [59.99657440185547, -332.00030517578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_main_level_1",
+      "display_name": "Tatooine: Mos Ila Spaceport Imperial Agent Hangar"
     },
     {
       "name": "map_mosisla_spaceport_main_level_1",
       "image": "maps/map_mosisla_spaceport_main_level_1.png",
       "bounds": [
-        [
-          48.177101135253906,
-          -373.2214050292969
-        ],
-        [
-          73.66533660888672,
-          -347.7331848144531
-        ]
+        [48.177101135253906, -373.2214050292969],
+        [73.66533660888672, -347.7331848144531]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_main_level_1",
+      "display_name": "Tatooine: Mos Ila Spaceport"
     },
     {
       "name": "map_mosisla_spaceport_main_level_2",
       "image": "maps/map_mosisla_spaceport_main_level_2.png",
       "bounds": [
-        [
-          57.24555206298828,
-          -366.8233642578125
-        ],
-        [
-          64.46404266357422,
-          -359.6048583984375
-        ]
+        [57.24555206298828, -366.8233642578125],
+        [64.46404266357422, -359.6048583984375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_main_level_2",
+      "display_name": "Tatooine: Mos Ila Spaceport Observation"
     },
     {
       "name": "map_mosisla_spaceport_sith_inquisitor_hangar",
       "image": "maps/map_mosisla_spaceport_sith_inquisitor_hangar.png",
       "bounds": [
-        [
-          61.77165222167969,
-          -360.62469482421875
-        ],
-        [
-          90.45054626464844,
-          -331.94580078125
-        ]
+        [61.77165222167969, -360.62469482421875],
+        [90.45054626464844, -331.94580078125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_main_level_1",
+      "display_name": "Tatooine: Mos Ila Spaceport Sith Inquisitor Hangar"
     },
     {
       "name": "map_mosisla_spaceport_sith_warrior_hangar",
       "image": "maps/map_mosisla_spaceport_sith_warrior_hangar.png",
       "bounds": [
-        [
-          61.775108337402344,
-          -360.6278076171875
-        ],
-        [
-          90.45708465576172,
-          -331.94580078125
-        ]
+        [61.775108337402344, -360.6278076171875],
+        [90.45708465576172, -331.94580078125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_mosisla_spaceport_sith_warrior_hangar",
+      "display_name": "Tatooine: Mos Ila Spaceport Sith Warrior Hangar"
     },
     {
       "name": "map_shield_bunker",
       "image": "maps/map_shield_bunker.png",
       "bounds": [
-        [
-          140.7137451171875,
-          77.90412902832031
-        ],
-        [
-          169.41644287109375,
-          106.60684204101562
-        ]
+        [140.7137451171875, 77.90412902832031],
+        [169.41644287109375, 106.60684204101562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_shield_bunker",
+      "display_name": "Shield Bunker"
     },
     {
       "name": "map_tatooine_main",
       "image": "maps/map_tatooine_main.png",
       "bounds": [
-        [
-          -414.61962890625,
-          -384.8742980957031
-        ],
-        [
-          403.13287353515625,
-          432.8782043457031
-        ]
+        [-414.61962890625, -384.8742980957031],
+        [403.13287353515625, 432.8782043457031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Tatooine"
     },
     {
       "name": "map_uprising_tat_dust",
       "image": "maps/map_uprising_tat_dust.png",
       "bounds": [
-        [
-          -274.6182556152344,
-          -44.25261306762695
-        ],
-        [
-          -234.07608032226562,
-          -3.710437774658203
-        ]
+        [-274.6182556152344, -44.25261306762695],
+        [-234.07608032226562, -3.710437774658203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Dust Viper Den"
     },
     {
       "name": "map_uprising_tat_dust_interior_large",
       "image": "maps/map_uprising_tat_dust_interior_large.png",
       "bounds": [
-        [
-          -273.33111572265625,
-          -24.701658248901367
-        ],
-        [
-          -260.40887451171875,
-          -11.779436111450195
-        ]
+        [-273.33111572265625, -24.701658248901367],
+        [-260.40887451171875, -11.779436111450195]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_uprising_tat_dust_interior_large",
+      "display_name": "Interior - Large"
     },
     {
       "name": "map_uprising_tat_dust_interior_med",
       "image": "maps/map_uprising_tat_dust_interior_med.png",
       "bounds": [
-        [
-          -257.550537109375,
-          -20.81043815612793
-        ],
-        [
-          -252.557861328125,
-          -15.81776237487793
-        ]
+        [-257.550537109375, -20.81043815612793],
+        [-252.557861328125, -15.81776237487793]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_uprising_tat_dust_interior_med",
+      "display_name": "Interior - Med"
     }
-  ]
+  ],
+  "default_zoom": 0
 }

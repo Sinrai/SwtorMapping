@@ -1,0 +1,308 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "fleshraider_conquest_droid",
+          "name": "Fleshraider Conquest Droid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -44,
+            707
+          ]
+        },
+        {
+          "id": "bloodskin",
+          "name": "Bloodskin",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            439,
+            -259
+          ]
+        },
+        {
+          "id": "mar_gavrok",
+          "name": "Mar'gavrok",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            341,
+            -491
+          ]
+        },
+        {
+          "id": "grand_chieftain_keshk",
+          "name": "Grand Chieftain Keshk",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -42,
+            901
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "wingmaw",
+          "name": "Wingmaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "tythonian_war_droid",
+          "name": "Tythonian War Droid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "uxibeast",
+          "name": "Uxibeast",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "horranth",
+          "name": "Horranth",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "manka_cat",
+          "name": "Manka Cat",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "guid",
+          "name": "Guid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "rediscovering_tython",
+          "name": "Rediscovering Tython",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            115,
+            -857
+          ]
+        },
+        {
+          "id": "rebuilding_the_jedi_order",
+          "name": "Rebuilding the Jedi Order",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -429,
+            -508
+          ],
+          "interior": "map_int_jedi_temple_floor02"
+        },
+        {
+          "id": "holocron",
+          "name": "Holocron",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "jedi_weapons",
+          "name": "Jedi Weapons",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_republic_bloodskin_s_bone_pit_found_flesh_raider_territory",
+          "name": "Bloodskin's Bone Pit Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            439,
+            -259
+          ]
+        },
+        {
+          "id": "classic_republic_monument_visited_ruins_of_kaleth",
+          "name": "Monument Visited",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            -484,
+            72
+          ]
+        },
+        {
+          "id": "expert_republic_fleshraider_conquest_droid",
+          "name": "Fleshraider Conquest Droid",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -44,
+            707
+          ]
+        },
+        {
+          "id": "expert_republic_bloodskin",
+          "name": "Bloodskin",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            439,
+            -259
+          ]
+        },
+        {
+          "id": "expert_republic_mar_gavrok",
+          "name": "Mar'gavrok",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            341,
+            -491
+          ]
+        },
+        {
+          "id": "expert_republic_grand_chieftain_keshk",
+          "name": "Grand Chieftain Keshk",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -42,
+            901
+          ]
+        },
+        {
+          "id": "expert_republic_monument_reached",
+          "name": "Monument Reached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        }
+      ]
+    }
+  ]
+}

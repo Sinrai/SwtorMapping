@@ -4,2780 +4,3612 @@
     "type": "maplink",
     "position": [-157.199203491, 192.67640686],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_spaceport",
+    "target_position": [-157.211196899, 192.192092896],
+    "display_name": "Corellia: Coronet Spaceport"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-157.211196899, 192.192092896],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub1_imperial_spaceport",
+    "target_view": "outdoor",
+    "target_position": [-157.199203491, 192.67640686],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial_bounty_hunter_poi.mpn",
     "type": "maplink",
     "position": [-178.912597656, 207.057693481],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_int_bh_poi1",
+    "target_position": [-178.80039978, 206.514099121],
+    "display_name": "General Krau's War Room"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-178.80039978, 206.514099121],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub1_imperial_int_bh_poi1",
+    "target_view": "outdoor",
+    "target_position": [-178.912597656, 207.057693481],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-218.162094116, 232.005599976],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_imperial_int_warrior_poi_05",
+    "target_view": "outdoor",
+    "target_position": [-217.228897095, 232.008895874],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial_warrior_poi_5.mpn",
     "type": "maplink",
     "position": [-217.228897095, 232.008895874],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_cec_building.mpn",
-    "type": "maplink",
-    "position": [-204.397903442, 133.155700684],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_int_warrior_poi_05",
+    "target_position": [-218.162094116, 232.005599976],
+    "display_name": "Gannir Executive Suites Lobby"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-182.596801758, 216.362197876],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_imperial_int_poi_11",
+    "target_view": "outdoor",
+    "target_position": [-184.0, 216.5],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial_poi_11.mpn",
     "type": "maplink",
     "position": [-184.0, 216.5],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_int_poi_11",
+    "target_position": [-182.596801758, 216.362197876],
+    "display_name": "Drall Weapons Factory"
   },
   {
     "name": "to_hub1_imperial_warrior_landing_pad_a_elevator.mpn",
     "type": "maplink",
     "position": [-201.366592407, 210.399993896],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_warrior_landing_a_elevator",
+    "target_position": [-201.33140564, 209.620803833],
+    "display_name": "Industrial Monitoring Station"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-201.33140564, 209.620803833],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub1_imperial_warrior_landing_a_elevator",
+    "target_view": "outdoor",
+    "target_position": [-201.366592407, 210.399993896],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial_warrior_landing_pad_elevator.mpn",
     "type": "maplink",
     "position": [-210.800003052, 271.587097168],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_warrior_landing_elevator",
+    "target_position": [-210.800094604, 272.199890137],
+    "display_name": "Skyrise Service Lobby"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-210.800094604, 272.199890137],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial.mpn",
-    "type": "maplink",
-    "position": [-183.5, 311.434387207],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_czerka_island.mpn",
-    "type": "maplink",
-    "position": [-183.426803589, 310.851898193],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial.mpn",
-    "type": "maplink",
-    "position": [-189.904998779, 311.434387207],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_czerka_island.mpn",
-    "type": "maplink",
-    "position": [-189.875106812, 310.851898193],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_czerka_island.mpn",
-    "type": "maplink",
-    "position": [-170.569702148, 340.188812256],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_czerka_island_room_01.mpn",
-    "type": "maplink",
-    "position": [-170.640594482, 339.625305176],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_hub1_imperial_warrior_landing_elevator",
+    "target_view": "outdoor",
+    "target_position": [-210.800003052, 271.587097168],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial_vowrawns_penthouse.mpn",
     "type": "maplink",
     "position": [-329.923706055, 278.503112793],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_vowrawn_penthouse",
+    "target_position": [-330.609588623, 278.488311768],
+    "display_name": "Occupied Corporate Tower"
   },
   {
     "name": "to_hub1_imperial_corellia_corp_office.mpn",
     "type": "maplink",
     "position": [-304.5, 164.899993896],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_corellia_corp_office",
+    "target_position": [-304.5, 164.399993896],
+    "display_name": "Corellia Corporate Council Tower"
   },
   {
     "name": "to_hub1_imperial_corellia_corp_courtyard.mpn",
     "type": "maplink",
     "position": [-304.5, 164.399993896],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub1_imperial_corellia_corp_office",
+    "target_view": "outdoor",
+    "target_position": [-304.5, 164.899993896],
+    "display_name": "Corellia Corporate Council Tower Courtyard"
   },
   {
     "name": "to_hub1_imperial_skars_outpost_room.mpn",
     "type": "maplink",
     "position": [-281.0, 364.0],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_skar_outpost_room",
+    "target_position": [-280.863006592, 365.128509521],
+    "display_name": "Islands Outpost"
   },
   {
     "name": "to_hub1_imperial_skars_outpost.mpn",
     "type": "maplink",
     "position": [-280.863006592, 365.128509521],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_skar_outpost_room",
+    "target_view": "outdoor",
+    "target_position": [-281.0, 364.0],
+    "display_name": "Islands Outpost Courtyard"
   },
   {
     "name": "to_hub1_republic_star_cruiser_knight.mpn",
     "type": "maplink",
     "position": [28.6550006866, 167.906692505],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_star_cruiser_knight",
+    "target_position": [29.1224994659, 167.897796631],
+    "display_name": "Crashed Republic Cruiser"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [29.1224994659, 167.897796631],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_republic_star_cruiser_knight",
+    "target_view": "outdoor",
+    "target_position": [28.6550006866, 167.906692505],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_selonian_tunnels.mpn",
     "type": "maplink",
     "position": [4.22319984436, 134.341293335],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_selonian_tunnels",
+    "target_position": [3.29959988594, 134.379302979],
+    "display_name": "Abandoned Selonian Tunnels"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [3.29959988594, 134.379302979],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_selonian_tunnels",
+    "target_view": "outdoor",
+    "target_position": [4.22319984436, 134.341293335],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_coronet_shipping.mpn",
     "type": "maplink",
     "position": [-6.54040002823, 157.569702148],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_selonian_tunnels",
+    "target_view": "outdoor",
+    "target_position": [-6.0529999733, 157.624206543],
+    "display_name": "Coronet Shipping Docks"
   },
   {
     "name": "to_hub1_republic_selonian_tunnels.mpn",
     "type": "maplink",
     "position": [-6.0529999733, 157.624206543],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic.mpn",
-    "type": "maplink",
-    "position": [0.5, 190.5],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_selonian_tunnels",
+    "target_position": [-6.54040002823, 157.569702148],
+    "display_name": "Abandoned Selonian Tunnels"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [31.2395000458, 95.959197998],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_corsec_station",
+    "target_view": "outdoor",
+    "target_position": [32.2934989929, 95.9777984619],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_abandoned_corsec_station.mpn",
     "type": "maplink",
     "position": [32.2934989929, 95.9777984619],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_corsec_station",
+    "target_position": [31.2395000458, 95.959197998],
+    "display_name": "Occupied CorSec Station"
   },
   {
     "name": "to_hub1_republic_abandoned_corsec_station_tier_2.mpn",
     "type": "maplink",
     "position": [27.978099823, 100.093002319],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_corsec_station",
+    "target_view": "map_hub1_republic_corsec_station_lvl2",
+    "target_position": [28.5, 100.0],
+    "display_name": "Occupied CorSec Station Level 2"
   },
   {
     "name": "to_hub1_republic_abandoned_corsec_station.mpn",
     "type": "maplink",
     "position": [28.5, 100.0],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_republic_corsec_station_lvl2",
+    "target_view": "map_hub1_republic_corsec_station",
+    "target_position": [27.978099823, 100.093002319],
+    "display_name": "Occupied CorSec Station"
   },
   {
     "name": "to_hub1_republic_abandoned_corsec_station_tier_3.mpn",
     "type": "maplink",
     "position": [24.9363994598, 100.0],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_corsec_station_lvl2",
+    "target_view": "map_hub1_republic_corsec_station_lvl3",
+    "target_position": [25.1804008484, 99.9933013916],
+    "display_name": "Occupied CorSec Station Level 3"
   },
   {
     "name": "to_hub1_republic_abandoned_corsec_station_tier_2.mpn",
     "type": "maplink",
     "position": [25.1804008484, 99.9933013916],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_cantina_knight.mpn",
-    "type": "maplink",
-    "position": [14.0769996643, 79.6050033569],
-    "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_republic_corsec_station_lvl3",
+    "target_view": "map_hub1_republic_corsec_station_lvl2",
+    "target_position": [24.9363994598, 100.0],
+    "display_name": "Occupied CorSec Station Level 2"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [22.9111995697, 217.976898193],
     "angle": 1.9e-05,
-    "level": 0
+    "view": "map_hub1_republic_tunnel_smuggler",
+    "target_view": "outdoor",
+    "target_position": [22.945400238, 217.280807495],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_tunnels_smuggler.mpn",
     "type": "maplink",
     "position": [22.945400238, 217.280807495],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_tunnel_smuggler",
+    "target_position": [22.9111995697, 217.976898193],
+    "display_name": "Supply Tunnel 26"
   },
   {
     "name": "to_hub1_republic_tunnels_knight.mpn",
     "type": "maplink",
     "position": [-10.2622003555, 110.415298462],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_tunnel_knight",
+    "target_position": [-10.8786001205, 110.404296875],
+    "display_name": "Tunnel Defense Point"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-10.8786001205, 110.404296875],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_tunnel_knight",
+    "target_view": "outdoor",
+    "target_position": [-10.2622003555, 110.415298462],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_spaceport.mpn",
     "type": "maplink",
     "position": [83.9156036377, 90.8537979126],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_safehouses_smuggler_02.mpn",
-    "type": "maplink",
-    "position": [20.7537002563, 79.5991973877],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_spaceport",
+    "target_position": [83.9007034302, 90.4449996948],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport"
   },
   {
     "name": "to_hub1_republic_burning_apts_knight.mpn",
     "type": "maplink",
     "position": [90.4405975342, 153.601699829],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_burning_apt_knight",
+    "target_position": [91.297203064, 153.612792969],
+    "display_name": "Besieged Apartment Building"
   },
   {
     "name": "to_hub1_republic_socorro_knight.mpn",
     "type": "maplink",
     "position": [96.6034011841, 115.311599731],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_socorro_knight",
+    "target_position": [96.5982971191, 116.199203491],
+    "display_name": "Socorro Freight Building"
   },
   {
     "name": "to_hub2_abandoned_factory_trooper.mpn",
     "type": "maplink",
     "position": [-272.396911621, -320.05770874],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_abandoned_factory_trooper",
+    "target_position": [-272.403289795, -320.757995605],
+    "display_name": "Abandoned Factory"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-272.403289795, -320.757995605],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub2_abandoned_factory_trooper",
+    "target_view": "outdoor",
+    "target_position": [-272.396911621, -320.05770874],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_prototype_lab.mpn",
     "type": "maplink",
     "position": [-333.198486328, -330.028686523],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_prototype_lab",
+    "target_position": [-333.207885742, -330.414489746],
+    "display_name": "Prototype Lab"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-333.207885742, -330.414489746],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub2_prototype_lab",
+    "target_view": "outdoor",
+    "target_position": [-333.198486328, -330.028686523],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_toxic_smoke_zone_a.mpn",
     "type": "maplink",
     "position": [-378.0, -294.0],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_toxic_smoke_zone_a",
+    "target_position": [-378.0, -295.5],
+    "display_name": "Chemical Pipeline Access Alpha"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-378.0, -295.5],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub2_toxic_smoke_zone_a",
+    "target_view": "outdoor",
+    "target_position": [-378.0, -294.0],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_chemical_plant.mpn",
     "type": "maplink",
     "position": [-390.913696289, -278.401885986],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_chemical_plant",
+    "target_position": [-391.938903809, -278.438690186],
+    "display_name": "Saxan Chemical Refinery"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-391.938903809, -278.438690186],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub2_chemical_plant",
+    "target_view": "outdoor",
+    "target_position": [-390.913696289, -278.401885986],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_toxic_smoke_zone_c.mpn",
     "type": "maplink",
     "position": [-381.186889648, -262.246398926],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_toxic_smoke_zone_c",
+    "target_position": [-381.198913574, -261.399993896],
+    "display_name": "Chemical Pipeline Access Gamma"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-381.198913574, -261.399993896],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_toxic_smoke_zone_c",
+    "target_view": "outdoor",
+    "target_position": [-381.186889648, -262.246398926],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_toxic_smoke_zone_b.mpn",
     "type": "maplink",
     "position": [-355.586700439, -268.809112549],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_toxic_smoke_zone_b",
+    "target_position": [-355.621490479, -269.763397217],
+    "display_name": "Chemical Pipeline Access Beta"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-355.621490479, -269.763397217],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub2_toxic_smoke_zone_b",
+    "target_view": "outdoor",
+    "target_position": [-355.586700439, -268.809112549],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_chemical_plant_upper.mpn",
     "type": "maplink",
     "position": [-404.305786133, -277.5],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub2_chemical_plant",
+    "display_name": "Saxan Chemical Refinery Level 2",
+    "target_view": "map_hub2_chemical_plant_upper",
+    "target_position": [-404.29989624, -275.0]
   },
   {
     "name": "to_hub2_chemical_plant.mpn",
     "type": "maplink",
     "position": [-404.29989624, -275.0],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_chemical_plant_upper",
+    "display_name": "Saxan Chemical Refinery",
+    "target_view": "map_hub2_chemical_plant",
+    "target_position": [-404.305786133, -277.5]
   },
   {
     "name": "to_hub2_rebel_stronghold_a.mpn",
     "type": "maplink",
     "position": [-349.0519104, -259.196014404],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rebel_strongpoint_a",
+    "target_position": [-348.276306152, -259.194488525],
+    "display_name": "Sherro's Resistance Hideout"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-348.276306152, -259.194488525],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub2_rebel_strongpoint_a",
+    "target_view": "outdoor",
+    "target_position": [-349.0519104, -259.196014404],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_rebel_stronghold_b.mpn",
     "type": "maplink",
     "position": [-349.08480835, -211.212203979],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rebel_strongpoint_b",
+    "target_position": [-348.174285889, -211.187194824],
+    "display_name": "Hendrick's Resistance Hideout"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-348.174285889, -211.187194824],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub2_rebel_strongpoint_b",
+    "target_view": "outdoor",
+    "target_position": [-349.08480835, -211.212203979],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_rebel_stronghold_c.mpn",
     "type": "maplink",
     "position": [-365.154693604, -211.245697021],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rebel_strongpoint_c",
+    "target_position": [-365.179107666, -212.234893799],
+    "display_name": "Oudon's Resistance Hideout"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-365.179107666, -212.234893799],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub2_rebel_strongpoint_c",
+    "target_view": "outdoor",
+    "target_position": [-365.154693604, -211.245697021],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_baharen_factory.mpn",
     "type": "maplink",
     "position": [-390.904296875, -191.991592407],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_baharen_factory",
+    "target_position": [-391.553100586, -191.956695557],
+    "display_name": "Beharen Droid Factory"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-391.553100586, -191.956695557],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_selonian_dens.mpn",
-    "type": "maplink",
-    "position": [-384.153594971, -115.460403442],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_selonian_tunnel_network.mpn",
-    "type": "maplink",
-    "position": [-384.331298828, -114.0],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_baharen_factory",
+    "target_view": "outdoor",
+    "target_position": [-390.904296875, -191.991592407],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_selonian_tunnel_network.mpn",
     "type": "maplink",
     "position": [-374.643493652, -139.30279541],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_selonian_tunnel_network",
+    "target_position": [-373.533111572, -139.31010437],
+    "display_name": "Selonian Tunnel Network"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-373.533111572, -139.31010437],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub2_selonian_tunnel_network",
+    "target_view": "outdoor",
+    "target_position": [-374.643493652, -139.30279541],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_selonian_tunnel_network.mpn",
     "type": "maplink",
     "position": [-336.5, -115.098602295],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_selonian_tunnel_network",
+    "target_position": [-336.399108887, -114.565101624],
+    "display_name": "Selonian Tunnel Network"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-336.399108887, -114.565101624],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_selonian_tunnel_network",
+    "target_view": "outdoor",
+    "target_position": [-336.5, -115.098602295],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_selonian_tunnel_network.mpn",
     "type": "maplink",
     "position": [-320.405090332, -102.32559967],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_selonian_tunnel_network",
+    "target_position": [-320.373809814, -100.92539978],
+    "display_name": "Selonian Tunnel Network"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-320.373809814, -100.92539978],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_selonian_tunnel_network",
+    "target_view": "outdoor",
+    "target_position": [-320.405090332, -102.32559967],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_moff_zakars_landing_facility.mpn",
     "type": "maplink",
     "position": [-259.609100342, -108.475502014],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_moff_zakars_landing_facility",
+    "target_position": [-259.606903076, -107.673103333],
+    "display_name": "Abandoned Administrative Center"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-259.606903076, -107.673103333],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_moff_zakars_landing_facility",
+    "target_view": "outdoor",
+    "target_position": [-259.609100342, -108.475502014],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_moff_zakars_landing_facility.mpn",
     "type": "maplink",
     "position": [-262.0, -94.1398010254],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub2_moff_zakars_landing_pad",
+    "target_view": "map_hub2_moff_zakars_landing_facility",
+    "target_position": [-262.0, -93.5980987549],
+    "display_name": "Abandoned Administrative Center"
   },
   {
     "name": "to_hub2_moff_zakars_landing_pad.mpn",
     "type": "maplink",
     "position": [-262.0, -93.5980987549],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_moff_zakars_landing_facility",
+    "target_view": "map_hub2_moff_zakars_landing_pad",
+    "target_position": [-262.0, -94.1398010254],
+    "display_name": "Emergency Landing Zone"
   },
   {
     "name": "to_hub2_corellian_resistance_front.mpn",
     "type": "maplink",
     "position": [-214.612503052, -160.0],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_corellian_resistance_front",
+    "target_position": [-213.839294434, -160.0],
+    "display_name": "Resistance Stronghold"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-213.839294434, -160.0],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_corellian_resistance_rear.mpn",
-    "type": "maplink",
-    "position": [-204.002197266, -161.598007202],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_corellian_resistance_front.mpn",
-    "type": "maplink",
-    "position": [-203.457397461, -161.596893311],
-    "angle": -90.0,
-    "level": 0
+    "view": "map_hub2_corellian_resistance_front",
+    "target_view": "outdoor",
+    "target_position": [-214.612503052, -160.0],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_resistance_hideout_b.mpn",
     "type": "maplink",
     "position": [-285.202606201, -204.732299805],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_resistance_hideout_b",
+    "target_position": [-285.19720459, -204.095901489],
+    "display_name": "Captured Supply Cache"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-285.19720459, -204.095901489],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_resistance_hideout_b",
+    "target_view": "outdoor",
+    "target_position": [-285.202606201, -204.732299805],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_resistance_hideout_c.mpn",
     "type": "maplink",
     "position": [-294.796813965, -185.555892944],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_resistance_hideout_c",
+    "target_position": [-294.80960083, -184.801895142],
+    "display_name": "Rebel Supply Cache"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-294.80960083, -184.801895142],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_resistance_hideout_c",
+    "target_view": "outdoor",
+    "target_position": [-294.796813965, -185.555892944],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_worker_tenements.mpn",
     "type": "maplink",
     "position": [-320.500701904, -211.213500977],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_worker_tenements",
+    "target_position": [-320.866790771, -211.195007324],
+    "display_name": "Worker Tenements"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-320.866790771, -211.195007324],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_fuel_refinery.mpn",
-    "type": "maplink",
-    "position": [-343.019592285, -88.5316009521],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_selonian_tunnel_network.mpn",
-    "type": "maplink",
-    "position": [-342.5, -87.5],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_murthils_tunnels.mpn",
-    "type": "maplink",
-    "position": [-362.800506592, -97.7491989136],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_selonian_tunnel_network.mpn",
-    "type": "maplink",
-    "position": [-362.792907715, -97.0],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_worker_tenements",
+    "target_view": "outdoor",
+    "target_position": [-320.500701904, -211.213500977],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub3_safehouse.mpn",
     "type": "maplink",
     "position": [70.2296981812, -326.403594971],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_republic_safehouse",
+    "target_position": [70.8963012695, -326.386413574],
+    "display_name": "Republic Safe House"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [70.8963012695, -326.386413574],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_republic_safehouse",
+    "target_view": "outdoor",
+    "target_position": [70.2296981812, -326.403594971],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_groundskeeping_building.mpn",
     "type": "maplink",
     "position": [114.805801392, -320.0730896],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_groundskeeping",
+    "target_position": [114.807701111, -320.770294189],
+    "display_name": "Republic Command Center"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [114.807701111, -320.770294189],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub3_groundskeeping",
+    "target_view": "outdoor",
+    "target_position": [114.805801392, -320.0730896],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_apocalypse_party_hangar.mpn",
     "type": "maplink",
     "position": [84.9925994873, -288.819702148],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub3_apocalypse_party",
+    "display_name": "Speeder Hangar Launch Bay",
+    "target_view": "map_hub3_apocalypse_party_hangar",
+    "target_position": [87.0318984985, -288.784912109]
   },
   {
     "name": "to_hub3_apocalypse_party.mpn",
     "type": "maplink",
     "position": [87.0318984985, -288.784912109],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_apocalypse_party_hangar",
+    "display_name": "Speeder Hangar Maintenance Access",
+    "target_view": "map_hub3_apocalypse_party",
+    "target_position": [84.9925994873, -288.819702148]
   },
   {
     "name": "to_hub3_apocalypse_party_hangar.mpn",
     "type": "maplink",
     "position": [84.995300293, -284.0],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub3_apocalypse_party",
+    "display_name": "Speeder Hangar Launch Bay",
+    "target_view": "map_hub3_apocalypse_party_hangar",
+    "target_position": [87.0318984985, -288.784912109]
   },
   {
     "name": "to_hub3_apocalypse_party.mpn",
     "type": "maplink",
     "position": [87.0298995972, -284.0],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_apocalypse_party_hangar",
+    "display_name": "Speeder Hangar Maintenance Access",
+    "target_view": "map_hub3_apocalypse_party",
+    "target_position": [84.9925994873, -288.819702148]
   },
   {
     "name": "to_hub3_corsec_headquarters.mpn",
     "type": "maplink",
     "position": [172.427398682, -300.797698975],
     "angle": 89.842697,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_corsec_hq",
+    "target_position": [173.411605835, -300.762390137],
+    "display_name": "CorSec Headquarters"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [173.411605835, -300.762390137],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_corsec_hq",
+    "target_view": "outdoor",
+    "target_position": [172.427398682, -300.797698975],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_corellian_industry_museum.mpn",
     "type": "maplink",
     "position": [172.494293213, -265.597198486],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_corellian_industry_museum",
+    "target_position": [173.693206787, -265.604888916],
+    "display_name": "Museum of Corellian Industry"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [173.693206787, -265.604888916],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_corellian_industry_museum",
+    "target_view": "outdoor",
+    "target_position": [172.494293213, -265.597198486],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_republic_bunker.mpn",
     "type": "maplink",
     "position": [111.350700378, -260.802703857],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_republic_bunker",
+    "target_position": [110.282302856, -260.794189453],
+    "display_name": "Secret Republic Bunker"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [110.282302856, -260.794189453],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_bakvalen_hall.mpn",
-    "type": "maplink",
-    "position": [-21.2000007629, -242.199996948],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_republic_bunker",
+    "target_view": "outdoor",
+    "target_position": [111.350700378, -260.802703857],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_imperial_garrison.mpn",
     "type": "maplink",
     "position": [86.1444015503, -179.21270752],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imperial_garrison",
+    "target_position": [85.5197982788, -179.197296143],
+    "display_name": "Imperial Garrison"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [85.5197982788, -179.197296143],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub3_imperial_garrison",
+    "target_view": "outdoor",
+    "target_position": [86.1444015503, -179.21270752],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [74.4832000732, -198.371398926],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_imperial_garrison",
+    "target_view": "outdoor",
+    "target_position": [86.1444015503, -179.21270752],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_imperial_garrison_lower.mpn",
     "type": "maplink",
     "position": [78.7718963623, -190.265792847],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_imperial_garrison",
+    "target_view": "map_hub3_imperial_garrison_lower",
+    "target_position": [78.7701034546, -190.700805664],
+    "display_name": "Imperial Garrison Lower Level"
   },
   {
     "name": "to_hub3_imperial_garrison.mpn",
     "type": "maplink",
     "position": [78.7701034546, -190.700805664],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub3_imperial_garrison_lower",
+    "target_view": "map_hub3_imperial_garrison",
+    "target_position": [78.7718963623, -190.265792847],
+    "display_name": "Imperial Garrison"
   },
   {
     "name": "to_hub3_gowix_corp.mpn",
     "type": "maplink",
     "position": [59.7257995605, -177.087493896],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub3_gowix_corp_shuttlebay",
+    "display_name": "Gowix Corp Superstructure",
+    "target_view": "map_hub3_gowix_corp",
+    "target_position": [59.7456016541, -174.994506836]
   },
   {
     "name": "to_hub3_gowix_corp.mpn",
     "type": "maplink",
     "position": [64.5, -177.084701538],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub3_gowix_corp_shuttlebay",
+    "display_name": "Gowix Corp Superstructure",
+    "target_view": "map_hub3_gowix_corp",
+    "target_position": [59.7456016541, -174.994506836]
   },
   {
     "name": "to_hub3_gowix_corp_shuttlebay.mpn",
     "type": "maplink",
     "position": [59.7456016541, -174.994506836],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_gowix_corp",
+    "display_name": "Gowix Corp Superstructure Shuttle Bay",
+    "target_view": "map_hub3_gowix_corp_shuttlebay",
+    "target_position": [59.7257995605, -177.087493896]
   },
   {
     "name": "to_hub3_gowix_corp_shuttlebay.mpn",
     "type": "maplink",
     "position": [64.5215988159, -174.980300903],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_gowix_corp",
+    "display_name": "Gowix Corp Superstructure Shuttle Bay",
+    "target_view": "map_hub3_gowix_corp_shuttlebay",
+    "target_position": [59.7257995605, -177.087493896]
   },
   {
     "name": "to_hub3_corellian_starship_museum.mpn",
     "type": "maplink",
     "position": [41.2144012451, -182.1927948],
     "angle": 179.585999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_starship_museum",
+    "target_position": [41.2174987793, -181.60319519],
+    "display_name": "Corellian Museum of Starships"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [41.2174987793, -181.60319519],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_starship_museum",
+    "target_view": "outdoor",
+    "target_position": [41.2144012451, -182.1927948],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_imperial_command.mpn",
     "type": "maplink",
     "position": [44.5491981506, -198.398605347],
     "angle": 88.871101,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imperial_command",
+    "target_position": [45.3793983459, -198.401901245],
+    "display_name": "Imperial Command Center"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [45.3793983459, -198.401901245],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_imperial_command",
+    "target_view": "outdoor",
+    "target_position": [44.5491981506, -198.398605347],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_museum_republica.mpn",
     "type": "maplink",
     "position": [47.754901886, -224.0],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_museum_republica",
+    "target_position": [49.0, -224.0],
+    "display_name": "Museum Republica"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [49.0, -224.0],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_museum_republica",
+    "target_view": "outdoor",
+    "target_position": [47.754901886, -224.0],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_science_museum.mpn",
     "type": "maplink",
     "position": [66.8069992065, -342.868408203],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_science_museum",
+    "target_position": [66.8072967529, -343.509399414],
+    "display_name": "Corellian Science Museum"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [66.8072967529, -343.509399414],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub3_science_museum",
+    "target_view": "outdoor",
+    "target_position": [66.8069992065, -342.868408203],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_tyrelli_habitat.mpn",
     "type": "maplink",
     "position": [-15.8326997757, -176.0],
     "angle": 89.752502,
-    "level": 0
+    "view": "map_hub3_tyrelli_habitat_shuttle",
+    "target_view": "map_hub3_tyrelli_habitat",
+    "target_position": [-15.334400177, -176.077804565],
+    "display_name": "Tyrelli Habitat"
   },
   {
     "name": "to_hub3_korvalus_tower.mpn",
     "type": "maplink",
     "position": [-19.6047000885, -207.401992798],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub3_korvalus_tower_landing",
+    "target_view": "map_hub3_korvalus_tower",
+    "target_position": [-19.5974998474, -207.004196167],
+    "display_name": "Korvalus Tower"
   },
   {
     "name": "to_hub3_korvalus_tower_upper_level.mpn",
     "type": "maplink",
     "position": [-26.369600296, -197.200897217],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_korvalus_tower",
+    "target_view": "map_hub3_korvalus_tower_upper",
+    "target_position": [-27.5771007538, -197.199401855],
+    "display_name": "Korvalus Tower Level 2"
   },
   {
     "name": "to_hub3_korvalus_tower.mpn",
     "type": "maplink",
     "position": [-27.5771007538, -197.199401855],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub3_korvalus_tower_upper",
+    "target_view": "map_hub3_korvalus_tower",
+    "target_position": [-26.369600296, -197.200897217],
+    "display_name": "Korvalus Tower"
   },
   {
     "name": "to_hub1_imperial_vowrawns_penthouse_courtyard.mpn",
     "type": "maplink",
     "position": [-330.609588623, 278.488311768],
     "angle": 89.308899,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_bastion.mpn",
-    "type": "maplink",
-    "position": [239.202301025, -365.19909668],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_automated_approach.mpn",
-    "type": "maplink",
-    "position": [232.149307251, -429.19519043],
-    "angle": 89.672401,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_automated_approach.mpn",
-    "type": "maplink",
-    "position": [235.193405151, -398.085998535],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_infantry_approach.mpn",
-    "type": "maplink",
-    "position": [236.000106812, -390.778106689],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_bastion.mpn",
-    "type": "maplink",
-    "position": [235.982803345, -391.333892822],
-    "angle": -179.889008,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_tank_approach.mpn",
-    "type": "maplink",
-    "position": [225.994598389, -386.70980835],
-    "angle": -90.2435,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_bastion.mpn",
-    "type": "maplink",
-    "position": [225.601501465, -386.696685791],
-    "angle": 90.125099,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_tank_approach.mpn",
-    "type": "maplink",
-    "position": [218.980300903, -429.198608398],
-    "angle": -89.742104,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_infantry_approach.mpn",
-    "type": "maplink",
-    "position": [222.405197144, -424.051300049],
-    "angle": -179.904007,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_infantry_approach.mpn",
-    "type": "maplink",
-    "position": [235.197601318, -398.702301025],
-    "angle": 179.973999,
-    "level": 0
+    "view": "map_hub1_imperial_vowrawn_penthouse",
+    "target_view": "outdoor",
+    "target_position": [-329.923706055, 278.503112793],
+    "display_name": "Occupied Corporate Tower Courtyard"
   },
   {
     "name": "to_hub4_vanguard_hq.mpn",
     "type": "maplink",
     "position": [260.014312744, -361.776000977],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_vanguard_hq",
+    "target_position": [259.999908447, -363.057098389],
+    "display_name": "Imperial Hangars"
   },
   {
     "name": "to_hub4_vanguard_hangars.mpn",
     "type": "maplink",
     "position": [276.77230835, -363.68560791],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangar_c",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [281.489685059, -365.876586914],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "to_hub4_vanguard_hangars.mpn",
     "type": "maplink",
     "position": [281.431884766, -363.656188965],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangar_c",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [281.489685059, -365.876586914],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "to_hub4_vanguard_hangar_c.mpn",
     "type": "maplink",
     "position": [281.489685059, -365.876586914],
     "angle": -179.584,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hangar_c",
+    "target_position": [276.77230835, -363.68560791],
+    "display_name": "Imperial Hangars Bay 26"
   },
   {
     "name": "to_hub4_vanguard_hangar_c.mpn",
     "type": "maplink",
     "position": [276.710784912, -365.887908936],
     "angle": -179.279007,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hangar_c",
+    "target_position": [276.77230835, -363.68560791],
+    "display_name": "Imperial Hangars Bay 26"
   },
   {
     "name": "to_hub4_vanguard_hangars.mpn",
     "type": "maplink",
     "position": [267.154998779, -363.658599854],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangar_b",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [271.900604248, -365.908294678],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "to_hub4_vanguard_hangars.mpn",
     "type": "maplink",
     "position": [271.812988281, -363.635986328],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangar_b",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [271.900604248, -365.908294678],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "to_hub4_vanguard_hangar_b.mpn",
     "type": "maplink",
     "position": [271.900604248, -365.908294678],
     "angle": -179.630005,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hangar_b",
+    "target_position": [267.154998779, -363.658599854],
+    "display_name": "Imperial Hangars Bay 25"
   },
   {
     "name": "to_hub4_vanguard_hangar_b.mpn",
     "type": "maplink",
     "position": [267.123596191, -365.940612793],
     "angle": -179.533005,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hangar_b",
+    "target_position": [267.154998779, -363.658599854],
+    "display_name": "Imperial Hangars Bay 25"
   },
   {
     "name": "to_hub4_vanguard_hangars.mpn",
     "type": "maplink",
     "position": [257.574401855, -363.62109375],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangar_a",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [262.283905029, -365.825012207],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "to_hub4_vanguard_hangars.mpn",
     "type": "maplink",
     "position": [262.203704834, -363.58190918],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangar_a",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [262.283905029, -365.825012207],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "to_hub4_vanguard_hangar_a.mpn",
     "type": "maplink",
     "position": [262.283905029, -365.825012207],
     "angle": 179.932999,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hangar_a",
+    "target_position": [257.574401855, -363.62109375],
+    "display_name": "Imperial Hangars Bay 24"
   },
   {
     "name": "to_hub4_vanguard_hangar_a.mpn",
     "type": "maplink",
     "position": [257.534790039, -365.915496826],
     "angle": -179.694,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hangar_a",
+    "target_position": [257.574401855, -363.62109375],
+    "display_name": "Imperial Hangars Bay 24"
   },
   {
     "name": "to_hub4_hall_of_records.mpn",
     "type": "maplink",
     "position": [255.431304932, -305.498596191],
     "angle": 90.507301,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_hall_of_records",
+    "target_position": [256.73840332, -305.602111816],
+    "display_name": "Hall of Records"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [256.73840332, -305.602111816],
     "angle": -89.479797,
-    "level": 0
+    "view": "map_hub4_hall_of_records",
+    "target_view": "outdoor",
+    "target_position": [255.431304932, -305.498596191],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_calicos_mansion.mpn",
     "type": "maplink",
     "position": [277.601989746, -303.949310303],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_calicos_mansion",
+    "target_position": [277.620605469, -305.032409668],
+    "display_name": "Caicos Mansion"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [277.620605469, -305.032409668],
     "angle": -179.925995,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_calicos_mansion_upper.mpn",
-    "type": "maplink",
-    "position": [273.6328125, -317.922698975],
-    "angle": -179.811005,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_calicos_mansion_upper.mpn",
-    "type": "maplink",
-    "position": [278.350097656, -317.997314453],
-    "angle": -179.792999,
-    "level": 0
+    "view": "map_hub4_calicos_mansion",
+    "target_view": "outdoor",
+    "target_position": [277.601989746, -303.949310303],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_calicos_shuttle_bay.mpn",
     "type": "maplink",
     "position": [273.585510254, -315.595001221],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_calicos_mansion_upper",
+    "target_view": "map_hub4_calicos_shuttle_bay",
+    "target_position": [273.6328125, -317.922698975],
+    "display_name": "Caicos Mansion Shuttle Bay"
   },
   {
     "name": "to_hub4_calicos_shuttle_bay.mpn",
     "type": "maplink",
     "position": [278.39239502, -315.626800537],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_calicos_mansion_upper",
+    "target_view": "map_hub4_calicos_shuttle_bay",
+    "target_position": [273.6328125, -317.922698975],
+    "display_name": "Caicos Mansion Shuttle Bay"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [312.80960083, -286.682189941],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_corellia_comm_center",
+    "target_view": "outdoor",
+    "target_position": [312.796508789, -287.899108887],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_corellia_comm_center.mpn",
     "type": "maplink",
     "position": [312.796508789, -287.899108887],
     "angle": -179.845993,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_port_pevaria.mpn",
-    "type": "maplink",
-    "position": [328.929107666, -310.399597168],
-    "angle": 90.118896,
-    "level": 0
-  },
-  {
-    "name": "to_hub4.mpn",
-    "type": "maplink",
-    "position": [329.43069458, -310.387390137],
-    "angle": -90.157402,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_corellia_comm_center",
+    "target_position": [312.80960083, -286.682189941],
+    "display_name": "Corellian Communications Center"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [335.201690674, -229.950393677],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_drall_library",
+    "target_view": "outdoor",
+    "target_position": [335.201812744, -230.12739563],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_drall_library.mpn",
     "type": "maplink",
     "position": [335.201812744, -230.12739563],
     "angle": 179.548004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_drall_library",
+    "target_position": [335.201690674, -229.950393677],
+    "display_name": "Drall Library"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [212.772903442, -228.80430603],
     "angle": 90.305397,
-    "level": 0
+    "view": "map_hub4_govt_bunker",
+    "target_view": "outdoor",
+    "target_position": [213.544204712, -228.783294678],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [245.600097656, -140.199996948],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_moff_pyrons_hq",
+    "target_view": "outdoor",
+    "target_position": [245.575897217, -140.761901855],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_darth_barass_lair.mpn",
     "type": "maplink",
     "position": [386.396209717, -179.309494019],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_darth_barass_lair",
+    "target_position": [386.427185059, -180.36390686],
+    "display_name": "Darth Baras's Secret Lair"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [386.427185059, -180.36390686],
     "angle": -179.807999,
-    "level": 0
+    "view": "map_hub4_darth_barass_lair",
+    "target_view": "outdoor",
+    "target_position": [386.396209717, -179.309494019],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_gardens_council_chamber.mpn",
     "type": "maplink",
     "position": [399.191009521, -166.676605225],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_gardens_council_chamber",
+    "target_position": [399.213195801, -167.188796997],
+    "display_name": "Green Jedi Enclave Council Chambers"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [399.213195801, -167.188796997],
     "angle": -179.826004,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_gardens_council_courtyard.mpn",
-    "type": "maplink",
-    "position": [402.56048584, -153.614898682],
-    "angle": 89.960999,
-    "level": 0
-  },
-  {
-    "name": "to_hub4.mpn",
-    "type": "maplink",
-    "position": [403.26159668, -153.597000122],
-    "angle": -90.176598,
-    "level": 0
+    "view": "map_hub4_gardens_council_chamber",
+    "target_view": "outdoor",
+    "target_position": [399.191009521, -166.676605225],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_cor_sec_prison.mpn",
     "type": "maplink",
     "position": [328.794799805, -100.627098083],
     "angle": -179.917999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_cor_sec_prison",
+    "target_position": [328.825286865, -99.5234985352],
+    "display_name": "CorSec Maximum Security Prison"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [328.825286865, -99.5234985352],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_cor_sec_prison",
+    "target_view": "outdoor",
+    "target_position": [328.794799805, -100.627098083],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [299.998809814, -154.869293213],
     "angle": -179.770004,
-    "level": 0
+    "view": "map_hub4_coronet_arms_hotel",
+    "target_view": "outdoor",
+    "target_position": [299.989807129, -153.937698364],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_coronet_arms_hotel.mpn",
     "type": "maplink",
     "position": [299.989807129, -153.937698364],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_coronet_arms_hotel",
+    "target_position": [299.998809814, -154.869293213],
+    "display_name": "Coronet Arms Hotel"
   },
   {
     "name": "to_hub4_imperial_central_command.mpn",
     "type": "maplink",
     "position": [269.610198975, -153.77180481],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_imperial_central_command",
+    "target_position": [269.604095459, -154.542892456],
+    "display_name": "Imperial Central Command"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [269.604095459, -154.542892456],
     "angle": -179.751999,
-    "level": 0
+    "view": "map_hub4_imperial_central_command",
+    "target_view": "outdoor",
+    "target_position": [269.610198975, -153.77180481],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_vowrawns_safe_house.mpn",
     "type": "maplink",
     "position": [239.070907593, -145.587097168],
     "angle": -89.388298,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_vowrawns_safehouse",
+    "target_position": [238.00920105, -145.589599609],
+    "display_name": "Darth Vowrawn's Safe House"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [238.00920105, -145.589599609],
     "angle": 90.016602,
-    "level": 0
+    "view": "map_hub4_vowrawns_safehouse",
+    "target_view": "outdoor",
+    "target_position": [239.070907593, -145.587097168],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_holdout_room.mpn",
     "type": "maplink",
     "position": [224.822998047, -182.2552948],
     "angle": -179.533005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_holdout_room",
+    "target_position": [224.834594727, -181.294799805],
+    "display_name": "Corellian Legislature"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [224.834594727, -181.294799805],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_speakers_courtyard.mpn",
-    "type": "maplink",
-    "position": [221.730194092, -143.979598999],
-    "angle": -89.458801,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_press_room.mpn",
-    "type": "maplink",
-    "position": [220.810501099, -131.329101563],
-    "angle": -179.134995,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_speakers_courtyard.mpn",
-    "type": "maplink",
-    "position": [220.781204224, -130.67880249],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_holdout_room",
+    "target_view": "outdoor",
+    "target_position": [224.822998047, -182.2552948],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_grand_assembly.mpn",
     "type": "maplink",
     "position": [238.956298828, -169.613296509],
     "angle": -89.8134,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_grand_assembly",
+    "target_position": [238.185195923, -169.594604492],
+    "display_name": "Grand Assembly"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [238.185195923, -169.594604492],
     "angle": 89.999496,
-    "level": 0
+    "view": "map_hub4_grand_assembly",
+    "target_view": "outdoor",
+    "target_position": [238.956298828, -169.613296509],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_council_guardhouse.mpn",
     "type": "maplink",
     "position": [232.793792725, -217.782897949],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_council_guardhouse",
+    "target_position": [232.791000366, -218.535202026],
+    "display_name": "Council Guardhouse"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [232.791000366, -218.535202026],
     "angle": 179.834,
-    "level": 0
+    "view": "map_hub4_council_guardhouse",
+    "target_view": "outdoor",
+    "target_position": [232.793792725, -217.782897949],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_main_govt_bldg.mpn",
     "type": "maplink",
     "position": [232.792297363, -243.445800781],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_main_govt_bldg",
+    "target_position": [232.779098511, -244.573394775],
+    "display_name": "Legislative Offices"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [232.779098511, -244.573394775],
     "angle": 179.977997,
-    "level": 0
+    "view": "map_hub4_main_govt_bldg",
+    "target_view": "outdoor",
+    "target_position": [232.792297363, -243.445800781],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_republic_foundation_museum.mpn",
     "type": "maplink",
     "position": [264.593994141, -208.005401611],
     "angle": -89.698196,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_republic_foundation_museum",
+    "target_position": [263.898010254, -207.992797852],
+    "display_name": "Republic Foundation Museum"
   },
   {
     "name": "to_hub4_republic_foundation_museum_lower.mpn",
     "type": "maplink",
     "position": [257.048095703, -208.812194824],
     "angle": 90.748398,
-    "level": 0
+    "view": "map_hub4_republic_foundation_museum",
+    "target_view": "map_hub4_republic_foundation_museum_lower",
+    "target_position": [257.573699951, -208.877700806],
+    "display_name": "Republic Foundation Museum Lower Level"
   },
   {
     "name": "to_hub4_republic_foundation_museum.mpn",
     "type": "maplink",
     "position": [257.573699951, -208.877700806],
     "angle": -90.871597,
-    "level": 0
+    "view": "map_hub4_republic_foundation_museum_lower",
+    "target_view": "map_hub4_republic_foundation_museum",
+    "target_position": [257.048095703, -208.812194824],
+    "display_name": "Republic Foundation Museum"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [263.898010254, -207.992797852],
     "angle": 89.597603,
-    "level": 0
+    "view": "map_hub4_republic_foundation_museum",
+    "target_view": "outdoor",
+    "target_position": [264.593994141, -208.005401611],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_intracorellian_intel.mpn",
     "type": "maplink",
     "position": [273.640197754, -188.892303467],
     "angle": 179.591003,
-    "level": 0
+    "view": "map_hub4_intracorellian_intel_lvl2",
+    "target_view": "map_hub4_intracorellian_intel",
+    "target_position": [273.636993408, -188.250198364],
+    "display_name": "Intra-Corellian Intelligence"
   },
   {
     "name": "to_hub4_intracorellian_intel_lvl2.mpn",
     "type": "maplink",
     "position": [273.636993408, -188.250198364],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_intracorellian_intel",
+    "target_view": "map_hub4_intracorellian_intel_lvl2",
+    "target_position": [273.640197754, -188.892303467],
+    "display_name": "Intra-Corellian Intelligence Level 2"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [296.777893066, -165.469802856],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_military_history_museum",
+    "target_view": "outdoor",
+    "target_position": [296.814208984, -166.016998291],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_military_history_museum.mpn",
     "type": "maplink",
     "position": [296.814208984, -166.016998291],
     "angle": 179.901993,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_military_history_museum",
+    "target_position": [296.777893066, -165.469802856],
+    "display_name": "Military History Museum"
   },
   {
     "name": "to_hub4_moff_pyrons_hq.mpn",
     "type": "maplink",
     "position": [245.575897217, -140.761901855],
     "angle": -179.427994,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_moff_pyrons_hq",
+    "target_position": [245.600097656, -140.199996948],
+    "display_name": "Moff Pyron's Headquarters"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [0.593599975109, 88.6007995605],
     "angle": -179.778,
-    "level": 0
+    "view": "map_hub1_republic_rendilis_corp",
+    "target_view": "outdoor",
+    "target_position": [0.66320002079, 89.4990005493],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_rendils_corp.mpn",
     "type": "maplink",
     "position": [0.66320002079, 89.4990005493],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_rendilis_corp",
+    "target_position": [0.593599975109, 88.6007995605],
+    "display_name": "Rendili Vehicle Corportation"
   },
   {
     "name": "to_hub2_adras_industries.mpn",
     "type": "maplink",
     "position": [-381.845214844, -233.594604492],
     "angle": -89.922699,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_ardas_industries",
+    "target_position": [-382.13079834, -233.582702637],
+    "display_name": "Ardus Industries"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-382.13079834, -233.582702637],
     "angle": 90.332001,
-    "level": 0
+    "view": "map_hub2_ardas_industries",
+    "target_view": "outdoor",
+    "target_position": [-381.845214844, -233.594604492],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [8.27460002899, -284.780090332],
     "angle": 90.020302,
-    "level": 0
+    "view": "map_hub3_doaba_house",
+    "target_view": "outdoor",
+    "target_position": [8.90380001068, -284.779693604],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_doaba_house.mpn",
     "type": "maplink",
     "position": [8.90380001068, -284.779693604],
     "angle": -89.793198,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_doaba_house",
+    "target_position": [8.27460002899, -284.780090332],
+    "display_name": "Daoba Hotel"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [7.94859981537, -262.427490234],
     "angle": 89.199303,
-    "level": 0
+    "view": "map_hub3_corsec_academy",
+    "target_view": "outdoor",
+    "target_position": [8.81180000305, -262.399902344],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_corsec_academy.mpn",
     "type": "maplink",
     "position": [8.81180000305, -262.399902344],
     "angle": -90.329697,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_corsec_academy",
+    "target_position": [7.94859981537, -262.427490234],
+    "display_name": "CorSec Academy"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-273.360992432, -191.993301392],
     "angle": 89.800797,
-    "level": 0
+    "view": "map_hub2_corellian_stardrive_plant",
+    "target_view": "outdoor",
+    "target_position": [-272.745788574, -192.001296997],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_corellian_stardrive_plant.mpn",
     "type": "maplink",
     "position": [-272.745788574, -192.001296997],
     "angle": -89.997398,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_corellian_stardrive_plant",
+    "target_position": [-273.360992432, -191.993301392],
+    "display_name": "Corellian Stardrive Headquarters"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-243.593704224, -180.165603638],
     "angle": 179.332001,
-    "level": 0
+    "view": "map_hub2_wookie_factory",
+    "target_view": "outdoor",
+    "target_position": [-243.604995728, -179.45350647],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_wookie_factory.mpn",
     "type": "maplink",
     "position": [-243.604995728, -179.45350647],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_wookie_factory",
+    "target_position": [-243.593704224, -180.165603638],
+    "display_name": "Magnogravitics Plant"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-14.2509002686, -233.6065979],
     "angle": 89.257301,
-    "level": 0
+    "view": "map_hub3_bakvalen_hall_courtyard",
+    "target_view": "outdoor",
+    "target_position": [-13.5060997009, -233.600692749],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_bakvalen_hall_courtyard.mpn",
     "type": "maplink",
     "position": [-13.5060997009, -233.600692749],
     "angle": -88.2146,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_bakvalen_hall_courtyard.mpn",
-    "type": "maplink",
-    "position": [-21.2033004761, -242.58380127],
-    "angle": -179.227005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_bakvalen_hall_courtyard",
+    "target_position": [-14.2509002686, -233.6065979],
+    "display_name": "Bakvalen Hall Courtyard"
   },
   {
     "name": "to_hub4_govt_bunker.mpn",
     "type": "maplink",
     "position": [213.544204712, -228.783294678],
     "angle": -90.079399,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_govt_bunker",
+    "target_position": [212.772903442, -228.80430603],
+    "display_name": "Government Bunker"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [340.501586914, -206.391601563],
     "angle": 90.5802,
-    "level": 0
+    "view": "map_hub4_govt_plaza_inquistor",
+    "target_view": "outdoor",
+    "target_position": [341.051208496, -206.411407471],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_govt_plaza_inquisitor.mpn",
     "type": "maplink",
     "position": [341.051208496, -206.411407471],
     "angle": -90.351997,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_govt_plaza_inquistor",
+    "target_position": [340.501586914, -206.391601563],
+    "display_name": "Government Plaza"
   },
   {
     "name": "to_hub1_imperial_aegis_base.mpn",
     "type": "maplink",
     "position": [-330.535095215, 240.116500854],
     "angle": -89.976402,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_aegis_base",
+    "target_position": [-331.214813232, 240.132095337],
+    "display_name": "Aegis Base"
   },
   {
     "name": "to_hub1_imperial_aegis_base_courtyard.mpn",
     "type": "maplink",
     "position": [-331.214813232, 240.132095337],
     "angle": 89.774498,
-    "level": 0
+    "view": "map_hub1_imperial_aegis_base",
+    "target_view": "outdoor",
+    "target_position": [-330.535095215, 240.116500854],
+    "display_name": "Aegis Base Courtyard"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-319.905212402, -280.23651123],
     "angle": -179.576004,
-    "level": 0
+    "view": "map_hub2_walker_factory",
+    "target_view": "outdoor",
+    "target_position": [-319.920501709, -279.597686768],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub1_republic_base.mpn",
     "type": "maplink",
     "position": [61.3746986389, 140.602203369],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_base",
+    "target_position": [61.3894996643, 139.760696411],
+    "display_name": "Gilded Descent Casino"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [38.9906005859, 129.862792969],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_base.mpn",
-    "type": "maplink",
-    "position": [38.9961013794, 128.291900635],
-    "angle": -177.931,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_rusty_freighter_cantina.mpn",
-    "type": "maplink",
-    "position": [21.0613994598, 79.5979995728],
-    "angle": -89.819199,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_rusty_freighter_cantina.mpn",
-    "type": "maplink",
-    "position": [13.7172002792, 79.6195983887],
-    "angle": 89.458801,
-    "level": 0
+    "view": "map_hub1_republic_base",
+    "target_view": "outdoor",
+    "target_position": [38.9961013794, 128.291900635],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [23.0069007874, 85.3965988159],
     "angle": 179.503998,
-    "level": 0
+    "view": "map_hub1_republic_rusty_freighter_cantina",
+    "target_view": "outdoor",
+    "target_position": [22.9918003082, 86.1118011475],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_rusty_freighter_cantina.mpn",
     "type": "maplink",
     "position": [22.9918003082, 86.1118011475],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_rusty_freighter_cantina",
+    "target_position": [23.0069007874, 85.3965988159],
+    "display_name": "Rusty Freighter Cantina"
   },
   {
     "name": "to_hub1_republic_drizan_consular.mpn",
     "type": "maplink",
     "position": [76.9000015259, 121.599998474],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_drizan_consular",
+    "target_position": [76.3000030518, 121.599998474],
+    "display_name": "Drizan's Shelter"
   },
   {
     "name": "to_hub1_republic_spaceport_upper.mpn",
     "type": "maplink",
     "position": [81.0117034912, 85.0244979858],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport",
+    "target_view": "map_hub1_republic_spaceport_upper",
+    "target_position": [81.013999939, 84.59400177],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport Observation"
   },
   {
     "name": "to_hub1_republic_spaceport.mpn",
     "type": "maplink",
     "position": [81.013999939, 84.59400177],
     "angle": -179.451996,
-    "level": 0
+    "view": "map_hub1_republic_spaceport_upper",
+    "target_view": "map_hub1_republic_spaceport",
+    "target_position": [81.0117034912, 85.0244979858],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport"
   },
   {
     "name": "to_hub1_republic_spaceport.mpn",
     "type": "maplink",
     "position": [86.8177032471, 84.59400177],
     "angle": -179.531998,
-    "level": 0
+    "view": "map_hub1_republic_spaceport_upper",
+    "target_view": "map_hub1_republic_spaceport",
+    "target_position": [86.8114013672, 85.0244979858],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport"
   },
   {
     "name": "to_hub1_republic_spaceport_upper.mpn",
     "type": "maplink",
     "position": [86.8114013672, 85.0244979858],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport",
+    "target_view": "map_hub1_republic_spaceport_upper",
+    "target_position": [86.8177032471, 84.59400177],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport Observation"
   },
   {
     "name": "to_hub1_imperial_spaceport_upper.mpn",
     "type": "maplink",
     "position": [-154.291397095, 186.884902954],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_spaceport",
+    "target_view": "map_hub1_imperial_spaceport_upper",
+    "target_position": [-154.29119873, 186.722793579],
+    "display_name": "Corellia: Coronet Spaceport Observation"
   },
   {
     "name": "to_hub1_imperial_spaceport.mpn",
     "type": "maplink",
     "position": [-154.29119873, 186.722793579],
     "angle": -179.884995,
-    "level": 0
+    "view": "map_hub1_imperial_spaceport_upper",
+    "target_view": "map_hub1_imperial_spaceport",
+    "target_position": [-154.291397095, 186.884902954],
+    "display_name": "Corellia: Coronet Spaceport"
   },
   {
     "name": "to_hub1_imperial_spaceport.mpn",
     "type": "maplink",
     "position": [-160.078994751, 186.722793579],
     "angle": -179.108002,
-    "level": 0
+    "view": "map_hub1_imperial_spaceport_upper",
+    "target_view": "map_hub1_imperial_spaceport",
+    "target_position": [-160.082107544, 186.884902954],
+    "display_name": "Corellia: Coronet Spaceport"
   },
   {
     "name": "to_hub1_imperial_spaceport_upper.mpn",
     "type": "maplink",
     "position": [-160.082107544, 186.884902954],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_spaceport",
+    "target_view": "map_hub1_imperial_spaceport_upper",
+    "target_position": [-160.078994751, 186.722793579],
+    "display_name": "Corellia: Coronet Spaceport Observation"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-329.991210938, -216.932296753],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_corellia_chemical",
+    "target_view": "outdoor",
+    "target_position": [-329.893585205, -217.475402832],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_moff_zakars_landing_pad.mpn",
     "type": "maplink",
     "position": [-268.747406006, -96.9186019897],
     "angle": -179.479004,
-    "level": 0
+    "view": "map_hub2_moff_zakars_shuttle",
+    "target_view": "map_hub2_moff_zakars_landing_pad",
+    "target_position": [-259.719909668, -96.986000061],
+    "display_name": "Emergency Landing Zone"
   },
   {
     "name": "to_hub2_moff_zakars_shuttle.mpn",
     "type": "maplink",
     "position": [-259.719909668, -96.986000061],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_moff_zakars_landing_pad",
+    "target_view": "map_hub2_moff_zakars_shuttle",
+    "target_position": [-268.747406006, -96.9186019897],
+    "display_name": "Moff Zamar's Shuttle"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-368.400085449, -298.285614014],
     "angle": 179.656006,
-    "level": 0
+    "view": "map_hub2_camp_jari_orez",
+    "target_view": "outdoor",
+    "target_position": [-368.417114258, -297.799194336],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_camp_jari_orez.mpn",
     "type": "maplink",
     "position": [-368.417114258, -297.799194336],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_coronet_shipping_office.mpn",
-    "type": "maplink",
-    "position": [-9.01179981232, 191.804397583],
-    "angle": -179.979996,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_coronet_shipping.mpn",
-    "type": "maplink",
-    "position": [-8.99180030823, 192.852005005],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_camp_jari_orez",
+    "target_position": [-368.400085449, -298.285614014],
+    "display_name": "Survivors' Camp"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [3.79690003395, 167.600006104],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_vermillions_hideout",
+    "target_view": "outdoor",
+    "target_position": [3.804500103, 166.684295654],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_vermillions_hideout.mpn",
     "type": "maplink",
     "position": [3.804500103, 166.684295654],
     "angle": -179.940002,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_holdout_room.mpn",
-    "type": "maplink",
-    "position": [235.348495483, -151.202606201],
-    "angle": -89.078201,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_vermillions_hideout",
+    "target_position": [3.79690003395, 167.600006104],
+    "display_name": "Imperial Droid Control Post"
   },
   {
     "name": "to_hub1_imperial_spy_poi.mpn",
     "type": "maplink",
     "position": [-147.566696167, 208.655807495],
     "angle": 179.692001,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_int_spy_poi1",
+    "target_position": [-147.546600342, 209.168197632],
+    "display_name": "Lord Razer's War Room"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-147.546600342, 209.168197632],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_int_spy_poi1",
+    "target_view": "outdoor",
+    "target_position": [-147.566696167, 208.655807495],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub2_walker_factory.mpn",
     "type": "maplink",
     "position": [-319.920501709, -279.597686768],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_walker_factory",
+    "target_position": [-319.905212402, -280.23651123],
+    "display_name": "Walker Factory"
   },
   {
     "name": "to_hub1_imperial_outpost_alpha.mpn",
     "type": "maplink",
     "position": [-178.142593384, 293.618713379],
     "angle": 90.299004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_outpost_alpha",
+    "target_position": [-177.766204834, 293.617401123],
+    "display_name": "Outpost Alpha"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-177.766204834, 293.617401123],
     "angle": -90.209,
-    "level": 0
+    "view": "map_hub1_imperial_outpost_alpha",
+    "target_view": "outdoor",
+    "target_position": [-178.142593384, 293.618713379],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_imperial.mpn",
     "type": "maplink",
     "position": [-210.77130127, 177.630996704],
     "angle": -179.227997,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_cec_island.mpn",
-    "type": "maplink",
-    "position": [-204.376998901, 132.67300415],
-    "angle": -179.813995,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_cec_island_entrance.mpn",
-    "type": "maplink",
-    "position": [-204.523803711, 165.589202881],
-    "angle": -88.387703,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_cec_island.mpn",
-    "type": "maplink",
-    "position": [-205.12789917, 165.594696045],
-    "angle": 88.284203,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_cec_island.mpn",
-    "type": "maplink",
-    "position": [-194.798202515, 172.706893921],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_cec_island_entrance.mpn",
-    "type": "maplink",
-    "position": [-194.793395996, 172.230499268],
-    "angle": -179.776001,
-    "level": 0
+    "view": "map_hub1_imperial_cec_island_entrance",
+    "target_view": "outdoor",
+    "target_position": [-210.774795532, 178.06300354],
+    "display_name": "Incorporation Islands"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [-0.374099999666, 214.376098633],
     "angle": 90.004601,
-    "level": 0
+    "view": "map_hub1_republic_captured_smuggler",
+    "target_view": "outdoor",
+    "target_position": [0.171900004148, 214.38470459],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_captured_smuggler.mpn",
     "type": "maplink",
     "position": [0.171900004148, 214.38470459],
     "angle": -88.805801,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_captured_smuggler",
+    "target_position": [-0.374099999666, 214.376098633],
+    "display_name": "Captured Smuggler Hangar"
   },
   {
     "name": "wnkdest_corellian_starship_museum_shuttle.mpn",
     "type": "elevator",
     "position": [29.7219009399, -176.280502319],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_starship_museum_roof",
+    "target_view": "map_hub3_starship_museum",
+    "target_position": [33.5311012268, -175.010696411],
+    "display_name": "Corellian Museum of Starships"
   },
   {
     "name": "wnkdest_gowix_corp_shuttle.mpn",
     "type": "elevator",
     "position": [62.7891998291, -176.520004272],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_gowix_corp_shuttlebay",
+    "target_view": "map_hub3_korvalus_tower_landing",
+    "target_position": [-22.3504009247, -216.668395996],
+    "display_name": "Korvalus Tower Landing Zone"
   },
   {
     "name": "wnkdest_tyrelli_habitat_shuttle.mpn",
     "type": "elevator",
     "position": [-18.7411003113, -183.586700439],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_tyrelli_habitat_shuttle",
+    "display_name": "Tyrelli Habitat",
+    "target_view": "map_hub3_tyrelli_habitat",
+    "target_position": [-15.334400177, -176.077804565]
   },
   {
     "name": "to_hub3_tyrelli_habitat_shuttle.mpn",
     "type": "maplink",
     "position": [-15.334400177, -176.077804565],
     "angle": -88.559097,
-    "level": 0
+    "view": "map_hub3_tyrelli_habitat",
+    "target_view": "map_hub3_tyrelli_habitat_shuttle",
+    "target_position": [-15.8326997757, -176.0],
+    "display_name": "Tyrelli Habitat Shuttle Pad"
   },
   {
     "name": "wnkdest_korvalus_tower_shuttle.mpn",
     "type": "elevator",
     "position": [-22.3504009247, -216.668395996],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_korvalus_tower_landing",
+    "target_view": "map_hub3_gowix_corp_shuttlebay",
+    "target_position": [62.7891998291, -176.520004272],
+    "display_name": "Gowix Corp Superstructure Shuttle Bay"
   },
   {
     "name": "to_hub3_korvalus_tower_landing_area.mpn",
     "type": "maplink",
     "position": [-19.5974998474, -207.004196167],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_korvalus_tower",
+    "target_view": "map_hub3_korvalus_tower_landing",
+    "target_position": [-19.6047000885, -207.401992798],
+    "display_name": "Korvalus Tower Landing Zone"
   },
   {
     "name": "to_hub1_imperial_cec_island_entrance.mpn",
     "type": "maplink",
     "position": [-210.774795532, 178.06300354],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_holdout_room.mpn",
-    "type": "maplink",
-    "position": [220.742996216, -143.983901978],
-    "angle": 89.309303,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_cec_island_entrance",
+    "target_position": [-210.77130127, 177.630996704],
+    "display_name": "CEC Island Main Entrance"
   },
   {
     "name": "to_hub2_corellia_chemical_corporation.mpn",
     "type": "maplink",
     "position": [-329.893585205, -217.475402832],
     "angle": -179.240005,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_fortress.mpn",
-    "type": "maplink",
-    "position": [222.419403076, -423.677703857],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_fortress.mpn",
-    "type": "maplink",
-    "position": [218.160705566, -429.195800781],
-    "angle": 89.720497,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_rakton_fortress.mpn",
-    "type": "maplink",
-    "position": [232.711196899, -429.170593262],
-    "angle": -89.799004,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_museum_alien_history.mpn",
-    "type": "maplink",
-    "position": [93.7334976196, -202.895996094],
-    "angle": -179.731995,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_selonian_tunnels_smuggler.mpn",
-    "type": "maplink",
-    "position": [93.7313995361, -202.531204224],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_corellia_chemical",
+    "target_position": [-329.991210938, -216.932296753],
+    "display_name": "Corellia Chemical Corporation"
   },
   {
     "name": "to_hub1_republic_rooftop_access.mpn",
     "type": "maplink",
     "position": [12.2882995605, 208.005905151],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_rooftop_access",
+    "target_position": [12.8844995499, 208.003494263],
+    "display_name": "Rooftop Access"
   },
   {
     "name": "to_hub1_republic.mpn",
     "type": "maplink",
     "position": [12.8844995499, 208.003494263],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_republic_rooftop_access",
+    "target_view": "outdoor",
+    "target_position": [12.2882995605, 208.005905151],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "wnkdest_consular_cave.mpn",
     "type": "elevator",
     "position": [216.082794189, -258.120605469],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_consular_government_bunker.mpn",
-    "type": "elevator",
-    "position": [208.80380249, -243.021499634],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_consular_cave",
+    "display_name": "Drizan's Shelter",
+    "target_view": "map_hub1_republic_drizan_consular",
+    "target_position": [76.3000030518, 121.599998474]
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [54.0036010742, -175.009399414],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_datacron_thoroughfare",
+    "target_view": "outdoor",
+    "target_position": [70.2296981812, -326.403594971],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-230.798797607, -98.1732025146],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_datacron_passage",
+    "target_view": "outdoor",
+    "target_position": [-272.396911621, -320.05770874],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [259.999908447, -363.057098389],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hq",
+    "target_view": "outdoor",
+    "target_position": [260.014312744, -361.776000977],
+    "display_name": "Government District"
   },
   {
     "name": "wnkdest_heroic_imperial_hangars.mpn",
     "type": "elevator",
     "position": [260.214813232, -369.34161377],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hq",
+    "target_view": "map_hub4_vanguard_hangars",
+    "target_position": [263.866485596, -372.782104492],
+    "display_name": "Imperial Hangars Maintenance Access"
   },
   {
     "name": "wnkdest_heroic_imperial_hangars_maintenance.mpn",
     "type": "elevator",
     "position": [263.866485596, -372.782104492],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vanguard_hangars",
+    "target_view": "map_hub4_vanguard_hq",
+    "target_position": [260.214813232, -369.34161377],
+    "display_name": "Imperial Hangars"
   },
   {
     "name": "wnkdest_smuggler_caicos_mansion.mpn",
     "type": "elevator",
     "position": [280.347900391, -313.812408447],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_calicos_mansion",
+    "target_view": "map_hub4_calicos_mansion_upper",
+    "target_position": [280.203094482, -313.442504883],
+    "display_name": "Caicos Mansion Upper Level"
   },
   {
     "name": "wnkdest_smuggler_caicos_mansion_upper_level.mpn",
     "type": "elevator",
     "position": [280.203094482, -313.442504883],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_calicos_mansion_upper",
+    "target_view": "map_hub4_calicos_mansion",
+    "target_position": [280.347900391, -313.812408447],
+    "display_name": "Caicos Mansion"
   },
   {
     "name": "wnkdest_agent_aegis_base.mpn",
     "type": "elevator",
     "position": [-312.199493408, 240.242706299],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Aegis Base",
+    "target_view": "map_hub1_imperial_aegis_base",
+    "target_position": [-331.214813232, 240.132095337]
   },
   {
     "name": "wnkdest_agent_fuel_depot.mpn",
     "type": "elevator",
     "position": [-244.146896362, 210.055999756],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_world_imperial_charnus_hangar.mpn",
-    "type": "elevator",
-    "position": [-169.197799683, 204.265792847],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Lord Razer's War Room",
+    "target_view": "map_hub1_imperial_int_spy_poi1",
+    "target_position": [-147.546600342, 209.168197632]
   },
   {
     "name": "wnkdest_world_imperial_tears_of_taris.mpn",
     "type": "elevator",
     "position": [-345.978607178, 34.6413002014],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_submap_east_hidden.mpn",
-    "type": "maplink",
-    "position": [47.0031013489, 101.979797363],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_hidden.mpn",
-    "type": "maplink",
-    "position": [47.0055999756, 102.483596802],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_submap_east_hidden.mpn",
-    "type": "maplink",
-    "position": [60.1870994568, 207.99609375],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_republic_hidden.mpn",
-    "type": "maplink",
-    "position": [60.7499008179, 208.000900269],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_trooper_burning_apartment.mpn",
-    "type": "elevator",
-    "position": [6.29530000687, 151.236801147],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_tears_of_taris",
+    "display_name": "Corellia: Coronet Spaceport",
+    "target_view": "map_hub1_imperial_spaceport",
+    "target_position": [-169.197799683, 204.265792847]
   },
   {
     "name": "wnkdest_trooper_blastfield_shipyards.mpn",
     "type": "elevator",
     "position": [2.69530010223, 145.798797607],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Burning Apartments",
+    "target_view": "map_hub1_republic_residential_trooper",
+    "target_position": [6.29530000687, 151.236801147]
   },
   {
     "name": "wnkdest_warrior_monitoring_station.mpn",
     "type": "elevator",
     "position": [-203.694702148, 203.158599854],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_warrior_landing_a_elevator",
+    "target_view": "map_hub1_imperial_warrior_landing_a",
+    "target_position": [-203.590103149, 202.914001465],
+    "display_name": "Industrial Monitoring Station Rooftop Shuttle Pad"
   },
   {
     "name": "wnkdest_warrior_monitoring_station_rooftop.mpn",
     "type": "elevator",
     "position": [-203.590103149, 202.914001465],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_warrior_landing_a",
+    "target_view": "map_hub1_imperial_warrior_landing_a_elevator",
+    "target_position": [-203.694702148, 203.158599854],
+    "display_name": "Industrial Monitoring Station"
   },
   {
     "name": "wnkdest_warrior_gannir_suites.mpn",
     "type": "elevator",
     "position": [-224.116104126, 229.22479248],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_int_warrior_poi_05",
+    "target_view": "map_hub1_imperial_int_warrior_poi_05_landing",
+    "target_position": [-225.172103882, 227.750396729],
+    "display_name": "Gannir Executive Suites Rooftop Shuttle Pad"
   },
   {
     "name": "wnkdest_warrior_gannir_suites_rooftop.mpn",
     "type": "elevator",
     "position": [-225.172103882, 227.750396729],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_int_warrior_poi_05_landing",
+    "target_view": "map_hub1_imperial_int_warrior_poi_05",
+    "target_position": [-224.116104126, 229.22479248],
+    "display_name": "Gannir Executive Suites Lobby"
   },
   {
     "name": "to_hub2_prototype_lab.mpn",
     "type": "maplink",
     "position": [-335.594299316, -369.915008545],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub2_prototype_lab_control",
+    "target_view": "map_hub2_prototype_lab",
+    "target_position": [-335.5987854, -369.687805176],
+    "display_name": "Prototype Lab"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-317.20401001, -248.672103882],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_knight_var_suthra_camp",
+    "target_view": "outdoor",
+    "target_position": [-317.204498291, -249.234100342],
+    "display_name": "Labor Valley"
   },
   {
     "name": "to_hub2_knight_var_suthra_camp.mpn",
     "type": "maplink",
     "position": [-317.204498291, -249.234100342],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_knight_var_suthra_camp",
+    "target_position": [-317.20401001, -248.672103882],
+    "display_name": "General Var Suthra's Camp"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [125.205497742, -223.996704102],
     "angle": -89.694099,
-    "level": 0
+    "view": "map_hub3_zoo_imperial_outpost",
+    "target_view": "outdoor",
+    "target_position": [124.805900574, -223.998001099],
+    "display_name": "Axial Park"
   },
   {
     "name": "to_hub3_coronet_zoo_imperial_outpost.mpn",
     "type": "maplink",
     "position": [124.805900574, -223.998001099],
     "angle": 88.875504,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_zoo_imperial_outpost",
+    "target_position": [125.205497742, -223.996704102],
+    "display_name": "Imperial Commando Outpost"
   },
   {
     "name": "to_hub4_darth_barass_lair_upper.mpn",
     "type": "maplink",
     "position": [359.287689209, -184.796203613],
     "angle": -90.209,
-    "level": 0
+    "view": "map_hub4_darth_barass_lair",
+    "target_view": "map_hub4_darth_barass_lair_upper",
+    "target_position": [359.050598145, -184.80279541],
+    "display_name": "Darth Baras's Secret Lair Level 2"
   },
   {
     "name": "to_hub4_darth_barass_lair.mpn",
     "type": "maplink",
     "position": [359.050598145, -184.80279541],
     "angle": 89.692902,
-    "level": 0
+    "view": "map_hub4_darth_barass_lair_upper",
+    "target_view": "map_hub4_darth_barass_lair",
+    "target_position": [359.287689209, -184.796203613],
+    "display_name": "Darth Baras's Secret Lair"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [311.883300781, -162.892105103],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_citadel_bastion_gate.mpn",
-    "type": "maplink",
-    "position": [239.20249939, -365.675994873],
-    "angle": -179.089996,
-    "level": 0
+    "view": "map_hub4_military_history_museum_sewer",
+    "target_view": "outdoor",
+    "target_position": [260.014312744, -361.776000977],
+    "display_name": "Government District"
   },
   {
     "name": "wnkdest_trooper_bastion_gate_govt_district.mpn",
     "type": "elevator",
     "position": [294.980102539, -365.550415039],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_citadel_bastion_gate",
+    "target_position": [238.621002197, -347.913085938],
+    "display_name": "The Bastion Outer Gate"
   },
   {
     "name": "wnkdest_trooper_bastion_gate.mpn",
     "type": "elevator",
     "position": [238.621002197, -347.913085938],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_citadel_bastion_gate",
+    "target_view": "outdoor",
+    "target_position": [294.980102539, -365.550415039],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub4_tunnel_citadel.mpn",
     "type": "maplink",
     "position": [266.403411865, -345.473999023],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_tunnel_citadel",
+    "target_position": [266.402404785, -345.946105957],
+    "display_name": "Hidden Selonian Tunnel"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [266.402404785, -345.946105957],
     "angle": 179.822998,
-    "level": 0
+    "view": "map_hub4_tunnel_citadel",
+    "target_view": "outdoor",
+    "target_position": [266.403411865, -345.473999023],
+    "display_name": "Government District"
   },
   {
     "name": "to_hub1_republic_submap_east.mpn",
     "type": "maplink",
     "position": [83.9007034302, 90.4449996948],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport",
+    "target_view": "outdoor",
+    "target_position": [83.9156036377, 90.8537979126],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_submap_east.mpn",
     "type": "maplink",
     "position": [96.5982971191, 116.199203491],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_socorro_knight",
+    "target_view": "outdoor",
+    "target_position": [96.6034011841, 115.311599731],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_submap_east.mpn",
     "type": "maplink",
     "position": [76.3000030518, 121.599998474],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_republic_drizan_consular",
+    "target_view": "outdoor",
+    "target_position": [76.9000015259, 121.599998474],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_submap_east.mpn",
     "type": "maplink",
     "position": [61.3894996643, 139.760696411],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub1_republic_base",
+    "target_view": "outdoor",
+    "target_position": [61.3746986389, 140.602203369],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub1_republic_submap_east.mpn",
     "type": "maplink",
     "position": [91.297203064, 153.612792969],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_republic_burning_apt_knight",
+    "target_view": "outdoor",
+    "target_position": [90.4405975342, 153.601699829],
+    "display_name": "Blastfield Shipyards"
   },
   {
     "name": "to_hub3_coronet_zoo_imperial_outpost.mpn",
     "type": "maplink",
     "position": [132.358200073, -220.79989624],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_zoo_imperial_outpost_ilun_office",
+    "target_view": "map_hub3_zoo_imperial_outpost",
+    "target_position": [131.850006104, -220.800003052],
+    "display_name": "Imperial Commando Outpost"
   },
   {
     "name": "to_hub3_coronet_zoo_imperial_outpost.mpn",
     "type": "maplink",
     "position": [132.447692871, -227.20199585],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub3_zoo_imperial_outpost_shadow_office",
+    "target_view": "map_hub3_zoo_imperial_outpost",
+    "target_position": [131.850006104, -227.190002441],
+    "display_name": "Imperial Commando Outpost"
   },
   {
     "name": "to_hub3_coronet_zoo_imperial_outpost_iluns_office.mpn",
     "type": "maplink",
     "position": [131.850006104, -220.800003052],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub3_zoo_imperial_outpost",
+    "target_view": "map_hub3_zoo_imperial_outpost_ilun_office",
+    "target_position": [132.358200073, -220.79989624],
+    "display_name": "Imperial Commando Outpost - Major Ilun's Office"
   },
   {
     "name": "to_hub3_coronet_zoo_imperial_outpost_shadows_office.mpn",
     "type": "maplink",
     "position": [131.850006104, -227.190002441],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_submap_taxi_incorp_islands_west.mpn",
-    "type": "maplink",
-    "position": [-247.121505737, 242.360397339],
-    "angle": -90.182098,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imperial_hidden.mpn",
-    "type": "maplink",
-    "position": [-247.341995239, 242.37600708],
-    "angle": 90.109299,
-    "level": 0
+    "view": "map_hub3_zoo_imperial_outpost",
+    "target_view": "map_hub3_zoo_imperial_outpost_shadow_office",
+    "target_position": [132.447692871, -227.20199585],
+    "display_name": "Imperial Commando Outpost - Shadow's Office"
   },
   {
     "name": "wnkdest_warrior_skyrise_service.mpn",
     "type": "elevator",
     "position": [-211.032104492, 278.575012207],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_warrior_landing_elevator",
+    "target_view": "map_hub1_imperial_warrior_landing",
+    "target_position": [-211.585906982, 273.314208984],
+    "display_name": "Skyrise Service Rooftop Shuttle Pad"
   },
   {
     "name": "wnkdest_warrior_skyrise_service_rooftop.mpn",
     "type": "elevator",
     "position": [-211.585906982, 273.314208984],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_agent.mpn",
-    "type": "elevator",
-    "position": [-145.085205078, 183.109695435],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_bounty_lobby.mpn",
-    "type": "elevator",
-    "position": [-145.084503174, 182.304794312],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_bounty.mpn",
-    "type": "elevator",
-    "position": [-145.0809021, 181.519104004],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_agent_lobby.mpn",
-    "type": "elevator",
-    "position": [-145.089401245, 183.899093628],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_warrior_lobby.mpn",
-    "type": "elevator",
-    "position": [-169.304702759, 183.109695435],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_warrior.mpn",
-    "type": "elevator",
-    "position": [-169.312103271, 183.901702881],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_inquisitor_lobby.mpn",
-    "type": "elevator",
-    "position": [-169.298797607, 181.509002686],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_inquisitor.mpn",
-    "type": "elevator",
-    "position": [-169.283493042, 182.298202515],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_darth_charnus_lobby.mpn",
-    "type": "elevator",
-    "position": [-164.793197632, 186.822006226],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_spaceport_darth_charnus.mpn",
-    "type": "elevator",
-    "position": [-164.010894775, 186.792098999],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_warrior_landing",
+    "target_view": "map_hub1_imperial_warrior_landing_elevator",
+    "target_position": [-211.032104492, 278.575012207],
+    "display_name": "Skyrise Service Lobby"
   },
   {
     "name": "wnkdest_republic_spaceport_consular_lobby.mpn",
     "type": "elevator",
     "position": [71.7767028809, 81.418296814],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport",
+    "target_view": "map_hub1_republic_spaceport_consular",
+    "target_position": [71.8162002563, 82.1847991943],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport Jedi Consular Hangar"
   },
   {
     "name": "wnkdest_republic_spaceport_consular.mpn",
     "type": "elevator",
     "position": [71.8162002563, 82.1847991943],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_spaceport_knight_lobby.mpn",
-    "type": "elevator",
-    "position": [71.7883987427, 79.7974014282],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_spaceport_knight.mpn",
-    "type": "elevator",
-    "position": [71.7744979858, 80.5818023682],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport_consular",
+    "target_view": "map_hub1_republic_spaceport",
+    "target_position": [71.7767028809, 81.418296814],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport"
   },
   {
     "name": "wnkdest_republic_spaceport_smuggler_lobby.mpn",
     "type": "elevator",
     "position": [95.9945983887, 80.5926971436],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport",
+    "target_view": "map_hub1_republic_spaceport_smuggler",
+    "target_position": [96.0124969482, 79.8146972656],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport Smuggler Hangar"
   },
   {
     "name": "wnkdest_republic_spaceport_smuggler.mpn",
     "type": "elevator",
     "position": [96.0124969482, 79.8146972656],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_spaceport_trooper_lobby.mpn",
-    "type": "elevator",
-    "position": [96.032699585, 82.1953964233],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_spaceport_trooper.mpn",
-    "type": "elevator",
-    "position": [96.0509033203, 81.4203033447],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_spaceport_general_aves_lobby.mpn",
-    "type": "elevator",
-    "position": [90.7015991211, 85.1360015869],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_spaceport_general_aves.mpn",
-    "type": "elevator",
-    "position": [91.4936981201, 85.1178970337],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_republic_spaceport_smuggler",
+    "target_view": "map_hub1_republic_spaceport",
+    "target_position": [95.9945983887, 80.5926971436],
+    "display_name": "Corellia: Shipwright Auxiliary Spaceport"
   },
   {
     "name": "wnkdest_knight_battle_cruiser_eclipse_legislative.mpn",
     "type": "elevator",
     "position": [232.915496826, -254.013397217],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_knight_battle_cruiser_eclipse_cruiser.mpn",
-    "type": "elevator",
-    "position": [380.087188721, -308.172698975],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_main_govt_bldg",
+    "target_view": "map_hub4_dreadnaught",
+    "target_position": [380.087188721, -308.172698975],
+    "display_name": "Battle Cruiser Eclipse"
   },
   {
     "name": "wnkdest_inquisitor_government_plaza_audience.mpn",
     "type": "elevator",
     "position": [335.489501953, -202.889694214],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_govt_plaza_inquistor_upper",
+    "display_name": "Government Plaza",
+    "target_view": "map_hub4_govt_plaza_inquistor",
+    "target_position": [333.38470459, -204.898101807]
   },
   {
     "name": "wnkdest_inquisitor_government_plaza_plaza.mpn",
     "type": "elevator",
     "position": [333.38470459, -204.898101807],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_govt_plaza_inquistor",
+    "display_name": "Government Plaza Audience Chamber",
+    "target_view": "map_hub4_govt_plaza_inquistor_upper",
+    "target_position": [335.489501953, -202.889694214]
   },
   {
     "name": "wnkdest_smuggler_old_selonian_tunnels_park.mpn",
     "type": "elevator",
     "position": [13.6477003098, -210.011398315],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_selonian_tunnels_smuggler",
+    "target_position": [102.760597229, -198.438705444],
+    "display_name": "Old Selonian Tunnels"
   },
   {
     "name": "wnkdest_smuggler_old_selonian_tunnels.mpn",
     "type": "elevator",
     "position": [102.760597229, -198.438705444],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_selonian_tunnels_smuggler",
+    "target_view": "outdoor",
+    "target_position": [13.6477003098, -210.011398315],
+    "display_name": "Axial Park"
   },
   {
     "name": "wnkdest_agent_military_history_museum.mpn",
     "type": "elevator",
     "position": [298.743988037, -163.3802948],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_military_history_museum",
+    "target_view": "map_hub4_military_history_museum_lvl2",
+    "target_position": [299.455108643, -163.812698364],
+    "display_name": "Military History Museum Level 2"
   },
   {
     "name": "wnkdest_agent_military_history_museum_lower.mpn",
     "type": "elevator",
     "position": [299.455108643, -163.812698364],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_military_history_museum_lvl2",
+    "target_view": "map_hub4_military_history_museum",
+    "target_position": [298.743988037, -163.3802948],
+    "display_name": "Military History Museum"
   },
   {
     "name": "wnkdest_agent_speeder_hangar.mpn",
     "type": "elevator",
     "position": [80.2423019409, -286.609588623],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_apocalypse_party",
+    "target_view": "outdoor",
+    "target_position": [83.4410018921, -285.010498047],
+    "display_name": "Axial Park"
   },
   {
     "name": "wnkdest_agent_speeder_hangar_park.mpn",
     "type": "elevator",
     "position": [83.4410018921, -285.010498047],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_apocalypse_party",
+    "target_position": [80.2423019409, -286.609588623],
+    "display_name": "Speeder Hangar Maintenance Access"
   },
   {
     "name": "wnkdest_cec_central_control_tower.mpn",
     "type": "elevator",
     "position": [-184.614593506, 132.071594238],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_cec_bldg",
+    "target_view": "map_hub1_imperial_cec_bldg_upper",
+    "target_position": [-184.071899414, 132.184906006],
+    "display_name": "CEC Central Tower Central Control"
   },
   {
     "name": "wnkdest_cec_central_control.mpn",
     "type": "elevator",
     "position": [-184.071899414, 132.184906006],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_cec_bldg_upper",
+    "target_view": "map_hub1_imperial_cec_bldg",
+    "target_position": [-184.614593506, 132.071594238],
+    "display_name": "CEC Island Central Tower"
   },
   {
     "name": "wnkdest_coronet_arms_rooftop_elevator_hotel.mpn",
     "type": "elevator",
     "position": [286.186187744, -157.534896851],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_coronet_arms_hotel",
+    "target_view": "map_hub4_coronet_arms_rooftop",
+    "target_position": [296.617095947, -163.159606934],
+    "display_name": "Coronet Arms Hotel Rooftop"
   },
   {
     "name": "wnkdest_coronet_arms_rooftop_elevator_roof.mpn",
     "type": "elevator",
     "position": [296.617095947, -163.159606934],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_coronet_arms_rooftop",
+    "display_name": "Coronet Arms Hotel",
+    "target_view": "map_hub4_coronet_arms_hotel",
+    "target_position": [286.186187744, -157.534896851]
   },
   {
     "name": "wnkdest_darth_decimuss_rise_command.mpn",
     "type": "elevator",
     "position": [255.692901611, -160.205307007],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_imperial_central_command",
+    "target_view": "map_hub4_vorins_rise",
+    "target_position": [262.413208008, -167.570907593],
+    "display_name": "Imperial Central Command Darth Decimus's Rise"
   },
   {
     "name": "wnkdest_darth_decimuss_rise.mpn",
     "type": "elevator",
     "position": [262.413208008, -167.570907593],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_vorins_rise",
+    "target_view": "map_hub4_imperial_central_command",
+    "target_position": [255.692901611, -160.205307007],
+    "display_name": "Imperial Central Command"
   },
   {
     "name": "wnkdest_intra_corellian_intelligence_hub.mpn",
     "type": "elevator",
     "position": [248.153503418, -194.982803345],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_intracorellian_intel",
+    "target_position": [284.585906982, -176.321395874],
+    "display_name": "Intra-Corellian Intelligence"
   },
   {
     "name": "wnkdest_intra_corellian_intelligence.mpn",
     "type": "elevator",
     "position": [284.585906982, -176.321395874],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_intracorellian_intel",
+    "target_view": "outdoor",
+    "target_position": [248.153503418, -194.982803345],
+    "display_name": "Government District"
   },
   {
     "name": "wnkdest_occupied_corporate_tower_penthouse.mpn",
     "type": "elevator",
     "position": [-357.413696289, 286.759185791],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_vowrawn_penthouse_upper",
+    "target_view": "map_hub1_imperial_vowrawn_penthouse",
+    "target_position": [-354.656585693, 280.687896729],
+    "display_name": "Occupied Corporate Tower"
   },
   {
     "name": "wnkdest_occupied_corporate_tower.mpn",
     "type": "elevator",
     "position": [-354.656585693, 280.687896729],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_vowrawn_penthouse",
+    "target_view": "map_hub1_imperial_vowrawn_penthouse_upper",
+    "target_position": [-357.413696289, 286.759185791],
+    "display_name": "Occupied Corporate Tower Penthouse"
   },
   {
     "name": "wnkdest_traffic_control_tower.mpn",
     "type": "elevator",
     "position": [325.815704346, -330.448303223],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_traffic_control_tower",
+    "target_view": "outdoor",
+    "target_position": [260.828094482, -349.015014648],
+    "display_name": "Government District"
   },
   {
     "name": "wnkdest_traffic_control_tower_hub.mpn",
     "type": "elevator",
     "position": [260.828094482, -349.015014648],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_traffic_control_tower",
+    "target_position": [325.815704346, -330.448303223],
+    "display_name": "Old Traffic Control Tower"
   },
   {
     "name": "wnkdest_corporate_council_tower.mpn",
     "type": "elevator",
     "position": [-301.885101318, 149.5440979],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_corellia_corp_office",
+    "target_view": "map_hub1_imperial_corellia_corp_office_lvl2",
+    "target_position": [-316.571502686, 144.98550415],
+    "display_name": "Corellia Corporate Council Tower Chairman Fane's Office"
   },
   {
     "name": "wnkdest_corporate_council_tower_office.mpn",
     "type": "elevator",
     "position": [-316.571502686, 144.98550415],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_corellia_corp_office_lvl2",
+    "target_view": "map_hub1_imperial_corellia_corp_office",
+    "target_position": [-301.885101318, 149.5440979],
+    "display_name": "Corellia Corporate Council Tower"
   },
   {
     "name": "wnkdest_corellian_starship_museum_roof.mpn",
     "type": "elevator",
     "position": [32.6166992188, -174.684204102],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_starship_museum_roof",
+    "display_name": "Corellian Museum of Starships",
+    "target_view": "map_hub3_starship_museum",
+    "target_position": [33.5311012268, -175.010696411]
   },
   {
     "name": "wnkdest_corellian_starship_museum.mpn",
     "type": "elevator",
     "position": [33.5311012268, -175.010696411],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_warrior_barass_entity_chamber.mpn",
-    "type": "elevator",
-    "position": [389.015686035, -189.362701416],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_starship_museum",
+    "target_view": "map_hub3_starship_museum_roof",
+    "target_position": [29.7219009399, -176.280502319],
+    "display_name": "Corellian Museum of Starships Rooftop Shuttle Pad"
   },
   {
     "name": "wnkdest_warrior_barass_lair_level2.mpn",
     "type": "elevator",
     "position": [383.200500488, -189.847900391],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_darth_barass_lair_upper",
+    "display_name": "Darth Baras's Secret Lair",
+    "target_view": "map_hub4_darth_barass_lair",
+    "target_position": [359.287689209, -184.796203613]
   },
   {
     "name": "wnkdest_smuggler_labor_valley.mpn",
     "type": "elevator",
     "position": [-343.757110596, -278.612304688],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Caicos Droid Factory",
+    "target_view": "map_hub2_caicos_factory_smuggler",
+    "target_position": [-340.916503906, -274.736907959]
   },
   {
     "name": "wnkdest_smuggler_caicos_droid_factory.mpn",
     "type": "elevator",
     "position": [-340.916503906, -274.736907959],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_caicos_factory_smuggler",
+    "display_name": "Beharen Droid Factory",
+    "target_view": "map_hub2_baharen_factory",
+    "target_position": [-391.553100586, -191.956695557]
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [-245.710006714, 238.305892944],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.imp.bind_points.bind_point_1",
     "display_name": "Incorporation Islands Transport",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-344.522186279, -100.249900818],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.imp.bind_points.bind_point_2",
     "display_name": "Selonian Tunnel Network",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "map_hub2_selonian_tunnel_network"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-241.211700439, -135.531494141],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.imp.bind_points.bind_point_3",
     "display_name": "Durasteel Smeltworks",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [145.710494995, -256.760101318],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.imp.bind_points.bind_point_4",
     "display_name": "Monarch's Green",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_5.mpn",
     "type": "quicktravel",
     "position": [349.71270752, -166.948501587],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.imp.bind_points.bind_point_5",
     "display_name": "Administrative Ward",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_6.mpn",
     "type": "quicktravel",
     "position": [298.602996826, -166.940307617],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.imp.bind_points.bind_point_6",
     "display_name": "Coronet Museums",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [5.52640008926, 180.80909729],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.rep.bind_points.bind_point_1",
     "display_name": "Hullworks District",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-351.894012451, -304.684295654],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.rep.bind_points.bind_point_2",
     "display_name": "Advanced Product Research",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [21.630399704, -241.213699341],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.rep.bind_points.bind_point_3",
     "display_name": "Archival Square",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [227.562896729, -326.514709473],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.rep.bind_points.bind_point_4",
     "display_name": "Records and Communication",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_5.mpn",
     "type": "quicktravel",
     "position": [216.884902954, -211.264801025],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.corellia.rep.bind_points.bind_point_5",
     "display_name": "Capitol Square",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "to_hub2_prototype_lab_control.mpn",
     "type": "maplink",
     "position": [-335.5987854, -369.687805176],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_prototype_lab",
+    "target_view": "map_hub2_prototype_lab_control",
+    "target_position": [-335.594299316, -369.915008545],
+    "display_name": "Prototype Lab - Control"
+  },
+  {
+    "name": "taxi_h3_g1_poi11_axial_park_north_tram_rep.mpn",
+    "type": "quicktravel",
+    "position": [22.0046005249, -330.90411377],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h3_g1_poi11_axial_park_north_tram_rep",
+    "venture": false,
+    "display_name": "Axial Park North Tram",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h4_g1_poi36_uptown_tram_rep.mpn",
+    "type": "quicktravel",
+    "position": [354.398986816, -249.597900391],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h4_g1_poi36_uptown_tram_rep",
+    "venture": false,
+    "display_name": "Uptown Tram",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h1_g1_poi42_train_rep.mpn",
+    "type": "quicktravel",
+    "position": [60.4995994568, 95.9988021851],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h1_g1_poi42_train_rep",
+    "venture": false,
+    "display_name": "Blastfield Shipyards Tram",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h2_g1_poi25_republic_base_rep.mpn",
+    "type": "quicktravel",
+    "position": [-265.996795654, -255.993606567],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h2_g1_poi25_republic_base_rep",
+    "venture": false,
+    "display_name": "Republic Base Tram",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h1_g1_poi41_incorporation_islands_tram_emp.mpn",
+    "type": "quicktravel",
+    "position": [-170.096801758, 217.601394653],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h1_g1_poi41_incorporation_islands_tram_emp",
+    "venture": false,
+    "display_name": "Incorporation Islands Tram",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h2_g1_poi08_imperial_war_camp_emp.mpn",
+    "type": "quicktravel",
+    "position": [-317.195709229, -153.594497681],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h2_g1_poi08_imperial_war_camp_emp",
+    "venture": false,
+    "display_name": "Imperial War Camp Tram",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h3_g1_poi39_axial_park_south_tram_emp.mpn",
+    "type": "quicktravel",
+    "position": [105.200401306, -166.400299072],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h3_g1_poi39_axial_park_south_tram_emp",
+    "venture": false,
+    "display_name": "Axial Park South Tram",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h4_g1_poi35_business_sector_tram_emp.mpn",
+    "type": "quicktravel",
+    "position": [303.192810059, -121.406600952],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h4_g1_poi35_business_sector_tram_emp",
+    "venture": false,
+    "display_name": "Business Sector Tram",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_e1_poi00_incorporation_islands_emp.mpn",
+    "type": "quicktravel",
+    "position": [-247.919403076, 241.620101929],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h1_e1_poi00_incorporation_islands_emp",
+    "venture": false,
+    "display_name": "Incorporation Islands Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_e1_poi04_skars_outpost_emp.mpn",
+    "type": "quicktravel",
+    "position": [-280.77130127, 337.914489746],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h1_e1_poi04_skars_outpost_emp",
+    "venture": false,
+    "display_name": "Islands Outpost Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_e1_poi06_darth_vowrawns_tower_emp.mpn",
+    "type": "quicktravel",
+    "position": [-309.648498535, 278.539611816],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h1_e1_poi06_darth_vowrawns_tower_emp",
+    "venture": false,
+    "display_name": "Occupied Corporate Tower Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_e1_poi07_corellia_corporate_council_emp.mpn",
+    "type": "quicktravel",
+    "position": [-304.506011963, 185.398498535],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.corellia.taxi.taxi_h1_e1_poi07_corellia_corporate_council_emp",
+    "venture": false,
+    "display_name": "Corporate Council Tower Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "wnkdest_consular_government_bunker.mpn",
+    "type": "elevator",
+    "position": [208.80380249, -243.021499634],
+    "angle": 0.0,
+    "view": "map_hub4_govt_bunker",
+    "display_name": "Government District",
+    "target_view": "outdoor",
+    "target_position": [213.544204712, -228.783294678]
+  },
+  {
+    "name": "wnkdest_trooper_burning_apartment.mpn",
+    "type": "elevator",
+    "position": [6.29530000687, 151.236801147],
+    "angle": 0.0,
+    "view": "map_hub1_republic_residential_trooper",
+    "display_name": "Abandoned Factory",
+    "target_view": "map_hub2_abandoned_factory_trooper",
+    "target_position": [-272.403289795, -320.757995605]
+  },
+  {
+    "name": "wnkdest_knight_battle_cruiser_eclipse_cruiser.mpn",
+    "type": "elevator",
+    "position": [380.087188721, -308.172698975],
+    "angle": 0.0,
+    "view": "map_hub4_dreadnaught",
+    "display_name": "Crashed Republic Cruiser",
+    "target_view": "map_hub1_republic_star_cruiser_knight",
+    "target_position": [29.1224994659, 167.897796631]
+  },
+  {
+    "name": "to_hub1_imperial_cec_building.mpn",
+    "type": "maplink",
+    "position": [-204.397903442, 133.155700684],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_cec_bldg",
+    "target_position": [-204.376998901, 132.67300415],
+    "display_name": "CEC Island Central Tower"
+  },
+  {
+    "name": "to_hub1_imperial_czerka_island.mpn",
+    "type": "maplink",
+    "position": [-170.569702148, 340.188812256],
+    "angle": 0.0,
+    "view": "map_hub1_imperial_czerka_island_room_01",
+    "target_view": "outdoor",
+    "target_position": [-170.640594482, 339.625305176],
+    "display_name": "Czerka Island Courtyard"
+  },
+  {
+    "name": "to_hub1_imperial_czerka_island_room_01.mpn",
+    "type": "maplink",
+    "position": [-170.640594482, 339.625305176],
+    "angle": -180.0,
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_czerka_island_room_01",
+    "target_position": [-170.569702148, 340.188812256],
+    "display_name": "Czerka Island Corellia Headquarters"
+  },
+  {
+    "name": "to_hub4_citadel_bastion.mpn",
+    "type": "maplink",
+    "position": [239.202301025, -365.19909668],
+    "angle": 0.0,
+    "view": "map_hub4_citadel_bastion_gate",
+    "target_view": "map_hub4_citadel_bastion",
+    "target_position": [239.20249939, -365.675994873],
+    "display_name": "The Bastion Staging Area"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_automated_approach.mpn",
+    "type": "maplink",
+    "position": [232.149307251, -429.19519043],
+    "angle": 89.672401,
+    "view": "map_hub4_citadel_rakton",
+    "target_view": "outdoor",
+    "target_position": [232.711196899, -429.170593262],
+    "display_name": "The Bastion Automated Approach"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_infantry_approach.mpn",
+    "type": "maplink",
+    "position": [236.000106812, -390.778106689],
+    "angle": 0.0,
+    "view": "map_hub4_citadel_bastion",
+    "target_view": "outdoor",
+    "target_position": [235.982803345, -391.333892822],
+    "display_name": "The Bastion Infantry Approach"
+  },
+  {
+    "name": "to_hub4_citadel_bastion.mpn",
+    "type": "maplink",
+    "position": [235.982803345, -391.333892822],
+    "angle": -179.889008,
+    "view": "outdoor",
+    "target_view": "map_hub4_citadel_bastion",
+    "target_position": [236.000106812, -390.778106689],
+    "display_name": "The Bastion Staging Area"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_tank_approach.mpn",
+    "type": "maplink",
+    "position": [225.994598389, -386.70980835],
+    "angle": -90.2435,
+    "view": "map_hub4_citadel_bastion",
+    "target_view": "outdoor",
+    "target_position": [225.601501465, -386.696685791],
+    "display_name": "The Bastion Armored Approach"
+  },
+  {
+    "name": "to_hub4_citadel_bastion.mpn",
+    "type": "maplink",
+    "position": [225.601501465, -386.696685791],
+    "angle": 90.125099,
+    "view": "outdoor",
+    "target_view": "map_hub4_citadel_bastion",
+    "target_position": [225.994598389, -386.70980835],
+    "display_name": "The Bastion Staging Area"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_tank_approach.mpn",
+    "type": "maplink",
+    "position": [218.980300903, -429.198608398],
+    "angle": -89.742104,
+    "view": "map_hub4_citadel_rakton",
+    "target_view": "outdoor",
+    "target_position": [218.160705566, -429.195800781],
+    "display_name": "The Bastion Armored Approach"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_infantry_approach.mpn",
+    "type": "maplink",
+    "position": [222.405197144, -424.051300049],
+    "angle": -179.904007,
+    "view": "map_hub4_citadel_rakton",
+    "target_view": "outdoor",
+    "target_position": [222.419403076, -423.677703857],
+    "display_name": "The Bastion Infantry Approach"
+  },
+  {
+    "name": "to_hub1_republic_coronet_shipping_office.mpn",
+    "type": "maplink",
+    "position": [-9.01179981232, 191.804397583],
+    "angle": -179.979996,
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_coronet_shipping_office",
+    "target_position": [-8.99180030823, 192.852005005],
+    "display_name": "Coronet Shipping Office"
+  },
+  {
+    "name": "to_hub1_republic_coronet_shipping.mpn",
+    "type": "maplink",
+    "position": [-8.99180030823, 192.852005005],
+    "angle": 0.0,
+    "view": "map_hub1_republic_coronet_shipping_office",
+    "target_view": "outdoor",
+    "target_position": [-9.01179981232, 191.804397583],
+    "display_name": "Coronet Shipping Docks"
+  },
+  {
+    "name": "to_hub1_imperial_cec_island.mpn",
+    "type": "maplink",
+    "position": [-204.376998901, 132.67300415],
+    "angle": -179.813995,
+    "view": "map_hub1_imperial_cec_bldg",
+    "target_view": "outdoor",
+    "target_position": [-204.397903442, 133.155700684],
+    "display_name": "CEC Island Outer Grounds"
+  },
+  {
+    "name": "to_hub1_imperial_cec_island_entrance.mpn",
+    "type": "maplink",
+    "position": [-204.523803711, 165.589202881],
+    "angle": -88.387703,
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_cec_island_entrance",
+    "target_position": [-205.12789917, 165.594696045],
+    "display_name": "CEC Island Main Entrance"
+  },
+  {
+    "name": "to_hub1_imperial_cec_island.mpn",
+    "type": "maplink",
+    "position": [-205.12789917, 165.594696045],
+    "angle": 88.284203,
+    "view": "map_hub1_imperial_cec_island_entrance",
+    "target_view": "outdoor",
+    "target_position": [-204.523803711, 165.589202881],
+    "display_name": "CEC Island Outer Grounds"
+  },
+  {
+    "name": "to_hub1_imperial_cec_island.mpn",
+    "type": "maplink",
+    "position": [-194.798202515, 172.706893921],
+    "angle": 0.0,
+    "view": "map_hub1_imperial_cec_island_entrance",
+    "target_view": "outdoor",
+    "target_position": [-194.793395996, 172.230499268],
+    "display_name": "CEC Island Outer Grounds"
+  },
+  {
+    "name": "to_hub1_imperial_cec_island_entrance.mpn",
+    "type": "maplink",
+    "position": [-194.793395996, 172.230499268],
+    "angle": -179.776001,
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_cec_island_entrance",
+    "target_position": [-194.798202515, 172.706893921],
+    "display_name": "CEC Island Main Entrance"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_fortress.mpn",
+    "type": "maplink",
+    "position": [222.419403076, -423.677703857],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_hub4_citadel_rakton",
+    "target_position": [222.405197144, -424.051300049],
+    "display_name": "The Bastion"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_fortress.mpn",
+    "type": "maplink",
+    "position": [218.160705566, -429.195800781],
+    "angle": 89.720497,
+    "view": "outdoor",
+    "target_view": "map_hub4_citadel_rakton",
+    "target_position": [218.980300903, -429.198608398],
+    "display_name": "The Bastion"
+  },
+  {
+    "name": "to_hub4_citadel_rakton_fortress.mpn",
+    "type": "maplink",
+    "position": [232.711196899, -429.170593262],
+    "angle": -89.799004,
+    "view": "outdoor",
+    "target_view": "map_hub4_citadel_rakton",
+    "target_position": [232.149307251, -429.19519043],
+    "display_name": "The Bastion"
+  },
+  {
+    "name": "to_hub4_citadel_bastion_gate.mpn",
+    "type": "maplink",
+    "position": [239.20249939, -365.675994873],
+    "angle": -179.089996,
+    "view": "map_hub4_citadel_bastion",
+    "target_view": "map_hub4_citadel_bastion_gate",
+    "target_position": [239.202301025, -365.19909668],
+    "display_name": "The Bastion Outer Gate"
+  },
+  {
+    "name": "to_hub1_republic_base.mpn",
+    "type": "maplink",
+    "position": [38.9961013794, 128.291900635],
+    "angle": -177.931,
+    "view": "outdoor",
+    "target_view": "map_hub1_republic_base",
+    "target_position": [38.9906005859, 129.862792969],
+    "display_name": "Gilded Descent Casino"
+  },
+  {
+    "name": "to_hub4_calicos_mansion_upper.mpn",
+    "type": "maplink",
+    "position": [273.6328125, -317.922698975],
+    "angle": -179.811005,
+    "view": "map_hub4_calicos_shuttle_bay",
+    "target_view": "map_hub4_calicos_mansion_upper",
+    "target_position": [273.585510254, -315.595001221],
+    "display_name": "Caicos Mansion Upper Level"
+  },
+  {
+    "name": "to_hub4_calicos_mansion_upper.mpn",
+    "type": "maplink",
+    "position": [278.350097656, -317.997314453],
+    "angle": -179.792999,
+    "view": "map_hub4_calicos_shuttle_bay",
+    "target_view": "map_hub4_calicos_mansion_upper",
+    "target_position": [273.585510254, -315.595001221],
+    "display_name": "Caicos Mansion Upper Level"
+  },
+  {
+    "name": "wnkdest_imperial_spaceport_bounty_lobby.mpn",
+    "type": "elevator",
+    "position": [-145.084503174, 182.304794312],
+    "angle": 0.0,
+    "view": "map_hub1_imperial_spaceport",
+    "target_view": "map_hub1_imperial_spaceport_bounty",
+    "target_position": [-145.0809021, 181.519104004],
+    "display_name": "Corellia: Coronet Spaceport Bounty Hunter Hangar"
+  },
+  {
+    "name": "wnkdest_imperial_spaceport_bounty.mpn",
+    "type": "elevator",
+    "position": [-145.0809021, 181.519104004],
+    "angle": 0.0,
+    "view": "map_hub1_imperial_spaceport_bounty",
+    "target_view": "map_hub1_imperial_spaceport",
+    "target_position": [-145.084503174, 182.304794312],
+    "display_name": "Corellia: Coronet Spaceport"
+  },
+  {
+    "name": "wnkdest_imperial_spaceport_inquisitor_lobby.mpn",
+    "type": "elevator",
+    "position": [-169.298797607, 181.509002686],
+    "angle": 0.0,
+    "view": "map_hub1_imperial_spaceport",
+    "target_view": "map_hub1_imperial_spaceport_inquisitor",
+    "target_position": [-169.283493042, 182.298202515],
+    "display_name": "Corellia: Coronet Spaceport Sith Inquisitor Hangar"
+  },
+  {
+    "name": "wnkdest_imperial_spaceport_inquisitor.mpn",
+    "type": "elevator",
+    "position": [-169.283493042, 182.298202515],
+    "angle": 0.0,
+    "view": "map_hub1_imperial_spaceport_inquisitor",
+    "target_view": "map_hub1_imperial_spaceport",
+    "target_position": [-169.298797607, 181.509002686],
+    "display_name": "Corellia: Coronet Spaceport"
+  },
+  {
+    "name": "return_wnkdest_consular_cave.mpn",
+    "type": "elevator",
+    "position": [76.3000030518, 121.599998474],
+    "angle": 180.0,
+    "view": "map_hub1_republic_drizan_consular",
+    "target_view": "map_hub4_consular_cave",
+    "target_position": [216.082794189, -258.120605469],
+    "display_name": "Cave of the First Son"
+  },
+  {
+    "name": "return_wnkdest_world_imperial_tears_of_taris.mpn",
+    "type": "elevator",
+    "position": [-169.197799683, 204.265792847],
+    "angle": 180.0,
+    "view": "map_hub1_imperial_spaceport",
+    "target_view": "map_hub1_imperial_tears_of_taris",
+    "target_position": [-345.978607178, 34.6413002014],
+    "display_name": "The Tears of Taris"
+  },
+  {
+    "name": "return_wnkdest_trooper_blastfield_shipyards.mpn",
+    "type": "elevator",
+    "position": [6.29530000687, 151.236801147],
+    "angle": 180.0,
+    "view": "map_hub1_republic_residential_trooper",
+    "target_view": "outdoor",
+    "target_position": [2.69530010223, 145.798797607],
+    "display_name": "Blastfield Shipyards"
+  },
+  {
+    "name": "return_wnkdest_knight_battle_cruiser_eclipse_legislative.mpn",
+    "type": "elevator",
+    "position": [380.087188721, -308.172698975],
+    "angle": 180.0,
+    "view": "map_hub4_dreadnaught",
+    "target_view": "map_hub4_main_govt_bldg",
+    "target_position": [232.915496826, -254.013397217],
+    "display_name": "Legislative Offices"
+  },
+  {
+    "name": "return_wnkdest_smuggler_labor_valley.mpn",
+    "type": "elevator",
+    "position": [-340.916503906, -274.736907959],
+    "angle": 180.0,
+    "view": "map_hub2_caicos_factory_smuggler",
+    "target_view": "outdoor",
+    "target_position": [-343.757110596, -278.612304688],
+    "display_name": "Labor Valley"
+  },
+  {
+    "name": "return_wnkdest_smuggler_caicos_droid_factory.mpn",
+    "type": "elevator",
+    "position": [-391.553100586, -191.956695557],
+    "angle": 180.0,
+    "view": "map_hub2_baharen_factory",
+    "target_view": "map_hub2_caicos_factory_smuggler",
+    "target_position": [-340.916503906, -274.736907959],
+    "display_name": "Caicos Droid Factory"
+  },
+  {
+    "name": "return_wnkdest_trooper_burning_apartment.mpn",
+    "type": "elevator",
+    "position": [-272.403289795, -320.757995605],
+    "angle": 180.0,
+    "view": "map_hub2_abandoned_factory_trooper",
+    "target_view": "map_hub1_republic_residential_trooper",
+    "target_position": [6.29530000687, 151.236801147],
+    "display_name": "Burning Apartments"
+  },
+  {
+    "name": "return_wnkdest_knight_battle_cruiser_eclipse_cruiser.mpn",
+    "type": "elevator",
+    "position": [29.1224994659, 167.897796631],
+    "angle": 180.0,
+    "view": "map_hub1_republic_star_cruiser_knight",
+    "target_view": "map_hub4_dreadnaught",
+    "target_position": [380.087188721, -308.172698975],
+    "display_name": "Battle Cruiser Eclipse"
   }
 ]

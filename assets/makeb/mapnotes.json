@@ -4,1483 +4,1772 @@
     "type": "maplink",
     "position": [261.608184814, 353.51071167],
     "angle": -132.059998,
-    "level": 0
+    "view": "map_the_storm_carrier",
+    "target_view": "outdoor",
+    "target_position": [398.852813721, 155.973602295],
+    "display_name": "Aboro Mesa"
   },
   {
     "name": "wnkdest_rep_space_garage_garage.mpn",
     "type": "elevator",
     "position": [261.415008545, 80.6363983154],
     "angle": 0.0,
-    "level": 0
+    "view": "map_rep_space_garage",
+    "display_name": "Avesta Plantation",
+    "target_view": "outdoor",
+    "target_position": [244.901504517, 137.337295532]
   },
   {
     "name": "wnkdest_rep_space_garage_surface.mpn",
     "type": "elevator",
     "position": [244.901504517, 137.337295532],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_rep_toborros_palace.mpn",
-    "type": "elevator",
-    "position": [31.2595996857, -398.440490723],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Makeb : Republic Orbital Station",
+    "target_view": "map_rep_space_garage",
+    "target_position": [261.415008545, 80.6363983154]
   },
   {
     "name": "to_gravity_hook_7_service_level.mpn",
     "type": "maplink",
     "position": [-325.177398682, -13.3048000336],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gravity_hook_7_service_level",
+    "target_position": [-325.553192139, -13.3023996353],
+    "display_name": "Gravity Hook Seven Service Level"
   },
   {
     "name": "to_gravity_hook_7.mpn",
     "type": "maplink",
     "position": [-325.553192139, -13.3023996353],
     "angle": 90.0,
-    "level": 0
+    "view": "map_gravity_hook_7_service_level",
+    "target_view": "outdoor",
+    "target_position": [-325.177398682, -13.3048000336],
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_gravity_hook_7.mpn",
     "type": "maplink",
     "position": [-356.682312012, -28.3938007355],
     "angle": 90.0,
-    "level": 0
+    "view": "map_third_eye_supply_station",
+    "target_view": "outdoor",
+    "target_position": [-356.243286133, -28.3644008636],
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_gravity_hook_7.mpn",
     "type": "maplink",
     "position": [-322.999908447, 19.9689998627],
     "angle": 0.0,
-    "level": 0
+    "view": "map_communications_bunker_72",
+    "target_view": "outdoor",
+    "target_position": [-323.018188477, 19.5450000763],
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_communications_bunker_72.mpn",
     "type": "maplink",
     "position": [-323.018188477, 19.5450000763],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_bunker_72",
+    "target_position": [-322.999908447, 19.9689998627],
+    "display_name": "Communications Bunker 72"
   },
   {
     "name": "to_gravity_hook_7.mpn",
     "type": "maplink",
     "position": [-356.203704834, 23.7978992462],
     "angle": -90.0,
-    "level": 0
+    "view": "map_communications_bunker_75",
+    "target_view": "outdoor",
+    "target_position": [-356.515014648, 23.79529953],
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_communications_bunker_75.mpn",
     "type": "maplink",
     "position": [-356.515014648, 23.79529953],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_bunker_75",
+    "target_position": [-356.203704834, 23.7978992462],
+    "display_name": "Communications Bunker 75"
   },
   {
     "name": "to_gravity_hook_7.mpn",
     "type": "maplink",
     "position": [-352.653808594, -3.08699989319],
     "angle": -90.0,
-    "level": 0
+    "view": "map_communications_bunker_71",
+    "target_view": "outdoor",
+    "target_position": [-353.057891846, -3.07960009575],
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_communications_bunker_71.mpn",
     "type": "maplink",
     "position": [-353.057891846, -3.07960009575],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_bunker_71",
+    "target_position": [-352.653808594, -3.08699989319],
+    "display_name": "Communications Bunker 71"
   },
   {
     "name": "to_communications_bunker_71.mpn",
     "type": "maplink",
     "position": [-350.364990234, -4.52199983597],
     "angle": 90.0,
-    "level": 0
+    "view": "map_communications_bunker_71_control_room",
+    "target_view": "map_communications_bunker_71",
+    "target_position": [-350.719085693, -4.47310018539],
+    "display_name": "Communications Bunker 71"
   },
   {
     "name": "to_communications_bunker_71_control_room.mpn",
     "type": "maplink",
     "position": [-350.719085693, -4.47310018539],
     "angle": -90.0,
-    "level": 0
+    "view": "map_communications_bunker_71",
+    "target_view": "map_communications_bunker_71_control_room",
+    "target_position": [-350.364990234, -4.52199983597],
+    "display_name": "Communications Bunker 71 Control Room"
   },
   {
     "name": "to_plantation_office.mpn",
     "type": "maplink",
     "position": [263.504699707, 118.516098022],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_plantation_office",
+    "target_position": [263.770202637, 118.551200867],
+    "display_name": "Plantation Office"
   },
   {
     "name": "to_avestas_plantation.mpn",
     "type": "maplink",
     "position": [263.770202637, 118.551200867],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_avestas_plantation.mpn",
-    "type": "maplink",
-    "position": [280.902404785, 138.179092407],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_the_fingers.mpn",
-    "type": "maplink",
-    "position": [279.795501709, 138.185592651],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_the_fingers.mpn",
-    "type": "maplink",
-    "position": [335.820709229, 141.863601685],
-    "angle": -97.453201,
-    "level": 0
-  },
-  {
-    "name": "to_aboro_mesa.mpn",
-    "type": "maplink",
-    "position": [335.068115234, 141.946792603],
-    "angle": 83.5345,
-    "level": 0
-  },
-  {
-    "name": "to_aboro_mesa.mpn",
-    "type": "maplink",
-    "position": [370.35269165, 179.716705322],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_brakan_mesa.mpn",
-    "type": "maplink",
-    "position": [370.333496094, 179.041702271],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_plantation_office",
+    "target_view": "outdoor",
+    "target_position": [263.504699707, 118.516098022],
+    "display_name": "Avesta Plantation"
   },
   {
     "name": "to_westwater_house.mpn",
     "type": "maplink",
     "position": [-355.06439209, -192.983795166],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_westwater_house",
+    "target_position": [-354.760803223, -192.992492676],
+    "display_name": "Westwater House"
   },
   {
     "name": "to_westwater_settlements.mpn",
     "type": "maplink",
     "position": [-354.760803223, -192.992492676],
     "angle": -90.0,
-    "level": 0
+    "view": "map_westwater_house",
+    "target_view": "outdoor",
+    "target_position": [-355.06439209, -192.983795166],
+    "display_name": "Westwater Settlements"
   },
   {
     "name": "to_westwater_settlements.mpn",
     "type": "maplink",
     "position": [-368.404205322, -193.809402466],
     "angle": 0.0,
-    "level": 0
+    "view": "map_westwater_home",
+    "target_view": "outdoor",
+    "target_position": [-368.401702881, -194.052993774],
+    "display_name": "Westwater Settlements"
   },
   {
     "name": "to_westwater_settlements.mpn",
     "type": "maplink",
     "position": [-365.061798096, -193.401199341],
     "angle": 90.0,
-    "level": 0
+    "view": "map_westwater_home",
+    "target_view": "outdoor",
+    "target_position": [-364.785614014, -193.389892578],
+    "display_name": "Westwater Settlements"
   },
   {
     "name": "to_westwater_home.mpn",
     "type": "maplink",
     "position": [-364.785614014, -193.389892578],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_westwater_home",
+    "target_position": [-365.061798096, -193.401199341],
+    "display_name": "Westwater Home"
   },
   {
     "name": "to_westwater_home.mpn",
     "type": "maplink",
     "position": [-368.401702881, -194.052993774],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_westwater_home",
+    "target_position": [-368.404205322, -193.809402466],
+    "display_name": "Westwater Home"
   },
   {
     "name": "to_westwater_settlements.mpn",
     "type": "maplink",
     "position": [-364.195587158, -175.623504639],
     "angle": -180.0,
-    "level": 0
+    "view": "map_westwater_abode",
+    "target_view": "outdoor",
+    "target_position": [-364.19821167, -175.392196655],
+    "display_name": "Westwater Settlements"
   },
   {
     "name": "to_westwater_abode.mpn",
     "type": "maplink",
     "position": [-364.19821167, -175.392196655],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_westwater_abode",
+    "target_position": [-364.195587158, -175.623504639],
+    "display_name": "Westwater Abode"
   },
   {
     "name": "to_westwater_settlements.mpn",
     "type": "maplink",
     "position": [-376.200012207, -190.122695923],
     "angle": 0.0,
-    "level": 0
+    "view": "map_farend_cantina",
+    "target_view": "outdoor",
+    "target_position": [-376.19909668, -190.252105713],
+    "display_name": "Westwater Settlements"
   },
   {
     "name": "to_farend_cantina.mpn",
     "type": "maplink",
     "position": [-376.19909668, -190.252105713],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_farend_cantina",
+    "target_position": [-376.200012207, -190.122695923],
+    "display_name": "Farend Cantina"
   },
   {
     "name": "to_westwater_settlements.mpn",
     "type": "maplink",
     "position": [-410.148193359, -161.111404419],
     "angle": -180.0,
-    "level": 0
+    "view": "map_kinlo_plantation",
+    "target_view": "outdoor",
+    "target_position": [-410.131591797, -160.942001343],
+    "display_name": "Westwater Settlements"
   },
   {
     "name": "wnkdest_gravity_hook_7_service_level.mpn",
     "type": "elevator",
     "position": [-343.097900391, -13.263299942],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_gravity_hook_7_loading_ring.mpn",
-    "type": "elevator",
-    "position": [-329.347503662, -13.225399971],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_gravity_hook_7_docking_ring.mpn",
-    "type": "elevator",
-    "position": [-330.698608398, 4.16050004959],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_regulator_shuttle_varelo_supply_station.mpn",
-    "type": "elevator",
-    "position": [-372.233001709, -31.3190002441],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_regulator_shuttle_third_eye.mpn",
-    "type": "elevator",
-    "position": [-434.003112793, -55.891998291],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_gravity_hook_7_service_level",
+    "display_name": "Gravity Hook Seven",
+    "target_view": "outdoor",
+    "target_position": [-325.177398682, -13.3048000336]
   },
   {
     "name": "wnkdest_stronghold_one.mpn",
     "type": "elevator",
     "position": [-242.048995972, 273.51348877],
     "angle": 0.0,
-    "level": 0
+    "view": "map_stronghold_one",
+    "target_view": "map_stronghold_one_vault",
+    "target_position": [-234.07749939, 275.061401367],
+    "display_name": "Stronghold One Vault"
   },
   {
     "name": "wnkdest_stronghold_one_vault_command_center.mpn",
     "type": "elevator",
     "position": [-224.866500854, 239.925994873],
     "angle": 0.0,
-    "level": 0
+    "view": "map_stronghold_one_command_center",
+    "display_name": "Stronghold One Vault",
+    "target_view": "map_stronghold_one_vault",
+    "target_position": [-234.07749939, 275.061401367]
   },
   {
     "name": "wnkdest_stronghold_one_vault.mpn",
     "type": "elevator",
     "position": [-234.07749939, 275.061401367],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_storm_carrier_engineering_deck.mpn",
-    "type": "elevator",
-    "position": [280.217193604, 375.616394043],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_storm_carrier.mpn",
-    "type": "elevator",
-    "position": [261.014404297, 375.183410645],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_stronghold_one_vault",
+    "target_view": "map_stronghold_one",
+    "target_position": [-242.048995972, 273.51348877],
+    "display_name": "Stronghold One"
   },
   {
     "name": "to_telemur_mesa.mpn",
     "type": "maplink",
     "position": [-136.500305176, -182.64050293],
     "angle": -180.0,
-    "level": 0
+    "view": "map_regulator_bunker",
+    "target_view": "outdoor",
+    "target_position": [-136.50819397, -182.229904175],
+    "display_name": "Telemur Mesa"
   },
   {
     "name": "to_regulator_bunker.mpn",
     "type": "maplink",
     "position": [-136.50819397, -182.229904175],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_regulator_bunker",
+    "target_position": [-136.500305176, -182.64050293],
+    "display_name": "Regulator Bunker"
   },
   {
     "name": "wnkdest_stronghold_one_volcano_mesa.mpn",
     "type": "elevator",
     "position": [-242.270294189, 274.665985107],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_stronghold_one",
+    "target_position": [-242.048995972, 273.51348877],
+    "display_name": "Stronghold One"
   },
   {
     "name": "to_aboro_mesa.mpn",
     "type": "maplink",
     "position": [373.005889893, 142.708694458],
     "angle": 0.0,
-    "level": 0
+    "view": "map_communications_hub",
+    "target_view": "outdoor",
+    "target_position": [372.993988037, 142.413696289],
+    "display_name": "Aboro Mesa"
   },
   {
     "name": "to_aboro_mesa.mpn",
     "type": "maplink",
     "position": [386.34588623, 147.579803467],
     "angle": 90.0,
-    "level": 0
+    "view": "map_communications_hub",
+    "target_view": "outdoor",
+    "target_position": [386.755096436, 147.580993652],
+    "display_name": "Aboro Mesa"
   },
   {
     "name": "to_communications_hub.mpn",
     "type": "maplink",
     "position": [386.755096436, 147.580993652],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_hub",
+    "target_position": [386.34588623, 147.579803467],
+    "display_name": "Communications Hub"
   },
   {
     "name": "to_communications_hub.mpn",
     "type": "maplink",
     "position": [372.993988037, 142.413696289],
     "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_mayoral_residence_landing_pad.mpn",
-    "type": "maplink",
-    "position": [211.224594116, -196.399993896],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hutt_embassy.mpn",
-    "type": "maplink",
-    "position": [467.68548584, -21.4971008301],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hutt_embassy_landing_pad.mpn",
-    "type": "maplink",
-    "position": [467.383087158, -21.4995002747],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_hub",
+    "target_position": [373.005889893, 142.708694458],
+    "display_name": "Communications Hub"
   },
   {
     "name": "to_cartel_mining_mesa.mpn",
     "type": "maplink",
     "position": [-40.3963012695, 235.884506226],
     "angle": -180.0,
-    "level": 0
+    "view": "map_primary_mining_control_center",
+    "target_view": "outdoor",
+    "target_position": [-40.404499054, 236.113296509],
+    "display_name": "Cartel Mining Mesa"
   },
   {
     "name": "to_primary_mining_control_center.mpn",
     "type": "maplink",
     "position": [-40.404499054, 236.113296509],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_primary_mining_control_center",
+    "target_position": [-40.3963012695, 235.884506226],
+    "display_name": "Primary Mining Control Center"
   },
   {
     "name": "to_cartel_mining_mesa.mpn",
     "type": "maplink",
     "position": [-83.4009017944, 213.275299072],
     "angle": -180.0,
-    "level": 0
+    "view": "map_communications_bunker_33",
+    "target_view": "outdoor",
+    "target_position": [-83.3981018066, 213.632598877],
+    "display_name": "Cartel Mining Mesa"
   },
   {
     "name": "to_communications_bunker_33.mpn",
     "type": "maplink",
     "position": [-83.3981018066, 213.632598877],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_bunker_33",
+    "target_position": [-83.4009017944, 213.275299072],
+    "display_name": "Communications Bunker 33"
   },
   {
     "name": "to_cartel_mining_mesa.mpn",
     "type": "maplink",
     "position": [-31.6068992615, 294.636199951],
     "angle": 0.0,
-    "level": 0
+    "view": "map_communications_bunker_31",
+    "target_view": "outdoor",
+    "target_position": [-31.5988006592, 294.388793945],
+    "display_name": "Cartel Mining Mesa"
   },
   {
     "name": "to_communications_bunker_31.mpn",
     "type": "maplink",
     "position": [-31.5988006592, 294.388793945],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_bunker_31",
+    "target_position": [-31.6068992615, 294.636199951],
+    "display_name": "Communications Bunker 31"
   },
   {
     "name": "to_telemur_mesa.mpn",
     "type": "maplink",
     "position": [-136.553695679, -148.877304077],
     "angle": 89.690002,
-    "level": 0
+    "view": "map_sky_lancer_control_center",
+    "target_view": "outdoor",
+    "target_position": [-136.154006958, -148.866195679],
+    "display_name": "Telemur Mesa"
   },
   {
     "name": "to_sky_lancer_control_center.mpn",
     "type": "maplink",
     "position": [-136.154006958, -148.866195679],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_sky_lancer_control_center",
+    "target_position": [-136.553695679, -148.877304077],
+    "display_name": "Sky Lancer Control Center"
   },
   {
     "name": "to_varelo_mesa_supply_station.mpn",
     "type": "maplink",
     "position": [-356.243286133, -28.3644008636],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_third_eye_supply_station",
+    "target_position": [-356.682312012, -28.3938007355],
+    "display_name": "Varelo Mesa Supply Station"
   },
   {
     "name": "bind_point_hub1_poi026_emp.mpn",
     "type": "quicktravel",
     "position": [-324.963409424, -14.6569004059],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi026_emp",
     "display_name": "Gravity Hook Seven",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "map_gravity_hook_7_docking_ring"
   },
   {
     "name": "bind_point_hub2_poi037_emp.mpn",
     "type": "quicktravel",
     "position": [-385.205505371, 283.837097168],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi037_emp",
     "display_name": "Gravity Hook Four",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi039_emp.mpn",
     "type": "quicktravel",
     "position": [-245.609298706, 168.141204834],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi039_emp",
     "display_name": "Drill Observation Ring",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "map_drill_observation_ring"
   },
   {
     "name": "bind_point_hub1_poi003_rep.mpn",
     "type": "quicktravel",
     "position": [259.532012939, 113.322601318],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi003_rep",
     "display_name": "Avesta's Plantation",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi020_rep.mpn",
     "type": "quicktravel",
     "position": [-8.44470024109, -14.2070999146],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi020_rep",
     "display_name": "The Giant's Spear Command Post",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "map_giants_spear_command_post"
   },
   {
     "name": "bind_point_hub2_poi043_rep.mpn",
     "type": "quicktravel",
     "position": [-165.665603638, -123.354598999],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi043_rep",
     "display_name": "Telemur Mesa",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi043_emp.mpn",
     "type": "quicktravel",
     "position": [-105.653800964, -197.427398682],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi043_emp",
     "display_name": "Telemur Mesa",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi037_rep.mpn",
     "type": "quicktravel",
     "position": [-375.936187744, 271.909484863],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi037_rep",
     "display_name": "Gravity Hook Four",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi005_emp.mpn",
     "type": "quicktravel",
     "position": [122.307296753, 242.211898804],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi005_emp",
     "display_name": "Frinn : Sunken Pool",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi004_rep.mpn",
     "type": "quicktravel",
     "position": [97.9521026611, 242.433303833],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi004_rep",
     "display_name": "Frinn Mesa",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi010_emp.mpn",
     "type": "quicktravel",
     "position": [398.237213135, -51.2761001587],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi010_emp",
     "display_name": "Talaos City",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "to_supply_storage_annex.mpn",
     "type": "maplink",
     "position": [15.5039997101, -402.976806641],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_supply_storage_annex",
+    "target_position": [15.505900383, -402.6512146],
+    "display_name": "Supply Storage Annex"
   },
   {
     "name": "to_hutt_strongholds.mpn",
     "type": "maplink",
     "position": [15.505900383, -402.6512146],
     "angle": 0.0,
-    "level": 0
+    "view": "map_supply_storage_annex",
+    "target_view": "outdoor",
+    "target_position": [15.5039997101, -402.976806641],
+    "display_name": "Hutt Strongholds"
   },
   {
     "name": "bind_point_hub2_poi023_emp.mpn",
     "type": "quicktravel",
     "position": [-331.675415039, 33.3861999512],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi023_emp",
     "display_name": "Gravity Hook Seven Crash Site",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "wnkdest_gh7_imp_space_garage_gh7.mpn",
     "type": "elevator",
     "position": [-322.238098145, -12.5745000839],
     "angle": 0.0,
-    "level": 0
+    "view": "map_gravity_hook_7_docking_ring",
+    "target_view": "map_imp_space_garage",
+    "target_position": [-323.345489502, -15.502699852],
+    "display_name": "Makeb : Imperial Orbital Station"
   },
   {
     "name": "bind_point_hub1_poi005a_emp.mpn",
     "type": "quicktravel",
     "position": [135.973403931, 190.846206665],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi005a_emp",
     "display_name": "Frinn : Shuttle Outpost",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi014_emp.mpn",
     "type": "quicktravel",
     "position": [378.791809082, 168.209793091],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi014_emp",
     "display_name": "Aboro Mesa",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi021_emp.mpn",
     "type": "quicktravel",
     "position": [125.149398804, 465.051208496],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi021_emp",
     "display_name": "The Sanctuary",
     "faction": "imperial",
-    "venture": false
-  },
-  {
-    "name": "to_gravity_hook_7_hidden.mpn",
-    "type": "maplink",
-    "position": [-339.518585205, 23.2273006439],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_gh7_submap.mpn",
-    "type": "maplink",
-    "position": [-339.291809082, 20.6310997009],
-    "angle": 0.0,
-    "level": 0
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "to_crash_site_shuttle.mpn",
     "type": "maplink",
     "position": [-324.864990234, -16.2038993835],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_ios_hidden.mpn",
-    "type": "maplink",
-    "position": [-324.506713867, -17.4190006256],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Tarlam Shuttle Pads",
+    "target_view": "map_tarlem_shuttle_pads",
+    "target_position": [175.57800293, -193.305206299]
   },
   {
     "name": "uplink_location.mpn",
     "type": "maplink",
     "position": [-339.279785156, 30.7938995361],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_kinlo_plantation.mpn",
     "type": "maplink",
     "position": [-410.131591797, -160.942001343],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_kinlo_plantation",
+    "target_position": [-410.148193359, -161.111404419],
+    "display_name": "Kinlo Plantation"
   },
   {
     "name": "to_solida_hesks_estate.mpn",
     "type": "maplink",
     "position": [-311.621002197, -275.00390625],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hesk_mansion",
+    "target_view": "outdoor",
+    "target_position": [-311.358001709, -274.972686768],
+    "display_name": "Solida Hesk's Estate"
   },
   {
     "name": "to_hesk_mansion.mpn",
     "type": "maplink",
     "position": [-311.358001709, -274.972686768],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hesk_mansion",
+    "target_position": [-311.621002197, -275.00390625],
+    "display_name": "Hesk Mansion"
   },
   {
     "name": "to_hutt_strongholds.mpn",
     "type": "maplink",
     "position": [-21.1968994141, -447.374206543],
     "angle": -180.0,
-    "level": 0
+    "view": "map_the_archons_palace",
+    "target_view": "outdoor",
+    "target_position": [-21.1994991302, -447.054992676],
+    "display_name": "Hutt Strongholds"
   },
   {
     "name": "to_the_archons_palace.mpn",
     "type": "maplink",
     "position": [-21.1994991302, -447.054992676],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_the_archons_palace",
+    "target_position": [-21.1968994141, -447.374206543],
+    "display_name": "The Archon's Palace"
   },
   {
     "name": "to_makeb_cultural_archives.mpn",
     "type": "maplink",
     "position": [175.987792969, -178.547607422],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_makeb_cultural_archives",
+    "target_position": [175.755096436, -178.546707153],
+    "display_name": "Makeb Cultural Archives"
   },
   {
     "name": "to_tarlem_estates.mpn",
     "type": "maplink",
     "position": [175.755096436, -178.546707153],
     "angle": 90.0,
-    "level": 0
+    "view": "map_makeb_cultural_archives",
+    "target_view": "outdoor",
+    "target_position": [175.987792969, -178.547607422],
+    "display_name": "Tarlam Settlements"
   },
   {
     "name": "to_tarlem_estates.mpn",
     "type": "maplink",
     "position": [179.016601563, -191.399398804],
     "angle": 90.0,
-    "level": 0
+    "view": "map_tarlem_shuttle_pads",
+    "target_view": "outdoor",
+    "target_position": [179.294494629, -191.402297974],
+    "display_name": "Tarlam Settlements"
   },
   {
     "name": "to_tarlem_shuttle_pads.mpn",
     "type": "maplink",
     "position": [179.294494629, -191.402297974],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_tarlem_shuttle_pads",
+    "target_position": [179.016601563, -191.399398804],
+    "display_name": "Tarlam Shuttle Pads"
   },
   {
     "name": "to_tarlem_estates.mpn",
     "type": "maplink",
     "position": [192.798995972, -197.762893677],
     "angle": 180.0,
-    "level": 0
+    "view": "map_tarlem_oasis_cantina",
+    "target_view": "outdoor",
+    "target_position": [192.800292969, -197.484603882],
+    "display_name": "Tarlam Settlements"
   },
   {
     "name": "to_tarlem_oasis_cantina.mpn",
     "type": "maplink",
     "position": [192.800292969, -197.484603882],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_tarlem_oasis_cantina",
+    "target_position": [192.798995972, -197.762893677],
+    "display_name": "Tarlam Oasis Cantina"
   },
   {
     "name": "to_tarlem_estates.mpn",
     "type": "maplink",
     "position": [207.766204834, -198.298995972],
     "angle": -90.0,
-    "level": 0
+    "view": "map_mayoral_residence",
+    "target_view": "outdoor",
+    "target_position": [207.562194824, -198.291107178],
+    "display_name": "Tarlam Settlements"
   },
   {
     "name": "to_mayoral_residence.mpn",
     "type": "maplink",
     "position": [207.562194824, -198.291107178],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_mayoral_residence",
+    "target_position": [207.766204834, -198.298995972],
+    "display_name": "Mayoral Residence"
   },
   {
     "name": "to_talaos_city.mpn",
     "type": "maplink",
     "position": [370.70300293, -13.2445001602],
     "angle": 0.0,
-    "level": 0
+    "view": "map_talos_police_station",
+    "target_view": "outdoor",
+    "target_position": [370.689697266, -13.4055995941],
+    "display_name": "Talaos City"
   },
   {
     "name": "to_talaos_police_station.mpn",
     "type": "maplink",
     "position": [370.689697266, -13.4055995941],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_talos_police_station",
+    "target_position": [370.70300293, -13.2445001602],
+    "display_name": "Talaos Police Station"
   },
   {
     "name": "to_talaos_city.mpn",
     "type": "maplink",
     "position": [418.791595459, -40.5359992981],
     "angle": -180.0,
-    "level": 0
+    "view": "map_talaos_city_utilities",
+    "target_view": "outdoor",
+    "target_position": [418.781097412, -40.2480010986],
+    "display_name": "Talaos City"
   },
   {
     "name": "to_talaos_city_utilities.mpn",
     "type": "maplink",
     "position": [418.781097412, -40.2480010986],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_talaos_city_utilities",
+    "target_position": [418.791595459, -40.5359992981],
+    "display_name": "Talaos City Utilities"
   },
   {
     "name": "to_talaos_city.mpn",
     "type": "maplink",
     "position": [422.898590088, -22.2835006714],
     "angle": 0.0,
-    "level": 0
+    "view": "map_civil_defense_center",
+    "target_view": "outdoor",
+    "target_position": [422.901794434, -22.5382003784],
+    "display_name": "Talaos City"
   },
   {
     "name": "to_civil_defense_center.mpn",
     "type": "maplink",
     "position": [422.901794434, -22.5382003784],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_civil_defense_center",
+    "target_position": [422.898590088, -22.2835006714],
+    "display_name": "Civil Defense Center"
   },
   {
     "name": "to_talaos_city.mpn",
     "type": "maplink",
     "position": [429.504486084, -38.2285995483],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hall_of_records",
+    "target_view": "outdoor",
+    "target_position": [429.498596191, -37.8940010071],
+    "display_name": "Talaos City"
   },
   {
     "name": "to_hall_of_records.mpn",
     "type": "maplink",
     "position": [429.498596191, -37.8940010071],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hall_of_records",
+    "target_position": [429.504486084, -38.2285995483],
+    "display_name": "Hall of Records"
   },
   {
     "name": "to_talaos_city.mpn",
     "type": "maplink",
     "position": [450.338409424, -19.8927001953],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hutt_embassy",
+    "target_view": "outdoor",
+    "target_position": [450.18661499, -19.8953990936],
+    "display_name": "Talaos City"
   },
   {
     "name": "to_hutt_embassy.mpn",
     "type": "maplink",
     "position": [450.18661499, -19.8953990936],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hutt_embassy",
+    "target_position": [450.338409424, -19.8927001953],
+    "display_name": "Hutt Embassy"
   },
   {
     "name": "to_the_storm_carrier.mpn",
     "type": "maplink",
     "position": [398.852813721, 155.973602295],
     "angle": 135.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_the_storm_carrier",
+    "target_position": [261.608184814, 353.51071167],
+    "display_name": "The Storm Carrier"
   },
   {
     "name": "to_frinn_mesa.mpn",
     "type": "maplink",
     "position": [154.402694702, 251.075897217],
     "angle": 0.0,
-    "level": 0
+    "view": "map_quake_shelter_14_k",
+    "target_view": "outdoor",
+    "target_position": [154.395004272, 250.783004761],
+    "display_name": "Frinn Mesa"
   },
   {
     "name": "to_quake_shelter_14_k.mpn",
     "type": "maplink",
     "position": [154.395004272, 250.783004761],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_quake_shelter_14_k",
+    "target_position": [154.402694702, 251.075897217],
+    "display_name": "Quake Shelter 14-K"
   },
   {
     "name": "to_stronghold_one_command_center.mpn",
     "type": "maplink",
     "position": [-237.233795166, 257.780395508],
     "angle": -90.0,
-    "level": 0
+    "view": "map_stronghold_one",
+    "target_view": "map_stronghold_one_command_center",
+    "target_position": [-237.224502563, 257.755187988],
+    "display_name": "Stronghold One Command Center"
   },
   {
     "name": "to_stronghold_one.mpn",
     "type": "maplink",
     "position": [-237.224502563, 257.755187988],
     "angle": -90.0,
-    "level": 0
+    "view": "map_stronghold_one_command_center",
+    "target_view": "map_stronghold_one",
+    "target_position": [-237.233795166, 257.780395508],
+    "display_name": "Stronghold One"
   },
   {
     "name": "the_giants_spear.mpn",
     "type": "maplink",
     "position": [66.4893035889, -11.4441995621],
     "angle": -135.0,
-    "level": 0
+    "view": "map_giants_spear_wilds",
+    "target_view": "map_the_giants_spear",
+    "target_position": [66.3722991943, -11.2804002762],
+    "display_name": "The Giant's Spear"
   },
   {
     "name": "the_giants_spear_wilds.mpn",
     "type": "maplink",
     "position": [66.3722991943, -11.2804002762],
     "angle": 45.0,
-    "level": 0
+    "view": "map_the_giants_spear",
+    "target_view": "map_giants_spear_wilds",
+    "target_position": [66.4893035889, -11.4441995621],
+    "display_name": "The Giant's Spear Wilds"
   },
   {
     "name": "to_arc_construction_site.mpn",
     "type": "maplink",
     "position": [35.6910018921, 4.3983001709],
     "angle": 90.0,
-    "level": 0
+    "view": "map_arc_construction_site_observation_level",
+    "target_view": "map_arc_construction_site",
+    "target_position": [35.729598999, 4.40170001984],
+    "display_name": "Ark Construction Site"
   },
   {
     "name": "wnkdest_arc_construction_site.mpn",
     "type": "elevator",
     "position": [59.3021011353, 0.00930000003427],
     "angle": 0.0,
-    "level": 0
+    "view": "map_arc_construction_site_supply_tunnel",
+    "target_view": "map_the_giants_spear",
+    "target_position": [46.3036994934, 4.93079996109],
+    "display_name": "The Giant's Spear"
   },
   {
     "name": "to_arc_construction_site_observation_level.mpn",
     "type": "maplink",
     "position": [35.729598999, 4.40170001984],
     "angle": -90.0,
-    "level": 0
+    "view": "map_arc_construction_site",
+    "target_view": "map_arc_construction_site_observation_level",
+    "target_position": [35.6910018921, 4.3983001709],
+    "display_name": "Ark Construction Site Observation Level"
   },
   {
     "name": "wnkdest_arc_construction_site_giants_spear.mpn",
     "type": "elevator",
     "position": [46.3036994934, 4.93079996109],
     "angle": 0.0,
-    "level": 0
+    "view": "map_the_giants_spear",
+    "target_view": "map_arc_construction_site_supply_tunnel",
+    "target_position": [59.3021011353, 0.00930000003427],
+    "display_name": "Ark Construction Site Supply Tunnel"
   },
   {
     "name": "to_the_sanctuary.mpn",
     "type": "maplink",
     "position": [88.6732025146, 469.484008789],
     "angle": 33.971298,
-    "level": 0
+    "view": "map_communications_bunker_22",
+    "target_view": "outdoor",
+    "target_position": [88.9107971191, 469.122192383],
+    "display_name": "The Sanctuary"
   },
   {
     "name": "to_communications_bunker_22.mpn",
     "type": "maplink",
     "position": [88.9107971191, 469.122192383],
     "angle": -148.729004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_communications_bunker_22",
+    "target_position": [88.6732025146, 469.484008789],
+    "display_name": "Communications Bunker 22"
   },
   {
     "name": "to_the_sanctuary.mpn",
     "type": "maplink",
     "position": [101.500999451, 455.356506348],
     "angle": -180.0,
-    "level": 0
+    "view": "map_orggurobbs_lab_communications_level",
+    "target_view": "outdoor",
+    "target_position": [101.502502441, 455.784912109],
+    "display_name": "The Sanctuary"
   },
   {
     "name": "to_orggrubbs_lab_communication_level.mpn",
     "type": "maplink",
     "position": [101.502502441, 455.784912109],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_orggurobbs_lab_communications_level",
+    "target_position": [101.500999451, 455.356506348],
+    "display_name": "Dr. Oggurobb's Lab Communications Level"
   },
   {
     "name": "to_orggrubbs_lab_communication_level.mpn",
     "type": "maplink",
     "position": [100.131698608, 454.277191162],
     "angle": 0.0,
-    "level": 0
+    "view": "map_orggurobbs_lab",
+    "target_view": "map_orggurobbs_lab_communications_level",
+    "target_position": [100.13420105, 454.205413818],
+    "display_name": "Dr. Oggurobb's Lab Communications Level"
   },
   {
     "name": "to_orggrubbs_lab.mpn",
     "type": "maplink",
     "position": [100.13420105, 454.205413818],
     "angle": -180.0,
-    "level": 0
+    "view": "map_orggurobbs_lab_communications_level",
+    "target_view": "map_orggurobbs_lab",
+    "target_position": [100.131698608, 454.277191162],
+    "display_name": "Dr. Oggurobb's Lab"
   },
   {
     "name": "to_gravity_hook_4_service_level.mpn",
     "type": "maplink",
     "position": [-351.99899292, 284.05380249],
     "angle": 180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gravity_hook_4_service_level",
+    "target_position": [-351.999511719, 284.475006104],
+    "display_name": "Gravity Hook Four Service Level"
   },
   {
     "name": "to_gravity_hook_4.mpn",
     "type": "maplink",
     "position": [-351.999511719, 284.475006104],
     "angle": -7e-06,
-    "level": 0
+    "view": "map_gravity_hook_4_service_level",
+    "target_view": "outdoor",
+    "target_position": [-351.99899292, 284.05380249],
+    "display_name": "Gravity Hook Four"
   },
   {
     "name": "to_gravity_hook_4.mpn",
     "type": "maplink",
     "position": [-355.211608887, 304.005004883],
     "angle": -180.0,
-    "level": 0
+    "view": "map_gravity_hook_4_service_level",
+    "target_view": "outdoor",
+    "target_position": [-355.196014404, 304.43258667],
+    "display_name": "Gravity Hook Four"
   },
   {
     "name": "to_gravity_hook_4_service_level.mpn",
     "type": "maplink",
     "position": [-355.196014404, 304.43258667],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_gravity_hook_4_service_level",
+    "target_position": [-355.211608887, 304.005004883],
+    "display_name": "Gravity Hook Four Service Level"
   },
   {
     "name": "wnkdest_gravity_hook_4_service_level.mpn",
     "type": "elevator",
     "position": [-354.472198486, 295.202301025],
     "angle": 0.0,
-    "level": 0
+    "view": "map_gravity_hook_4_service_level",
+    "display_name": "Gravity Hook Four",
+    "target_view": "outdoor",
+    "target_position": [-351.99899292, 284.05380249]
   },
   {
     "name": "wnkdest_gravity_hook_4_docking_ring.mpn",
     "type": "elevator",
     "position": [-339.825195313, 319.332214355],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_gravity_hook_4_loading_ring.mpn",
-    "type": "elevator",
-    "position": [-355.166992188, 298.418487549],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_gravity_hook_4_docking_ring",
+    "display_name": "Gravity Hook Four Loading Ring",
+    "target_view": "map_gravity_hook_4_loading_ring",
+    "target_position": [-355.166992188, 298.418487549]
   },
   {
     "name": "to_abandoned_mining_mesa.mpn",
     "type": "maplink",
     "position": [-245.802597046, 164.397399902],
     "angle": 0.0,
-    "level": 0
+    "view": "map_abandoned_mining_mesa_lower_catwalks",
+    "target_view": "outdoor",
+    "target_position": [-245.827896118, 164.026199341],
+    "display_name": "Abandoned Mining Mesa"
   },
   {
     "name": "to_abandoned_mining_mesa_lower_catwalks.mpn",
     "type": "maplink",
     "position": [-245.827896118, 164.026199341],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_abandoned_mining_mesa_lower_catwalks",
+    "target_position": [-245.802597046, 164.397399902],
+    "display_name": "Abandoned Mining Mesa Lower Catwalks"
   },
   {
     "name": "to_abandoned_mining_mesa_lower_catwalks.mpn",
     "type": "maplink",
     "position": [-231.069000244, 167.203796387],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_abandoned_mining_mesa_lower_catwalks",
+    "target_position": [-230.398605347, 167.201599121],
+    "display_name": "Abandoned Mining Mesa Lower Catwalks"
   },
   {
     "name": "to_abandoned_mining_mesa.mpn",
     "type": "maplink",
     "position": [-230.398605347, 167.201599121],
     "angle": -90.0,
-    "level": 0
+    "view": "map_abandoned_mining_mesa_lower_catwalks",
+    "target_view": "outdoor",
+    "target_position": [-231.069000244, 167.203796387],
+    "display_name": "Abandoned Mining Mesa"
   },
   {
     "name": "wnkdest_abandoned_drill_site_lower_catwalks.mpn",
     "type": "elevator",
     "position": [-244.082504272, 157.130004883],
     "angle": 0.0,
-    "level": 0
+    "view": "map_abandoned_mining_mesa_lower_catwalks",
+    "target_view": "map_mine_shaft_access",
+    "target_position": [-243.693405151, 157.286300659],
+    "display_name": "Mine Shaft Access"
   },
   {
     "name": "wnkdest_abandoned_drill_site_mine_shaft_access.mpn",
     "type": "elevator",
     "position": [-243.693405151, 157.286300659],
     "angle": 0.0,
-    "level": 0
+    "view": "map_mine_shaft_access",
+    "target_view": "map_abandoned_mining_mesa_lower_catwalks",
+    "target_position": [-244.082504272, 157.130004883],
+    "display_name": "Abandoned Mining Mesa Lower Catwalks"
   },
   {
     "name": "wnkdest_maintenance_shaft_mine_shaft_access.mpn",
     "type": "elevator",
     "position": [-237.647201538, 159.808502197],
     "angle": 0.0,
-    "level": 0
+    "view": "map_mine_shaft_access",
+    "target_view": "map_maintenance_shaft",
+    "target_position": [-227.185394287, 107.435897827],
+    "display_name": "Maintenance Shaft"
   },
   {
     "name": "wnkdest_maintenance_shaft.mpn",
     "type": "elevator",
     "position": [-227.185394287, 107.435897827],
     "angle": 0.0,
-    "level": 0
+    "view": "map_maintenance_shaft",
+    "target_view": "map_mine_shaft_access",
+    "target_position": [-237.647201538, 159.808502197],
+    "display_name": "Mine Shaft Access"
   },
   {
     "name": "to_drill_observation_ring.mpn",
     "type": "maplink",
     "position": [-244.194702148, 166.911407471],
     "angle": -90.0,
-    "level": 0
+    "view": "map_drill_control_center",
+    "target_view": "map_drill_observation_ring",
+    "target_position": [-244.75, 166.898498535],
+    "display_name": "Drill Observation Ring"
   },
   {
     "name": "to_drill_control_center.mpn",
     "type": "maplink",
     "position": [-244.75, 166.898498535],
     "angle": 90.0,
-    "level": 0
+    "view": "map_drill_observation_ring",
+    "target_view": "map_drill_control_center",
+    "target_position": [-244.194702148, 166.911407471],
+    "display_name": "Drill Control Center"
   },
   {
     "name": "to_savage_bypass.mpn",
     "type": "maplink",
     "position": [-144.365402222, -167.050598145],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_savage_bypass",
+    "target_position": [-144.397201538, -167.512405396],
+    "display_name": "Savage Bypass"
   },
   {
     "name": "to_telemur_mesa.mpn",
     "type": "maplink",
     "position": [-144.397201538, -167.512405396],
     "angle": -180.0,
-    "level": 0
+    "view": "map_savage_bypass",
+    "target_view": "outdoor",
+    "target_position": [-144.365402222, -167.050598145],
+    "display_name": "Telemur Mesa"
   },
   {
     "name": "to_telemur_mesa.mpn",
     "type": "maplink",
     "position": [-132.628295898, -190.819198608],
     "angle": 0.0,
-    "level": 0
+    "view": "map_savage_bypass",
+    "target_view": "outdoor",
+    "target_position": [-132.542999268, -191.533798218],
+    "display_name": "Telemur Mesa"
   },
   {
     "name": "to_savage_bypass.mpn",
     "type": "maplink",
     "position": [-132.542999268, -191.533798218],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_savage_bypass",
+    "target_position": [-132.628295898, -190.819198608],
+    "display_name": "Savage Bypass"
   },
   {
     "name": "to_arc_construction_site.mpn",
     "type": "maplink",
     "position": [39.5004005432, 12.7884998322],
     "angle": 0.0,
-    "level": 0
+    "view": "map_arc_construction_site_supply_tunnel",
+    "target_view": "map_arc_construction_site",
+    "target_position": [39.5012016296, 12.4624004364],
+    "display_name": "Ark Construction Site"
   },
   {
     "name": "to_arc_construction_site_supply_tunnel.mpn",
     "type": "maplink",
     "position": [39.5012016296, 12.4624004364],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_tarlem_shuttle_pads.mpn",
-    "type": "maplink",
-    "position": [175.388000488, -193.301605225],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_tarlem_shuttle_pads_landing_pad.mpn",
-    "type": "maplink",
-    "position": [175.57800293, -193.305206299],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_tarlem_oasis_cantina.mpn",
-    "type": "maplink",
-    "position": [191.139297485, -199.248596191],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_tarlem_oasis_canitina_landing_pad.mpn",
-    "type": "maplink",
-    "position": [191.33039856, -199.249206543],
-    "angle": -90.0,
-    "level": 0
+    "view": "map_arc_construction_site",
+    "target_view": "map_arc_construction_site_supply_tunnel",
+    "target_position": [39.5004005432, 12.7884998322],
+    "display_name": "Ark Construction Site Supply Tunnel"
   },
   {
     "name": "to_third_eye_command_deck.mpn",
     "type": "maplink",
     "position": [-433.499694824, -28.3880996704],
     "angle": 0.0,
-    "level": 0
+    "view": "map_the_third_eye",
+    "target_view": "map_third_eye_command_deck",
+    "display_name": "The Third Eye Command Deck",
+    "target_position": [-433.499694824, -28.3880996704]
   },
   {
     "name": "to_solida_hesks_estate.mpn",
     "type": "maplink",
     "position": [-286.194488525, -270.633209229],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hesk_estate_guest_house",
+    "target_view": "outdoor",
+    "target_position": [-286.203094482, -270.460784912],
+    "display_name": "Solida Hesk's Estate"
   },
   {
     "name": "to_hesk_estate_guest_house.mpn",
     "type": "maplink",
     "position": [-286.203094482, -270.460784912],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_mayoral_residence.mpn",
-    "type": "maplink",
-    "position": [211.321105957, -196.394302368],
-    "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hesk_estate_guest_house",
+    "target_position": [-286.194488525, -270.633209229],
+    "display_name": "Hesk Estate Guest House"
   },
   {
     "name": "bind_point_hub1_poi009_rep.mpn",
     "type": "quicktravel",
     "position": [403.75869751, 6.78520011902],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi009_rep",
     "display_name": "Talaos City",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi017_rep.mpn",
     "type": "quicktravel",
     "position": [207.738006592, -158.883499146],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi017_rep",
     "display_name": "Tarlam Settlements",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi019_emp.mpn",
     "type": "quicktravel",
     "position": [176.999206543, -158.957397461],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi019_emp",
     "display_name": "Tarlam Settlements",
     "faction": "imperial",
-    "venture": false
-  },
-  {
-    "name": "wnkdest_rep_to_toborros_palace.mpn",
-    "type": "elevator",
-    "position": [14.2462997437, -413.767913818],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_first_toborro_secret_door_secret_passage.mpn",
-    "type": "elevator",
-    "position": [39.871799469, -428.984802246],
-    "angle": 0.0,
-    "level": 0
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "wnkdest_first_toborro_secret_door_hutt_strongholds.mpn",
     "type": "elevator",
     "position": [41.7685012817, -432.309387207],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Toborro's Palace Secret Passage",
+    "target_view": "map_toborros_palace_secret_passage",
+    "target_position": [39.871799469, -428.984802246]
   },
   {
     "name": "wnkdest_ads_imp_bs_midpoint.mpn",
     "type": "elevator",
     "position": [-233.653198242, 159.404602051],
     "angle": 0.0,
-    "level": 0
+    "view": "map_abandoned_mining_mesa_midpoint",
+    "display_name": "Abandoned Mining Mesa"
   },
   {
     "name": "wnkdest_imp_space_garage_landing_zone.mpn",
     "type": "elevator",
     "position": [-330.615600586, 34.0880012512],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_imp_space_garage",
+    "target_position": [-323.345489502, -15.502699852],
+    "display_name": "Makeb : Imperial Orbital Station"
   },
   {
     "name": "wnkdest_gh7_imp_space_garage_garage.mpn",
     "type": "elevator",
     "position": [-323.345489502, -15.502699852],
     "angle": 0.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Gravity Hook Seven Docking Ring",
+    "target_view": "map_gravity_hook_7_docking_ring",
+    "target_position": [-322.238098145, -12.5745000839]
   },
   {
     "name": "wnkdest_imp_space_garage_garage.mpn",
     "type": "elevator",
     "position": [-324.635314941, -17.7488994598],
     "angle": 0.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_ship_warrior.mpn",
     "type": "maplink",
     "position": [-325.926513672, -0.432099997997],
     "angle": 0.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_ship_sorcerer.mpn",
     "type": "maplink",
     "position": [-322.512298584, -0.433499991894],
     "angle": 0.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_ship_bounty_hunter.mpn",
     "type": "maplink",
     "position": [-320.888000488, -3.84529995918],
     "angle": -90.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_ship_agent.mpn",
     "type": "maplink",
     "position": [-327.526794434, -3.84789991379],
     "angle": 90.0,
-    "level": 0
+    "view": "map_imp_space_garage",
+    "display_name": "Gravity Hook Seven"
   },
   {
     "name": "to_ship_knight.mpn",
     "type": "maplink",
     "position": [259.399108887, 96.5222015381],
     "angle": 0.0,
-    "level": 0
+    "view": "map_rep_space_garage",
+    "display_name": "Makeb"
   },
   {
     "name": "to_ship_consular.mpn",
     "type": "maplink",
     "position": [262.79800415, 96.5258026123],
     "angle": 0.0,
-    "level": 0
+    "view": "map_rep_space_garage",
+    "display_name": "Makeb"
   },
   {
     "name": "to_shp_smuggler.mpn",
     "type": "maplink",
     "position": [257.770507813, 93.100402832],
     "angle": 90.0,
-    "level": 0
+    "view": "map_rep_space_garage",
+    "display_name": "Makeb"
   },
   {
     "name": "to_ship_trooper.mpn",
     "type": "maplink",
     "position": [264.424102783, 93.1032028198],
     "angle": -90.0,
-    "level": 0
+    "view": "map_rep_space_garage",
+    "display_name": "Makeb"
   },
   {
     "name": "bind_point_hub2_poi038_emp.mpn",
     "type": "quicktravel",
     "position": [-259.094299316, 154.027297974],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi038_emp",
     "display_name": "Abandoned Mining Mesa",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi048_emp.mpn",
     "type": "quicktravel",
     "position": [-25.0643997192, -397.239990234],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi048_emp",
     "display_name": "Hutt Strongholds",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi044_emp.mpn",
     "type": "quicktravel",
     "position": [-84.9483032227, 216.238800049],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi044_emp",
     "display_name": "Cartel Mining Mesa",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi040_emp.mpn",
     "type": "quicktravel",
     "position": [-163.903106689, 421.504302979],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi040_emp",
     "display_name": "Perekta Mesa",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi028_emp.mpn",
     "type": "quicktravel",
     "position": [-316.866912842, -242.453796387],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi028_emp",
     "display_name": "Solida Hesk's Estate",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi034_emp.mpn",
     "type": "quicktravel",
     "position": [-269.906707764, 292.7421875],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi034_emp",
     "display_name": "Volcanic Mesa",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi031_emp.mpn",
     "type": "quicktravel",
     "position": [-378.157897949, -166.970092773],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi031_emp",
     "display_name": "Westwater Settlements",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi038_rep.mpn",
     "type": "quicktravel",
     "position": [-230.152206421, 151.564300537],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi038_rep",
     "display_name": "Abandoned Mining Mesa",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi011_rep.mpn",
     "type": "quicktravel",
     "position": [64.4479980469, -9.1220998764],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi011_rep",
     "display_name": "The Giant's Spear",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "map_the_giants_spear"
   },
   {
     "name": "bind_point_hub1_poi025_rep.mpn",
     "type": "quicktravel",
     "position": [-315.055114746, 5.40010023117],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi025_rep",
     "display_name": "Gravity Hook Seven",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi045_rep.mpn",
     "type": "quicktravel",
     "position": [29.8689002991, -475.07989502],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi045_rep",
     "display_name": "Hutt Strongholds",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi044_rep.mpn",
     "type": "quicktravel",
     "position": [-32.4650001526, 291.179992676],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi044_rep",
     "display_name": "Cartel Mining Mesa",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi040_rep.mpn",
     "type": "quicktravel",
     "position": [-193.049697876, 381.531188965],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi040_rep",
     "display_name": "Perekta Mesa",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi021_rep.mpn",
     "type": "quicktravel",
     "position": [117.570602417, 475.07699585],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi021_rep",
     "display_name": "The Sanctuary",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi028_rep.mpn",
     "type": "quicktravel",
     "position": [-322.171203613, -256.732910156],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi028_rep",
     "display_name": "Solida Hesk's Estate",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub2_poi035_rep.mpn",
     "type": "quicktravel",
     "position": [-213.534500122, 241.689697266],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi035_rep",
     "display_name": "Volcanic Mesa",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_hub1_poi031_rep.mpn",
     "type": "quicktravel",
     "position": [-362.769714355, -205.880203247],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi031_rep",
     "display_name": "Westwater Settlements",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "wnkdest_regulator_shuttle_varelo_supply_station.mpn",
+    "type": "elevator",
+    "position": [-372.233001709, -31.3190002441],
+    "angle": 0.0,
+    "view": "map_third_eye_supply_station",
+    "target_view": "map_the_third_eye",
+    "target_position": [-434.003112793, -55.891998291],
+    "display_name": "The Third Eye"
+  },
+  {
+    "name": "wnkdest_regulator_shuttle_third_eye.mpn",
+    "type": "elevator",
+    "position": [-434.003112793, -55.891998291],
+    "angle": 0.0,
+    "view": "map_the_third_eye",
+    "target_view": "map_third_eye_supply_station",
+    "target_position": [-372.233001709, -31.3190002441],
+    "display_name": "Varelo Mesa Supply Station"
+  },
+  {
+    "name": "to_gravity_hook_7_hidden.mpn",
+    "type": "maplink",
+    "position": [-339.518585205, 23.2273006439],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_gravity_hook_7_docking_ring",
+    "target_position": [-330.698608398, 4.16050004959],
+    "display_name": "Gravity Hook Seven Docking Ring"
+  },
+  {
+    "name": "wnkdest_gravity_hook_4_loading_ring.mpn",
+    "type": "elevator",
+    "position": [-355.166992188, 298.418487549],
+    "angle": 0.0,
+    "view": "map_gravity_hook_4_loading_ring",
+    "target_view": "map_gravity_hook_4_docking_ring",
+    "target_position": [-339.825195313, 319.332214355],
+    "display_name": "Gravity Hook Four Docking Ring"
+  },
+  {
+    "name": "return_wnkdest_stronghold_one_vault_command_center.mpn",
+    "type": "elevator",
+    "position": [-234.07749939, 275.061401367],
+    "angle": 180.0,
+    "view": "map_stronghold_one_vault",
+    "target_view": "map_stronghold_one_command_center",
+    "target_position": [-224.866500854, 239.925994873],
+    "display_name": "Stronghold One Command Center"
+  },
+  {
+    "name": "return_wnkdest_stronghold_one_volcano_mesa.mpn",
+    "type": "elevator",
+    "position": [-242.048995972, 273.51348877],
+    "angle": 180.0,
+    "view": "map_stronghold_one",
+    "target_view": "outdoor",
+    "target_position": [-242.270294189, 274.665985107],
+    "display_name": "Volcanic Mesa"
+  },
+  {
+    "name": "return_to_crash_site_shuttle.mpn",
+    "type": "maplink",
+    "position": [175.57800293, -193.305206299],
+    "angle": 180.0,
+    "view": "map_tarlem_shuttle_pads",
+    "target_view": "map_imp_space_garage",
+    "target_position": [-324.864990234, -16.2038993835],
+    "display_name": "Makeb : Imperial Orbital Station"
+  },
+  {
+    "name": "return_to_third_eye_command_deck.mpn",
+    "type": "maplink",
+    "position": [-433.499694824, -28.3880996704],
+    "angle": 180.0,
+    "view": "map_third_eye_command_deck",
+    "target_view": "map_the_third_eye",
+    "target_position": [-433.499694824, -28.3880996704],
+    "display_name": "The Third Eye"
+  },
+  {
+    "name": "return_wnkdest_first_toborro_secret_door_hutt_strongholds.mpn",
+    "type": "elevator",
+    "position": [39.871799469, -428.984802246],
+    "angle": 180.0,
+    "view": "map_toborros_palace_secret_passage",
+    "target_view": "outdoor",
+    "target_position": [41.7685012817, -432.309387207],
+    "display_name": "Hutt Strongholds"
+  },
+  {
+    "name": "return_wnkdest_imp_space_garage_landing_zone.mpn",
+    "type": "elevator",
+    "position": [-323.345489502, -15.502699852],
+    "angle": 180.0,
+    "view": "map_imp_space_garage",
+    "target_view": "outdoor",
+    "target_position": [-330.615600586, 34.0880012512],
+    "display_name": "Gravity Hook Seven"
+  },
+  {
+    "name": "return_to_gravity_hook_7_hidden.mpn",
+    "type": "maplink",
+    "position": [-330.698608398, 4.16050004959],
+    "angle": 180.0,
+    "view": "map_gravity_hook_7_docking_ring",
+    "target_view": "outdoor",
+    "target_position": [-339.518585205, 23.2273006439],
+    "display_name": "Gravity Hook Seven"
   }
 ]

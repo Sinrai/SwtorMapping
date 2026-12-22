@@ -1,960 +1,738 @@
 {
   "zone_name": "Dromund Kaas",
   "zone_slug": "dromund_kaas",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 2,
+  "link_zoom_threshold": 3,
   "world_map": "map_dromund_kaas_main",
   "maps": [
     {
       "name": "map_colossus",
       "image": "maps/map_colossus.png",
       "bounds": [
-        [
-          -9.184852600097656,
-          -156.40135192871094
-        ],
-        [
-          87.48635864257812,
-          -59.73014450073242
-        ]
+        [-9.184852600097656, -156.40135192871094],
+        [87.48635864257812, -59.73014450073242]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Unfinished Colossus"
     },
     {
       "name": "map_dark_temple",
       "image": "maps/map_dark_temple.png",
       "bounds": [
-        [
-          -203.99795532226562,
-          -114.30133056640625
-        ],
-        [
-          -59.461753845214844,
-          30.234882354736328
-        ]
+        [-203.99795532226562, -114.30133056640625],
+        [-59.461753845214844, 30.234882354736328]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Dark Temple Approach"
     },
     {
       "name": "map_dromund_kaas_main",
       "image": "maps/map_dromund_kaas_main.png",
       "bounds": [
-        [
-          -208.408203125,
-          -229.27162170410156
-        ],
-        [
-          122.82740020751953,
-          101.96397399902344
-        ]
+        [-208.408203125, -229.27162170410156],
+        [122.82740020751953, 101.96397399902344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Dromund Kaas"
     },
     {
       "name": "map_int_cargo_port_a3",
       "image": "maps/map_int_cargo_port_a3.png",
       "bounds": [
-        [
-          4.325710296630859,
-          -21.507509231567383
-        ],
-        [
-          18.909276962280273,
-          -6.923942565917969
-        ]
+        [4.325710296630859, -21.507509231567383],
+        [18.909276962280273, -6.923942565917969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cargo_port_a3",
+      "display_name": "Cargo Port A3"
     },
     {
       "name": "map_int_cargo_port_b7",
       "image": "maps/map_int_cargo_port_b7.png",
       "bounds": [
-        [
-          1.8598098754882812,
-          -18.56488800048828
-        ],
-        [
-          21.94035530090332,
-          1.5156574249267578
-        ]
+        [1.8598098754882812, -18.56488800048828],
+        [21.94035530090332, 1.5156574249267578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cargo_port_b7",
+      "display_name": "Cargo Port B7"
     },
     {
       "name": "map_int_citadel_center_chamber",
       "image": "maps/map_int_citadel_center_chamber.png",
       "bounds": [
-        [
-          -8.8868989944458,
-          79.3990478515625
-        ],
-        [
-          12.30085277557373,
-          100.5867919921875
-        ]
+        [-8.8868989944458, 79.3990478515625],
+        [12.30085277557373, 100.5867919921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_center_fl03",
+      "display_name": "Sith Sanctum Darth Thanaton's Meditation Chamber"
     },
     {
       "name": "map_int_citadel_center_fl01",
       "image": "maps/map_int_citadel_center_fl01.png",
       "bounds": [
-        [
-          -38.34253692626953,
-          80.61985778808594
-        ],
-        [
-          11.356825828552246,
-          130.31922912597656
-        ]
+        [-38.34253692626953, 80.61985778808594],
+        [11.356825828552246, 130.31922912597656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_center_fl01",
+      "display_name": "Sith Sanctum Darth Vengean's Compound"
     },
     {
       "name": "map_int_citadel_center_fl02",
       "image": "maps/map_int_citadel_center_fl02.png",
       "bounds": [
-        [
-          -23.90752601623535,
-          81.37898254394531
-        ],
-        [
-          -10.48902702331543,
-          94.7974853515625
-        ]
+        [-23.90752601623535, 81.37898254394531],
+        [-10.48902702331543, 94.7974853515625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_center_fl02",
+      "display_name": "Sith Sanctum Darth Thanaton's Private Library"
     },
     {
       "name": "map_int_citadel_center_fl03",
       "image": "maps/map_int_citadel_center_fl03.png",
       "bounds": [
-        [
-          -25.935142517089844,
-          60.939552307128906
-        ],
-        [
-          4.927203178405762,
-          91.8019027709961
-        ]
+        [-25.935142517089844, 60.939552307128906],
+        [4.927203178405762, 91.8019027709961]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_center_fl03",
+      "display_name": "Sith Sanctum"
     },
     {
       "name": "map_int_citadel_east_fl01",
       "image": "maps/map_int_citadel_east_fl01.png",
       "bounds": [
-        [
-          6.066249847412109,
-          75.49007415771484
-        ],
-        [
-          24.907350540161133,
-          94.33116912841797
-        ]
+        [6.066249847412109, 75.49007415771484],
+        [24.907350540161133, 94.33116912841797]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_east_fl01",
+      "display_name": "Imperial Intelligence Headquarters Intelligence Archives"
     },
     {
       "name": "map_int_citadel_east_fl02",
       "image": "maps/map_int_citadel_east_fl02.png",
       "bounds": [
-        [
-          -4.151777267456055,
-          61.022308349609375
-        ],
-        [
-          23.526594161987305,
-          88.70068359375
-        ]
+        [-4.151777267456055, 61.022308349609375],
+        [23.526594161987305, 88.70068359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_east_fl02",
+      "display_name": "Imperial Intelligence Headquarters"
     },
     {
       "name": "map_int_citadel_east_secure_holo",
       "image": "maps/map_int_citadel_east_secure_holo.png",
       "bounds": [
-        [
-          14.999271392822266,
-          77.98809814453125
-        ],
-        [
-          21.04299545288086,
-          84.03182983398438
-        ]
+        [14.999271392822266, 77.98809814453125],
+        [21.04299545288086, 84.03182983398438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_east_fl02",
+      "display_name": "Imperial Intelligence Headquarters Secure Holo Room"
     },
     {
       "name": "map_int_citadel_west_fl01",
       "image": "maps/map_int_citadel_west_fl01.png",
       "bounds": [
-        [
-          -46.21546936035156,
-          60.92652130126953
-        ],
-        [
-          -18.663742065429688,
-          88.4782485961914
-        ]
+        [-46.21546936035156, 60.92652130126953],
+        [-18.663742065429688, 88.4782485961914]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_west_fl01",
+      "display_name": "Mandalorian Enclave"
     },
     {
       "name": "map_int_citadel_west_fl02",
       "image": "maps/map_int_citadel_west_fl02.png",
       "bounds": [
-        [
-          -37.107887268066406,
-          66.81745910644531
-        ],
-        [
-          -31.53351593017578,
-          72.39183044433594
-        ]
+        [-37.107887268066406, 66.81745910644531],
+        [-31.53351593017578, 72.39183044433594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_citadel_west_fl02",
+      "display_name": "Mandalorian Enclave Level 2"
     },
     {
       "name": "map_int_colossus_reliquary",
       "image": "maps/map_int_colossus_reliquary.png",
       "bounds": [
-        [
-          39.77583312988281,
-          -165.85948181152344
-        ],
-        [
-          70.2347183227539,
-          -135.4005889892578
-        ]
+        [39.77583312988281, -165.85948181152344],
+        [70.2347183227539, -135.4005889892578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_colossus_tunnel",
+      "display_name": "Darth Skotia's Bunker"
     },
     {
       "name": "map_int_colossus_tunnel",
       "image": "maps/map_int_colossus_tunnel.png",
       "bounds": [
-        [
-          53.6895751953125,
-          -137.48834228515625
-        ],
-        [
-          71.13185119628906,
-          -120.04607391357422
-        ]
+        [53.6895751953125, -137.48834228515625],
+        [71.13185119628906, -120.04607391357422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_colossus_tunnel",
+      "display_name": "Colossus Construction Access Tunnel"
     },
     {
       "name": "map_int_cybernetic_lab",
       "image": "maps/map_int_cybernetic_lab.png",
       "bounds": [
-        [
-          -56.4939079284668,
-          -160.9234619140625
-        ],
-        [
-          -51.4394645690918,
-          -155.8690185546875
-        ]
+        [-56.4939079284668, -160.9234619140625],
+        [-51.4394645690918, -155.8690185546875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cybernetic_lab",
+      "display_name": "Lord Grathan's Estate Cybernetics Lab"
     },
     {
       "name": "map_int_dark_temple_matrix_room",
       "image": "maps/map_int_dark_temple_matrix_room.png",
       "bounds": [
-        [
-          -199.32752990722656,
-          -63.63254165649414
-        ],
-        [
-          -178.8611602783203,
-          -43.16617202758789
-        ]
+        [-199.32752990722656, -63.63254165649414],
+        [-178.8611602783203, -43.16617202758789]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_dark_temple_matrix_room",
+      "display_name": "Ancient Assembly Chamber"
     },
     {
       "name": "map_int_darktemple_basement",
       "image": "maps/map_int_darktemple_basement.png",
       "bounds": [
-        [
-          -204.26278686523438,
-          10.850887298583984
-        ],
-        [
-          -187.67263793945312,
-          27.441020965576172
-        ]
+        [-204.26278686523438, 10.850887298583984],
+        [-187.67263793945312, 27.441020965576172]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_darktemple_basement",
+      "display_name": "Dark Temple Access Tunnels"
     },
     {
       "name": "map_int_darktemple_chamber_inquisitor",
       "image": "maps/map_int_darktemple_chamber_inquisitor.png",
       "bounds": [
-        [
-          -199.8016815185547,
-          34.30347442626953
-        ],
-        [
-          -178.98411560058594,
-          55.12104034423828
-        ]
+        [-199.8016815185547, 34.30347442626953],
+        [-178.98411560058594, 55.12104034423828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_darktemple_chamber_inquisitor",
+      "display_name": "Dark Temple Inner Chamber"
     },
     {
       "name": "map_int_darktemple_chamber_world",
       "image": "maps/map_int_darktemple_chamber_world.png",
       "bounds": [
-        [
-          -178.20394897460938,
-          10.585714340209961
-        ],
-        [
-          -159.49322509765625,
-          29.296438217163086
-        ]
+        [-178.20394897460938, 10.585714340209961],
+        [-159.49322509765625, 29.296438217163086]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_darktemple_chamber_world",
+      "display_name": "Dark Temple The Unquiet Chamber"
     },
     {
       "name": "map_int_darktemple_fl01",
       "image": "maps/map_int_darktemple_fl01.png",
       "bounds": [
-        [
-          -216.74069213867188,
-          -20.665573120117188
-        ],
-        [
-          -158.63140869140625,
-          37.44371032714844
-        ]
+        [-216.74069213867188, -20.665573120117188],
+        [-158.63140869140625, 37.44371032714844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_darktemple_fl01",
+      "display_name": "Dark Temple"
     },
     {
       "name": "map_int_darktemple_fl02",
       "image": "maps/map_int_darktemple_fl02.png",
       "bounds": [
-        [
-          -203.0479278564453,
-          -3.809964179992676
-        ],
-        [
-          -164.90943908691406,
-          34.32852554321289
-        ]
+        [-203.0479278564453, -3.809964179992676],
+        [-164.90943908691406, 34.32852554321289]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_darktemple_fl02",
+      "display_name": "Dark Temple Mezzanine"
     },
     {
       "name": "map_int_darktemple_reliquary_heroic",
       "image": "maps/map_int_darktemple_reliquary_heroic.png",
       "bounds": [
-        [
-          -210.98770141601562,
-          12.529912948608398
-        ],
-        [
-          -196.62765502929688,
-          26.88995933532715
-        ]
+        [-210.98770141601562, 12.529912948608398],
+        [-196.62765502929688, 26.88995933532715]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_darktemple_reliquary_heroic",
+      "display_name": "Dark Temple Reliquary"
     },
     {
       "name": "map_int_field_base",
       "image": "maps/map_int_field_base.png",
       "bounds": [
-        [
-          -88.44322967529297,
-          -35.34391403198242
-        ],
-        [
-          -82.7999496459961,
-          -29.700641632080078
-        ]
+        [-88.44322967529297, -35.34391403198242],
+        [-82.7999496459961, -29.700641632080078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_field_base",
+      "display_name": "Field Base"
     },
     {
       "name": "map_int_grathan_estate_level_1",
       "image": "maps/map_int_grathan_estate_level_1.png",
       "bounds": [
-        [
-          -77.21956634521484,
-          -168.56661987304688
-        ],
-        [
-          -68.51190948486328,
-          -159.85897827148438
-        ]
+        [-77.21956634521484, -168.56661987304688],
+        [-68.51190948486328, -159.85897827148438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_grathan_estate_level_1",
+      "display_name": "Lord Grathan's Estate Central Compound"
     },
     {
       "name": "map_int_grathan_estate_level_2",
       "image": "maps/map_int_grathan_estate_level_2.png",
       "bounds": [
-        [
-          -76.58849334716797,
-          -187.13143920898438
-        ],
-        [
-          -38.951560974121094,
-          -149.4945068359375
-        ]
+        [-76.58849334716797, -187.13143920898438],
+        [-38.951560974121094, -149.4945068359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_grathan_estate_level_1",
+      "display_name": "Lord Grathan's Estate Central Compound Level 2"
     },
     {
       "name": "map_int_grathan_warehouse_level_1",
       "image": "maps/map_int_grathan_warehouse_level_1.png",
       "bounds": [
-        [
-          -65.7975082397461,
-          -153.09222412109375
-        ],
-        [
-          -54.479637145996094,
-          -141.77435302734375
-        ]
+        [-65.7975082397461, -153.09222412109375],
+        [-54.479637145996094, -141.77435302734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_grathan_warehouse_level_1",
+      "display_name": "Lord Grathan's Estate Warehouse"
     },
     {
       "name": "map_int_grathan_warehouse_level_2",
       "image": "maps/map_int_grathan_warehouse_level_2.png",
       "bounds": [
-        [
-          -67.19212341308594,
-          -151.09274291992188
-        ],
-        [
-          -59.57289123535156,
-          -143.4735107421875
-        ]
+        [-67.19212341308594, -151.09274291992188],
+        [-59.57289123535156, -143.4735107421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_grathan_warehouse_level_2",
+      "display_name": "Lord Grathan's Estate Warehouse Offices"
     },
     {
       "name": "map_int_jungletomb",
       "image": "maps/map_int_jungletomb.png",
       "bounds": [
-        [
-          -154.6785125732422,
-          -6.426109313964844
-        ],
-        [
-          -133.42897033691406,
-          14.823419570922852
-        ]
+        [-154.6785125732422, -6.426109313964844],
+        [-133.42897033691406, 14.823419570922852]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jungletomb",
+      "display_name": "Tomb of Darth Andru"
     },
     {
       "name": "map_int_jungletunnel",
       "image": "maps/map_int_jungletunnel.png",
       "bounds": [
-        [
-          -130.04623413085938,
-          -66.84444427490234
-        ],
-        [
-          -108.5308837890625,
-          -45.32909393310547
-        ]
+        [-130.04623413085938, -66.84444427490234],
+        [-108.5308837890625, -45.32909393310547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jungletunnel",
+      "display_name": "Dark Temple Tunnel"
     },
     {
       "name": "map_int_jurgoranmaw_cave",
       "image": "maps/map_int_jurgoranmaw_cave.png",
       "bounds": [
-        [
-          6.484548568725586,
-          -50.06330108642578
-        ],
-        [
-          27.635210037231445,
-          -28.91263771057129
-        ]
+        [6.484548568725586, -50.06330108642578],
+        [27.635210037231445, -28.91263771057129]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jurgoranmaw_cave",
+      "display_name": "Jurgoran Maw"
     },
     {
       "name": "map_int_kaas_interior01",
       "image": "maps/map_int_kaas_interior01.png",
       "bounds": [
-        [
-          -46.98674774169922,
-          -21.24717903137207
-        ],
-        [
-          -40.663307189941406,
-          -14.923742294311523
-        ]
+        [-46.98674774169922, -21.24717903137207],
+        [-40.663307189941406, -14.923742294311523]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaas_interior01",
+      "display_name": "Admiral Fraabaal's Office"
     },
     {
       "name": "map_int_kaas_interior02",
       "image": "maps/map_int_kaas_interior02.png",
       "bounds": [
-        [
-          -45.94915771484375,
-          -15.645772933959961
-        ],
-        [
-          -41.76038360595703,
-          -11.456998825073242
-        ]
+        [-45.94915771484375, -15.645772933959961],
+        [-41.76038360595703, -11.456998825073242]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaas_interior02",
+      "display_name": "Administration Office"
     },
     {
       "name": "map_int_kaas_interior03_fl01",
       "image": "maps/map_int_kaas_interior03_fl01.png",
       "bounds": [
-        [
-          -40.100120544433594,
-          -4.4226555824279785
-        ],
-        [
-          -23.280014038085938,
-          12.397451400756836
-        ]
+        [-40.100120544433594, -4.4226555824279785],
+        [-23.280014038085938, 12.397451400756836]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaas_interior03_fl01",
+      "display_name": "Nexus Room Cantina"
     },
     {
       "name": "map_int_kaas_interior03_fl02",
       "image": "maps/map_int_kaas_interior03_fl02.png",
       "bounds": [
-        [
-          -35.60482406616211,
-          -3.763624906539917
-        ],
-        [
-          -26.087100982666016,
-          5.7540998458862305
-        ]
+        [-35.60482406616211, -3.763624906539917],
+        [-26.087100982666016, 5.7540998458862305]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_kaas_interior03_fl02",
+      "display_name": "Nexus Room Cantina Level 2"
     },
     {
       "name": "map_int_manufacturing_plant_level_1",
       "image": "maps/map_int_manufacturing_plant_level_1.png",
       "bounds": [
-        [
-          -43.29767608642578,
-          -168.55862426757812
-        ],
-        [
-          -37.31853485107422,
-          -162.57949829101562
-        ]
+        [-43.29767608642578, -168.55862426757812],
+        [-37.31853485107422, -162.57949829101562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_manufacturing_plant_level_1",
+      "display_name": "Lord Grathan's Estate Manufacturing Plant"
     },
     {
       "name": "map_int_manufacturing_plant_level_2",
       "image": "maps/map_int_manufacturing_plant_level_2.png",
       "bounds": [
-        [
-          -39.64234161376953,
-          -167.67526245117188
-        ],
-        [
-          -35.935081481933594,
-          -163.96798706054688
-        ]
+        [-39.64234161376953, -167.67526245117188],
+        [-35.935081481933594, -163.96798706054688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_manufacturing_plant_level_2",
+      "display_name": "Lord Grathan's Estate Manufacturing Plant Level 2"
     },
     {
       "name": "map_int_revanite_shrine",
       "image": "maps/map_int_revanite_shrine.png",
       "bounds": [
-        [
-          -115.96546936035156,
-          -158.29908752441406
-        ],
-        [
-          -95.79960632324219,
-          -138.1332244873047
-        ]
+        [-115.96546936035156, -158.29908752441406],
+        [-95.79960632324219, -138.1332244873047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_revanite_shrine",
+      "display_name": "Revanite Shrine"
     },
     {
       "name": "map_int_shadow_cave",
       "image": "maps/map_int_shadow_cave.png",
       "bounds": [
-        [
-          10.488327026367188,
-          -142.7344207763672
-        ],
-        [
-          31.01427459716797,
-          -122.20848083496094
-        ]
+        [10.488327026367188, -142.7344207763672],
+        [31.01427459716797, -122.20848083496094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_shadow_cave",
+      "display_name": "Cave of Shadows"
     },
     {
       "name": "map_int_shroud_lieutenant_hideout",
       "image": "maps/map_int_shroud_lieutenant_hideout.png",
       "bounds": [
-        [
-          32.280548095703125,
-          -175.96502685546875
-        ],
-        [
-          52.925689697265625,
-          -155.31988525390625
-        ]
+        [32.280548095703125, -175.96502685546875],
+        [52.925689697265625, -155.31988525390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_shroud_lieutenant_hideout",
+      "display_name": "Forgotten Temple"
     },
     {
       "name": "map_int_slave_leader_bunker",
       "image": "maps/map_int_slave_leader_bunker.png",
       "bounds": [
-        [
-          73.83480072021484,
-          -106.86675262451172
-        ],
-        [
-          80.9811019897461,
-          -99.72045135498047
-        ]
+        [73.83480072021484, -106.86675262451172],
+        [80.9811019897461, -99.72045135498047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_slave_leader_bunker",
+      "display_name": "Slave Leader Bunker"
     },
     {
       "name": "map_int_the_emperors_gate",
       "image": "maps/map_int_the_emperors_gate.png",
       "bounds": [
-        [
-          -2.1093997955322266,
-          -216.92864990234375
-        ],
-        [
-          38.85173797607422,
-          -175.967529296875
-        ]
+        [-2.1093997955322266, -216.92864990234375],
+        [38.85173797607422, -175.967529296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_the_emperors_gate",
+      "display_name": "Lair of the Ghost"
     },
     {
       "name": "map_int_weapons_research_facility",
       "image": "maps/map_int_weapons_research_facility.png",
       "bounds": [
-        [
-          -34.69094467163086,
-          -159.60189819335938
-        ],
-        [
-          -29.173038482666016,
-          -154.083984375
-        ]
+        [-34.69094467163086, -159.60189819335938],
+        [-29.173038482666016, -154.083984375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_weapons_research_facility",
+      "display_name": "Lord Grathan's Estate Weapons Research Facility"
     },
     {
       "name": "map_kaas_city",
       "image": "maps/map_kaas_city.png",
       "bounds": [
-        [
-          -59.395450592041016,
-          -43.26900100708008
-        ],
-        [
-          11.886051177978516,
-          28.012500762939453
-        ]
+        [-59.395450592041016, -43.26900100708008],
+        [11.886051177978516, 28.012500762939453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Kaas City"
     },
     {
       "name": "map_kaas_city_citadel_exterior",
       "image": "maps/map_kaas_city_citadel_exterior.png",
       "bounds": [
-        [
-          -40.00550079345703,
-          26.251049041748047
-        ],
-        [
-          16.927200317382812,
-          83.18374633789062
-        ]
+        [-40.00550079345703, 26.251049041748047],
+        [16.927200317382812, 83.18374633789062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Imperial Citadel"
     },
     {
       "name": "map_kaas_city_flightpath",
       "image": "maps/map_kaas_city_flightpath.png",
       "bounds": [
-        [
-          -40.85365295410156,
-          4.7146453857421875
-        ],
-        [
-          19.313453674316406,
-          64.88175201416016
-        ]
+        [-40.85365295410156, 4.7146453857421875],
+        [19.313453674316406, 64.88175201416016]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Citadel Approach"
     },
     {
       "name": "map_spaceport_bounty_hunter_hangar",
       "image": "maps/map_spaceport_bounty_hunter_hangar.png",
       "bounds": [
-        [
-          68.75639343261719,
-          -63.7132453918457
-        ],
-        [
-          97.37303161621094,
-          -35.096614837646484
-        ]
+        [68.75639343261719, -63.7132453918457],
+        [97.37303161621094, -35.096614837646484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_bounty_hunter_hangar",
+      "display_name": "Dromund Kaas Spaceport Bounty Hunter Hangar"
     },
     {
       "name": "map_spaceport_hangar_01_level_1",
       "image": "maps/map_spaceport_hangar_01_level_1.png",
       "bounds": [
-        [
-          79.21727752685547,
-          -74.43834686279297
-        ],
-        [
-          108.02008819580078,
-          -45.635536193847656
-        ]
+        [79.21727752685547, -74.43834686279297],
+        [108.02008819580078, -45.635536193847656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Dromund Kaas Spaceport Docking Bay B-04"
     },
     {
       "name": "map_spaceport_hangar_01_level_2",
       "image": "maps/map_spaceport_hangar_01_level_2.png",
       "bounds": [
-        [
-          79.28054809570312,
-          -74.34075927734375
-        ],
-        [
-          107.95941162109375,
-          -45.661895751953125
-        ]
+        [79.28054809570312, -74.34075927734375],
+        [107.95941162109375, -45.661895751953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_hangar_01_level_2",
+      "display_name": "Dromund Kaas Spaceport Docking Bay D-61"
     },
     {
       "name": "map_spaceport_hangar_03_level_2",
       "image": "maps/map_spaceport_hangar_03_level_2.png",
       "bounds": [
-        [
-          79.2145767211914,
-          -22.729928970336914
-        ],
-        [
-          107.82308197021484,
-          5.878580093383789
-        ]
+        [79.2145767211914, -22.729928970336914],
+        [107.82308197021484, 5.878580093383789]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Dromund Kaas Spaceport Docking Bay O-17"
     },
     {
       "name": "map_spaceport_imperial_agent_hangar",
       "image": "maps/map_spaceport_imperial_agent_hangar.png",
       "bounds": [
-        [
-          68.77043151855469,
-          -63.703128814697266
-        ],
-        [
-          97.36207580566406,
-          -35.11147689819336
-        ]
+        [68.77043151855469, -63.703128814697266],
+        [97.36207580566406, -35.11147689819336]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Dromund Kaas Spaceport Imperial Agent Hangar"
     },
     {
       "name": "map_spaceport_main_level_1",
       "image": "maps/map_spaceport_main_level_1.png",
       "bounds": [
-        [
-          84.37106323242188,
-          -46.99162292480469
-        ],
-        [
-          109.89773559570312,
-          -21.46495246887207
-        ]
+        [84.37106323242188, -46.99162292480469],
+        [109.89773559570312, -21.46495246887207]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Dromund Kaas Spaceport"
     },
     {
       "name": "map_spaceport_main_level_2",
       "image": "maps/map_spaceport_main_level_2.png",
       "bounds": [
-        [
-          96.22193908691406,
-          -37.85456466674805
-        ],
-        [
-          103.69386291503906,
-          -30.382633209228516
-        ]
+        [96.22193908691406, -37.85456466674805],
+        [103.69386291503906, -30.382633209228516]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_2",
+      "display_name": "Dromund Kaas Spaceport Observation"
     },
     {
       "name": "map_spaceport_sith_inquisitor_hangar",
       "image": "maps/map_spaceport_sith_inquisitor_hangar.png",
       "bounds": [
-        [
-          68.7973403930664,
-          -33.258338928222656
-        ],
-        [
-          97.3198013305664,
-          -4.735879898071289
-        ]
+        [68.7973403930664, -33.258338928222656],
+        [97.3198013305664, -4.735879898071289]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_sith_inquisitor_hangar",
+      "display_name": "Dromund Kaas Spaceport Sith Inquisitor Hangar"
     },
     {
       "name": "map_spaceport_sith_warrior_hangar",
       "image": "maps/map_spaceport_sith_warrior_hangar.png",
       "bounds": [
-        [
-          68.78038024902344,
-          -33.080867767333984
-        ],
-        [
-          97.32795715332031,
-          -4.533283233642578
-        ]
+        [68.78038024902344, -33.080867767333984],
+        [97.32795715332031, -4.533283233642578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Dromund Kaas Spaceport Sith Warrior Hangar"
     }
-  ]
+  ],
+  "default_zoom": 1
 }

@@ -1,0 +1,426 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "kaeden_ta_kor",
+          "name": "Kaeden Ta'kor",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            3467,
+            -3547
+          ]
+        },
+        {
+          "id": "kallik_kan",
+          "name": "Kallik Kan",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3723,
+            -3285
+          ]
+        },
+        {
+          "id": "exchange_tech_monster",
+          "name": "Exchange Tech-Monster",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2441,
+            2869
+          ]
+        },
+        {
+          "id": "kaemon_zahor",
+          "name": "Kaemon Zahor",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3603,
+            -1909
+          ]
+        },
+        {
+          "id": "varus_logan",
+          "name": "Varus Logan",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1553,
+            2483
+          ]
+        },
+        {
+          "id": "berserk_hutt_b0_2s_battle_droid",
+          "name": "Berserk Hutt B0-2S Battle Droid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1629,
+            3386
+          ]
+        },
+        {
+          "id": "karo_dunder",
+          "name": "Karo Dunder",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2278,
+            2663
+          ]
+        },
+        {
+          "id": "kallakar_the_savage",
+          "name": "Kallakar the Savage",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2431,
+            -1636
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "gundark",
+          "name": "Gundark",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "vrblther",
+          "name": "Vrblther",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "the_spice_business",
+          "name": "The Spice Business",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            3233,
+            -3372
+          ]
+        },
+        {
+          "id": "data_slicing",
+          "name": "Data Slicing",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3675,
+            -1346
+          ]
+        },
+        {
+          "id": "slave_trading_on_nar_shaddaa",
+          "name": "Slave Trading on Nar Shaddaa",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1255,
+            -2779
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_gaming_floor_visited_star_cluster_casino",
+          "name": "Gaming Floor Visited",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            387,
+            -1238
+          ]
+        },
+        {
+          "id": "classic_imperial_holowon_overseer_found_network_security",
+          "name": "Holowon Overseer Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            2492,
+            3408
+          ]
+        },
+        {
+          "id": "classic_republic_high_roller_lounge_visited_club_vertica",
+          "name": "High Roller Lounge Visited",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            642,
+            -1246
+          ]
+        },
+        {
+          "id": "classic_republic_bruan_located_imp_intelligence_gadget_warehouse",
+          "name": "Bruan Located",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            -1653,
+            2833
+          ]
+        },
+        {
+          "id": "expert_imperial_exchange_tech_monster",
+          "name": "Exchange Tech-Monster",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2441,
+            2869
+          ]
+        },
+        {
+          "id": "expert_imperial_kaemon_zahor",
+          "name": "Kaemon Zahor",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -3603,
+            -1909
+          ]
+        },
+        {
+          "id": "expert_imperial_varus_logan",
+          "name": "Varus Logan",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1553,
+            2483
+          ]
+        },
+        {
+          "id": "expert_imperial_karo_dunder",
+          "name": "Karo Dunder",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2278,
+            2663
+          ]
+        },
+        {
+          "id": "expert_imperial_berserk_hutt_b0_2s_battle_droid",
+          "name": "Berserk Hutt B0-2S Battle Droid",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1629,
+            3386
+          ]
+        },
+        {
+          "id": "expert_republic_berserk_hutt_b0_2s_battle_droid",
+          "name": "Berserk Hutt B0-2S Battle Droid",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1629,
+            3386
+          ]
+        },
+        {
+          "id": "expert_imperial_shaclaw_lab_overseer_found",
+          "name": "Shaclaw Lab Overseer Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1630,
+            3081
+          ]
+        },
+        {
+          "id": "expert_imperial_overlook_discovered",
+          "name": "Overlook Discovered",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_republic_kallik_kan",
+          "name": "Kallik Kan",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -3723,
+            -3285
+          ]
+        },
+        {
+          "id": "expert_republic_kaeden_ta_kor",
+          "name": "Kaeden Ta'kor",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            3467,
+            -3547
+          ]
+        },
+        {
+          "id": "expert_republic_kallakar_the_savage",
+          "name": "Kallakar the Savage",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2431,
+            -1636
+          ]
+        },
+        {
+          "id": "expert_republic_security_room_breached",
+          "name": "Security Room Breached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1107,
+            -819
+          ]
+        },
+        {
+          "id": "expert_republic_prison_databank_located",
+          "name": "Prison Databank Located",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1758,
+            3800
+          ]
+        }
+      ]
+    }
+  ]
+}

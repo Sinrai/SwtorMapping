@@ -4,1219 +4,1350 @@
     "type": "maplink",
     "position": [-51.023601532, 127.64389801],
     "angle": -89.874298,
-    "level": 0
+    "view": "map_int_hub1_district7",
+    "target_view": "outdoor",
+    "target_position": [-51.7561988831, 127.69039917],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_chemworks.mpn",
     "type": "maplink",
     "position": [-77.9850006104, 135.81829834],
     "angle": -89.965401,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_chemworks",
+    "target_position": [-78.5, 135.839797974],
+    "display_name": "ChemWorks Factory"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [-78.5, 135.839797974],
     "angle": 90.501198,
-    "level": 0
+    "view": "map_int_hub3_chemworks",
+    "target_view": "outdoor",
+    "target_position": [-77.9850006104, 135.81829834],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_rasaaran_storage.mpn",
     "type": "maplink",
     "position": [-76.8592987061, 119.457801819],
     "angle": -90.997299,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_rasaaran_storage",
+    "target_position": [-77.4781036377, 119.476097107],
+    "display_name": "Abandoned Pirate Cave"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [-77.4781036377, 119.476097107],
     "angle": 89.902397,
-    "level": 0
+    "view": "map_int_hub3_rasaaran_storage",
+    "target_view": "outdoor",
+    "target_position": [-76.8592987061, 119.457801819],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_draay_house_level_1.mpn",
     "type": "maplink",
     "position": [-76.8387985229, 80.0308990479],
     "angle": 121.375,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_draay_house_floor1",
+    "target_position": [-76.5458984375, 80.2434997559],
+    "display_name": "Bomber Command Center"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [-76.5458984375, 80.2434997559],
     "angle": -51.109299,
-    "level": 0
+    "view": "map_int_hub3_draay_house_floor1",
+    "target_view": "outdoor",
+    "target_position": [-76.8387985229, 80.0308990479],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_draay_house_level_2.mpn",
     "type": "maplink",
     "position": [-74.8677978516, 80.6388015747],
     "angle": 125.264,
-    "level": 0
+    "view": "map_int_hub3_draay_house_floor1",
+    "target_view": "map_int_hub3_draay_house_floor2",
+    "target_position": [-74.6128005981, 80.8301010132],
+    "display_name": "Bomber Command Center Level 2"
   },
   {
     "name": "to_draay_house_level_1.mpn",
     "type": "maplink",
     "position": [-74.6128005981, 80.8301010132],
     "angle": -55.907299,
-    "level": 0
-  },
-  {
-    "name": "to_rasaaran_storage_subfloor.mpn",
-    "type": "maplink",
-    "position": [-75.1717987061, 138.211502075],
-    "angle": -179.904999,
-    "level": 0
-  },
-  {
-    "name": "to_rasaaran_storage.mpn",
-    "type": "maplink",
-    "position": [-75.1644973755, 138.437301636],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub3_draay_house_floor2",
+    "target_view": "map_int_hub3_draay_house_floor1",
+    "target_position": [-74.8677978516, 80.6388015747],
+    "display_name": "Bomber Command Center"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [-53.2477989197, 143.892501831],
     "angle": 0.092135,
-    "level": 0
+    "view": "map_int_hub1_lovodl_outpost",
+    "target_view": "outdoor",
+    "target_position": [-53.2919998169, 143.050201416],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_transport_station_5.mpn",
     "type": "maplink",
     "position": [39.0381011963, 0.227500006557],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [39.0462989807, -0.209299996495],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [39.0462989807, -0.209299996495],
     "angle": -177.164001,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "outdoor",
+    "target_position": [39.0381011963, 0.227500006557],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_transport_station_5.mpn",
     "type": "maplink",
     "position": [49.3577003479, -6.78529977798],
     "angle": 178.343994,
-    "level": 0
+    "view": "map_int_hub4_super_reactor",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [49.314201355, -6.96929979324],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_super_reactor.mpn",
     "type": "maplink",
     "position": [49.314201355, -6.96929979324],
     "angle": 178.526001,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_super_reactor",
+    "target_position": [49.3577003479, -6.78529977798],
+    "display_name": "Transport Station 5 Reactor Core"
   },
   {
     "name": "to_transport_station_5.mpn",
     "type": "maplink",
     "position": [65.0330963135, -14.2403001785],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_tarisian_archive",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [66.1283035278, -14.2968997955],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_tarisian_archive.mpn",
     "type": "maplink",
     "position": [66.1283035278, -14.2968997955],
     "angle": -90.964401,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_tarisian_archive",
+    "target_position": [65.0330963135, -14.2403001785],
+    "display_name": "Transport Station 5 Tarisian Archive"
   },
   {
     "name": "to_the_vault.mpn",
     "type": "maplink",
     "position": [77.2180023193, -20.0869998932],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_the_vault",
+    "target_position": [77.2342987061, -20.4419994354],
+    "display_name": "Transport Station 5 Zone Zero"
   },
   {
     "name": "to_transport_station_5.mpn",
     "type": "maplink",
     "position": [77.2342987061, -20.4419994354],
     "angle": 179.059006,
-    "level": 0
+    "view": "map_int_hub4_the_vault",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [77.2180023193, -20.0869998932],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_imperial_intelligence_outpost.mpn",
     "type": "maplink",
     "position": [65.7328033447, -37.426399231],
     "angle": -88.174301,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_imperial_intelligence_outpost",
+    "target_position": [65.358001709, -37.413898468],
+    "display_name": "Transport Station 5 Imperial Intelligence Outpost"
   },
   {
     "name": "to_transport_station_5.mpn",
     "type": "maplink",
     "position": [65.358001709, -37.413898468],
     "angle": 89.085503,
-    "level": 0
-  },
-  {
-    "name": "to_needles_field_lab.mpn",
-    "type": "maplink",
-    "position": [123.842201233, -49.2022018433],
-    "angle": 89.932198,
-    "level": 0
-  },
-  {
-    "name": "to_transport_station_5.mpn",
-    "type": "maplink",
-    "position": [124.470901489, -49.1823997498],
-    "angle": -90.3909,
-    "level": 0
-  },
-  {
-    "name": "to_hub3.mpn",
-    "type": "maplink",
-    "position": [-79.2099990845, 17.6917991638],
-    "angle": -89.815697,
-    "level": 0
-  },
-  {
-    "name": "to_aurek_house_level_2.mpn",
-    "type": "maplink",
-    "position": [-77.5430984497, 17.0566997528],
-    "angle": 88.779198,
-    "level": 0
-  },
-  {
-    "name": "to_aurek_house_level_1.mpn",
-    "type": "maplink",
-    "position": [-77.2713012695, 17.076499939],
-    "angle": -89.614098,
-    "level": 0
+    "view": "map_int_hub4_imperial_intelligence_outpost",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [65.7328033447, -37.426399231],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-44.4662017822, -35.1178016663],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_dynamet",
+    "target_view": "outdoor",
+    "target_position": [-44.4687995911, -35.3483009338],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_ruins_of_dynamet.mpn",
     "type": "maplink",
     "position": [-44.4687995911, -35.3483009338],
     "angle": -178.516998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_dynamet",
+    "target_position": [-44.4662017822, -35.1178016663],
+    "display_name": "Dynamet General Hospital Research Level"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-36.6011009216, -64.3143005371],
     "angle": 88.5895,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01",
+    "target_view": "outdoor",
+    "target_position": [-35.103099823, -64.5045013428],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_tarisian_rise_lvl1.mpn",
     "type": "maplink",
     "position": [-35.103099823, -64.5045013428],
     "angle": -90.002602,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_tarisianrise_level_01",
+    "target_position": [-36.6011009216, -64.3143005371],
+    "display_name": "New Tarisian Dawn"
   },
   {
     "name": "to_tarisian_rise_lvl1.mpn",
     "type": "maplink",
     "position": [-31.6650009155, -90.7860031128],
     "angle": 179.738007,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_view": "map_int_hub2_tarisianrise_level_01",
+    "target_position": [-31.6443004608, -90.2783966064],
+    "display_name": "New Tarisian Dawn"
   },
   {
     "name": "to_tarisian_rise_subfloor.mpn",
     "type": "maplink",
     "position": [-31.6443004608, -90.2783966064],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01",
+    "target_view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_position": [-31.6650009155, -90.7860031128],
+    "display_name": "New Tarisian Dawn Foundation"
   },
   {
     "name": "to_tarisian_rise_subfloor.mpn",
     "type": "maplink",
     "position": [-25.8208007813, -98.7882995605],
     "angle": 90.709503,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01",
+    "target_view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_position": [-25.3267993927, -98.7960968018],
+    "display_name": "New Tarisian Dawn Foundation"
   },
   {
     "name": "to_tarisian_rise_lvl1.mpn",
     "type": "maplink",
     "position": [-25.3267993927, -98.7960968018],
     "angle": -89.355301,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_view": "map_int_hub2_tarisianrise_level_01",
+    "target_position": [-25.8208007813, -98.7882995605],
+    "display_name": "New Tarisian Dawn"
   },
   {
     "name": "to_tarisian_rise_lvl1.mpn",
     "type": "maplink",
     "position": [-17.0116004944, -91.070602417],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_view": "map_int_hub2_tarisianrise_level_01",
+    "target_position": [-17.0202007294, -91.574798584],
+    "display_name": "New Tarisian Dawn"
   },
   {
     "name": "to_tarisian_rise_subfloor.mpn",
     "type": "maplink",
     "position": [-17.0202007294, -91.574798584],
     "angle": -179.203995,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01",
+    "target_view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_position": [-17.0116004944, -91.070602417],
+    "display_name": "New Tarisian Dawn Foundation"
   },
   {
     "name": "to_tarisian_rise_subfloor.mpn",
     "type": "maplink",
     "position": [-23.849199295, -81.3740997314],
     "angle": -90.496803,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01",
+    "target_view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_position": [-24.2462005615, -81.3538970947],
+    "display_name": "New Tarisian Dawn Foundation"
   },
   {
     "name": "to_tarisian_rise_lvl1.mpn",
     "type": "maplink",
     "position": [-24.2462005615, -81.3538970947],
     "angle": 90.790703,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01_subfloor",
+    "target_view": "map_int_hub2_tarisianrise_level_01",
+    "target_position": [-23.849199295, -81.3740997314],
+    "display_name": "New Tarisian Dawn"
   },
   {
     "name": "to_tarisian_rise_lvl2.mpn",
     "type": "maplink",
     "position": [-18.0883998871, -81.7983016968],
     "angle": 90.811401,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_01",
+    "target_view": "map_int_hub2_tarisianrise_level_02",
+    "target_position": [-16.9004993439, -81.8497009277],
+    "display_name": "New Tarisian Dawn Level 2"
   },
   {
     "name": "to_tarisian_rise_lvl1.mpn",
     "type": "maplink",
     "position": [-16.9004993439, -81.8497009277],
     "angle": -89.749001,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_02",
+    "target_view": "map_int_hub2_tarisianrise_level_01",
+    "target_position": [-18.0883998871, -81.7983016968],
+    "display_name": "New Tarisian Dawn"
   },
   {
     "name": "to_tarisian_rise_lvl2.mpn",
     "type": "maplink",
     "position": [-16.2000007629, -89.8000030518],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_03",
+    "target_view": "map_int_hub2_tarisianrise_level_02",
+    "target_position": [-16.2000007629, -90.0999984741],
+    "display_name": "New Tarisian Dawn Level 2"
   },
   {
     "name": "to_tarisian_rise_lvl3.mpn",
     "type": "maplink",
     "position": [-16.2000007629, -90.0999984741],
     "angle": -179.580994,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_02",
+    "target_view": "map_int_hub2_tarisianrise_level_03",
+    "target_position": [-16.2000007629, -89.8000030518],
+    "display_name": "New Tarisian Dawn Level 3"
   },
   {
     "name": "to_tarisian_rise_lvl3.mpn",
     "type": "maplink",
     "position": [-15.9545001984, -99.6760025024],
     "angle": 89.622704,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_04",
+    "target_view": "map_int_hub2_tarisianrise_level_03",
+    "target_position": [-15.6504001617, -99.6736984253],
+    "display_name": "New Tarisian Dawn Level 3"
   },
   {
     "name": "to_tarisian_rise_lvl4.mpn",
     "type": "maplink",
     "position": [-15.6504001617, -99.6736984253],
     "angle": -89.405998,
-    "level": 0
+    "view": "map_int_hub2_tarisianrise_level_03",
+    "target_view": "map_int_hub2_tarisianrise_level_04",
+    "target_position": [-15.9545001984, -99.6760025024],
+    "display_name": "New Tarisian Dawn Level 4"
   },
   {
     "name": "to_endar_spire.mpn",
     "type": "maplink",
     "position": [-4.31430006027, -6.61670017242],
     "angle": -179.449005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_endar_spire",
+    "target_position": [-4.30989980698, -6.28709983826],
+    "display_name": "The Endar Spire"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-4.30989980698, -6.28709983826],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_endar_spire",
+    "target_view": "outdoor",
+    "target_position": [-4.31430006027, -6.61670017242],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [14.9032001495, -30.9323997498],
     "angle": 179.345001,
-    "level": 0
+    "view": "map_int_hub3_durant_compound",
+    "target_view": "outdoor",
+    "target_position": [14.880399704, -30.6112995148],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_spaceport_main_level_1.mpn",
     "type": "maplink",
     "position": [-202.496902466, 60.1930999756],
     "angle": -90.610802,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [-203.011901855, 60.2014007568],
+    "display_name": "Taris: Olaris Spaceport"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-203.011901855, 60.2014007568],
     "angle": 90.698196,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "outdoor",
+    "target_position": [-202.496902466, 60.1930999756],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_spaceport_main_level_2.mpn",
     "type": "maplink",
     "position": [-208.289505005, 57.2906990051],
     "angle": -89.399902,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_main_level_2",
+    "target_position": [-208.64630127, 57.2988014221],
+    "display_name": "Taris: Olaris Spaceport Observation"
   },
   {
     "name": "to_spaceport_main_level_1.mpn",
     "type": "maplink",
     "position": [-208.64630127, 57.2988014221],
     "angle": 89.709602,
-    "level": 0
+    "view": "map_spaceport_main_level_2",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [-208.289505005, 57.2906990051],
+    "display_name": "Taris: Olaris Spaceport"
   },
   {
     "name": "to_spaceport_main_level_1.mpn",
     "type": "maplink",
     "position": [-208.648696899, 63.0881996155],
     "angle": 89.943001,
-    "level": 0
+    "view": "map_spaceport_main_level_2",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [-208.301895142, 63.0912017822],
+    "display_name": "Taris: Olaris Spaceport"
   },
   {
     "name": "to_spaceport_main_level_2.mpn",
     "type": "maplink",
     "position": [-208.301895142, 63.0912017822],
     "angle": -90.433701,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_main_level_2",
+    "target_position": [-208.648696899, 63.0881996155],
+    "display_name": "Taris: Olaris Spaceport Observation"
   },
   {
     "name": "to_olaris_house2_level_1.mpn",
     "type": "maplink",
     "position": [-179.202194214, 77.1505966187],
     "angle": -179.727997,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_olaris_house2_floor1",
+    "target_position": [-179.173294067, 77.5641021729],
+    "display_name": "Evacuated Governor's Office"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-179.173294067, 77.5641021729],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub1_olaris_house2_floor1",
+    "target_view": "outdoor",
+    "target_position": [-179.202194214, 77.1505966187],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_olaris_house2_basement.mpn",
     "type": "maplink",
     "position": [-180.25869751, 80.4171981812],
     "angle": 179.783997,
-    "level": 0
+    "view": "map_int_hub1_olaris_house2_floor1",
+    "target_view": "map_int_hub1_olaris_house2_basement",
+    "target_position": [-180.272994995, 80.6855010986],
+    "display_name": "Evacuated Governor's Office Basement"
   },
   {
     "name": "to_olaris_house2_level_1.mpn",
     "type": "maplink",
     "position": [-180.272994995, 80.6855010986],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub1_olaris_house2_basement",
+    "target_view": "map_int_hub1_olaris_house2_floor1",
+    "target_position": [-180.25869751, 80.4171981812],
+    "display_name": "Evacuated Governor's Office"
   },
   {
     "name": "to_republic_expeditionary_hq.mpn",
     "type": "maplink",
     "position": [-199.029998779, 78.5652008057],
     "angle": -178.625,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_republic_building_01",
+    "target_position": [-199.04119873, 79.1256027222],
+    "display_name": "Ki Sazen's Hideout"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-199.04119873, 79.1256027222],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub1_republic_building_01",
+    "target_view": "outdoor",
+    "target_position": [-199.029998779, 78.5652008057],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_district7.mpn",
     "type": "maplink",
     "position": [-51.7561988831, 127.69039917],
     "angle": 89.620399,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_district7",
+    "target_position": [-51.023601532, 127.64389801],
+    "display_name": "Abandoned Godera Laboratory"
   },
   {
     "name": "to_district7_lower.mpn",
     "type": "maplink",
     "position": [-40.074798584, 123.085098267],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub1_district7",
+    "target_view": "map_int_hub1_district7_lower",
+    "target_position": [-40.0158996582, 122.160102844],
+    "display_name": "Abandoned Godera Laboratory Lower Level"
   },
   {
     "name": "to_district7.mpn",
     "type": "maplink",
     "position": [-40.0158996582, 122.160102844],
     "angle": 91.220001,
-    "level": 0
+    "view": "map_int_hub1_district7_lower",
+    "target_view": "map_int_hub1_district7",
+    "target_position": [-40.074798584, 123.085098267],
+    "display_name": "Abandoned Godera Laboratory"
   },
   {
     "name": "to_fellwater_garrison.mpn",
     "type": "maplink",
     "position": [-1.65680003166, 55.9137001038],
     "angle": -90.009903,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_fellwater_garrison",
+    "target_position": [-2.4430000782, 55.9163017273],
+    "display_name": "Toxic Lake Garrison Command Center"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [-2.4430000782, 55.9163017273],
     "angle": 90.101997,
-    "level": 0
+    "view": "map_int_hub1_fellwater_garrison",
+    "target_view": "outdoor",
+    "target_position": [-1.65680003166, 55.9137001038],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [-88.6119003296, 105.254997253],
     "angle": 89.6007,
-    "level": 0
+    "view": "map_int_hub1_second_colonial",
+    "target_view": "outdoor",
+    "target_position": [-87.9709014893, 105.282997131],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_second_colonial_protectorate.mpn",
     "type": "maplink",
     "position": [-87.9709014893, 105.282997131],
     "angle": -89.741699,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_second_colonial",
+    "target_position": [-88.6119003296, 105.254997253],
+    "display_name": "Second Colonial Protectorate"
   },
   {
     "name": "to_lovodl_outpost.mpn",
     "type": "maplink",
     "position": [-53.2919998169, 143.050201416],
     "angle": 179.281006,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_lovodl_outpost",
+    "target_position": [-53.2477989197, 143.892501831],
+    "display_name": "Deserted Excavation Post"
   },
   {
     "name": "to_junction.mpn",
     "type": "maplink",
     "position": [5.39190006256, 33.8395004272],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_junction",
+    "target_position": [5.36520004272, 33.1880989075],
+    "display_name": "The Junction"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [5.36520004272, 33.1880989075],
     "angle": -179.363007,
-    "level": 0
+    "view": "map_int_hub1_junction",
+    "target_view": "outdoor",
+    "target_position": [5.39190006256, 33.8395004272],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_morne_command.mpn",
     "type": "maplink",
     "position": [32.0736999512, 54.6506996155],
     "angle": 134.311005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_morne_command",
+    "target_position": [32.2523994446, 54.8432006836],
+    "display_name": "Melkor Dinn's Chambers"
   },
   {
     "name": "to_morne_command.mpn",
     "type": "maplink",
     "position": [34.0228004456, 55.6995010376],
     "angle": -47.760201,
-    "level": 0
+    "view": "map_int_hub2_morne_command_level2",
+    "target_view": "map_int_hub2_morne_command",
+    "target_position": [33.724899292, 55.4197998047],
+    "display_name": "Melkor Dinn's Chambers"
   },
   {
     "name": "to_morne_command_level2.mpn",
     "type": "maplink",
     "position": [33.724899292, 55.4197998047],
     "angle": 134.440994,
-    "level": 0
+    "view": "map_int_hub2_morne_command",
+    "target_view": "map_int_hub2_morne_command_level2",
+    "target_position": [34.0228004456, 55.6995010376],
+    "display_name": "Melkor Dinn's Chambers Level 2"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [32.2523994446, 54.8432006836],
     "angle": -44.431801,
-    "level": 0
+    "view": "map_int_hub2_morne_command",
+    "target_view": "outdoor",
+    "target_position": [32.0736999512, 54.6506996155],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [35.8417015076, 77.4899978638],
     "angle": -89.747101,
-    "level": 0
+    "view": "map_int_hub1_rakalor_warrens",
+    "target_view": "outdoor",
+    "target_position": [35.3762016296, 77.4737014771],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_rakalor_warrens.mpn",
     "type": "maplink",
     "position": [35.3762016296, 77.4737014771],
     "angle": 89.341301,
-    "level": 0
-  },
-  {
-    "name": "to_bashuns_holdout.mpn",
-    "type": "maplink",
-    "position": [-24.6994991302, -18.4652004242],
-    "angle": 179.380005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_rakalor_warrens",
+    "target_position": [35.8417015076, 77.4899978638],
+    "display_name": "Overrun Filtration Plant"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-37.2972984314, -15.4202003479],
     "angle": 89.4944,
-    "level": 0
+    "view": "map_int_hub3_bashun",
+    "target_view": "outdoor",
+    "target_position": [-37.0499992371, -15.4146003723],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_bashuns_holdout.mpn",
     "type": "maplink",
     "position": [-37.0499992371, -15.4146003723],
     "angle": -90.052902,
-    "level": 0
-  },
-  {
-    "name": "to_bashuns_holdout_lower.mpn",
-    "type": "maplink",
-    "position": [-24.751499176, -18.4050006866],
-    "angle": 90.2509,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_bashun",
+    "target_position": [-37.2972984314, -15.4202003479],
+    "display_name": "Bashun's Stronghold"
   },
   {
     "name": "to_general_durants_compound.mpn",
     "type": "maplink",
     "position": [14.880399704, -30.6112995148],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_durant_compound",
+    "target_position": [14.9032001495, -30.9323997498],
+    "display_name": "General Durant's Compound"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-187.68649292, 77.4751968384],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub1_olaris_sar_headquarters",
+    "target_view": "outdoor",
+    "target_position": [-187.697799683, 76.9663009644],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_sar_headquarters.mpn",
     "type": "maplink",
     "position": [-187.697799683, 76.9663009644],
     "angle": 179.154007,
-    "level": 0
-  },
-  {
-    "name": "to_sar_headquarters.mpn",
-    "type": "maplink",
-    "position": [-187.359603882, 92.0466995239],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_sar_headquarters_lower.mpn",
-    "type": "maplink",
-    "position": [-187.269897461, 92.0521011353],
-    "angle": 179.619995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub1_olaris_sar_headquarters",
+    "target_position": [-187.68649292, 77.4751968384],
+    "display_name": "General Faraire's Compound"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-108.837600708, 50.7495002747],
     "angle": -91.215103,
-    "level": 0
+    "view": "map_int_hub4_outpost_verdictus",
+    "target_view": "outdoor",
+    "target_position": [-109.255699158, 50.7621994019],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-112.788902283, 50.7873001099],
     "angle": 90.118103,
-    "level": 0
+    "view": "map_int_hub4_outpost_verdictus",
+    "target_view": "outdoor",
+    "target_position": [-109.255699158, 50.7621994019],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_outpost_verdictus.mpn",
     "type": "maplink",
     "position": [-109.255699158, 50.7621994019],
     "angle": 88.589798,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub4_outpost_verdictus",
+    "target_position": [-108.837600708, 50.7495002747],
+    "display_name": "Crater Command Base"
   },
   {
     "name": "to_haunted_atheneum.mpn",
     "type": "maplink",
     "position": [-160.027603149, 2.41639995575],
     "angle": -179.789993,
-    "level": 0
+    "view": "map_int_hub4_atheneum_lower",
+    "target_view": "map_int_hub4_atheneum",
+    "target_position": [-160.051498413, 2.64039993286],
+    "display_name": "Haunted Jedi Ruins"
   },
   {
     "name": "to_haunted_atheneum_lower.mpn",
     "type": "maplink",
     "position": [-160.051498413, 2.64039993286],
     "angle": -90.057297,
-    "level": 0
+    "view": "map_int_hub4_atheneum",
+    "target_view": "map_int_hub4_atheneum_lower",
+    "target_position": [-160.027603149, 2.41639995575],
+    "display_name": "Haunted Jedi Ruins Subfloor"
   },
   {
     "name": "to_haunted_atheneum.mpn",
     "type": "maplink",
     "position": [-154.902801514, 0.577600002289],
     "angle": 179.365005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub4_atheneum",
+    "target_position": [-154.903396606, 1.0773999691],
+    "display_name": "Haunted Jedi Ruins"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-154.903396606, 1.0773999691],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_atheneum",
+    "target_view": "outdoor",
+    "target_position": [-154.902801514, 0.577600002289],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_olaris_armor_depot_level1.mpn",
     "type": "maplink",
     "position": [-191.002197266, 45.4039001465],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub4_armor_depot_level1",
+    "target_position": [-191.01739502, 44.9468002319],
+    "display_name": "Olaris Armor Depot"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-191.01739502, 44.9468002319],
     "angle": 179.725998,
-    "level": 0
+    "view": "map_int_hub4_armor_depot_level1",
+    "target_view": "outdoor",
+    "target_position": [-191.002197266, 45.4039001465],
+    "display_name": "Republic Resettlement Zone"
   },
   {
     "name": "to_olaris_armor_depot_level2.mpn",
     "type": "maplink",
     "position": [-194.490097046, 45.4986000061],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_armor_depot_level1",
+    "target_view": "map_int_hub4_armor_depot_level2",
+    "target_position": [-194.470199585, 45.1122016907],
+    "display_name": "Olaris Armor Depot Level 2"
   },
   {
     "name": "to_olaris_armor_depot_level1.mpn",
     "type": "maplink",
     "position": [-194.470199585, 45.1122016907],
     "angle": -179.584,
-    "level": 0
+    "view": "map_int_hub4_armor_depot_level2",
+    "target_view": "map_int_hub4_armor_depot_level1",
+    "target_position": [-194.490097046, 45.4986000061],
+    "display_name": "Olaris Armor Depot"
   },
   {
     "name": "to_olaris_armor_depot_level3.mpn",
     "type": "maplink",
     "position": [-195.325195313, 42.751701355],
     "angle": 179.770004,
-    "level": 0
+    "view": "map_int_hub4_armor_depot_level2",
+    "target_view": "map_int_hub4_armor_depot_level3",
+    "target_position": [-195.339004517, 43.2193984985],
+    "display_name": "Olaris Armor Depot Command"
   },
   {
     "name": "to_olaris_armor_depot_level2.mpn",
     "type": "maplink",
     "position": [-195.339004517, 43.2193984985],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_armor_depot_level3",
+    "target_view": "map_int_hub4_armor_depot_level2",
+    "target_position": [-195.325195313, 42.751701355],
+    "display_name": "Olaris Armor Depot Level 2"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [58.8650016785, 47.1823997498],
     "angle": -90.297501,
-    "level": 0
+    "view": "map_int_hub2_power_plant",
+    "target_view": "outdoor",
+    "target_position": [58.4999008179, 47.1846008301],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_abandoned_power_plant.mpn",
     "type": "maplink",
     "position": [58.4999008179, 47.1846008301],
     "angle": 89.769501,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_power_plant",
+    "target_position": [58.8650016785, 47.1823997498],
+    "display_name": "Abandoned Power Plant"
   },
   {
     "name": "to_pirate_cave.mpn",
     "type": "maplink",
     "position": [81.0366973877, 83.2450027466],
     "angle": -179.938995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_pirate_base",
+    "target_position": [81.0404968262, 83.7151031494],
+    "display_name": "Pirate Redoubt"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [81.0404968262, 83.7151031494],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_pirate_base",
+    "target_view": "outdoor",
+    "target_position": [81.0366973877, 83.2450027466],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [81.0589981079, 79.6199035645],
     "angle": 178.921997,
-    "level": 0
+    "view": "map_int_hub2_pirate_base",
+    "target_view": "outdoor",
+    "target_position": [81.0366973877, 83.2450027466],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_infested_outpost.mpn",
     "type": "maplink",
     "position": [161.409606934, 27.2371997833],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_infested_outpost",
+    "target_position": [161.409698486, 26.8763999939],
+    "display_name": "Infested Outpost"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [110.148696899, 81.2268981934],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_republic_hangar",
+    "target_view": "outdoor",
+    "target_position": [110.121398926, 77.4972000122],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [110.112701416, 77.1093978882],
     "angle": -179.804001,
-    "level": 0
+    "view": "map_int_hub2_republic_hangar",
+    "target_view": "outdoor",
+    "target_position": [110.121398926, 77.4972000122],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_republic_hangar.mpn",
     "type": "maplink",
     "position": [110.121398926, 77.4972000122],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_republic_hangar",
+    "target_position": [110.112701416, 77.1093978882],
+    "display_name": "Republic Hangar"
   },
   {
     "name": "to_shattered_pipelines.mpn",
     "type": "maplink",
     "position": [43.6890983582, 48.9968986511],
     "angle": 179.979004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub2_shattered_pipes",
+    "target_position": [43.6871986389, 49.4269981384],
+    "display_name": "Shattered Pipelines"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [43.6871986389, 49.4269981384],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_shattered_pipes",
+    "target_view": "outdoor",
+    "target_position": [43.6890983582, 48.9968986511],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [125.42199707, 53.4383010864],
     "angle": -51.2108,
-    "level": 0
+    "view": "map_hub2_gadon_highway",
+    "target_view": "outdoor",
+    "target_position": [124.764900208, 52.8258018494],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_hub2_gadon_highway.mpn",
     "type": "maplink",
     "position": [124.764900208, 52.8258018494],
     "angle": 129.177002,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_gadon_highway",
+    "target_position": [125.42199707, 53.4383010864],
+    "display_name": "Gadon's Superhighway"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [1.58200001717, 55.926700592],
     "angle": -89.4804,
-    "level": 0
+    "view": "map_int_hub1_fellwater_garrison",
+    "target_view": "outdoor",
+    "target_position": [-1.65680003166, 55.9137001038],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [161.410598755, 30.7492008209],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub2_infested_outpost",
+    "target_view": "outdoor",
+    "target_position": [161.409606934, 27.2371997833],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [161.409698486, 26.8763999939],
     "angle": 179.951004,
-    "level": 0
+    "view": "map_int_hub2_infested_outpost",
+    "target_view": "outdoor",
+    "target_position": [161.409606934, 27.2371997833],
+    "display_name": "Tularan Marsh"
   },
   {
     "name": "to_needles_field_lab.mpn",
     "type": "maplink",
     "position": [142.145401001, -52.73279953],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_needles_field_lab_lower",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [142.150695801, -53.2429008484],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_needles_field_lab_lower.mpn",
     "type": "maplink",
     "position": [142.150695801, -53.2429008484],
     "angle": -179.843994,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_needles_field_lab_lower",
+    "target_position": [142.145401001, -52.73279953],
+    "display_name": "Transport Station 5 Bioresearch Facility Storage"
   },
   {
     "name": "to_needles_field_lab_lower.mpn",
     "type": "maplink",
     "position": [142.173294067, -58.1851005554],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_needles_field_lab_lower",
+    "target_position": [142.160095215, -58.5964012146],
+    "display_name": "Transport Station 5 Bioresearch Facility Storage"
   },
   {
     "name": "to_needles_field_lab.mpn",
     "type": "maplink",
     "position": [142.160095215, -58.5964012146],
     "angle": -179.953003,
-    "level": 0
+    "view": "map_int_hub4_needles_field_lab_lower",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [142.173294067, -58.1851005554],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_needles_field_lab.mpn",
     "type": "maplink",
     "position": [147.802993774, -58.3106994629],
     "angle": 179.858002,
-    "level": 0
+    "view": "map_int_hub4_needles_field_lab_upper",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [147.816299438, -57.8702011108],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_needles_field_lab_upper.mpn",
     "type": "maplink",
     "position": [147.816299438, -57.8702011108],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_needles_field_lab_upper",
+    "target_position": [147.802993774, -58.3106994629],
+    "display_name": "Transport Station 5 Bioresearch Facility Control"
   },
   {
     "name": "to_needles_field_lab.mpn",
     "type": "maplink",
     "position": [147.827697754, -53.2340011597],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_needles_field_lab_upper",
+    "target_view": "map_int_hub4_transport_station5",
+    "target_position": [147.823303223, -53.620300293],
+    "display_name": "Transport Station 5"
   },
   {
     "name": "to_needles_field_lab_upper.mpn",
     "type": "maplink",
     "position": [147.823303223, -53.620300293],
     "angle": 179.764008,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [25.9372997284, 60.4122009277],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [25.9785995483, 60.1054000854],
-    "angle": -179.617004,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-63.0340003967, 31.9538993835],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-63.1178016663, 31.3239002228],
-    "angle": -179.776001,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-91.0012969971, 95.2294998169],
-    "angle": -89.9272,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-91.3660964966, 95.2291030884],
-    "angle": 90.089699,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-94.1207962036, -8.57470035553],
-    "angle": 89.594002,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [-91.1368026733, -8.70510005951],
-    "angle": -89.435402,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [26.6495990753, -12.5867004395],
-    "angle": 179.598999,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_no_minimaps.mpn",
-    "type": "maplink",
-    "position": [26.5918006897, -12.0528001785],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub4_transport_station5",
+    "target_view": "map_int_hub4_needles_field_lab_upper",
+    "target_position": [147.827697754, -53.2340011597],
+    "display_name": "Transport Station 5 Bioresearch Facility Control"
   },
   {
     "name": "to_dynamet_general_hospital_lvl2.mpn",
     "type": "maplink",
     "position": [-42.9463996887, -35.9828987122],
     "angle": 179.850006,
-    "level": 0
+    "view": "map_int_hub3_dynamet_general_lvl3",
+    "target_view": "map_int_hub3_dynamet_general_lvl2",
+    "target_position": [-42.9589004517, -35.6053009033],
+    "display_name": "Dynamet General Hospital Level 2"
   },
   {
     "name": "to_dynamet_general_hospital_lvl3.mpn",
     "type": "maplink",
     "position": [-42.9589004517, -35.6053009033],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub3_dynamet_general_lvl2",
+    "target_view": "map_int_hub3_dynamet_general_lvl3",
+    "target_position": [-42.9463996887, -35.9828987122],
+    "display_name": "Dynamet General Hospital Level 3"
   },
   {
     "name": "to_dynamet_general_hospital_lvl2.mpn",
     "type": "maplink",
     "position": [-37.6994018555, -40.4403991699],
     "angle": -90.250298,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_dynamet_general_lvl2",
+    "target_position": [-37.9991989136, -40.4387016296],
+    "display_name": "Dynamet General Hospital Level 2"
   },
   {
     "name": "to_dynamet_general_hospital.mpn",
     "type": "maplink",
     "position": [-37.7981987, -37.3741989136],
     "angle": -89.835602,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_dynamet_general",
+    "target_position": [-38.0405006409, -37.3488006592],
+    "display_name": "Dynamet General Hospital"
   },
   {
     "name": "to_dynamet_general_hospital.mpn",
     "type": "maplink",
     "position": [-43.1558990479, -31.8381004333],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_hub3_dynamet_general",
+    "target_position": [-43.1581993103, -32.2233009338],
+    "display_name": "Dynamet General Hospital"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-38.0405006409, -37.3488006592],
     "angle": 89.777702,
-    "level": 0
+    "view": "map_int_hub3_dynamet_general",
+    "target_view": "outdoor",
+    "target_position": [-37.7981987, -37.3741989136],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-43.1581993103, -32.2233009338],
     "angle": 179.841995,
-    "level": 0
+    "view": "map_int_hub3_dynamet_general",
+    "target_view": "outdoor",
+    "target_position": [-43.1558990479, -31.8381004333],
+    "display_name": "The Sinking City"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-37.9991989136, -40.4387016296],
     "angle": 89.466499,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_agent_lobby.mpn",
-    "type": "elevator",
-    "position": [93.8268966675, 1.40880000591],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_agent.mpn",
-    "type": "elevator",
-    "position": [91.165802002, 1.40810000896],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_warrior_lobby.mpn",
-    "type": "elevator",
-    "position": [98.3086013794, 7.6750998497],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_warrior.mpn",
-    "type": "elevator",
-    "position": [95.008102417, 8.86680030823],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_inquisitor_lobby.mpn",
-    "type": "elevator",
-    "position": [101.701202393, 7.64410018921],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_inquisitor.mpn",
-    "type": "elevator",
-    "position": [105.011497498, 8.87969970703],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
-    "type": "elevator",
-    "position": [106.143203735, 1.39919996262],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_bounty.mpn",
-    "type": "elevator",
-    "position": [108.846199036, 1.40550005436],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_int_hub3_dynamet_general_lvl2",
+    "target_view": "outdoor",
+    "target_position": [-37.6994018555, -40.4403991699],
+    "display_name": "The Sinking City"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [99.7794036865, -11.4159002304],
     "angle": 0.0,
-    "level": 0
+    "view": "map_garage_imperial_lobby",
+    "target_view": "outdoor",
+    "target_position": [-8.8329000473, 67.2057037354],
+    "display_name": "The Brell Sediment"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [-8.8329000473, 67.2057037354],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_abandoned_power_plant.mpn",
-    "type": "elevator",
-    "position": [56.7607002258, 53.7635993958],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_abandoned_power_plant_subfloor.mpn",
-    "type": "elevator",
-    "position": [81.6275024414, 99.7046966553],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_docking_bay_42_lobby.mpn",
-    "type": "elevator",
-    "position": [-211.923706055, 72.3053970337],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_docking_bay_42.mpn",
-    "type": "elevator",
-    "position": [-211.24760437, 72.2804031372],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_hidden.mpn",
-    "type": "maplink",
-    "position": [-74.6780014038, 0.899100005627],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_submap_tower_taxi.mpn",
-    "type": "maplink",
-    "position": [-74.9476013184, 0.901000022888],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_submap_dawn_taxi.mpn",
-    "type": "maplink",
-    "position": [-26.3265991211, -63.6255989075],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_hidden.mpn",
-    "type": "maplink",
-    "position": [-26.335899353, -63.2732009888],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_hidden.mpn",
-    "type": "maplink",
-    "position": [32.4826011658, -19.7250995636],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_submap_border_taxi.mpn",
-    "type": "maplink",
-    "position": [31.934299469, 49.3367996216],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_hidden.mpn",
-    "type": "maplink",
-    "position": [32.28099823, 49.3452987671],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_submap_75th_taxi.mpn",
-    "type": "maplink",
-    "position": [72.529800415, 43.0117988586],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_hidden.mpn",
-    "type": "maplink",
-    "position": [72.5307998657, 42.6782989502],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_submap_bomber_taxi.mpn",
-    "type": "maplink",
-    "position": [-72.4610977173, 79.864402771],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_hidden.mpn",
-    "type": "maplink",
-    "position": [-72.7522964478, 79.6848983765],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_submap_lake_taxi.mpn",
-    "type": "maplink",
-    "position": [-9.14299964905, 59.3932991028],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_hidden.mpn",
-    "type": "maplink",
-    "position": [-8.82409954071, 59.3963012695],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_submap_alpha_taxi.mpn",
-    "type": "maplink",
-    "position": [32.1585006714, -19.7245006561],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [99.7794036865, -11.4159002304],
+    "display_name": "Taris: Imperial Orbital Station"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [54.7051010132, -34.038898468],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_1",
     "display_name": "Imperial Intelligence Outpost",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "map_int_hub4_imperial_intelligence_outpost"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-4.06150007248, -18.9556999207],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_2",
     "display_name": "Endar Spire Crash Site",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-168.620498657, 1.60790002346],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_3",
     "display_name": "Lower City Ruins",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [-178.695404053, 83.7440032959],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_4",
     "display_name": "Olaris Reclamation Base",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
+  },
+  {
+    "name": "taxi_h3_g1_poi04_outpost_meris_emp.mpn",
+    "type": "quicktravel",
+    "position": [34.2000007629, -20.6641998291],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h3_g1_poi04_outpost_meris_emp",
+    "venture": false,
+    "display_name": "Forward Outpost Alpha Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h5_g1_poi01_outpost_ferenz_emp.mpn",
+    "type": "quicktravel",
+    "position": [72.7995986938, 41.7225990295],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h5_g1_poi01_outpost_ferenz_emp",
+    "venture": false,
+    "display_name": "75th Legion Forward Camp Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h2_g1_poi04_outpost_morne_emp.mpn",
+    "type": "quicktravel",
+    "position": [33.1814002991, 49.6612014771],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h2_g1_poi04_outpost_morne_emp",
+    "venture": false,
+    "display_name": "Border Assault Post Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_g1_poi01_fellwater_garrison_emp.mpn",
+    "type": "quicktravel",
+    "position": [-7.89750003815, 59.4905014038],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h1_g1_poi01_fellwater_garrison_emp",
+    "venture": false,
+    "display_name": "Toxic Lake Garrison Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_g1_poi06_outpost_draay_emp.mpn",
+    "type": "quicktravel",
+    "position": [-74.3694992065, 79.6601028442],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h1_g1_poi06_outpost_draay_emp",
+    "venture": false,
+    "display_name": "Bomber Command Post Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h3_g1_poi03_outpost_auren_emp.mpn",
+    "type": "quicktravel",
+    "position": [-73.2951965332, 0.577199995518],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h3_g1_poi03_outpost_auren_emp",
+    "venture": false,
+    "display_name": "Tower Command Station Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h4_g1_poi03_outpost_verdictus_emp.mpn",
+    "type": "quicktravel",
+    "position": [-116.943000793, 44.5643005371],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.taris_imperial.taxi.taxi_h4_g1_poi03_outpost_verdictus_emp",
+    "venture": false,
+    "display_name": "Crater Command Base Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "wnkdest_abandoned_power_plant.mpn",
+    "type": "elevator",
+    "position": [56.7607002258, 53.7635993958],
+    "angle": 0.0,
+    "view": "map_int_hub2_power_plant",
+    "target_view": "map_int_hub2_power_plant_lower",
+    "target_position": [81.6275024414, 99.7046966553],
+    "display_name": "Abandoned Power Plant Subfloor"
+  },
+  {
+    "name": "wnkdest_abandoned_power_plant_subfloor.mpn",
+    "type": "elevator",
+    "position": [81.6275024414, 99.7046966553],
+    "angle": 0.0,
+    "view": "map_int_hub2_power_plant_lower",
+    "target_view": "map_int_hub2_power_plant",
+    "target_position": [56.7607002258, 53.7635993958],
+    "display_name": "Abandoned Power Plant"
   }
 ]

@@ -1,501 +1,387 @@
 {
   "zone_name": "Rishi",
   "zone_slug": "rishi",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 1,
+  "link_zoom_threshold": 2,
   "world_map": "world_map",
   "maps": [
     {
       "name": "map_hub01_jungle_cave",
       "image": "maps/map_hub01_jungle_cave.png",
       "bounds": [
-        [
-          -7.516725063323975,
-          21.003311157226562
-        ],
-        [
-          17.434415817260742,
-          45.95445251464844
-        ]
+        [-7.516725063323975, 21.003311157226562],
+        [17.434415817260742, 45.95445251464844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_jungle_cave",
+      "display_name": "Jungle Cave"
     },
     {
       "name": "map_hub01_nova_blade_base",
       "image": "maps/map_hub01_nova_blade_base.png",
       "bounds": [
-        [
-          -100.18347930908203,
-          7.987276077270508
-        ],
-        [
-          -68.51549530029297,
-          39.65525817871094
-        ]
+        [-100.18347930908203, 7.987276077270508],
+        [-68.51549530029297, 39.65525817871094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_nova_blade_base",
+      "display_name": "The Aggressor"
     },
     {
       "name": "map_hub01_raiders_cove_archive",
       "image": "maps/map_hub01_raiders_cove_archive.png",
       "bounds": [
-        [
-          56.65580368041992,
-          13.123695373535156
-        ],
-        [
-          59.99117660522461,
-          16.459068298339844
-        ]
+        [56.65580368041992, 13.123695373535156],
+        [59.99117660522461, 16.459068298339844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_archive",
+      "display_name": "Raider's Cove Data Archives"
     },
     {
       "name": "map_hub01_raiders_cove_cantina02",
       "image": "maps/map_hub01_raiders_cove_cantina02.png",
       "bounds": [
-        [
-          61.77363204956055,
-          0.1971421241760254
-        ],
-        [
-          69.22959899902344,
-          7.653112888336182
-        ]
+        [61.77363204956055, 0.1971421241760254],
+        [69.22959899902344, 7.653112888336182]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_cantina_rear",
+      "display_name": "Blaster's Path Cantina Galley"
     },
     {
       "name": "map_hub01_raiders_cove_cantina_01",
       "image": "maps/map_hub01_raiders_cove_cantina_01.png",
       "bounds": [
-        [
-          60.729942321777344,
-          -1.5665547847747803
-        ],
-        [
-          69.70479583740234,
-          7.408299446105957
-        ]
+        [60.729942321777344, -1.5665547847747803],
+        [69.70479583740234, 7.408299446105957]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_cantina_01",
+      "display_name": "Blaster's Path Cantina"
     },
     {
       "name": "map_hub01_raiders_cove_cantina_rear",
       "image": "maps/map_hub01_raiders_cove_cantina_rear.png",
       "bounds": [
-        [
-          64.1683120727539,
-          6.895455360412598
-        ],
-        [
-          65.77532196044922,
-          8.502472877502441
-        ]
+        [64.1683120727539, 6.895455360412598],
+        [65.77532196044922, 8.502472877502441]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_cantina_rear",
+      "display_name": "Blaster's Path Cantina Rear"
     },
     {
       "name": "map_hub01_raiders_cove_east_beach",
       "image": "maps/map_hub01_raiders_cove_east_beach.png",
       "bounds": [
-        [
-          106.53199768066406,
-          -14.672442436218262
-        ],
-        [
-          128.05067443847656,
-          6.8462419509887695
-        ]
+        [106.53199768066406, -14.672442436218262],
+        [128.05067443847656, 6.8462419509887695]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "East Beach"
     },
     {
       "name": "map_hub01_raiders_cove_hideaway",
       "image": "maps/map_hub01_raiders_cove_hideaway.png",
       "bounds": [
-        [
-          88.69532012939453,
-          -5.279404640197754
-        ],
-        [
-          91.4159927368164,
-          -2.558734893798828
-        ]
+        [88.69532012939453, -5.279404640197754],
+        [91.4159927368164, -2.558734893798828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_hideaway",
+      "display_name": "Hideaway House"
     },
     {
       "name": "map_hub01_raiders_cove_marketalley",
       "image": "maps/map_hub01_raiders_cove_marketalley.png",
       "bounds": [
-        [
-          102.78028869628906,
-          -40.99173355102539
-        ],
-        [
-          114.76893615722656,
-          -29.003093719482422
-        ]
+        [102.78028869628906, -40.99173355102539],
+        [114.76893615722656, -29.003093719482422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_marketalley",
+      "display_name": "Market Alley"
     },
     {
       "name": "map_hub01_raiders_cove_marketway",
       "image": "maps/map_hub01_raiders_cove_marketway.png",
       "bounds": [
-        [
-          110.07905578613281,
-          -37.559776306152344
-        ],
-        [
-          114.50436401367188,
-          -33.13446807861328
-        ]
+        [110.07905578613281, -37.559776306152344],
+        [114.50436401367188, -33.13446807861328]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_marketway",
+      "display_name": "Safehouse"
     },
     {
       "name": "map_hub01_raiders_cove_old_city",
       "image": "maps/map_hub01_raiders_cove_old_city.png",
       "bounds": [
-        [
-          38.17673110961914,
-          -28.366750717163086
-        ],
-        [
-          107.95730590820312,
-          41.413818359375
-        ]
+        [38.17673110961914, -28.366750717163086],
+        [107.95730590820312, 41.413818359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Raider's Cove"
     },
     {
       "name": "map_hub01_raiders_cove_orgus",
       "image": "maps/map_hub01_raiders_cove_orgus.png",
       "bounds": [
-        [
-          41.90958786010742,
-          1.778214931488037
-        ],
-        [
-          44.721744537353516,
-          4.590368270874023
-        ]
+        [41.90958786010742, 1.778214931488037],
+        [44.721744537353516, 4.590368270874023]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_orgus",
+      "display_name": "Old House"
     },
     {
       "name": "map_hub01_raiders_cove_port",
       "image": "maps/map_hub01_raiders_cove_port.png",
       "bounds": [
-        [
-          70.5096435546875,
-          -105.68247985839844
-        ],
-        [
-          128.58755493164062,
-          -47.60457229614258
-        ]
+        [70.5096435546875, -105.68247985839844],
+        [128.58755493164062, -47.60457229614258]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Raider's Cove Landing Docks"
     },
     {
       "name": "map_hub01_raiders_cove_private_dock",
       "image": "maps/map_hub01_raiders_cove_private_dock.png",
       "bounds": [
-        [
-          104.314453125,
-          -35.16075134277344
-        ],
-        [
-          131.63455200195312,
-          -7.840646743774414
-        ]
+        [104.314453125, -35.16075134277344],
+        [131.63455200195312, -7.840646743774414]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Private Dock"
     },
     {
       "name": "map_hub01_raiders_cove_split01",
       "image": "maps/map_hub01_raiders_cove_split01.png",
       "bounds": [
-        [
-          65.718994140625,
-          -57.01601028442383
-        ],
-        [
-          126.40704345703125,
-          3.672039031982422
-        ]
+        [65.718994140625, -57.01601028442383],
+        [126.40704345703125, 3.672039031982422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Raider's Cove Trade Port"
     },
     {
       "name": "map_hub01_raiders_cove_split02",
       "image": "maps/map_hub01_raiders_cove_split02.png",
       "bounds": [
-        [
-          65.718994140625,
-          -60.71196746826172
-        ],
-        [
-          126.49615478515625,
-          0.06518745422363281
-        ]
+        [65.718994140625, -60.71196746826172],
+        [126.49615478515625, 0.06518745422363281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Raider's Cove Slums"
     },
     {
       "name": "map_hub01_raiders_cove_warehouse01",
       "image": "maps/map_hub01_raiders_cove_warehouse01.png",
       "bounds": [
-        [
-          76.6183090209961,
-          6.111483573913574
-        ],
-        [
-          88.02845001220703,
-          17.521625518798828
-        ]
+        [76.6183090209961, 6.111483573913574],
+        [88.02845001220703, 17.521625518798828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_warehouse01",
+      "display_name": "Warehouse"
     },
     {
       "name": "map_hub01_raiders_cove_warehouse02",
       "image": "maps/map_hub01_raiders_cove_warehouse02.png",
       "bounds": [
-        [
-          74.59063720703125,
-          7.931440353393555
-        ],
-        [
-          82.38856506347656,
-          15.729360580444336
-        ]
+        [74.59063720703125, 7.931440353393555],
+        [82.38856506347656, 15.729360580444336]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub01_raiders_cove_warehouse02",
+      "display_name": "Warehouse Office Floor"
     },
     {
       "name": "map_hub01_rishi_island_one",
       "image": "maps/map_hub01_rishi_island_one.png",
       "bounds": [
-        [
-          -133.08460998535156,
-          -98.13671112060547
-        ],
-        [
-          42.691410064697266,
-          77.6393051147461
-        ]
+        [-133.08460998535156, -98.13671112060547],
+        [42.691410064697266, 77.6393051147461]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Horizon Island"
     },
     {
       "name": "map_hub01_slave_island",
       "image": "maps/map_hub01_slave_island.png",
       "bounds": [
-        [
-          270.59820556640625,
-          151.91510009765625
-        ],
-        [
-          337.035400390625,
-          218.352294921875
-        ]
+        [270.59820556640625, 151.91510009765625],
+        [337.035400390625, 218.352294921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Slave Island"
     },
     {
       "name": "map_hub02_bunker_emp01",
       "image": "maps/map_hub02_bunker_emp01.png",
       "bounds": [
-        [
-          -63.7059326171875,
-          160.24935913085938
-        ],
-        [
-          -59.579864501953125,
-          164.37542724609375
-        ]
+        [-63.7059326171875, 160.24935913085938],
+        [-59.579864501953125, 164.37542724609375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_bunker_emp01",
+      "display_name": "Bunker"
     },
     {
       "name": "map_hub02_bunker_emp02",
       "image": "maps/map_hub02_bunker_emp02.png",
       "bounds": [
-        [
-          -63.74296569824219,
-          160.16802978515625
-        ],
-        [
-          -59.579833984375,
-          164.3311767578125
-        ]
+        [-63.74296569824219, 160.16802978515625],
+        [-59.579833984375, 164.3311767578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_bunker_emp02",
+      "display_name": "Bunker Lower Floor"
     },
     {
       "name": "map_hub02_bunker_rep01",
       "image": "maps/map_hub02_bunker_rep01.png",
       "bounds": [
-        [
-          -69.27493286132812,
-          192.30776977539062
-        ],
-        [
-          -65.14886474609375,
-          196.433837890625
-        ]
+        [-69.27493286132812, 192.30776977539062],
+        [-65.14886474609375, 196.433837890625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_bunker_rep01",
+      "display_name": "Bunker"
     },
     {
       "name": "map_hub02_bunker_rep02",
       "image": "maps/map_hub02_bunker_rep02.png",
       "bounds": [
-        [
-          -69.23065948486328,
-          192.27073669433594
-        ],
-        [
-          -65.06754302978516,
-          196.43385314941406
-        ]
+        [-69.23065948486328, 192.27073669433594],
+        [-65.06754302978516, 196.43385314941406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_bunker_rep02",
+      "display_name": "Bunker Lower Floor"
     },
     {
       "name": "map_hub02_legendary_beast",
       "image": "maps/map_hub02_legendary_beast.png",
       "bounds": [
-        [
-          -16.423744201660156,
-          211.37765502929688
-        ],
-        [
-          -6.191657066345215,
-          221.6097412109375
-        ]
+        [-16.423744201660156, 211.37765502929688],
+        [-6.191657066345215, 221.6097412109375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_legendary_beast",
+      "display_name": "Devouring Cavern"
     },
     {
       "name": "map_hub02_revanite_base",
       "image": "maps/map_hub02_revanite_base.png",
       "bounds": [
-        [
-          -41.38367462158203,
-          249.8697052001953
-        ],
-        [
-          -16.976734161376953,
-          274.2766418457031
-        ]
+        [-41.38367462158203, 249.8697052001953],
+        [-16.976734161376953, 274.2766418457031]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_revanite_base",
+      "display_name": "Revanite Command Center"
     },
     {
       "name": "map_hub02_rishi_island_two",
       "image": "maps/map_hub02_rishi_island_two.png",
       "bounds": [
-        [
-          -125.24951171875,
-          130.41238403320312
-        ],
-        [
-          82.64151000976562,
-          338.30340576171875
-        ]
+        [-125.24951171875, 130.41238403320312],
+        [82.64151000976562, 338.30340576171875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Sky Ridge Island"
     },
     {
       "name": "map_hub02_rishii_chief",
       "image": "maps/map_hub02_rishii_chief.png",
       "bounds": [
-        [
-          23.892648696899414,
-          180.53909301757812
-        ],
-        [
-          26.39503288269043,
-          183.04147338867188
-        ]
+        [23.892648696899414, 180.53909301757812],
+        [26.39503288269043, 183.04147338867188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub02_rishii_chief",
+      "display_name": "Rishii Hut"
     },
     {
       "name": "world_map",
       "image": "maps/world_map.png",
       "bounds": [
-        [
-          -134.30661010742188,
-          -116.65921020507812
-        ],
-        [
-          346.06842041015625,
-          363.7158203125
-        ]
+        [-134.30661010742188, -116.65921020507812],
+        [346.06842041015625, 363.7158203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Rishi"
     }
-  ]
+  ],
+  "default_zoom": 0
 }

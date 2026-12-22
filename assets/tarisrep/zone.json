@@ -1,926 +1,712 @@
 {
   "zone_name": "TarisRep",
   "zone_slug": "tarisrep",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 2,
+  "link_zoom_threshold": 3,
   "world_map": "map_taris_main",
   "maps": [
     {
       "name": "map_hub1_ersatz_wetlands",
       "image": "maps/map_hub1_ersatz_wetlands.png",
       "bounds": [
-        [
-          -221.03025817871094,
-          -98.6103515625
-        ],
-        [
-          -74.39329528808594,
-          48.026607513427734
-        ]
+        [-221.03025817871094, -98.6103515625],
+        [-74.39329528808594, 48.026607513427734]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Republic Resettlement Zone"
     },
     {
       "name": "map_hub2_sinking_city",
       "image": "maps/map_hub2_sinking_city.png",
       "bounds": [
-        [
-          -94.56900024414062,
-          -40.39612579345703
-        ],
-        [
-          56.17080307006836,
-          110.34368133544922
-        ]
+        [-94.56900024414062, -40.39612579345703],
+        [56.17080307006836, 110.34368133544922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Sinking City"
     },
     {
       "name": "map_hub3_brell_sediment",
       "image": "maps/map_hub3_brell_sediment.png",
       "bounds": [
-        [
-          -91.5998764038086,
-          -150.64437866210938
-        ],
-        [
-          38.476951599121094,
-          -20.56755828857422
-        ]
+        [-91.5998764038086, -150.64437866210938],
+        [38.476951599121094, -20.56755828857422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Brell Sediment"
     },
     {
       "name": "map_hub4_tularan_marsh",
       "image": "maps/map_hub4_tularan_marsh.png",
       "bounds": [
-        [
-          0.571044921875,
-          -123.75003051757812
-        ],
-        [
-          162.4964599609375,
-          38.17538070678711
-        ]
+        [0.571044921875, -123.75003051757812],
+        [162.4964599609375, 38.17538070678711]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Tularan Marsh"
     },
     {
       "name": "map_int_hub1_dr_goderas_hideout",
       "image": "maps/map_int_hub1_dr_goderas_hideout.png",
       "bounds": [
-        [
-          -108.80455017089844,
-          -19.635360717773438
-        ],
-        [
-          -90.71302795410156,
-          -1.5438385009765625
-        ]
+        [-108.80455017089844, -19.635360717773438],
+        [-90.71302795410156, -1.5438385009765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_dr_goderas_hideout",
+      "display_name": "Doctor Godera's Hideout"
     },
     {
       "name": "map_int_hub1_dr_goderas_hideout_entrance",
       "image": "maps/map_int_hub1_dr_goderas_hideout_entrance.png",
       "bounds": [
-        [
-          -106.31745147705078,
-          -14.501516342163086
-        ],
-        [
-          -97.0201644897461,
-          -5.204229354858398
-        ]
+        [-106.31745147705078, -14.501516342163086],
+        [-97.0201644897461, -5.204229354858398]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_dr_goderas_hideout_entrance",
+      "display_name": "Doctor Godera's Hideout Entrance"
     },
     {
       "name": "map_int_hub1_koa_beryl_warehouse",
       "image": "maps/map_int_hub1_koa_beryl_warehouse.png",
       "bounds": [
-        [
-          -186.38026428222656,
-          -63.51056671142578
-        ],
-        [
-          -179.7787322998047,
-          -56.909027099609375
-        ]
+        [-186.38026428222656, -63.51056671142578],
+        [-179.7787322998047, -56.909027099609375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_koa_beryl_warehouse",
+      "display_name": "Beryl's Warehouse"
     },
     {
       "name": "map_int_hub1_locust_hideout_heroic",
       "image": "maps/map_int_hub1_locust_hideout_heroic.png",
       "bounds": [
-        [
-          -183.9852752685547,
-          -113.39507293701172
-        ],
-        [
-          -154.0381317138672,
-          -83.44792938232422
-        ]
+        [-183.9852752685547, -113.39507293701172],
+        [-154.0381317138672, -83.44792938232422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_locust_hideout_heroic",
+      "display_name": "Locust Hideout"
     },
     {
       "name": "map_int_hub1_olaris_house2_basement",
       "image": "maps/map_int_hub1_olaris_house2_basement.png",
       "bounds": [
-        [
-          -180.53712463378906,
-          -82.2788314819336
-        ],
-        [
-          -177.80006408691406,
-          -79.5417709350586
-        ]
+        [-180.53712463378906, -82.2788314819336],
+        [-177.80006408691406, -79.5417709350586]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_olaris_house2_basement",
+      "display_name": "Planetary Governor's Office Basement"
     },
     {
       "name": "map_int_hub1_olaris_house2_floor1",
       "image": "maps/map_int_hub1_olaris_house2_floor1.png",
       "bounds": [
-        [
-          -181.41534423828125,
-          -81.85380554199219
-        ],
-        [
-          -176.84844970703125,
-          -77.28691101074219
-        ]
+        [-181.41534423828125, -81.85380554199219],
+        [-176.84844970703125, -77.28691101074219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_olaris_house2_floor1",
+      "display_name": "Planetary Governor's Office"
     },
     {
       "name": "map_int_hub1_olaris_house_floor1",
       "image": "maps/map_int_hub1_olaris_house_floor1.png",
       "bounds": [
-        [
-          -186.8413848876953,
-          -48.84946060180664
-        ],
-        [
-          -184.5610809326172,
-          -46.569149017333984
-        ]
+        [-186.8413848876953, -48.84946060180664],
+        [-184.5610809326172, -46.569149017333984]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_olaris_house_floor1",
+      "display_name": "Olaris Commerce Center"
     },
     {
       "name": "map_int_hub1_olaris_house_floor2",
       "image": "maps/map_int_hub1_olaris_house_floor2.png",
       "bounds": [
-        [
-          -186.5133514404297,
-          -48.11375045776367
-        ],
-        [
-          -184.8876495361328,
-          -46.4880485534668
-        ]
+        [-186.5133514404297, -48.11375045776367],
+        [-184.8876495361328, -46.4880485534668]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_olaris_house_floor2",
+      "display_name": "Olaris Commerce Center Level 2"
     },
     {
       "name": "map_int_hub1_olaris_sar_headquarters",
       "image": "maps/map_int_hub1_olaris_sar_headquarters.png",
       "bounds": [
-        [
-          -190.85714721679688,
-          -81.92330169677734
-        ],
-        [
-          -184.34579467773438,
-          -75.41194915771484
-        ]
+        [-190.85714721679688, -81.92330169677734],
+        [-184.34579467773438, -75.41194915771484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_olaris_sar_headquarters",
+      "display_name": "SAR Command"
     },
     {
       "name": "map_int_hub1_republic_building_01",
       "image": "maps/map_int_hub1_republic_building_01.png",
       "bounds": [
-        [
-          -230.4434814453125,
-          -113.31024169921875
-        ],
-        [
-          -196.02880859375,
-          -78.89556884765625
-        ]
+        [-230.4434814453125, -113.31024169921875],
+        [-196.02880859375, -78.89556884765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_republic_building_01",
+      "display_name": "Expeditionary Force Headquarters"
     },
     {
       "name": "map_int_hub1_republic_cantina_level_1",
       "image": "maps/map_int_hub1_republic_cantina_level_1.png",
       "bounds": [
-        [
-          -198.76275634765625,
-          -47.479644775390625
-        ],
-        [
-          -187.25567626953125,
-          -35.972557067871094
-        ]
+        [-198.76275634765625, -47.479644775390625],
+        [-187.25567626953125, -35.972557067871094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub1_republic_cantina_level_1",
+      "display_name": "Olaris Mess Hall"
     },
     {
       "name": "map_int_hub2_dynamet",
       "image": "maps/map_int_hub2_dynamet.png",
       "bounds": [
-        [
-          -50.829830169677734,
-          17.916152954101562
-        ],
-        [
-          -31.865238189697266,
-          36.88074493408203
-        ]
+        [-50.829830169677734, 17.916152954101562],
+        [-31.865238189697266, 36.88074493408203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_dynamet",
+      "display_name": "Dynamet General Hospital Research Level"
     },
     {
       "name": "map_int_hub2_dynamet_datacron",
       "image": "maps/map_int_hub2_dynamet_datacron.png",
       "bounds": [
-        [
-          -37.952632904052734,
-          15.382328033447266
-        ],
-        [
-          -29.021915435791016,
-          24.313045501708984
-        ]
+        [-37.952632904052734, 15.382328033447266],
+        [-29.021915435791016, 24.313045501708984]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_dynamet_datacron",
+      "display_name": "Dynamet General Hospital Emergency Exit"
     },
     {
       "name": "map_int_hub2_dynamet_general",
       "image": "maps/map_int_hub2_dynamet_general.png",
       "bounds": [
-        [
-          -45.92631530761719,
-          32.109344482421875
-        ],
-        [
-          -37.0452880859375,
-          40.99037170410156
-        ]
+        [-45.92631530761719, 32.109344482421875],
+        [-37.0452880859375, 40.99037170410156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_dynamet_general",
+      "display_name": "Dynamet General Hospital"
     },
     {
       "name": "map_int_hub2_dynamet_general_lvl2",
       "image": "maps/map_int_hub2_dynamet_general_lvl2.png",
       "bounds": [
-        [
-          -46.58820343017578,
-          32.10939025878906
-        ],
-        [
-          -36.74970245361328,
-          41.94789123535156
-        ]
+        [-46.58820343017578, 32.10939025878906],
+        [-36.74970245361328, 41.94789123535156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_dynamet_general_lvl2",
+      "display_name": "Dynamet General Hospital Level 2"
     },
     {
       "name": "map_int_hub2_dynamet_general_lvl3",
       "image": "maps/map_int_hub2_dynamet_general_lvl3.png",
       "bounds": [
-        [
-          -46.44297409057617,
-          32.29612350463867
-        ],
-        [
-          -36.79782485961914,
-          41.9412727355957
-        ]
+        [-46.44297409057617, 32.29612350463867],
+        [-36.79782485961914, 41.9412727355957]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_dynamet_general_lvl3",
+      "display_name": "Dynamet General Hospital Level 3"
     },
     {
       "name": "map_int_hub2_endar_spire",
       "image": "maps/map_int_hub2_endar_spire.png",
       "bounds": [
-        [
-          -11.264200210571289,
-          -10.647581100463867
-        ],
-        [
-          13.2110595703125,
-          13.827678680419922
-        ]
+        [-11.264200210571289, -10.647581100463867],
+        [13.2110595703125, 13.827678680419922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_endar_spire",
+      "display_name": "The Endar Spire"
     },
     {
       "name": "map_int_hub2_fallenspire_stronghold",
       "image": "maps/map_int_hub2_fallenspire_stronghold.png",
       "bounds": [
-        [
-          -21.242111206054688,
-          13.730134963989258
-        ],
-        [
-          35.45769119262695,
-          70.42993927001953
-        ]
+        [-21.242111206054688, 13.730134963989258],
+        [35.45769119262695, 70.42993927001953]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_fallenspire_stronghold",
+      "display_name": "Fallenspire Stronghold"
     },
     {
       "name": "map_int_hub2_fallenspire_subfloor1",
       "image": "maps/map_int_hub2_fallenspire_subfloor1.png",
       "bounds": [
-        [
-          28.667749404907227,
-          36.165252685546875
-        ],
-        [
-          41.1468505859375,
-          48.64434814453125
-        ]
+        [28.667749404907227, 36.165252685546875],
+        [41.1468505859375, 48.64434814453125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_fallenspire_stronghold",
+      "display_name": "Fallenspire Stronghold Subfloor"
     },
     {
       "name": "map_int_hub2_tarisianrise_level_01",
       "image": "maps/map_int_hub2_tarisianrise_level_01.png",
       "bounds": [
-        [
-          -52.0838623046875,
-          62.6353759765625
-        ],
-        [
-          4.781261444091797,
-          119.50050354003906
-        ]
+        [-52.0838623046875, 62.6353759765625],
+        [4.781261444091797, 119.50050354003906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_tarisianrise_level_01",
+      "display_name": "New Tarisian Dawn"
     },
     {
       "name": "map_int_hub2_tarisianrise_level_01_subfloor",
       "image": "maps/map_int_hub2_tarisianrise_level_01_subfloor.png",
       "bounds": [
-        [
-          -33.55010223388672,
-          80.88079833984375
-        ],
-        [
-          -15.091896057128906,
-          99.33900451660156
-        ]
+        [-33.55010223388672, 80.88079833984375],
+        [-15.091896057128906, 99.33900451660156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_tarisianrise_level_01_subfloor",
+      "display_name": "New Tarisian Dawn Foundation"
     },
     {
       "name": "map_int_hub2_tarisianrise_level_02",
       "image": "maps/map_int_hub2_tarisianrise_level_02.png",
       "bounds": [
-        [
-          -25.455848693847656,
-          79.04814910888672
-        ],
-        [
-          -4.344351768493652,
-          100.1596450805664
-        ]
+        [-25.455848693847656, 79.04814910888672],
+        [-4.344351768493652, 100.1596450805664]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_tarisianrise_level_02",
+      "display_name": "New Tarisian Dawn Level 2"
     },
     {
       "name": "map_int_hub2_tarisianrise_level_03",
       "image": "maps/map_int_hub2_tarisianrise_level_03.png",
       "bounds": [
-        [
-          -34.77014923095703,
-          77.68904876708984
-        ],
-        [
-          -9.304450988769531,
-          103.15474700927734
-        ]
+        [-34.77014923095703, 77.68904876708984],
+        [-9.304450988769531, 103.15474700927734]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_tarisianrise_level_03",
+      "display_name": "New Tarisian Dawn Level 3"
     },
     {
       "name": "map_int_hub2_tarisianrise_level_04",
       "image": "maps/map_int_hub2_tarisianrise_level_04.png",
       "bounds": [
-        [
-          -35.14814758300781,
-          77.68904876708984
-        ],
-        [
-          -9.682451248168945,
-          103.15474700927734
-        ]
+        [-35.14814758300781, 77.68904876708984],
+        [-9.682451248168945, 103.15474700927734]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub2_tarisianrise_level_04",
+      "display_name": "New Tarisian Dawn Level 4"
     },
     {
       "name": "map_int_hub3_chemworks",
       "image": "maps/map_int_hub3_chemworks.png",
       "bounds": [
-        [
-          -100.19749450683594,
-          -169.7925567626953
-        ],
-        [
-          -63.78037643432617,
-          -133.3754425048828
-        ]
+        [-100.19749450683594, -169.7925567626953],
+        [-63.78037643432617, -133.3754425048828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_chemworks",
+      "display_name": "ChemWorks Factory"
     },
     {
       "name": "map_int_hub3_deaths_claw_haven",
       "image": "maps/map_int_hub3_deaths_claw_haven.png",
       "bounds": [
-        [
-          -90.74754333496094,
-          -39.68183898925781
-        ],
-        [
-          -66.79139709472656,
-          -15.725692749023438
-        ]
+        [-90.74754333496094, -39.68183898925781],
+        [-66.79139709472656, -15.725692749023438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_deaths_claw_haven",
+      "display_name": "Taris Reclamation Base"
     },
     {
       "name": "map_int_hub3_godera_lab",
       "image": "maps/map_int_hub3_godera_lab.png",
       "bounds": [
-        [
-          -51.03491973876953,
-          -134.63375854492188
-        ],
-        [
-          -36.98084259033203,
-          -120.57968139648438
-        ]
+        [-51.03491973876953, -134.63375854492188],
+        [-36.98084259033203, -120.57968139648438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_godera_lab",
+      "display_name": "Doctor Godera's Lab"
     },
     {
       "name": "map_int_hub3_godera_lab_subfloor1",
       "image": "maps/map_int_hub3_godera_lab_subfloor1.png",
       "bounds": [
-        [
-          -63.03569793701172,
-          -143.306640625
-        ],
-        [
-          -39.24732208251953,
-          -119.51825714111328
-        ]
+        [-63.03569793701172, -143.306640625],
+        [-39.24732208251953, -119.51825714111328]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_godera_lab_subfloor1",
+      "display_name": "Doctor Godera's Lab Subfloor"
     },
     {
       "name": "map_int_hub3_imperial_research_bunker",
       "image": "maps/map_int_hub3_imperial_research_bunker.png",
       "bounds": [
-        [
-          -60.20155334472656,
-          -160.53529357910156
-        ],
-        [
-          -42.88642883300781,
-          -143.2201690673828
-        ]
+        [-60.20155334472656, -160.53529357910156],
+        [-42.88642883300781, -143.2201690673828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_imperial_research_bunker",
+      "display_name": "Imperial Research Bunker"
     },
     {
       "name": "map_int_hub3_junction",
       "image": "maps/map_int_hub3_junction.png",
       "bounds": [
-        [
-          -110.82095336914062,
-          -114.11070251464844
-        ],
-        [
-          -89.95333862304688,
-          -93.24310302734375
-        ]
+        [-110.82095336914062, -114.11070251464844],
+        [-89.95333862304688, -93.24310302734375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_junction",
+      "display_name": "The Junction Control Room"
     },
     {
       "name": "map_int_hub3_junction_subfloor1",
       "image": "maps/map_int_hub3_junction_subfloor1.png",
       "bounds": [
-        [
-          -115.82205200195312,
-          -113.32653045654297
-        ],
-        [
-          -84.96737670898438,
-          -82.47185516357422
-        ]
+        [-115.82205200195312, -113.32653045654297],
+        [-84.96737670898438, -82.47185516357422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_junction_subfloor1",
+      "display_name": "The Junction Pumpworks"
     },
     {
       "name": "map_int_hub3_protectorate_bunker",
       "image": "maps/map_int_hub3_protectorate_bunker.png",
       "bounds": [
-        [
-          -62.085453033447266,
-          -43.11374282836914
-        ],
-        [
-          -48.29122543334961,
-          -29.319515228271484
-        ]
+        [-62.085453033447266, -43.11374282836914],
+        [-48.29122543334961, -29.319515228271484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_protectorate_bunker",
+      "display_name": "Colonists's Bunker"
     },
     {
       "name": "map_int_hub3_rasaaran_storage",
       "image": "maps/map_int_hub3_rasaaran_storage.png",
       "bounds": [
-        [
-          -87.01960754394531,
-          -139.41860961914062
-        ],
-        [
-          -66.5491943359375,
-          -118.94821166992188
-        ]
+        [-87.01960754394531, -139.41860961914062],
+        [-66.5491943359375, -118.94821166992188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_rasaaran_storage",
+      "display_name": "Rasaaran Storage"
     },
     {
       "name": "map_int_hub3_rasaaran_storage_subfloor1",
       "image": "maps/map_int_hub3_rasaaran_storage_subfloor1.png",
       "bounds": [
-        [
-          -101.60202026367188,
-          -174.80303955078125
-        ],
-        [
-          -58.66584777832031,
-          -131.86688232421875
-        ]
+        [-101.60202026367188, -174.80303955078125],
+        [-58.66584777832031, -131.86688232421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub3_rasaaran_storage",
+      "display_name": "Rasaaran Storage Subfloor"
     },
     {
       "name": "map_int_hub4_imperial_intelligence_outpost",
       "image": "maps/map_int_hub4_imperial_intelligence_outpost.png",
       "bounds": [
-        [
-          48.91222381591797,
-          26.085840225219727
-        ],
-        [
-          65.50543975830078,
-          42.679054260253906
-        ]
+        [48.91222381591797, 26.085840225219727],
+        [65.50543975830078, 42.679054260253906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_imperial_intelligence_outpost",
+      "display_name": "Transport Station 5 Hidden Outpost"
     },
     {
       "name": "map_int_hub4_infested_excavation_site",
       "image": "maps/map_int_hub4_infested_excavation_site.png",
       "bounds": [
-        [
-          162.19406127929688,
-          -41.35454559326172
-        ],
-        [
-          192.07937622070312,
-          -11.469217300415039
-        ]
+        [162.19406127929688, -41.35454559326172],
+        [192.07937622070312, -11.469217300415039]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_infested_excavation_site",
+      "display_name": "Infested Excavation Site"
     },
     {
       "name": "map_int_hub4_needles_field_lab",
       "image": "maps/map_int_hub4_needles_field_lab.png",
       "bounds": [
-        [
-          124.18840026855469,
-          40.390892028808594
-        ],
-        [
-          152.00172424316406,
-          68.20421600341797
-        ]
+        [124.18840026855469, 40.390892028808594],
+        [152.00172424316406, 68.20421600341797]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_transport_station5",
+      "display_name": "Transport Station 5 Remote Field Lab"
     },
     {
       "name": "map_int_hub4_nekkoresh_warrens",
       "image": "maps/map_int_hub4_nekkoresh_warrens.png",
       "bounds": [
-        [
-          83.38447570800781,
-          -128.6953887939453
-        ],
-        [
-          119.94386291503906,
-          -92.13600158691406
-        ]
+        [83.38447570800781, -128.6953887939453],
+        [119.94386291503906, -92.13600158691406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_nekkoresh_warrens",
+      "display_name": "Abandoned Power Plant"
     },
     {
       "name": "map_int_hub4_quell_heroic",
       "image": "maps/map_int_hub4_quell_heroic.png",
       "bounds": [
-        [
-          45.558433532714844,
-          -65.46561431884766
-        ],
-        [
-          64.33231353759766,
-          -46.691734313964844
-        ]
+        [45.558433532714844, -65.46561431884766],
+        [64.33231353759766, -46.691734313964844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_quell_heroic",
+      "display_name": "Project Quell Research Lab"
     },
     {
       "name": "map_int_hub4_super_reactor",
       "image": "maps/map_int_hub4_super_reactor.png",
       "bounds": [
-        [
-          40.53688049316406,
-          4.290843963623047
-        ],
-        [
-          71.8370361328125,
-          35.590999603271484
-        ]
+        [40.53688049316406, 4.290843963623047],
+        [71.8370361328125, 35.590999603271484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_super_reactor",
+      "display_name": "Transport Station 5 Super Reactor"
     },
     {
       "name": "map_int_hub4_tarisian_archive",
       "image": "maps/map_int_hub4_tarisian_archive.png",
       "bounds": [
-        [
-          54.20524597167969,
-          0.07748031616210938
-        ],
-        [
-          69.30463409423828,
-          15.176870346069336
-        ]
+        [54.20524597167969, 0.07748031616210938],
+        [69.30463409423828, 15.176870346069336]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_tarisian_archive",
+      "display_name": "Transport Station 5 Tarisian Archive"
     },
     {
       "name": "map_int_hub4_the_vault",
       "image": "maps/map_int_hub4_the_vault.png",
       "bounds": [
-        [
-          71.60894775390625,
-          1.60968017578125
-        ],
-        [
-          118.84939575195312,
-          48.850120544433594
-        ]
+        [71.60894775390625, 1.60968017578125],
+        [118.84939575195312, 48.850120544433594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_the_vault",
+      "display_name": "Transport Station 5 Zone Zero"
     },
     {
       "name": "map_int_hub4_transport_station5",
       "image": "maps/map_int_hub4_transport_station5.png",
       "bounds": [
-        [
-          37.652442932128906,
-          -10.492206573486328
-        ],
-        [
-          124.1532974243164,
-          76.00865173339844
-        ]
+        [37.652442932128906, -10.492206573486328],
+        [124.1532974243164, 76.00865173339844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hub4_transport_station5",
+      "display_name": "Transport Station 5"
     },
     {
       "name": "map_spaceport_jedi_consular_hangar",
       "image": "maps/map_spaceport_jedi_consular_hangar.png",
       "bounds": [
-        [
-          -219.61318969726562,
-          -100.35444641113281
-        ],
-        [
-          -190.82028198242188,
-          -71.56153869628906
-        ]
+        [-219.61318969726562, -100.35444641113281],
+        [-190.82028198242188, -71.56153869628906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_jedi_consular_hangar",
+      "display_name": "Taris: Olaris Spaceport Jedi Consular Hangar"
     },
     {
       "name": "map_spaceport_jedi_knight_hangar",
       "image": "maps/map_spaceport_jedi_knight_hangar.png",
       "bounds": [
-        [
-          -219.56748962402344,
-          -48.776145935058594
-        ],
-        [
-          -190.81214904785156,
-          -20.020790100097656
-        ]
+        [-219.56748962402344, -48.776145935058594],
+        [-190.81214904785156, -20.020790100097656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Taris: Olaris Spaceport Jedi Knight Hangar"
     },
     {
       "name": "map_spaceport_main_level_1",
       "image": "maps/map_spaceport_main_level_1.png",
       "bounds": [
-        [
-          -222.09048461914062,
-          -72.90470123291016
-        ],
-        [
-          -196.66363525390625,
-          -47.47785186767578
-        ]
+        [-222.09048461914062, -72.90470123291016],
+        [-196.66363525390625, -47.47785186767578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Taris: Olaris Spaceport"
     },
     {
       "name": "map_spaceport_main_level_2",
       "image": "maps/map_spaceport_main_level_2.png",
       "bounds": [
-        [
-          -215.12344360351562,
-          -63.76404571533203
-        ],
-        [
-          -207.90496826171875,
-          -56.545555114746094
-        ]
+        [-215.12344360351562, -63.76404571533203],
+        [-207.90496826171875, -56.545555114746094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_2",
+      "display_name": "Taris: Olaris Spaceport Observation"
     },
     {
       "name": "map_spaceport_smuggler_hangar",
       "image": "maps/map_spaceport_smuggler_hangar.png",
       "bounds": [
-        [
-          -219.56748962402344,
-          -48.776145935058594
-        ],
-        [
-          -190.81214904785156,
-          -20.020790100097656
-        ]
+        [-219.56748962402344, -48.776145935058594],
+        [-190.81214904785156, -20.020790100097656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_smuggler_hangar",
+      "display_name": "Taris: Olaris Spaceport Smuggler Hangar"
     },
     {
       "name": "map_spaceport_trooper_hangar",
       "image": "maps/map_spaceport_trooper_hangar.png",
       "bounds": [
-        [
-          -219.61318969726562,
-          -100.35444641113281
-        ],
-        [
-          -190.82028198242188,
-          -71.56153869628906
-        ]
+        [-219.61318969726562, -100.35444641113281],
+        [-190.82028198242188, -71.56153869628906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Taris: Olaris Spaceport Trooper Hangar"
     },
     {
       "name": "map_taris_main",
       "image": "maps/map_taris_main.png",
       "bounds": [
-        [
-          -217.9374237060547,
-          -203.52601623535156
-        ],
-        [
-          164.2316131591797,
-          178.6430206298828
-        ]
+        [-217.9374237060547, -203.52601623535156],
+        [164.2316131591797, 178.6430206298828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Taris"
     }
-  ]
+  ],
+  "default_zoom": 1
 }

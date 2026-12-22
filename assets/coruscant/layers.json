@@ -1,0 +1,301 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "hagen_longmyre",
+          "name": "Hagen Longmyre",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2289,
+            1407
+          ]
+        },
+        {
+          "id": "ev_3d3",
+          "name": "EV 3D3",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1121,
+            4747
+          ]
+        },
+        {
+          "id": "teven_liss_ard",
+          "name": "Teven Liss'ard",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3939,
+            109
+          ]
+        },
+        {
+          "id": "abiss_sol_oras",
+          "name": "Abiss Sol'oras",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2329,
+            1044
+          ]
+        },
+        {
+          "id": "dark_sith_anev_xydes",
+          "name": "Dark Sith Anev Xydes",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3133,
+            3003
+          ]
+        },
+        {
+          "id": "jessa_bo_den",
+          "name": "Jessa Bo'den",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            516,
+            4666
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "salky_hound",
+          "name": "Salky Hound",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "cthon",
+          "name": "Cthon",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "history_of_coruscant",
+          "name": "History of Coruscant",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2801,
+            3003
+          ]
+        },
+        {
+          "id": "reconstruction_of_coruscant",
+          "name": "Reconstruction of Coruscant",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2442,
+            975
+          ]
+        },
+        {
+          "id": "the_sacking_of_coruscant",
+          "name": "The Sacking of Coruscant",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "republic_government",
+          "name": "Republic Government",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1331,
+            -4808
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_republic_sd_0_s_platform_found_old_galactic_market",
+          "name": "SD-0's Platform Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            2548,
+            944
+          ]
+        },
+        {
+          "id": "classic_republic_anev_xydes_located_jedi_temple",
+          "name": "Anev Xydes Located",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            -3056,
+            2897
+          ]
+        },
+        {
+          "id": "expert_republic_hagen_longmyre",
+          "name": "Hagen Longmyre",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2289,
+            1407
+          ]
+        },
+        {
+          "id": "expert_republic_ev_3d3",
+          "name": "EV 3D3",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1121,
+            4747
+          ]
+        },
+        {
+          "id": "expert_republic_dark_sith_anev_xydes",
+          "name": "Dark Sith Anev Xydes",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -3133,
+            3003
+          ]
+        },
+        {
+          "id": "expert_republic_abiss_sol_oras",
+          "name": "Abiss Sol'oras",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2329,
+            1044
+          ]
+        },
+        {
+          "id": "expert_republic_final_chamber_reached",
+          "name": "Final Chamber Reached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2806,
+            3141
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "maniacal_commander_tynes",
+          "name": "Maniacal Commander Tynes",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            177,
+            -27
+          ]
+        },
+        {
+          "id": "terentatek_mauler",
+          "name": "Terentatek Mauler",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            83,
+            -635
+          ],
+          "interior": "map_int_tomb04_entry"
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "tuk_ata",
+          "name": "Tuk'ata",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            354,
+            220
+          ]
+        },
+        {
+          "id": "k_lor_slug",
+          "name": "K'lor'slug",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "shyrack",
+          "name": "Shyrack",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "sith_weapons",
+          "name": "Sith Weapons",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_red_engine",
+          "name": "The Red Engine",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "admission_to_the_sith_academy",
+          "name": "Admission to the Sith Academy",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -457,
+            -36
+          ],
+          "interior": "map_int_academy_council_warrior"
+        },
+        {
+          "id": "slavery_in_the_empire",
+          "name": "Slavery in the Empire",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -414,
+            12
+          ]
+        },
+        {
+          "id": "sith_titles",
+          "name": "Sith Titles",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -432,
+            65
+          ],
+          "interior": "map_int_academy_council_inquisitor"
+        },
+        {
+          "id": "legacy_of_tulak_hord",
+          "name": "Legacy of Tulak Hord",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_sith_academy_found",
+          "name": "Sith Academy Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            -417,
+            3
+          ],
+          "interior": "map_int_sith_academy_floor03"
+        },
+        {
+          "id": "classic_imperial_tomb_of_naga_sadow_visited",
+          "name": "Tomb of Naga Sadow Visited",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            -76,
+            -595
+          ],
+          "interior": "map_int_tomb04_bottom_floor"
+        },
+        {
+          "id": "expert_imperial_fallen_jedi_vald_inosp",
+          "name": "Fallen Jedi Vald Inosp",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -40,
+            582
+          ]
+        },
+        {
+          "id": "expert_imperial_maniacal_commander_tynes",
+          "name": "Maniacal Commander Tynes",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            177,
+            -27
+          ]
+        },
+        {
+          "id": "expert_imperial_slave_rebellion_leader",
+          "name": "Slave Rebellion Leader",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            19,
+            539
+          ]
+        },
+        {
+          "id": "expert_imperial_fecund_brood_mother",
+          "name": "Fecund Brood Mother",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            519,
+            -154
+          ]
+        },
+        {
+          "id": "expert_imperial_legacy_of_tulak_hord_found",
+          "name": "Legacy of Tulak Hord Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            45,
+            489
+          ]
+        },
+        {
+          "id": "expert_imperial_tomb_looter_hideout_reached",
+          "name": "Tomb Looter Hideout Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        }
+      ]
+    }
+  ]
+}

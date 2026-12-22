@@ -1,0 +1,381 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "urlos_du_ram",
+          "name": "Urlos Du'Ram",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1040,
+            938
+          ]
+        },
+        {
+          "id": "rakghoul_overlord",
+          "name": "Rakghoul Overlord",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1003,
+            1053
+          ],
+          "interior": "map_int_hub4_nekkoresh_warrens"
+        },
+        {
+          "id": "jiinan_e_ron",
+          "name": "Jiinan E'ron",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1886,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "nexu",
+          "name": "Nexu",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "rakghoul",
+          "name": "Rakghoul",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "ferrazid_hound",
+          "name": "Ferrazid Hound",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "nekghoul",
+          "name": "Nekghoul",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bogstalker",
+          "name": "Bogstalker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "malak_s_attack",
+          "name": "Malak's Attack",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            808,
+            -148
+          ],
+          "interior": "map_int_hub4_the_vault"
+        },
+        {
+          "id": "taris_pre_bombardment",
+          "name": "Taris (Pre-bombardment)",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1033,
+            -25
+          ]
+        },
+        {
+          "id": "republic_reconstruction",
+          "name": "Republic Reconstruction",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1999,
+            525
+          ]
+        },
+        {
+          "id": "the_promised_ones",
+          "name": "The Promised Ones",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1210,
+            -619
+          ],
+          "interior": "map_int_hub4_transport_station5"
+        },
+        {
+          "id": "environment_of_taris",
+          "name": "Environment of Taris",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            291,
+            -75
+          ]
+        },
+        {
+          "id": "rakghoul_disease",
+          "name": "Rakghoul Disease",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -338,
+            -247
+          ],
+          "interior": "map_int_hub2_dynamet_datacron"
+        },
+        {
+          "id": "taris_and_nonhumans",
+          "name": "Taris and Nonhumans",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -656,
+            37
+          ]
+        },
+        {
+          "id": "jedi_civil_war",
+          "name": "Jedi Civil War",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            484,
+            -599
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_republic_ryssa_jadeonar_s_hideout_found_olaris_wilderness",
+          "name": "Ryssa Jadeonar's Hideout Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            -1017,
+            883
+          ]
+        },
+        {
+          "id": "classic_republic_rakghoul_overlord_s_lair_found_tularan_marsh",
+          "name": "Rakghoul Overlord's Lair Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            1003,
+            1053
+          ],
+          "interior": "map_int_hub4_nekkoresh_warrens"
+        },
+        {
+          "id": "expert_republic_urlos_du_ram",
+          "name": "Urlos Du'Ram",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1040,
+            938
+          ]
+        },
+        {
+          "id": "expert_republic_ryssa_jadeonar",
+          "name": "Ryssa Jadeonar",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1017,
+            883
+          ]
+        },
+        {
+          "id": "expert_republic_rakghoul_overlord",
+          "name": "Rakghoul Overlord",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1003,
+            1053
+          ],
+          "interior": "map_int_hub4_nekkoresh_warrens"
+        },
+        {
+          "id": "expert_republic_kallaaddik",
+          "name": "Kallaaddik",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1017,
+            883
+          ]
+        },
+        {
+          "id": "expert_republic_jiinan_e_ron",
+          "name": "Jiinan E'ron",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1886,
+            5
+          ]
+        },
+        {
+          "id": "expert_republic_duran_gorr_s_ship_discovered",
+          "name": "Duran Gorr's Ship Discovered",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -792,
+            -693
+          ]
+        },
+        {
+          "id": "expert_republic_doctor_zalaren_s_lab_discovered",
+          "name": "Doctor Zalaren's Lab Discovered",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            514,
+            542
+          ]
+        }
+      ]
+    }
+  ]
+}

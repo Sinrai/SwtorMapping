@@ -1,620 +1,478 @@
 {
   "zone_name": "Hutta",
   "zone_slug": "hutta",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 3,
+  "link_zoom_threshold": 4,
   "world_map": "area_hutta_main_hutta_main",
   "maps": [
     {
       "name": "area_hutta_main_hutta_main",
       "image": "maps/area_hutta_main_hutta_main.png",
       "bounds": [
-        [
-          -68.29759979248047,
-          -123.36717224121094
-        ],
-        [
-          96.6323013305664,
-          41.56272888183594
-        ]
+        [-68.29759979248047, -123.36717224121094],
+        [96.6323013305664, 41.56272888183594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Hutta"
     },
     {
       "name": "map_garage_imperial_agent",
       "image": "maps/map_garage_imperial_agent.png",
       "bounds": [
-        [
-          79.55384063720703,
-          -7.404028415679932
-        ],
-        [
-          91.57489776611328,
-          4.617028713226318
-        ]
+        [79.55384063720703, -7.404028415679932],
+        [91.57489776611328, 4.617028713226318]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_agent",
+      "display_name": "Hutta: Imperial Orbital Station Imperial Agent Airlock"
     },
     {
       "name": "map_garage_imperial_bounty",
       "image": "maps/map_garage_imperial_bounty.png",
       "bounds": [
-        [
-          108.45848083496094,
-          -7.415670394897461
-        ],
-        [
-          120.45722961425781,
-          4.583070755004883
-        ]
+        [108.45848083496094, -7.415670394897461],
+        [120.45722961425781, 4.583070755004883]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_bounty",
+      "display_name": "Hutta: Imperial Orbital Station Bounty Hunter Airlock"
     },
     {
       "name": "map_garage_imperial_inquisitor",
       "image": "maps/map_garage_imperial_inquisitor.png",
       "bounds": [
-        [
-          98.89811706542969,
-          -20.435245513916016
-        ],
-        [
-          111.11148071289062,
-          -8.22188949584961
-        ]
+        [98.89811706542969, -20.435245513916016],
+        [111.11148071289062, -8.22188949584961]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_inquisitor",
+      "display_name": "Hutta: Imperial Orbital Station Sith Inquisitor Airlock"
     },
     {
       "name": "map_garage_imperial_lobby",
       "image": "maps/map_garage_imperial_lobby.png",
       "bounds": [
-        [
-          86.69686889648438,
-          -8.106454849243164
-        ],
-        [
-          113.325927734375,
-          18.522600173950195
-        ]
+        [86.69686889648438, -8.106454849243164],
+        [113.325927734375, 18.522600173950195]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_lobby",
+      "display_name": "Hutta: Imperial Orbital Station"
     },
     {
       "name": "map_garage_imperial_warrior",
       "image": "maps/map_garage_imperial_warrior.png",
       "bounds": [
-        [
-          88.96599578857422,
-          -20.495929718017578
-        ],
-        [
-          101.03820037841797,
-          -8.42371940612793
-        ]
+        [88.96599578857422, -20.495929718017578],
+        [101.03820037841797, -8.42371940612793]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_garage_imperial_warrior",
+      "display_name": "Hutta: Imperial Orbital Station Sith Warrior Airlock"
     },
     {
       "name": "map_int_abandoned_farmhouse_01",
       "image": "maps/map_int_abandoned_farmhouse_01.png",
       "bounds": [
-        [
-          -23.333110809326172,
-          -26.43570899963379
-        ],
-        [
-          -19.28409194946289,
-          -22.386690139770508
-        ]
+        [-23.333110809326172, -26.43570899963379],
+        [-19.28409194946289, -22.386690139770508]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_abandoned_farmhouse_01",
+      "display_name": "Nokril's Hideout"
     },
     {
       "name": "map_int_abandoned_farmhouse_02",
       "image": "maps/map_int_abandoned_farmhouse_02.png",
       "bounds": [
-        [
-          -0.378695011138916,
-          -34.760257720947266
-        ],
-        [
-          3.6700401306152344,
-          -30.71152114868164
-        ]
+        [-0.378695011138916, -34.760257720947266],
+        [3.6700401306152344, -30.71152114868164]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_abandoned_farmhouse_02",
+      "display_name": "Abandoned Farmhouse"
     },
     {
       "name": "map_int_act_i_spy_eagles_hideout",
       "image": "maps/map_int_act_i_spy_eagles_hideout.png",
       "bounds": [
-        [
-          -61.89285659790039,
-          -133.26548767089844
-        ],
-        [
-          -32.45689010620117,
-          -103.82951354980469
-        ]
+        [-61.89285659790039, -133.26548767089844],
+        [-32.45689010620117, -103.82951354980469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_act_i_spy_eagles_hideout",
+      "display_name": "The Eagle's Nest"
     },
     {
       "name": "map_int_act_i_warrior_safehouse",
       "image": "maps/map_int_act_i_warrior_safehouse.png",
       "bounds": [
-        [
-          -13.82364273071289,
-          -126.96136474609375
-        ],
-        [
-          7.577159881591797,
-          -105.56056213378906
-        ]
+        [-13.82364273071289, -126.96136474609375],
+        [7.577159881591797, -105.56056213378906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_act_i_warrior_safehouse",
+      "display_name": "Safe House"
     },
     {
       "name": "map_int_faathras_palace_level_1",
       "image": "maps/map_int_faathras_palace_level_1.png",
       "bounds": [
-        [
-          43.152435302734375,
-          -74.2183609008789
-        ],
-        [
-          62.90791320800781,
-          -54.46288299560547
-        ]
+        [43.152435302734375, -74.2183609008789],
+        [62.90791320800781, -54.46288299560547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_faathras_palace_level_1",
+      "display_name": "Fa'athra's Palace"
     },
     {
       "name": "map_int_faathras_palace_level_2",
       "image": "maps/map_int_faathras_palace_level_2.png",
       "bounds": [
-        [
-          54.4055290222168,
-          -77.491943359375
-        ],
-        [
-          75.03556823730469,
-          -56.86189651489258
-        ]
+        [54.4055290222168, -77.491943359375],
+        [75.03556823730469, -56.86189651489258]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_faathras_palace_level_2",
+      "display_name": "Fa'athra's Palace Level 2"
     },
     {
       "name": "map_int_faathras_palace_level_3",
       "image": "maps/map_int_faathras_palace_level_3.png",
       "bounds": [
-        [
-          56.27598571777344,
-          -74.57857513427734
-        ],
-        [
-          70.58216857910156,
-          -60.27239227294922
-        ]
+        [56.27598571777344, -74.57857513427734],
+        [70.58216857910156, -60.27239227294922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_faathras_palace_level_3",
+      "display_name": "Fa'athra's Palace Level 3"
     },
     {
       "name": "map_int_gas_mining_facility_level_1",
       "image": "maps/map_int_gas_mining_facility_level_1.png",
       "bounds": [
-        [
-          34.21964645385742,
-          -21.209705352783203
-        ],
-        [
-          50.446170806884766,
-          -4.983180999755859
-        ]
+        [34.21964645385742, -21.209705352783203],
+        [50.446170806884766, -4.983180999755859]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gas_mining_facility_level_1",
+      "display_name": "Gas Mining Facility"
     },
     {
       "name": "map_int_gas_mining_facility_level_2",
       "image": "maps/map_int_gas_mining_facility_level_2.png",
       "bounds": [
-        [
-          34.50262451171875,
-          -20.140499114990234
-        ],
-        [
-          49.658775329589844,
-          -4.984344482421875
-        ]
+        [34.50262451171875, -20.140499114990234],
+        [49.658775329589844, -4.984344482421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gas_mining_facility_level_2",
+      "display_name": "Gas Mining Facility Level 2"
     },
     {
       "name": "map_int_gas_mining_facility_level_basement",
       "image": "maps/map_int_gas_mining_facility_level_basement.png",
       "bounds": [
-        [
-          37.382266998291016,
-          -10.60726547241211
-        ],
-        [
-          43.00468063354492,
-          -4.984854698181152
-        ]
+        [37.382266998291016, -10.60726547241211],
+        [43.00468063354492, -4.984854698181152]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gas_mining_facility_level_basement",
+      "display_name": "Gas Mining Facility Basement"
     },
     {
       "name": "map_int_gas_processing_level_1",
       "image": "maps/map_int_gas_processing_level_1.png",
       "bounds": [
-        [
-          50.780033111572266,
-          -19.441835403442383
-        ],
-        [
-          59.97219467163086,
-          -10.249675750732422
-        ]
+        [50.780033111572266, -19.441835403442383],
+        [59.97219467163086, -10.249675750732422]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gas_processing_level_1",
+      "display_name": "Gas Processing"
     },
     {
       "name": "map_int_gas_processing_level_2",
       "image": "maps/map_int_gas_processing_level_2.png",
       "bounds": [
-        [
-          52.22373962402344,
-          -17.83445930480957
-        ],
-        [
-          59.80011749267578,
-          -10.25808334350586
-        ]
+        [52.22373962402344, -17.83445930480957],
+        [59.80011749267578, -10.25808334350586]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_gas_processing_level_2",
+      "display_name": "Gas Processing Level 2"
     },
     {
       "name": "map_int_jigunna_house_01",
       "image": "maps/map_int_jigunna_house_01.png",
       "bounds": [
-        [
-          -50.791717529296875,
-          -36.4613037109375
-        ],
-        [
-          -45.409027099609375,
-          -31.078611373901367
-        ]
+        [-50.791717529296875, -36.4613037109375],
+        [-45.409027099609375, -31.078611373901367]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jigunna_house_01",
+      "display_name": "Geer's House"
     },
     {
       "name": "map_int_jigunna_house_02",
       "image": "maps/map_int_jigunna_house_02.png",
       "bounds": [
-        [
-          -53.56149673461914,
-          -41.1203498840332
-        ],
-        [
-          -48.79368209838867,
-          -36.352535247802734
-        ]
+        [-53.56149673461914, -41.1203498840332],
+        [-48.79368209838867, -36.352535247802734]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jigunna_house_02",
+      "display_name": "Fa'athra Gang Hideout"
     },
     {
       "name": "map_int_jigunna_house_04",
       "image": "maps/map_int_jigunna_house_04.png",
       "bounds": [
-        [
-          -42.30937194824219,
-          -41.01292419433594
-        ],
-        [
-          -37.48588562011719,
-          -36.18943786621094
-        ]
+        [-42.30937194824219, -41.01292419433594],
+        [-37.48588562011719, -36.18943786621094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jigunna_house_04",
+      "display_name": "Vexx's Safe House"
     },
     {
       "name": "map_int_jiguuna_cantina",
       "image": "maps/map_int_jiguuna_cantina.png",
       "bounds": [
-        [
-          -46.39775848388672,
-          -26.791675567626953
-        ],
-        [
-          -37.704742431640625,
-          -18.098663330078125
-        ]
+        [-46.39775848388672, -26.791675567626953],
+        [-37.704742431640625, -18.098663330078125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jiguuna_cantina",
+      "display_name": "The Poison Pit"
     },
     {
       "name": "map_int_jiguuna_medical_bay",
       "image": "maps/map_int_jiguuna_medical_bay.png",
       "bounds": [
-        [
-          -43.6097412109375,
-          -55.90734100341797
-        ],
-        [
-          -37.502281188964844,
-          -49.799888610839844
-        ]
+        [-43.6097412109375, -55.90734100341797],
+        [-37.502281188964844, -49.799888610839844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jiguuna_medical_bay",
+      "display_name": "Jiguuna Medical Bay"
     },
     {
       "name": "map_int_nemros_palace_level_1",
       "image": "maps/map_int_nemros_palace_level_1.png",
       "bounds": [
-        [
-          -64.62541961669922,
-          -79.50250244140625
-        ],
-        [
-          -36.36461639404297,
-          -51.24169921875
-        ]
+        [-64.62541961669922, -79.50250244140625],
+        [-36.36461639404297, -51.24169921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_nemros_palace_level_1",
+      "display_name": "Nem'ro's Palace"
     },
     {
       "name": "map_int_nemros_palace_level_2",
       "image": "maps/map_int_nemros_palace_level_2.png",
       "bounds": [
-        [
-          -59.08189010620117,
-          -78.66184997558594
-        ],
-        [
-          -44.82121658325195,
-          -64.40116882324219
-        ]
+        [-59.08189010620117, -78.66184997558594],
+        [-44.82121658325195, -64.40116882324219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_nemros_palace_level_2",
+      "display_name": "Nem'ro's Palace Level 2"
     },
     {
       "name": "map_int_nomen_karrs_safehouse",
       "image": "maps/map_int_nomen_karrs_safehouse.png",
       "bounds": [
-        [
-          -32.02840805053711,
-          -119.32183837890625
-        ],
-        [
-          -20.97586441040039,
-          -108.269287109375
-        ]
+        [-32.02840805053711, -119.32183837890625],
+        [-20.97586441040039, -108.269287109375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_nomen_karrs_safehouse",
+      "display_name": "Nomen Karr's Safe House"
     },
     {
       "name": "map_int_runoff_factory_basement",
       "image": "maps/map_int_runoff_factory_basement.png",
       "bounds": [
-        [
-          -49.890830993652344,
-          1.1425704956054688
-        ],
-        [
-          -44.106971740722656,
-          6.926429748535156
-        ]
+        [-49.890830993652344, 1.1425704956054688],
+        [-44.106971740722656, 6.926429748535156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_runoff_factory_basement",
+      "display_name": "Old Muckworks Basement"
     },
     {
       "name": "map_int_runoff_factory_level_01",
       "image": "maps/map_int_runoff_factory_level_01.png",
       "bounds": [
-        [
-          -49.905235290527344,
-          -2.084235191345215
-        ],
-        [
-          -33.554969787597656,
-          14.266034126281738
-        ]
+        [-49.905235290527344, -2.084235191345215],
+        [-33.554969787597656, 14.266034126281738]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_runoff_factory_level_01",
+      "display_name": "Old Muckworks"
     },
     {
       "name": "map_int_runoff_factory_level_02",
       "image": "maps/map_int_runoff_factory_level_02.png",
       "bounds": [
-        [
-          -49.8193359375,
-          -1.4716920852661133
-        ],
-        [
-          -34.672752380371094,
-          13.674891471862793
-        ]
+        [-49.8193359375, -1.4716920852661133],
+        [-34.672752380371094, 13.674891471862793]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_runoff_factory_level_02",
+      "display_name": "Old Muckworks Level 2"
     },
     {
       "name": "map_int_sewer_tunnel",
       "image": "maps/map_int_sewer_tunnel.png",
       "bounds": [
-        [
-          -5.408000946044922,
-          -42.56278991699219
-        ],
-        [
-          23.248355865478516,
-          -13.90643310546875
-        ]
+        [-5.408000946044922, -42.56278991699219],
+        [23.248355865478516, -13.90643310546875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sewer_tunnel",
+      "display_name": "Sewer Maintenance Tunnels"
     },
     {
       "name": "map_int_small_mining_operations_level_1",
       "image": "maps/map_int_small_mining_operations_level_1.png",
       "bounds": [
-        [
-          24.057086944580078,
-          -20.235942840576172
-        ],
-        [
-          33.23142623901367,
-          -11.061602592468262
-        ]
+        [24.057086944580078, -20.235942840576172],
+        [33.23142623901367, -11.061602592468262]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_small_mining_operations_level_1",
+      "display_name": "Mining Operations"
     },
     {
       "name": "map_int_small_mining_operations_level_2",
       "image": "maps/map_int_small_mining_operations_level_2.png",
       "bounds": [
-        [
-          23.982593536376953,
-          -18.971057891845703
-        ],
-        [
-          31.671749114990234,
-          -11.281904220581055
-        ]
+        [23.982593536376953, -18.971057891845703],
+        [31.671749114990234, -11.281904220581055]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_small_mining_operations_level_2",
+      "display_name": "Mining Operations Level 2"
     },
     {
       "name": "map_int_small_mining_operations_level_basement",
       "image": "maps/map_int_small_mining_operations_level_basement.png",
       "bounds": [
-        [
-          25.002058029174805,
-          -18.8785457611084
-        ],
-        [
-          30.631547927856445,
-          -13.249055862426758
-        ]
+        [25.002058029174805, -18.8785457611084],
+        [30.631547927856445, -13.249055862426758]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_small_mining_operations_level_basement",
+      "display_name": "Mining Operations Basement"
     },
     {
       "name": "map_int_spaceport_hangar_01",
       "image": "maps/map_int_spaceport_hangar_01.png",
       "bounds": [
-        [
-          -92.31761169433594,
-          -47.61323928833008
-        ],
-        [
-          -71.80940246582031,
-          -27.105022430419922
-        ]
+        [-92.31761169433594, -47.61323928833008],
+        [-71.80940246582031, -27.105022430419922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_spaceport",
+      "display_name": "Hutta: Jiguuna Spaceport Hangar 01"
     },
     {
       "name": "map_int_spaceport_hangar_02",
       "image": "maps/map_int_spaceport_hangar_02.png",
       "bounds": [
-        [
-          -92.29515075683594,
-          -58.66383743286133
-        ],
-        [
-          -75.16647338867188,
-          -41.535160064697266
-        ]
+        [-92.29515075683594, -58.66383743286133],
+        [-75.16647338867188, -41.535160064697266]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_spaceport",
+      "display_name": "Hutta: Jiguuna Spaceport Hangar 02"
     },
     {
       "name": "map_int_spaceport_spaceport",
       "image": "maps/map_int_spaceport_spaceport.png",
       "bounds": [
-        [
-          -86.29411315917969,
-          -52.172054290771484
-        ],
-        [
-          -56.44575500488281,
-          -22.32369613647461
-        ]
+        [-86.29411315917969, -52.172054290771484],
+        [-56.44575500488281, -22.32369613647461]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_spaceport",
+      "display_name": "Hutta: Jiguuna Spaceport"
     }
-  ]
+  ],
+  "default_zoom": 2
 }

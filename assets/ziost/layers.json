@@ -1,0 +1,228 @@
+{
+  "layers": [
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "galactic_history_95_a_cold_war_begins",
+          "name": "Galactic History 95: A Cold War Begins",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "galactic_history_94_the_sacking_of_coruscant",
+          "name": "Galactic History 94: The Sacking of Coruscant",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "expert_imperial_aegis_squadron_zx_3",
+          "name": "Aegis Squadron ZX-3",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2082,
+            -602
+          ]
+        },
+        {
+          "id": "expert_republic_aegis_squadron_zx_3",
+          "name": "Aegis Squadron ZX-3",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2082,
+            -602
+          ]
+        },
+        {
+          "id": "expert_imperial_aegis_squadron_zx_4",
+          "name": "Aegis Squadron ZX-4",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2082,
+            -602
+          ]
+        },
+        {
+          "id": "expert_republic_aegis_squadron_zx_4",
+          "name": "Aegis Squadron ZX-4",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2082,
+            -602
+          ]
+        },
+        {
+          "id": "expert_imperial_aegis_squadron_zx_5",
+          "name": "Aegis Squadron ZX-5",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            27,
+            847
+          ]
+        },
+        {
+          "id": "expert_republic_aegis_squadron_zx_5",
+          "name": "Aegis Squadron ZX-5",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            27,
+            847
+          ]
+        },
+        {
+          "id": "expert_imperial_aegis_squadron_zx_2",
+          "name": "Aegis Squadron ZX-2",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2082,
+            -602
+          ]
+        },
+        {
+          "id": "expert_republic_aegis_squadron_zx_2",
+          "name": "Aegis Squadron ZX-2",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2082,
+            -602
+          ]
+        },
+        {
+          "id": "expert_imperial_aegis_squadron_zx_1",
+          "name": "Aegis Squadron ZX-1",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            902,
+            754
+          ]
+        },
+        {
+          "id": "expert_republic_aegis_squadron_zx_1",
+          "name": "Aegis Squadron ZX-1",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            902,
+            754
+          ]
+        },
+        {
+          "id": "expert_shared_worldbreaker_monolith_found",
+          "name": "Worldbreaker Monolith Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert",
+          "coord": [
+            600,
+            -160
+          ]
+        },
+        {
+          "id": "expert_republic_x_124d",
+          "name": "X-124D",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            886,
+            262
+          ]
+        },
+        {
+          "id": "expert_republic_x_r37t",
+          "name": "X-R37T",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            886,
+            262
+          ]
+        },
+        {
+          "id": "expert_republic_x_662j",
+          "name": "X-662J",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            886,
+            262
+          ]
+        },
+        {
+          "id": "expert_republic_x_361d",
+          "name": "X-361D",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            886,
+            262
+          ]
+        },
+        {
+          "id": "expert_republic_grundorsen_maelo",
+          "name": "Grundorsen Maelo",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2065,
+            -334
+          ]
+        }
+      ]
+    }
+  ]
+}

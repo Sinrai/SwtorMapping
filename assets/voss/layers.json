@@ -1,0 +1,883 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "tarkunis_the_watcher",
+          "name": "Tarkunis The Watcher",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -895,
+            -1272
+          ]
+        },
+        {
+          "id": "qusak",
+          "name": "Qusak",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2011,
+            -635
+          ]
+        },
+        {
+          "id": "vrakus",
+          "name": "Vrakus",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1196,
+            -132
+          ]
+        },
+        {
+          "id": "zukkus",
+          "name": "Zukkus",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            879,
+            467
+          ]
+        },
+        {
+          "id": "kalahk_the_hunter",
+          "name": "Kalahk The Hunter",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            738,
+            1904
+          ]
+        },
+        {
+          "id": "drumond",
+          "name": "Drumond",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1833,
+            -1066
+          ]
+        },
+        {
+          "id": "kleiv_the_wanderer",
+          "name": "Kleiv The Wanderer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1534,
+            1006
+          ]
+        },
+        {
+          "id": "kurik_the_defiler",
+          "name": "Kurik the Defiler",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -687,
+            -2462
+          ]
+        },
+        {
+          "id": "zrak_the_twisted",
+          "name": "Zrak the Twisted",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            815,
+            -447
+          ]
+        },
+        {
+          "id": "grikton_the_deciever",
+          "name": "Grikton The Deciever",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1335,
+            -2727
+          ]
+        },
+        {
+          "id": "brakka_the_inquisitor",
+          "name": "Brakka the Inquisitor",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            110,
+            2440
+          ]
+        },
+        {
+          "id": "tittus_the_destroyer",
+          "name": "Tittus The Destroyer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            581,
+            -653
+          ]
+        },
+        {
+          "id": "drakus_the_devourer",
+          "name": "Drakus, The Devourer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -265,
+            -2217
+          ]
+        },
+        {
+          "id": "krakkus",
+          "name": "Krakkus",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            879,
+            467
+          ]
+        },
+        {
+          "id": "krukal_gormak_seer",
+          "name": "Krukal, Gormak Seer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1227,
+            -2569
+          ]
+        },
+        {
+          "id": "boss_zraska",
+          "name": "Boss Zraska",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2272,
+            -84
+          ],
+          "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
+        },
+        {
+          "id": "sorak",
+          "name": "Sorak",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2011,
+            -635
+          ]
+        },
+        {
+          "id": "kanis",
+          "name": "Kanis",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1283,
+            -1117
+          ]
+        },
+        {
+          "id": "ancient_sith_dreadnought",
+          "name": "Ancient Sith Dreadnought",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2165,
+            -124
+          ],
+          "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
+        },
+        {
+          "id": "vitrous_the_vile",
+          "name": "Vitrous The Vile",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2048,
+            259
+          ]
+        },
+        {
+          "id": "gorakus_the_horrifying",
+          "name": "Gorakus The Horrifying",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -127,
+            1449
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "vorantikus",
+          "name": "Vorantikus",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "mawvorr",
+          "name": "Mawvorr",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "cyberbeasts",
+          "name": "Cyberbeasts",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "shaclaw",
+          "name": "Shaclaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "the_three",
+          "name": "The Three",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            325,
+            -141
+          ]
+        },
+        {
+          "id": "the_imperial_attack_on_voss",
+          "name": "The Imperial Attack on Voss",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -95,
+            -327
+          ]
+        },
+        {
+          "id": "mystic_visions",
+          "name": "Mystic Visions",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1972,
+            -1623
+          ]
+        },
+        {
+          "id": "the_pilgrimage_to_the_shrine_of_healing",
+          "name": "The Pilgrimage to the Shrine of Healing",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1784,
+            -899
+          ]
+        },
+        {
+          "id": "gormak_and_voss_origins",
+          "name": "Gormak and Voss Origins",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -892,
+            -1178
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_shared_tower_of_prophecy_visited_seeker_s_hill",
+          "name": "Tower of Prophecy Visited",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            374,
+            -117
+          ],
+          "interior": "map_vosska_tower_of_prophecy_lobby"
+        },
+        {
+          "id": "classic_imperial_gormak_chief_found_fest_outr_island",
+          "name": "Gormak Chief Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            263,
+            2271
+          ]
+        },
+        {
+          "id": "classic_republic_gormak_chief_located_fest_otur_island",
+          "name": "Gormak Chief Located",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            263,
+            2271
+          ]
+        },
+        {
+          "id": "expert_imperial_brakka_the_inquisitor",
+          "name": "Brakka the Inquisitor",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            110,
+            2440
+          ]
+        },
+        {
+          "id": "expert_republic_brakka_the_inquisitor",
+          "name": "Brakka the Inquisitor",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            110,
+            2440
+          ]
+        },
+        {
+          "id": "expert_imperial_drumond",
+          "name": "Drumond",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1833,
+            -1066
+          ]
+        },
+        {
+          "id": "expert_republic_drumond",
+          "name": "Drumond",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1833,
+            -1066
+          ]
+        },
+        {
+          "id": "expert_imperial_kleiv_the_wanderer",
+          "name": "Kleiv The Wanderer",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1534,
+            1006
+          ]
+        },
+        {
+          "id": "expert_republic_kleiv_the_wanderer",
+          "name": "Kleiv The Wanderer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1534,
+            1006
+          ]
+        },
+        {
+          "id": "expert_imperial_vrakus",
+          "name": "Vrakus",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1196,
+            -132
+          ]
+        },
+        {
+          "id": "expert_republic_vrakus",
+          "name": "Vrakus",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1196,
+            -132
+          ]
+        },
+        {
+          "id": "expert_imperial_vitrous_the_vile",
+          "name": "Vitrous The Vile",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2048,
+            259
+          ]
+        },
+        {
+          "id": "expert_republic_vitrous_the_vile",
+          "name": "Vitrous The Vile",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2048,
+            259
+          ]
+        },
+        {
+          "id": "expert_imperial_gorakus_the_horrifying",
+          "name": "Gorakus The Horrifying",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -127,
+            1449
+          ]
+        },
+        {
+          "id": "expert_republic_gorakus_the_horrifying",
+          "name": "Gorakus The Horrifying",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -127,
+            1449
+          ]
+        },
+        {
+          "id": "expert_imperial_kalahk_the_hunter",
+          "name": "Kalahk The Hunter",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            738,
+            1904
+          ]
+        },
+        {
+          "id": "expert_republic_kalahk_the_hunter",
+          "name": "Kalahk The Hunter",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            738,
+            1904
+          ]
+        },
+        {
+          "id": "expert_imperial_annals_of_dark_history_explored",
+          "name": "Annals of Dark History Explored",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1863,
+            730
+          ],
+          "interior": "map_h1g_h1r_interior_pass_through"
+        },
+        {
+          "id": "expert_imperial_vile_grotto_discovered",
+          "name": "Vile Grotto Discovered",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1534,
+            -227
+          ]
+        },
+        {
+          "id": "expert_republic_tarkunis_the_watcher",
+          "name": "Tarkunis The Watcher",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -895,
+            -1272
+          ]
+        },
+        {
+          "id": "expert_republic_drakus_the_devourer",
+          "name": "Drakus, The Devourer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -265,
+            -2217
+          ]
+        },
+        {
+          "id": "expert_republic_kanis",
+          "name": "Kanis",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1283,
+            -1117
+          ]
+        },
+        {
+          "id": "expert_republic_ancient_sith_dreadnought",
+          "name": "Ancient Sith Dreadnought",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2165,
+            -124
+          ],
+          "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
+        },
+        {
+          "id": "expert_republic_kurik_the_defiler",
+          "name": "Kurik the Defiler",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -687,
+            -2462
+          ]
+        },
+        {
+          "id": "expert_republic_krukal_gormak_seer",
+          "name": "Krukal, Gormak Seer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1227,
+            -2569
+          ]
+        },
+        {
+          "id": "expert_republic_grikton_the_deciever",
+          "name": "Grikton The Deciever",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1335,
+            -2727
+          ]
+        },
+        {
+          "id": "expert_republic_sorak",
+          "name": "Sorak",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2011,
+            -635
+          ]
+        },
+        {
+          "id": "expert_republic_qusak",
+          "name": "Qusak",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2011,
+            -635
+          ]
+        },
+        {
+          "id": "expert_republic_tittus_the_destroyer",
+          "name": "Tittus The Destroyer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            581,
+            -653
+          ]
+        },
+        {
+          "id": "expert_republic_zukkus",
+          "name": "Zukkus",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            879,
+            467
+          ]
+        },
+        {
+          "id": "expert_republic_krakkus",
+          "name": "Krakkus",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            879,
+            467
+          ]
+        },
+        {
+          "id": "expert_republic_zrak_the_twisted",
+          "name": "Zrak the Twisted",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            815,
+            -447
+          ]
+        },
+        {
+          "id": "expert_republic_boss_zraska",
+          "name": "Boss Zraska",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2272,
+            -84
+          ],
+          "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
+        },
+        {
+          "id": "expert_republic_gormak_blood_chief_found",
+          "name": "Gormak Blood Chief Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            409,
+            2795
+          ],
+          "interior": "map_h3g11_interior_02"
+        },
+        {
+          "id": "expert_republic_cyber_leader_located",
+          "name": "Cyber Leader Located",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            511,
+            -1884
+          ],
+          "interior": "map_h2g_interior_trooper_smuggler_public_02"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "ferocious_swoopstriker",
+          "name": "Ferocious Swoopstriker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2002,
+            1633
+          ]
+        },
+        {
+          "id": "smuggler_phylo_daan",
+          "name": "Smuggler Phylo Daan",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            672,
+            1544
+          ]
+        },
+        {
+          "id": "resistance_mercenary_commander",
+          "name": "Resistance Mercenary Commander",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            797,
+            1311
+          ]
+        },
+        {
+          "id": "captain_devsh",
+          "name": "Captain Devsh",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1365,
+            1516
+          ]
+        },
+        {
+          "id": "battle_droid_c_11",
+          "name": "Battle Droid C-11",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -684,
+            1425
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "zeldrate",
+          "name": "Zeldrate",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bormu",
+          "name": "Bormu",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "mutated_colicoid",
+          "name": "Mutated Colicoid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "wingmaw",
+          "name": "Wingmaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "balmorran_corporations",
+          "name": "Balmorran Corporations",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "balmorran_pollution",
+          "name": "Balmorran Pollution",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -719,
+            448
+          ]
+        },
+        {
+          "id": "imperial_subjugation",
+          "name": "Imperial Subjugation",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1456,
+            1761
+          ]
+        },
+        {
+          "id": "the_invasion_of_balmorra",
+          "name": "The Invasion of Balmorra",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1264,
+            679
+          ],
+          "interior": "map_int_arms_factory"
+        },
+        {
+          "id": "imperial_military_on_balmorra",
+          "name": "Imperial Military on Balmorra",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -603,
+            1656
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_corrupted_fields_found_sundari_flatlands",
+          "name": "Corrupted Fields Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            1286,
+            712
+          ],
+          "interior": "map_int_arms_factory"
+        },
+        {
+          "id": "classic_imperial_balmorran_arms_factory_level_2_reached",
+          "name": "Balmorran Arms Factory Level 2 Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            1488,
+            350
+          ],
+          "interior": "map_int_arms_factory_fl02"
+        }
+      ]
+    }
+  ]
+}

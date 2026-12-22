@@ -4,2567 +4,3113 @@
     "type": "maplink",
     "position": [160.534500122, 310.48928833],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_01",
+    "target_view": "map_hub1_int_imp_exchange_base_03",
+    "target_position": [160.302703857, 310.48928833],
+    "display_name": "Hidden Republic Lab Level 2"
   },
   {
     "name": "to_imperial_exchange_base_03.mpn",
     "type": "maplink",
     "position": [166.682601929, 310.48928833],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_01",
+    "target_view": "map_hub1_int_imp_exchange_base_03",
+    "target_position": [166.949401855, 310.48928833],
+    "display_name": "Hidden Republic Lab Level 2"
   },
   {
     "name": "to_imperial_exchange_base_01.mpn",
     "type": "maplink",
     "position": [166.949401855, 310.48928833],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_03",
+    "target_view": "map_hub1_int_imp_exchange_base_01",
+    "target_position": [166.682601929, 310.48928833],
+    "display_name": "Hidden Republic Lab"
   },
   {
     "name": "to_imperial_exchange_base_01.mpn",
     "type": "maplink",
     "position": [160.302703857, 310.48928833],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_lower.mpn",
-    "type": "maplink",
-    "position": [-94.0035018921, -83.0930023193],
-    "angle": 179.662003,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_office_rep.mpn",
-    "type": "maplink",
-    "position": [-94.0093002319, -82.1231002808],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_03",
+    "target_view": "map_hub1_int_imp_exchange_base_01",
+    "target_position": [160.534500122, 310.48928833],
+    "display_name": "Hidden Republic Lab"
   },
   {
     "name": "to_promenade_office_droid.mpn",
     "type": "maplink",
     "position": [-95.606300354, -61.5965995789],
     "angle": -179.302994,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_office_droid_hall",
+    "target_position": [-95.6163024902, -61.1586990356],
+    "display_name": "Tharan Cedrax's Office"
   },
   {
     "name": "to_promenade_lower.mpn",
     "type": "maplink",
     "position": [-110.008399963, -91.0196990967],
     "angle": -179.559006,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_lower.mpn",
-    "type": "maplink",
-    "position": [-102.078300476, -71.2358016968],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_lower.mpn",
-    "type": "maplink",
-    "position": [-97.1883010864, -71.2358016968],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_lower.mpn",
-    "type": "maplink",
-    "position": [-102.002296448, -85.8337020874],
-    "angle": 179.658997,
-    "level": 0
+    "view": "map_hub1_promenade_sis_hall",
+    "target_view": "outdoor",
+    "target_position": [-110.019798279, -89.9384002686],
+    "display_name": "Lower Promenade"
   },
   {
     "name": "to_imperial_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-239.605102539, -176.125396729],
     "angle": 90.0,
-    "level": 0
+    "view": "map_spaceport_imp_level_02",
+    "target_view": "map_spaceport_imp_level_01",
+    "target_position": [-239.342193604, -176.195495605],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Plaza"
   },
   {
     "name": "to_imperial_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-239.605102539, -179.400497437],
     "angle": 90.0,
-    "level": 0
+    "view": "map_spaceport_imp_level_02",
+    "target_view": "map_spaceport_imp_level_01",
+    "target_position": [-239.342193604, -179.393096924],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Plaza"
   },
   {
     "name": "to_imperial_spaceport_level02.mpn",
     "type": "maplink",
     "position": [-239.342193604, -179.393096924],
     "angle": -90.0,
-    "level": 0
+    "view": "map_spaceport_imp_level_01",
+    "target_view": "map_spaceport_imp_level_02",
+    "target_position": [-239.605102539, -179.400497437],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Overlook"
   },
   {
     "name": "to_imperial_spaceport_level02.mpn",
     "type": "maplink",
     "position": [-239.342193604, -176.195495605],
     "angle": -90.0,
-    "level": 0
+    "view": "map_spaceport_imp_level_01",
+    "target_view": "map_spaceport_imp_level_02",
+    "target_position": [-239.605102539, -176.125396729],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Overlook"
   },
   {
     "name": "to_republic_spaceport_level02.mpn",
     "type": "maplink",
     "position": [-239.191192627, -179.396392822],
     "angle": -90.0,
-    "level": 0
+    "view": "map_spaceport_rep_level_01",
+    "target_view": "map_spaceport_rep_level_02",
+    "target_position": [-239.841995239, -179.40020752],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Overlook"
   },
   {
     "name": "to_republic_spaceport_level02.mpn",
     "type": "maplink",
     "position": [-239.191192627, -176.197006226],
     "angle": -90.0,
-    "level": 0
+    "view": "map_spaceport_rep_level_01",
+    "target_view": "map_spaceport_rep_level_02",
+    "target_position": [-239.841995239, -176.195800781],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Overlook"
   },
   {
     "name": "to_republic_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-239.841995239, -176.195800781],
     "angle": 90.0,
-    "level": 0
+    "view": "map_spaceport_rep_level_02",
+    "target_view": "map_spaceport_rep_level_01",
+    "target_position": [-239.191192627, -176.197006226],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Plaza"
   },
   {
     "name": "to_republic_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-239.841995239, -179.40020752],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_republic_spaceport_level01.mpn",
-    "type": "maplink",
-    "position": [-225.009292603, -157.623794556],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_rep_level_02",
+    "target_view": "map_spaceport_rep_level_01",
+    "target_position": [-239.191192627, -179.396392822],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Plaza"
   },
   {
     "name": "to_republic_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-225.000106812, -157.662094116],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_rep_04",
+    "target_view": "map_int_spaceport_rep_03",
+    "target_position": [-225.009292603, -157.623794556],
+    "display_name": "Spaceport Republic 03"
   },
   {
     "name": "to_republic_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-224.994903564, -204.209899902],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_rep_07",
+    "target_view": "map_int_spaceport_rep_08",
+    "target_position": [-224.994293213, -204.341293335],
+    "display_name": "Spaceport Republic 08"
   },
   {
     "name": "to_republic_spaceport_level01.mpn",
     "type": "maplink",
     "position": [-224.994293213, -204.341293335],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_rep_08",
+    "target_view": "map_int_spaceport_rep_07",
+    "target_position": [-224.994903564, -204.209899902],
+    "display_name": "Spaceport Republic 07"
   },
   {
     "name": "to_meridian_hall.mpn",
     "type": "maplink",
     "position": [-237.704696655, 306.038604736],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_meridian_hall",
+    "target_position": [-237.70350647, 306.339385986],
+    "display_name": "Meridian Hall"
   },
   {
     "name": "to_eidolon_security_data_center.mpn",
     "type": "maplink",
     "position": [144.031600952, 246.826095581],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hutt_data_center.mpn",
-    "type": "maplink",
-    "position": [142.386703491, 276.098999023],
-    "angle": -179.621994,
-    "level": 0
-  },
-  {
-    "name": "to_terror_cells_communications.mpn",
-    "type": "maplink",
-    "position": [163.514602661, 242.201705933],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_ratharis_secret_headquarters.mpn",
-    "type": "maplink",
-    "position": [173.617202759, 233.971099854],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_imp_green_eidolon_security_datacenter",
+    "target_position": [144.022903442, 246.547698975],
+    "display_name": "Eidolon Security Data Center"
   },
   {
     "name": "to_paladius_sanctuary.mpn",
     "type": "maplink",
     "position": [170.593704224, 246.905807495],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_imp_green_paladius_sanctuary",
+    "target_position": [170.63609314, 247.455703735],
+    "display_name": "Paladius's Sanctuary"
   },
   {
     "name": "to_promenade_casino_imperial.mpn",
     "type": "maplink",
     "position": [68.3210983276, -111.878501892],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_promenade_casino_imperial_agent",
+    "target_view": "outdoor",
+    "target_position": [68.3141021729, -112.186897278],
+    "display_name": "Star Cluster Casino"
   },
   {
     "name": "to_promenade_casino_imperial_agent.mpn",
     "type": "maplink",
     "position": [68.3141021729, -112.186897278],
     "angle": 179.606003,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_imperial_agent",
+    "target_position": [68.3210983276, -111.878501892],
+    "display_name": "Star Cluster Casino Jordel Tlan's Lounge"
   },
   {
     "name": "to_promenade_casino_imperial.mpn",
     "type": "maplink",
     "position": [68.3031005859, -135.50680542],
     "angle": -179.735001,
-    "level": 0
+    "view": "map_hub1_promenade_casino_imperial_agent_02",
+    "target_view": "outdoor",
+    "target_position": [68.3141021729, -134.974197388],
+    "display_name": "Star Cluster Casino"
   },
   {
     "name": "to_promenade_casino_imperial_agent_02.mpn",
     "type": "maplink",
     "position": [68.3141021729, -134.974197388],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_republic_spaceport_level01.mpn",
-    "type": "maplink",
-    "position": [-222.533096313, -182.600692749],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_republic_landingpad.mpn",
-    "type": "maplink",
-    "position": [-223.346603394, -182.62840271],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_spaceport_level01.mpn",
-    "type": "maplink",
-    "position": [-223.062606812, -182.583496094],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_landingpad.mpn",
-    "type": "maplink",
-    "position": [-223.51890564, -182.585098267],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_imperial_agent_02",
+    "target_position": [68.3031005859, -135.50680542],
+    "display_name": "Star Cluster Casino The Red Lounge"
   },
   {
     "name": "to_promenade_casino_republic.mpn",
     "type": "maplink",
     "position": [-46.2574005127, -239.362792969],
     "angle": 89.587997,
-    "level": 0
+    "view": "map_hub1_promenade_casino_republic_high_roller",
+    "target_view": "outdoor",
+    "target_position": [-45.8795013428, -239.362792969],
+    "display_name": "Club Vertica"
   },
   {
     "name": "to_promenade_casino_republic_high_roller.mpn",
     "type": "maplink",
     "position": [-45.8795013428, -239.362792969],
     "angle": -91.023804,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_republic_high_roller",
+    "target_position": [-46.2574005127, -239.362792969],
+    "display_name": "Club Vertica High Roller Lounge"
   },
   {
     "name": "to_promenade_casino_republic.mpn",
     "type": "maplink",
     "position": [-25.8265991211, -233.004806519],
     "angle": -90.350899,
-    "level": 0
+    "view": "map_hub1_promenade_casino_republic_court",
+    "target_view": "outdoor",
+    "target_position": [-26.2775001526, -233.013504028],
+    "display_name": "Club Vertica"
   },
   {
     "name": "to_promenade_casino_republic_court.mpn",
     "type": "maplink",
     "position": [-26.2775001526, -233.013504028],
     "angle": 89.854202,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_upper.mpn",
-    "type": "maplink",
-    "position": [-97.1772003174, -72.8315963745],
-    "angle": 179.807007,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_upper.mpn",
-    "type": "maplink",
-    "position": [-101.987098694, -72.8315963745],
-    "angle": -179.671005,
-    "level": 0
-  },
-  {
-    "name": "to_promenade_upper.mpn",
-    "type": "maplink",
-    "position": [-102.002700806, -84.4897994995],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_republic_court",
+    "target_position": [-25.8265991211, -233.004806519],
+    "display_name": "Club Vertica Court"
   },
   {
     "name": "to_promenade_cantina_backroom.mpn",
     "type": "maplink",
     "position": [-86.9884033203, -65.6894989014],
     "angle": -91.049797,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_cantina_backroom",
+    "target_position": [-87.5382003784, -65.6929016113],
+    "display_name": "The Roughneck Room"
   },
   {
     "name": "to_promenade_sis_hall.mpn",
     "type": "maplink",
     "position": [-110.019798279, -89.9384002686],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_eidolon_armaments.mpn",
-    "type": "maplink",
-    "position": [-377.413787842, -137.569793701],
-    "angle": -179.824997,
-    "level": 0
-  },
-  {
-    "name": "to_agrilat_district.mpn",
-    "type": "maplink",
-    "position": [-377.397705078, -136.730606079],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_sis_hall",
+    "target_position": [-110.008399963, -91.0196990967],
+    "display_name": "Gudnem's Gadget Emporium"
   },
   {
     "name": "to_evocii_body_shop.mpn",
     "type": "maplink",
     "position": [-346.069213867, -141.292297363],
     "angle": 89.537003,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_green_agent",
+    "target_position": [-345.659484863, -141.29989624],
+    "display_name": "Augmentation Shop"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-345.659484863, -141.29989624],
     "angle": -90.0541,
-    "level": 0
+    "view": "map_hub1_imperial_green_agent",
+    "target_view": "outdoor",
+    "target_position": [-346.069213867, -141.292297363],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-342.421813965, -160.50390625],
     "angle": -89.763397,
-    "level": 0
+    "view": "map_hub1_imp_techsector_shadydealings_room_01",
+    "target_view": "outdoor",
+    "target_position": [-342.973510742, -160.502197266],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "to_tydis_neutronics_warehouse.mpn",
     "type": "maplink",
     "position": [-342.973510742, -160.502197266],
     "angle": 89.959396,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imp_techsector_shadydealings_room_01",
+    "target_position": [-342.421813965, -160.50390625],
+    "display_name": "Tydis Neutronics Warehouse"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-362.19519043, -178.610198975],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_agrilat_district.mpn",
-    "type": "maplink",
-    "position": [-370.978485107, -176.270706177],
-    "angle": 179.485992,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_elevator",
+    "target_view": "outdoor",
+    "target_position": [-362.193115234, -178.219497681],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "to_gord_madels_office.mpn",
     "type": "maplink",
     "position": [146.795700073, -308.206512451],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_ugnaught_clan_warehouse.mpn",
-    "type": "maplink",
-    "position": [118.586601257, -293.877685547],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_umbarra_plaza.mpn",
-    "type": "maplink",
-    "position": [153.546005249, -285.890594482],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_duros_plaza.mpn",
-    "type": "maplink",
-    "position": [152.155502319, -285.896514893],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_duros_inquisitor_office",
+    "target_position": [146.815307617, -308.767211914],
+    "display_name": "Gord Madel's Office"
   },
   {
     "name": "to_mutotech_labs.mpn",
     "type": "maplink",
     "position": [141.194595337, -279.475402832],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_duros_agent_med_lab",
+    "target_position": [141.18170166, -279.049499512],
+    "display_name": "Mutotech Labs"
   },
   {
     "name": "to_republic_industry_shuttlepad.mpn",
     "type": "maplink",
     "position": [-225.225494385, 272.20300293],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub3_rep_green_warehouse",
+    "target_view": "outdoor",
+    "target_position": [-218.099197388, 304.207000732],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "to_lenstrum_sis_safehouse.mpn",
     "type": "maplink",
     "position": [-230.954299927, 278.593597412],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_sis_safehouse",
+    "target_position": [-230.690505981, 278.578308105],
+    "display_name": "Republic Safe House"
   },
   {
     "name": "to_charnax_industries.mpn",
     "type": "maplink",
     "position": [-249.037796021, 292.993103027],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_industrial_lab",
+    "target_position": [-249.498092651, 293.026611328],
+    "display_name": "Charnax Industries"
   },
   {
     "name": "to_vervegan_corp_lv2.mpn",
     "type": "maplink",
     "position": [-255.266296387, 355.68270874],
     "angle": -179.453995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_agent_varvegan_lv2",
+    "target_position": [-255.282394409, 355.663513184],
+    "display_name": "VerveGen Corporation Level 2"
   },
   {
     "name": "to_vervegan_corp.mpn",
     "type": "maplink",
     "position": [-255.282394409, 355.663513184],
     "angle": -0.015098,
-    "level": 0
+    "view": "map_hub3_imp_green_agent_varvegan_lv2",
+    "target_view": "outdoor",
+    "target_position": [-255.266296387, 355.68270874],
+    "display_name": "VerveGen Corporation"
   },
   {
     "name": "to_republic_post_shylon.mpn",
     "type": "maplink",
     "position": [-214.480804443, 309.407501221],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_warrior_stronghold",
+    "target_position": [-214.477401733, 309.154296875],
+    "display_name": "Republic Post Shylon"
   },
   {
     "name": "to_old_lenstrum_market.mpn",
     "type": "maplink",
     "position": [-222.734893799, 327.398193359],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_network_access.mpn",
-    "type": "maplink",
-    "position": [163.33380127, 242.199996948],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_network_access.mpn",
-    "type": "maplink",
-    "position": [142.380599976, 276.336914063],
-    "angle": -0.124043,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_corpcenter_office",
+    "target_position": [-222.989196777, 327.398895264],
+    "display_name": "Old Lenstrum Market"
   },
   {
     "name": "to_network_access.mpn",
     "type": "maplink",
     "position": [144.022903442, 246.547698975],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub4_imp_green_eidolon_security_datacenter",
+    "target_view": "outdoor",
+    "target_position": [144.031600952, 246.826095581],
+    "display_name": "Network Access"
   },
   {
     "name": "to_network_access.mpn",
     "type": "maplink",
     "position": [170.63609314, 247.455703735],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_imp_green_paladius_sanctuary",
+    "target_view": "outdoor",
+    "target_position": [170.593704224, 246.905807495],
+    "display_name": "Network Access"
   },
   {
     "name": "to_network_access_lv2.mpn",
     "type": "maplink",
     "position": [172.015899658, 241.601394653],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_imp_green_combat_lv2",
+    "target_position": [172.015899658, 241.601394653],
+    "display_name": "Network Access Level 2"
   },
   {
     "name": "to_network_access.mpn",
     "type": "maplink",
     "position": [172.015899658, 241.601394653],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_network_access_lv2.mpn",
-    "type": "maplink",
-    "position": [173.627105713, 233.82069397],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_hub4_imp_green_combat_lv2",
+    "target_view": "outdoor",
+    "target_position": [172.015899658, 241.601394653],
+    "display_name": "Network Access"
   },
   {
     "name": "to_zeros_lair.mpn",
     "type": "maplink",
     "position": [208.806304932, 284.408203125],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_zeros_lair",
+    "target_position": [208.799499512, 284.136993408],
+    "display_name": "Zero's Lair"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [178.395492554, 303.351898193],
     "angle": -179.858002,
-    "level": 0
+    "view": "map_hub4_shared_red_imp_implant_lab",
+    "target_view": "outdoor",
+    "target_position": [178.38999939, 303.573608398],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_imperial_implantation_lab.mpn",
     "type": "maplink",
     "position": [178.38999939, 303.573608398],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_imp_implant_lab",
+    "target_position": [178.395492554, 303.351898193],
+    "display_name": "Imperial Implantation Lab"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [187.996398926, 315.466186523],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_shared_red_rep_broadcast_tower",
+    "target_view": "outdoor",
+    "target_position": [188.000595093, 315.148986816],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_republic_broadcast_tower.mpn",
     "type": "maplink",
     "position": [188.000595093, 315.148986816],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_rep_broadcast_tower",
+    "target_position": [187.996398926, 315.466186523],
+    "display_name": "Republic Broadcast Tower"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [158.798995972, 323.585693359],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub4_shared_red_hutt_data_haven",
+    "target_view": "outdoor",
+    "target_position": [158.789001465, 323.816314697],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_hutt_data_haven.mpn",
     "type": "maplink",
     "position": [158.789001465, 323.816314697],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_holowan_showroom.mpn",
-    "type": "maplink",
-    "position": [147.400802612, 302.188293457],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_network_security_district.mpn",
-    "type": "maplink",
-    "position": [163.199996948, 331.344604492],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_network_security_district.mpn",
-    "type": "maplink",
-    "position": [169.606292725, 331.344604492],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_labor_district.mpn",
-    "type": "maplink",
-    "position": [-243.037399292, 257.43850708],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_pharmalux_waste.mpn",
-    "type": "maplink",
-    "position": [-243.043792725, 257.890899658],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_hutt_data_haven",
+    "target_position": [158.798995972, 323.585693359],
+    "display_name": "Hutt Data Haven"
   },
   {
     "name": "to_pleasure_barge_dock.mpn",
     "type": "maplink",
     "position": [-249.296203613, 323.393707275],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_green_pleasurebarge_smuggler",
+    "target_position": [-249.865905762, 323.405914307],
+    "display_name": "Pleasure Barge Docks"
   },
   {
     "name": "to_imperial_weapons_factory.mpn",
     "type": "maplink",
     "position": [-259.05380249, 310.604888916],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_pleasure_barge_docks_shadow.mpn",
-    "type": "maplink",
-    "position": [270.392211914, 268.579986572],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_green_dreadguard_knight",
+    "target_position": [-259.311096191, 310.596710205],
+    "display_name": "Imperial Weapons Factory"
   },
   {
     "name": "to_imperial_guard_tower.mpn",
     "type": "maplink",
     "position": [253.810592651, 287.028808594],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rep_green_guard_tower",
+    "target_position": [253.846603394, 286.704803467],
+    "display_name": "Imperial Guard Tower"
   },
   {
     "name": "to_security_checkpoint_14.mpn",
     "type": "maplink",
     "position": [263.400512695, 312.678100586],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_lazhaes_lab.mpn",
-    "type": "maplink",
-    "position": [224.998306274, 292.029998779],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rep_green_prison_consular",
+    "target_position": [263.403686523, 313.085205078],
+    "display_name": "Security Checkpoint 14"
   },
   {
     "name": "to_lord_sadics_lab.mpn",
     "type": "maplink",
     "position": [221.774398804, 292.010803223],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rep_green_combat_knight",
+    "target_position": [221.792404175, 291.353607178],
+    "display_name": "Lord Sadic's Laboratory"
   },
   {
     "name": "to_promenade_cantina_trooper.mpn",
     "type": "maplink",
     "position": [-80.4044036865, -65.6970977783],
     "angle": 90.193802,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_cantina_trooper",
+    "target_position": [-79.5671005249, -65.7192993164],
+    "display_name": "The Lowbrow Lounge"
   },
   {
     "name": "to_promenade_upper.mpn",
     "type": "maplink",
     "position": [-91.1856994629, -71.3280029297],
     "angle": -90.326897,
-    "level": 0
+    "view": "map_hub1_promenade_upper_inquistor",
+    "target_view": "outdoor",
+    "target_position": [-91.5886001587, -71.3146972656],
+    "display_name": "Upper Promenade"
   },
   {
     "name": "to_strell_house.mpn",
     "type": "maplink",
     "position": [-91.5886001587, -71.3146972656],
     "angle": 89.785896,
-    "level": 0
-  },
-  {
-    "name": "to_nikto_pleasure_barge.mpn",
-    "type": "maplink",
-    "position": [-327.799407959, -344.470397949],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_upper_inquistor",
+    "target_position": [-91.1856994629, -71.3280029297],
+    "display_name": "Strell House"
   },
   {
     "name": "to_axxon_storage_vault.mpn",
     "type": "maplink",
     "position": [-332.402801514, -326.093505859],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_green_backalleys_trooper",
+    "target_position": [-332.088989258, -326.093811035],
+    "display_name": "Axxon Storage and Reclamation"
   },
   {
     "name": "to_kintan_swoop_block.mpn",
     "type": "maplink",
     "position": [-319.162811279, -266.888702393],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub1_rep_green_damaged_casino",
+    "display_name": "The Kintan Arena Level 2",
+    "target_view": "map_hub1_rep_green_mountains_hideout_lower",
+    "target_position": [-354.788513184, -279.789001465]
   },
   {
     "name": "to_kintan_arena_level2.mpn",
     "type": "maplink",
     "position": [-354.816986084, -279.35848999],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_rep_green_mountains_hideout_upper",
+    "target_view": "map_hub1_rep_green_mountains_hideout_lower",
+    "target_position": [-354.788513184, -279.789001465],
+    "display_name": "The Kintan Arena Level 2"
   },
   {
     "name": "to_kintan_arena.mpn",
     "type": "maplink",
     "position": [-354.788513184, -279.789001465],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub1_rep_green_mountains_hideout_lower",
+    "target_view": "map_hub1_rep_green_mountains_hideout_upper",
+    "target_position": [-354.816986084, -279.35848999],
+    "display_name": "The Kintan Arena"
   },
   {
     "name": "to_lower_office_atrium.mpn",
     "type": "maplink",
     "position": [-177.272994995, 302.154693604],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_shared_red_steelfast",
+    "target_view": "map_hub3_shared_red_level_02_a",
+    "target_position": [-177.273895264, 301.940887451],
+    "display_name": "Lower Office Atrium"
   },
   {
     "name": "to_steelfast_data_haven.mpn",
     "type": "maplink",
     "position": [-177.273895264, 301.940887451],
     "angle": 180.0,
-    "level": 0
+    "view": "map_hub3_shared_red_level_02_a",
+    "target_view": "map_hub3_shared_red_steelfast",
+    "target_position": [-177.272994995, 302.154693604],
+    "display_name": "Steelfast Data Haven"
   },
   {
     "name": "to_lower_office_atrium.mpn",
     "type": "maplink",
     "position": [-183.00630188, 303.550415039],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_shared_red_level_02_a",
+    "target_position": [-183.010604858, 303.073303223],
+    "display_name": "Lower Office Atrium"
   },
   {
     "name": "to_mercenary_training_facility.mpn",
     "type": "maplink",
     "position": [-183.010604858, 303.073303223],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_reeducation_center.mpn",
-    "type": "maplink",
-    "position": [-171.232894897, 302.307495117],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_chemflex_labs.mpn",
-    "type": "maplink",
-    "position": [-176.800003052, 258.626495361],
-    "angle": 1.9e-05,
-    "level": 0
-  },
-  {
-    "name": "to_republic_research_division.mpn",
-    "type": "maplink",
-    "position": [-176.7993927, 258.314086914],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_hub3_shared_red_level_02_a",
+    "target_view": "outdoor",
+    "target_position": [-183.00630188, 303.550415039],
+    "display_name": "Upper Office Atrium"
   },
   {
     "name": "to_sis_listening_post.mpn",
     "type": "maplink",
     "position": [342.402404785, -321.801513672],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_strip_hostile_trooper",
+    "target_position": [342.771209717, -321.796112061],
+    "display_name": "Balkar Interior Refurbishments"
   },
   {
     "name": "to_red_light_lancer_safehouse.mpn",
     "type": "maplink",
     "position": [356.402191162, -369.196014404],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_lancerhq_inquisitor",
+    "target_position": [356.420013428, -369.609893799],
+    "display_name": "Red Light Lancer Safe House"
   },
   {
     "name": "to_ecostrike_hideout.mpn",
     "type": "maplink",
     "position": [336.605102539, -367.535797119],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_a6_smuggler",
+    "target_position": [336.608001709, -368.070800781],
+    "display_name": "Eco-strike Hideout"
   },
   {
     "name": "to_marpessa_munitions.mpn",
     "type": "maplink",
     "position": [341.400512695, -336.899505615],
     "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_club_ufora.mpn",
-    "type": "maplink",
-    "position": [326.4012146, -363.031494141],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_factory_trooper",
+    "target_position": [341.391815186, -336.537902832],
+    "display_name": "Marpessa Munitions"
   },
   {
     "name": "to_promenade_lower_inquisitor.mpn",
     "type": "maplink",
     "position": [-110.732200623, -78.4627990723],
     "angle": -90.431503,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_lower_inquisitor",
+    "target_position": [-111.277801514, -78.4809036255],
+    "display_name": "Old Promenade Storefront"
   },
   {
     "name": "to_promenade_lower.mpn",
     "type": "maplink",
     "position": [-111.277801514, -78.4809036255],
     "angle": 90.1231,
-    "level": 0
+    "view": "map_hub1_promenade_lower_inquisitor",
+    "target_view": "outdoor",
+    "target_position": [-110.732200623, -78.4627990723],
+    "display_name": "Lower Promenade"
   },
   {
     "name": "to_promenade_lower.mpn",
     "type": "maplink",
     "position": [-87.5382003784, -65.6929016113],
     "angle": 90.259003,
-    "level": 0
+    "view": "map_hub1_promenade_cantina_backroom",
+    "target_view": "outdoor",
+    "target_position": [-86.9884033203, -65.6894989014],
+    "display_name": "Lower Promenade"
   },
   {
     "name": "to_promenade_lower.mpn",
     "type": "maplink",
     "position": [-79.5671005249, -65.7192993164],
     "angle": -89.516098,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_landingpad.mpn",
-    "type": "maplink",
-    "position": [-224.925598145, -157.669494629],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_gadget_warehouse.mpn",
-    "type": "maplink",
-    "position": [-171.223007202, 302.649200439],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_reeducation_center.mpn",
-    "type": "maplink",
-    "position": [-183.890899658, 301.657592773],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_high_security_lockdown.mpn",
-    "type": "maplink",
-    "position": [182.358306885, 318.196105957],
-    "angle": -179.649994,
-    "level": 0
-  },
-  {
-    "name": "to_network_security_district.mpn",
-    "type": "maplink",
-    "position": [182.372894287, 318.399993896],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_promenade_cantina_trooper",
+    "target_view": "outdoor",
+    "target_position": [-80.4044036865, -65.6970977783],
+    "display_name": "Lower Promenade"
   },
   {
     "name": "to_red_light_district_shuttlepad.mpn",
     "type": "maplink",
     "position": [336.594909668, -312.447998047],
     "angle": 179.951004,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_taxi_red_light",
+    "target_position": [336.584411621, -312.153198242],
+    "display_name": "Red Light Sector Taxi Pad"
   },
   {
     "name": "to_red_light_district_shuttlepad.mpn",
     "type": "maplink",
     "position": [331.81741333, -312.447998047],
     "angle": -179.869995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_taxi_red_light",
+    "target_position": [331.882995605, -312.153198242],
+    "display_name": "Red Light Sector Taxi Pad"
   },
   {
     "name": "to_promenade_lower.mpn",
     "type": "maplink",
     "position": [-95.6163024902, -61.1586990356],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_promenade_office_droid_hall",
+    "target_view": "outdoor",
+    "target_position": [-95.606300354, -61.5965995789],
+    "display_name": "Lower Promenade"
   },
   {
     "name": "to_ukabi_base_entrance.mpn",
     "type": "maplink",
     "position": [-362.193115234, -178.219497681],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_krayt_den.mpn",
-    "type": "maplink",
-    "position": [-370.977996826, -176.062606812],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_imp_exchange_base_elevator",
+    "target_position": [-362.19519043, -178.610198975],
+    "display_name": "Ukabi's Headquarters Entrance"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-363.81350708, -125.636299133],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_int_imp_tydis_neutronics_warehouse",
+    "target_view": "outdoor",
+    "target_position": [-363.777893066, -126.013496399],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "to_republic_listening_post.mpn",
     "type": "maplink",
     "position": [-363.777893066, -126.013496399],
     "angle": -179.677994,
-    "level": 0
-  },
-  {
-    "name": "to_agrilat_district.mpn",
-    "type": "maplink",
-    "position": [-394.982788086, -161.451904297],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_setsyn_commodities.mpn",
-    "type": "maplink",
-    "position": [-394.986114502, -161.836502075],
-    "angle": -179.332993,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_imp_tydis_neutronics_warehouse",
+    "target_position": [-363.81350708, -125.636299133],
+    "display_name": "Republic Listening Post"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-398.208587646, -141.601501465],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imp_green_syndicate_safehouse",
+    "target_view": "outdoor",
+    "target_position": [-398.202697754, -141.85899353],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "to_shadow_syndicate_safehouse.mpn",
     "type": "maplink",
     "position": [-398.202697754, -141.85899353],
     "angle": -178.942001,
-    "level": 0
-  },
-  {
-    "name": "to_duros_sector.mpn",
-    "type": "maplink",
-    "position": [118.281997681, -293.891693115],
-    "angle": 89.614799,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imp_green_syndicate_safehouse",
+    "target_position": [-398.208587646, -141.601501465],
+    "display_name": "Shadow Syndicate Safe House"
   },
   {
     "name": "to_duros_sector.mpn",
     "type": "maplink",
     "position": [126.808700562, -277.11239624],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_imp_duros_warrior_hutt_house",
+    "target_view": "outdoor",
+    "target_position": [126.804000854, -277.770599365],
+    "display_name": "Duros Sector"
   },
   {
     "name": "to_hutt_cartel_safehouse.mpn",
     "type": "maplink",
     "position": [126.804000854, -277.770599365],
     "angle": -179.945999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_duros_warrior_hutt_house",
+    "target_position": [126.808700562, -277.11239624],
+    "display_name": "Hutt Cartel Safe House"
   },
   {
     "name": "to_duros_sector.mpn",
     "type": "maplink",
     "position": [146.815307617, -308.767211914],
     "angle": -179.794006,
-    "level": 0
+    "view": "map_hub2_imp_duros_inquisitor_office",
+    "target_view": "outdoor",
+    "target_position": [146.795700073, -308.206512451],
+    "display_name": "Duros Sector"
   },
   {
     "name": "to_duros_sector.mpn",
     "type": "maplink",
     "position": [141.18170166, -279.049499512],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_imp_duros_agent_med_lab",
+    "target_view": "outdoor",
+    "target_position": [141.194595337, -279.475402832],
+    "display_name": "Duros Sector"
   },
   {
     "name": "to_sanctuary_flame.mpn",
     "type": "maplink",
     "position": [178.883407593, -289.879302979],
     "angle": 90.236702,
-    "level": 0
-  },
-  {
-    "name": "to_duros_sector.mpn",
-    "type": "maplink",
-    "position": [154.820495605, -305.603210449],
-    "angle": 179.675995,
-    "level": 0
-  },
-  {
-    "name": "to_rebel_slave_stronghold.mpn",
-    "type": "maplink",
-    "position": [154.790893555, -305.210296631],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_republic_industrial_sector.mpn",
-    "type": "maplink",
-    "position": [-205.9506073, 327.424285889],
-    "angle": -90.0,
-    "level": 0
+    "view": "map_hub2_imp_duros_slums",
+    "target_view": "map_hub2_imp_duros_plaza_room2",
+    "target_position": [179.260299683, -289.907989502],
+    "display_name": "Duros Warehouse"
   },
   {
     "name": "to_republic_industrial_sector.mpn",
     "type": "maplink",
     "position": [-249.498092651, 293.026611328],
     "angle": 89.554802,
-    "level": 0
+    "view": "map_hub3_imp_green_industrial_lab",
+    "target_view": "outdoor",
+    "target_position": [-249.037796021, 292.993103027],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "to_republic_industrial_sector.mpn",
     "type": "maplink",
     "position": [-237.70350647, 306.339385986],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_imp_green_meridian_hall",
+    "target_view": "outdoor",
+    "target_position": [-237.704696655, 306.038604736],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "to_republic_industrial_sector.mpn",
     "type": "maplink",
     "position": [-230.690505981, 278.578308105],
     "angle": -89.664597,
-    "level": 0
+    "view": "map_hub3_imp_green_sis_safehouse",
+    "target_view": "outdoor",
+    "target_position": [-230.954299927, 278.593597412],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "to_republic_industrial_sector.mpn",
     "type": "maplink",
     "position": [-214.477401733, 309.154296875],
     "angle": -179.057999,
-    "level": 0
-  },
-  {
-    "name": "to_republic_industrial_sector.mpn",
-    "type": "maplink",
-    "position": [-255.307098389, 336.6612854],
-    "angle": -0.151911,
-    "level": 0
+    "view": "map_hub3_imp_green_warrior_stronghold",
+    "target_view": "outdoor",
+    "target_position": [-214.480804443, 309.407501221],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "to_republic_industrial_sector.mpn",
     "type": "maplink",
     "position": [-222.989196777, 327.398895264],
     "angle": 90.556198,
-    "level": 0
-  },
-  {
-    "name": "to_network_access.mpn",
-    "type": "maplink",
-    "position": [207.56640625, 254.994598389],
-    "angle": -89.866402,
-    "level": 0
+    "view": "map_hub3_imp_green_corpcenter_office",
+    "target_view": "outdoor",
+    "target_position": [-222.734893799, 327.398193359],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "to_network_access.mpn",
     "type": "maplink",
     "position": [195.539505005, 255.8256073],
     "angle": 90.135399,
-    "level": 0
+    "view": "map_hub4_imp_green_imperial_datacenter",
+    "target_view": "outdoor",
+    "target_position": [195.733901978, 255.819503784],
+    "display_name": "Network Access"
   },
   {
     "name": "to_imperial_datacenter.mpn",
     "type": "maplink",
     "position": [195.733901978, 255.819503784],
     "angle": -90.289398,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_imp_green_imperial_datacenter",
+    "target_position": [195.539505005, 255.8256073],
+    "display_name": "Imperial Data Center"
   },
   {
     "name": "to_promenade_casino_imperial.mpn",
     "type": "maplink",
     "position": [44.0416984558, -122.0963974],
     "angle": 89.204201,
-    "level": 0
+    "view": "map_hub1_promenade_casino_imperial_foyer",
+    "target_view": "outdoor",
+    "target_position": [45.2696990967, -122.133003235],
+    "display_name": "Star Cluster Casino"
   },
   {
     "name": "to_promenade_casino_imperial.mpn",
     "type": "maplink",
     "position": [44.035900116, -125.301002502],
     "angle": 89.949402,
-    "level": 0
+    "view": "map_hub1_promenade_casino_imperial_foyer",
+    "target_view": "outdoor",
+    "target_position": [45.3194007874, -125.31199646],
+    "display_name": "Star Cluster Casino"
   },
   {
     "name": "to_promenade_casino_imperial_foyer.mpn",
     "type": "maplink",
     "position": [45.2696990967, -122.133003235],
     "angle": -90.060699,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_imperial_foyer",
+    "target_position": [44.0416984558, -122.0963974],
+    "display_name": "Star Cluster Casino Foyer"
   },
   {
     "name": "to_promenade_casino_imperial_foyer.mpn",
     "type": "maplink",
     "position": [45.3194007874, -125.31199646],
     "angle": -90.170502,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_imperial_foyer",
+    "target_position": [44.035900116, -125.301002502],
+    "display_name": "Star Cluster Casino Foyer"
   },
   {
     "name": "to_promenade_casino_republic_foyer.mpn",
     "type": "maplink",
     "position": [-36.104598999, -215.511199951],
     "angle": 179.944,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_republic_foyer",
+    "target_position": [-36.0996017456, -215.239501953],
+    "display_name": "Club Vertica Foyer"
   },
   {
     "name": "to_promenade_casino_republic_foyer.mpn",
     "type": "maplink",
     "position": [-32.9021987915, -215.511199951],
     "angle": -178.742996,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_republic_foyer",
+    "target_position": [-32.8998985291, -215.234100342],
+    "display_name": "Club Vertica Foyer"
   },
   {
     "name": "to_promenade_casino_republic.mpn",
     "type": "maplink",
     "position": [-32.8998985291, -215.234100342],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_promenade_casino_republic_foyer",
+    "target_view": "outdoor",
+    "target_position": [-32.9021987915, -215.511199951],
+    "display_name": "Club Vertica"
   },
   {
     "name": "to_promenade_casino_republic.mpn",
     "type": "maplink",
     "position": [-36.0996017456, -215.239501953],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_sawtooth_salvage.mpn",
-    "type": "maplink",
-    "position": [-349.407714844, -326.70199585],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_nikto_sector.mpn",
-    "type": "maplink",
-    "position": [-349.410308838, -326.271087646],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_promenade_casino_republic_foyer",
+    "target_view": "outdoor",
+    "target_position": [-36.104598999, -215.511199951],
+    "display_name": "Club Vertica"
   },
   {
     "name": "to_nikto_sector.mpn",
     "type": "maplink",
     "position": [-366.566711426, -334.90838623],
     "angle": 89.754402,
-    "level": 0
+    "view": "map_hub1_rep_green_urbanwarfare_room_01",
+    "target_view": "outdoor",
+    "target_position": [-366.227203369, -334.92199707],
+    "display_name": "Nikto Sector"
   },
   {
     "name": "to_power_guard_recruitment.mpn",
     "type": "maplink",
     "position": [-366.227203369, -334.92199707],
     "angle": -89.860397,
-    "level": 0
-  },
-  {
-    "name": "to_nikto_sector.mpn",
-    "type": "maplink",
-    "position": [-327.804412842, -345.0],
-    "angle": -179.733994,
-    "level": 0
-  },
-  {
-    "name": "to_power_guard_cybernetics.mpn",
-    "type": "maplink",
-    "position": [333.311187744, -364.296386719],
-    "angle": -90.434097,
-    "level": 0
-  },
-  {
-    "name": "to_red_light_sector.mpn",
-    "type": "maplink",
-    "position": [333.017791748, -364.310394287],
-    "angle": 90.257599,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_green_urbanwarfare_room_01",
+    "target_position": [-366.566711426, -334.90838623],
+    "display_name": "Power Guard Recruitment Center"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [336.608001709, -368.070800781],
     "angle": -179.962997,
-    "level": 0
+    "view": "map_hub2_rep_green_a6_smuggler",
+    "target_view": "outdoor",
+    "target_position": [336.605102539, -367.535797119],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [356.420013428, -369.609893799],
     "angle": -179.395004,
-    "level": 0
+    "view": "map_hub2_rep_green_lancerhq_inquisitor",
+    "target_view": "outdoor",
+    "target_position": [356.402191162, -369.196014404],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [341.391815186, -336.537902832],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_factory_trooper",
+    "target_view": "outdoor",
+    "target_position": [341.400512695, -336.899505615],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_red_light_lancer_headquarters.mpn",
     "type": "maplink",
     "position": [326.398986816, -336.98059082],
     "angle": 179.425995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_red_light_lancer_headquarters",
+    "target_position": [326.396514893, -336.679412842],
+    "display_name": "Red Light Lancer Headquarters"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [326.396514893, -336.679412842],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_red_light_lancer_headquarters",
+    "target_view": "outdoor",
+    "target_position": [326.398986816, -336.98059082],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [331.882995605, -312.153198242],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_taxi_red_light",
+    "target_view": "outdoor",
+    "target_position": [331.81741333, -312.447998047],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [336.584411621, -312.153198242],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_taxi_red_light",
+    "target_view": "outdoor",
+    "target_position": [336.594909668, -312.447998047],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [342.771209717, -321.796112061],
     "angle": -89.958801,
-    "level": 0
+    "view": "map_hub2_rep_green_strip_hostile_trooper",
+    "target_view": "outdoor",
+    "target_position": [342.402404785, -321.801513672],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_imperial_industrial_sector.mpn",
     "type": "maplink",
     "position": [-249.865905762, 323.405914307],
     "angle": 91.340302,
-    "level": 0
+    "view": "map_hub3_rep_green_pleasurebarge_smuggler",
+    "target_view": "outdoor",
+    "target_position": [-249.296203613, 323.393707275],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "to_imperial_industrial_sector.mpn",
     "type": "maplink",
     "position": [-192.196395874, 288.205596924],
     "angle": -88.501198,
-    "level": 0
+    "view": "map_hub3_shared_red_level_01",
+    "target_view": "outdoor",
+    "target_position": [-192.648406982, 288.20489502],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "to_corellian_room_01.mpn",
     "type": "maplink",
     "position": [-354.023712158, -180.489196777],
     "angle": 89.985802,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imp_green_corellian_room_01",
+    "target_position": [-353.726898193, -180.479400635],
+    "display_name": "Corellian Warehouse"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-353.726898193, -180.479400635],
     "angle": -90.241898,
-    "level": 0
-  },
-  {
-    "name": "to_shadow_town.mpn",
-    "type": "maplink",
-    "position": [271.111602783, 268.607910156],
-    "angle": -91.264603,
-    "level": 0
+    "view": "map_hub1_imp_green_corellian_room_01",
+    "target_view": "outdoor",
+    "target_position": [-354.023712158, -180.489196777],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "to_fains_hideout_elevator.mpn",
     "type": "maplink",
     "position": [233.762802124, 299.855102539],
     "angle": 179.378998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rep_green_fain_hideout_elevator",
+    "target_position": [233.77180481, 300.248504639],
+    "display_name": "Fain's Hideout Access"
   },
   {
     "name": "to_shadow_town.mpn",
     "type": "maplink",
     "position": [233.77180481, 300.248504639],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_fain_hideout_elevator",
+    "target_view": "outdoor",
+    "target_position": [233.762802124, 299.855102539],
+    "display_name": "Shadow Town"
   },
   {
     "name": "to_shadow_town.mpn",
     "type": "maplink",
     "position": [253.846603394, 286.704803467],
     "angle": -179.908997,
-    "level": 0
+    "view": "map_hub4_rep_green_guard_tower",
+    "target_view": "outdoor",
+    "target_position": [253.810592651, 287.028808594],
+    "display_name": "Shadow Town"
   },
   {
     "name": "to_shadow_town.mpn",
     "type": "maplink",
     "position": [263.403686523, 313.085205078],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_prison_consular",
+    "target_view": "outdoor",
+    "target_position": [263.400512695, 312.678100586],
+    "display_name": "Shadow Town"
   },
   {
     "name": "to_shadow_town.mpn",
     "type": "maplink",
     "position": [221.792404175, 291.353607178],
     "angle": -179.932007,
-    "level": 0
+    "view": "map_hub4_rep_green_combat_knight",
+    "target_view": "outdoor",
+    "target_position": [221.774398804, 292.010803223],
+    "display_name": "Shadow Town"
   },
   {
     "name": "to_droid_charging_facility_elevator.mpn",
     "type": "maplink",
     "position": [233.810699463, 295.160308838],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rep_green_power_trooper_elevator",
+    "target_position": [233.800704956, 294.515686035],
+    "display_name": "Droid Charging Facility Access"
   },
   {
     "name": "to_shadow_town.mpn",
     "type": "maplink",
     "position": [233.800704956, 294.515686035],
     "angle": -179.479004,
-    "level": 0
-  },
-  {
-    "name": "to_republic_industrial_sector.mpn",
-    "type": "maplink",
-    "position": [-191.942001343, 278.515106201],
-    "angle": -89.8983,
-    "level": 0
-  },
-  {
-    "name": "to_republic_research_division.mpn",
-    "type": "maplink",
-    "position": [-192.695495605, 278.52230835],
-    "angle": 89.922401,
-    "level": 0
-  },
-  {
-    "name": "to_lower_office_atrium.mpn",
-    "type": "maplink",
-    "position": [-170.999801636, 315.106201172],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_jedi_training_camp.mpn",
-    "type": "maplink",
-    "position": [-170.996505737, 314.931610107],
-    "angle": -179.929001,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_gadget_warehouse.mpn",
-    "type": "maplink",
-    "position": [-183.895095825, 301.896606445],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_interrogation_chamber.mpn",
-    "type": "maplink",
-    "position": [-185.576507568, 323.284606934],
-    "angle": -179.798004,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_reeducation_center.mpn",
-    "type": "maplink",
-    "position": [-185.567504883, 323.483306885],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_high_security_lockdown.mpn",
-    "type": "maplink",
-    "position": [163.195205688, 330.895599365],
-    "angle": 179.483994,
-    "level": 0
-  },
-  {
-    "name": "to_high_security_lockdown.mpn",
-    "type": "maplink",
-    "position": [169.601104736, 330.965209961],
-    "angle": -179.529999,
-    "level": 0
+    "view": "map_hub4_rep_green_power_trooper_elevator",
+    "target_view": "outdoor",
+    "target_position": [233.810699463, 295.160308838],
+    "display_name": "Shadow Town"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [208.799499512, 284.136993408],
     "angle": 178.858002,
-    "level": 0
+    "view": "map_hub4_shared_red_zeros_lair",
+    "target_view": "outdoor",
+    "target_position": [208.806304932, 284.408203125],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_imperial_explosives_lab.mpn",
     "type": "maplink",
     "position": [201.687194824, 312.618988037],
     "angle": 89.4627,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_imp_explosives_lab",
+    "target_position": [202.029602051, 312.610595703],
+    "display_name": "Imperial Explosives Lab"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [202.029602051, 312.610595703],
     "angle": -89.593102,
-    "level": 0
-  },
-  {
-    "name": "to_network_security_district.mpn",
-    "type": "maplink",
-    "position": [146.797897339, 302.192199707],
-    "angle": 89.734001,
-    "level": 0
+    "view": "map_hub4_shared_red_imp_explosives_lab",
+    "target_view": "outdoor",
+    "target_position": [201.687194824, 312.618988037],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_duros_slums.mpn",
     "type": "maplink",
     "position": [164.405303955, -264.92010498],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_duros_slums",
+    "target_position": [164.395095825, -265.375701904],
+    "display_name": "Duros Sector Slums"
   },
   {
     "name": "to_duros_sector.mpn",
     "type": "maplink",
     "position": [164.395095825, -265.375701904],
     "angle": -179.975006,
-    "level": 0
+    "view": "map_hub2_imp_duros_slums",
+    "target_view": "outdoor",
+    "target_position": [164.405303955, -264.92010498],
+    "display_name": "Duros Sector"
   },
   {
     "name": "to_duros_slums.mpn",
     "type": "maplink",
     "position": [179.260299683, -289.907989502],
     "angle": -89.8283,
-    "level": 0
-  },
-  {
-    "name": "to_eidolons_safehouse.mpn",
-    "type": "maplink",
-    "position": [207.284500122, 255.001907349],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_shadow_town.mpn",
-    "type": "maplink",
-    "position": [224.992004395, 291.630401611],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_hub2_imp_duros_plaza_room2",
+    "target_view": "map_hub2_imp_duros_slums",
+    "target_position": [178.883407593, -289.879302979],
+    "display_name": "Duros Sector Slums"
   },
   {
     "name": "to_imperial_industrial_sector.mpn",
     "type": "maplink",
     "position": [-259.311096191, 310.596710205],
     "angle": 89.948601,
-    "level": 0
-  },
-  {
-    "name": "to_prison_databank_heroic.mpn",
-    "type": "maplink",
-    "position": [181.787704468, 342.988586426],
-    "angle": 179.975006,
-    "level": 0
-  },
-  {
-    "name": "to_high_security_lockdown.mpn",
-    "type": "maplink",
-    "position": [181.794403076, 343.218109131],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_rep_green_dreadguard_knight",
+    "target_view": "outdoor",
+    "target_position": [-259.05380249, 310.604888916],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "to_hub1_exchange_holding.mpn",
     "type": "maplink",
     "position": [-346.153289795, -147.686401367],
     "angle": 89.878403,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_imperial_green_exchange_holding",
+    "target_position": [-345.815002441, -147.706802368],
+    "display_name": "Exchange Holding Area"
   },
   {
     "name": "to_agrilat_district.mpn",
     "type": "maplink",
     "position": [-345.815002441, -147.706802368],
     "angle": -89.927101,
-    "level": 0
-  },
-  {
-    "name": "to_revans_secret_facility.mpn",
-    "type": "maplink",
-    "position": [-304.773284912, 314.965515137],
-    "angle": -179.860992,
-    "level": 0
-  },
-  {
-    "name": "to_revans_secret_facility_public.mpn",
-    "type": "maplink",
-    "position": [-304.765594482, 315.412994385],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hutt_vault_small_heroic.mpn",
-    "type": "maplink",
-    "position": [452.204315186, 150.70880127],
-    "angle": 90.161499,
-    "level": 0
-  },
-  {
-    "name": "to_hutt_vault_heroic.mpn",
-    "type": "maplink",
-    "position": [452.560913086, 150.710006714],
-    "angle": -90.778603,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_spy.mpn",
-    "type": "elevator",
-    "position": [-217.697097778, -187.402496338],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_spy_hangar.mpn",
-    "type": "elevator",
-    "position": [-224.98840332, -204.088806152],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_imperial_green_exchange_holding",
+    "target_view": "outdoor",
+    "target_position": [-346.153289795, -147.686401367],
+    "display_name": "Corellian Sector"
   },
   {
     "name": "wnkdest_spy_docking_bay_66_spaceport.mpn",
     "type": "elevator",
     "position": [-214.432098389, -187.400405884],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_06",
+    "target_position": [-225.004104614, -204.070999146],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Docking Bay 66"
   },
   {
     "name": "wnkdest_spy_docking_bay_66.mpn",
     "type": "elevator",
     "position": [-225.004104614, -204.070999146],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_imp_06",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-214.432098389, -187.400405884],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
   },
   {
     "name": "wnkdest_spaceport_inquisitor.mpn",
     "type": "elevator",
     "position": [-213.511505127, -187.400100708],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_07",
+    "target_position": [-225.006195068, -204.104400635],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Sith Inquisitor Hangar"
   },
   {
     "name": "wnkdest_spaceport_inquisitor_hangar.mpn",
     "type": "elevator",
     "position": [-225.006195068, -204.104400635],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_imp_07",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-213.511505127, -187.400100708],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
   },
   {
     "name": "wnkdest_spaceport_warrior.mpn",
     "type": "elevator",
     "position": [-217.716400146, -174.589797974],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_03",
+    "target_position": [-225.001907349, -157.894897461],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Sith Warrior Hangar"
   },
   {
     "name": "wnkdest_spaceport_warrior_hangar.mpn",
     "type": "elevator",
     "position": [-225.001907349, -157.894897461],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_bounty_docking_bay_27_spaceport.mpn",
-    "type": "elevator",
-    "position": [-216.778701782, -174.585800171],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_bounty_docking_bay_27.mpn",
-    "type": "elevator",
-    "position": [-225.008895874, -157.911407471],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_warrior_cada_bliss_hangar_spaceport.mpn",
-    "type": "elevator",
-    "position": [-214.421005249, -174.596298218],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_warrior_cada_bliss_hangar.mpn",
-    "type": "elevator",
-    "position": [-225.026901245, -204.093200684],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_bounty.mpn",
-    "type": "elevator",
-    "position": [-213.494293213, -174.559997559],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_bounty_hangar.mpn",
-    "type": "elevator",
-    "position": [-224.993896484, -157.914794922],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_smuggler.mpn",
-    "type": "elevator",
-    "position": [-217.716598511, -187.380096436],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_smuggler_hangar.mpn",
-    "type": "elevator",
-    "position": [-224.996795654, -204.06880188],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_imp_03",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-217.716400146, -174.589797974],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
   },
   {
     "name": "wnkdest_spaceport_consular.mpn",
     "type": "elevator",
     "position": [-213.482498169, -187.384002686],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_rep_landingpad",
+    "target_view": "map_int_spaceport_rep_06",
+    "target_position": [-224.984405518, -204.091903687],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Jedi Consular Hangar"
   },
   {
     "name": "wnkdest_spaceport_consular_hangar.mpn",
     "type": "elevator",
     "position": [-224.984405518, -204.091903687],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_rep_06",
+    "target_view": "map_spaceport_rep_landingpad",
+    "target_position": [-213.482498169, -187.384002686],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport"
   },
   {
     "name": "wnkdest_spaceport_trooper.mpn",
     "type": "elevator",
     "position": [-213.477706909, -174.594406128],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_rep_landingpad",
+    "target_view": "map_int_spaceport_rep_01",
+    "target_position": [-225.00340271, -157.917602539],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Trooper Hangar"
   },
   {
     "name": "wnkdest_spaceport_trooper_hangar.mpn",
     "type": "elevator",
     "position": [-225.00340271, -157.917602539],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_rep_01",
+    "target_view": "map_spaceport_rep_landingpad",
+    "target_position": [-213.477706909, -174.594406128],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport"
   },
   {
     "name": "wnkdest_spaceport_knight.mpn",
     "type": "elevator",
     "position": [-217.729003906, -174.595306396],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_rep_landingpad",
+    "target_view": "map_int_spaceport_rep_02",
+    "target_position": [-225.006103516, -157.931106567],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Jedi Knight Hangar"
   },
   {
     "name": "wnkdest_spaceport_knight_hangar.mpn",
     "type": "elevator",
     "position": [-225.006103516, -157.931106567],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_spaceport_rep_02",
+    "target_view": "map_spaceport_rep_landingpad",
+    "target_position": [-217.729003906, -174.595306396],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport"
   },
   {
     "name": "wnkdest_ambient_clan_sharratt_enclave_industrial.mpn",
     "type": "elevator",
     "position": [-224.063293457, 316.995300293],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_green_sharratt_heroic",
+    "target_position": [472.378112793, 95.1123962402],
+    "display_name": "Clan Sharratt Enclave"
   },
   {
     "name": "wnkdest_ambient_clan_sharratt_enclave.mpn",
     "type": "elevator",
     "position": [472.378112793, 95.1123962402],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_rep_green_sharratt_heroic",
+    "target_view": "outdoor",
+    "target_position": [-224.063293457, 316.995300293],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "wnkdest_ambient_exchange_docks_corellian.mpn",
     "type": "elevator",
     "position": [-356.482299805, -126.902297974],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Hidden Republic Lab",
+    "target_view": "map_hub1_int_imp_exchange_base_01",
+    "target_position": [166.79359436, 324.320007324]
   },
   {
     "name": "wnkdest_ambient_exchange_docks.mpn",
     "type": "elevator",
     "position": [-389.688690186, -222.102996826],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Hidden Republic Lab",
+    "target_view": "map_hub1_int_imp_exchange_base_01",
+    "target_position": [166.79359436, 324.320007324]
   },
   {
     "name": "wnkdest_ambient_exchange_shipyard_industrial.mpn",
     "type": "elevator",
     "position": [-277.827789307, 302.622192383],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Ganelon Shipyards Dock",
+    "target_view": "outdoor",
+    "target_position": [-287.989807129, 288.362091064]
   },
   {
     "name": "wnkdest_ambient_exchange_shipyard.mpn",
     "type": "elevator",
     "position": [-288.014892578, 296.764190674],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Ganelon Shipyards Dock",
+    "target_view": "outdoor",
+    "target_position": [-287.989807129, 288.362091064]
   },
   {
     "name": "wnkdest_ambient_gauntlet_gang_red_light.mpn",
     "type": "elevator",
     "position": [346.313598633, -352.304595947],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_gauntlet_gang_heroic",
+    "target_position": [376.187591553, 126.706001282],
+    "display_name": "Gauntlet Gang Area"
   },
   {
     "name": "wnkdest_ambient_gauntlet_gang.mpn",
     "type": "elevator",
     "position": [376.187591553, 126.706001282],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_gauntlet_gang_heroic",
+    "target_view": "outdoor",
+    "target_position": [346.313598633, -352.304595947],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "wnkdest_ambient_imperial_merc_camp_atrium.mpn",
     "type": "elevator",
     "position": [-160.615005493, 273.18951416],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Camp 27 Lockdown",
+    "target_view": "outdoor",
+    "target_position": [242.871704102, 340.790893555]
   },
   {
     "name": "wnkdest_ambient_imperial_merc_camp.mpn",
     "type": "elevator",
     "position": [400.583496094, 136.994796753],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Camp 27 Lockdown",
+    "target_view": "outdoor",
+    "target_position": [242.871704102, 340.790893555]
   },
   {
     "name": "wnkdest_ambient_labor_district.mpn",
     "type": "elevator",
     "position": [-218.099197388, 304.207000732],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_green_warehouse",
+    "target_position": [-221.25920105, 275.38848877],
+    "display_name": "Lower Industrial Sector Labor District"
   },
   {
     "name": "wnkdest_ambient_labor_district_industrial.mpn",
     "type": "elevator",
     "position": [-221.25920105, 275.38848877],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_rep_green_warehouse",
+    "target_view": "outdoor",
+    "target_position": [-218.099197388, 304.207000732],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "wnkdest_ambient_network_access_power_station_network.mpn",
     "type": "elevator",
     "position": [188.80279541, 269.550994873],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_imp_green_power_station_heroic",
+    "target_position": [431.701690674, 32.1259002686],
+    "display_name": "Network Access Power Station"
   },
   {
     "name": "wnkdest_ambient_network_access_power_station.mpn",
     "type": "elevator",
     "position": [431.701690674, 32.1259002686],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_ambient_rebel_refugee_slums.mpn",
-    "type": "elevator",
-    "position": [169.56880188, -291.498596191],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_ambient_rebel_refugee.mpn",
-    "type": "elevator",
-    "position": [300.691192627, 44.4598007202],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_imp_green_power_station_heroic",
+    "target_view": "outdoor",
+    "target_position": [188.80279541, 269.550994873],
+    "display_name": "Network Access"
   },
   {
     "name": "wnkdest_ambient_prison_control_shadow_town.mpn",
     "type": "elevator",
     "position": [216.99760437, 303.042785645],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rep_prison_control_heroic",
+    "target_position": [482.722198486, 22.5715007782],
+    "display_name": "Shadow Town Prison Control"
   },
   {
     "name": "wnkdest_ambient_prison_control.mpn",
     "type": "elevator",
     "position": [482.722198486, 22.5715007782],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_knight_sis_safehouse_level_2.mpn",
-    "type": "elevator",
-    "position": [-113.203300476, -100.904098511],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_knight_sis_safehouse.mpn",
-    "type": "elevator",
-    "position": [-114.786003113, -100.066902161],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_prison_control_heroic",
+    "target_view": "outdoor",
+    "target_position": [216.99760437, 303.042785645],
+    "display_name": "Shadow Town"
   },
   {
     "name": "wnkdest_consular_fain_hideout_elevator.mpn",
     "type": "elevator",
     "position": [233.800506592, 303.162414551],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_fain_hideout_elevator",
+    "target_view": "map_hub4_rep_green_fain_hideout",
+    "target_position": [230.450302124, 300.606414795],
+    "display_name": "Fain's Hideout"
   },
   {
     "name": "wnkdest_consular_fain_hideout.mpn",
     "type": "elevator",
     "position": [230.450302124, 300.606414795],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_fain_hideout",
+    "target_view": "map_hub4_rep_green_fain_hideout_elevator",
+    "target_position": [233.800506592, 303.162414551],
+    "display_name": "Fain's Hideout Access"
   },
   {
     "name": "wnkdest_trooper_vertica_penthouse_club.mpn",
     "type": "elevator",
     "position": [-34.4959983826, -253.914001465],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_promenade_casino_republic_trooper",
+    "target_position": [-34.5041007996, -252.06199646],
+    "display_name": "Club Vertica Penthouse"
   },
   {
     "name": "wnkdest_trooper_vertica_penthouse.mpn",
     "type": "elevator",
     "position": [-34.5041007996, -252.06199646],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_promenade_casino_republic_trooper",
+    "target_view": "outdoor",
+    "target_position": [-34.4959983826, -253.914001465],
+    "display_name": "Club Vertica"
   },
   {
     "name": "wnkdest_trooper_droid_charging.mpn",
     "type": "elevator",
     "position": [233.798797607, 297.510894775],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_power_trooper",
+    "target_view": "map_hub4_rep_green_power_trooper_elevator",
+    "target_position": [233.795501709, 291.688293457],
+    "display_name": "Droid Charging Facility Access"
   },
   {
     "name": "wnkdest_trooper_droid_charging_elevator.mpn",
     "type": "elevator",
     "position": [233.795501709, 291.688293457],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_power_trooper_elevator",
+    "target_view": "map_hub4_rep_green_power_trooper",
+    "target_position": [233.798797607, 297.510894775],
+    "display_name": "Droid Charging Facility"
   },
   {
     "name": "wnkdest_world_imp_hidden_rep_lab_entrance.mpn",
     "type": "elevator",
     "position": [166.79359436, 324.320007324],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_01",
+    "target_view": "outdoor",
+    "target_position": [166.786499023, 322.275787354],
+    "display_name": "High Security Lockdown"
   },
   {
     "name": "wnkdest_world_imp_hidden_rep_lab_entrance_high_sec.mpn",
     "type": "elevator",
     "position": [166.786499023, 322.275787354],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_imp_exchange_base_01",
+    "target_position": [166.79359436, 324.320007324],
+    "display_name": "Hidden Republic Lab"
   },
   {
     "name": "wnkdest_world_imp_hidden_rep_lab.mpn",
     "type": "elevator",
     "position": [163.590805054, 303.23449707],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_01",
+    "target_view": "map_hub1_int_imp_exchange_base_02",
+    "target_position": [163.611404419, 303.25769043],
+    "display_name": "Hidden Republic Lab Observation"
   },
   {
     "name": "wnkdest_world_imp_hidden_rep_lab_observation.mpn",
     "type": "elevator",
     "position": [163.611404419, 303.25769043],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_int_imp_exchange_base_02",
+    "target_view": "map_hub1_int_imp_exchange_base_01",
+    "target_position": [163.590805054, 303.23449707],
+    "display_name": "Hidden Republic Lab"
   },
   {
     "name": "wnkdest_world_imp_revan_facility.mpn",
     "type": "elevator",
     "position": [-236.095596313, 264.05090332],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_imp_green_revans_secret_facility_public",
+    "target_position": [-282.249786377, 307.396514893],
+    "display_name": "Abandoned Factory"
   },
   {
     "name": "wnkdest_world_imp_revan_facility.mpn",
     "type": "elevator",
     "position": [-282.249786377, 307.396514893],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_world_imp_ukabi_base_elevator.mpn",
-    "type": "elevator",
-    "position": [-365.380615234, -186.982894897],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_world_imp_ukabi_base.mpn",
-    "type": "elevator",
-    "position": [-374.325195313, -213.297607422],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_imp_green_revans_secret_facility_public",
+    "target_view": "outdoor",
+    "target_position": [-236.095596313, 264.05090332],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "wnkdest_world_rep_camp27_shadow_town.mpn",
     "type": "elevator",
     "position": [233.914703369, 305.385986328],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [242.871704102, 340.790893555],
+    "display_name": "Camp 27 Lockdown"
   },
   {
     "name": "wnkdest_world_rep_camp27.mpn",
     "type": "elevator",
     "position": [242.871704102, 340.790893555],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Shadow Town",
+    "target_view": "outdoor",
+    "target_position": [233.914703369, 305.385986328]
   },
   {
     "name": "wnkdest_world_rep_fates_hand.mpn",
     "type": "elevator",
     "position": [-328.742797852, -266.89050293],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_rep_green_damaged_casino",
+    "target_view": "outdoor",
+    "target_position": [-338.977905273, -342.991699219],
+    "display_name": "Nikto Sector"
   },
   {
     "name": "wnkdest_world_rep_fates_hand_nikto.mpn",
     "type": "elevator",
     "position": [-338.977905273, -342.991699219],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_green_damaged_casino",
+    "target_position": [-328.742797852, -266.89050293],
+    "display_name": "Fate's Hand Casino"
   },
   {
     "name": "wnkdest_world_rep_kata_warehouse_nikto.mpn",
     "type": "elevator",
     "position": [-329.392211914, -293.156005859],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_green_hutt_vault_heroic",
+    "target_position": [469.603485107, 126.564102173],
+    "display_name": "Warehouse District Arena"
   },
   {
     "name": "wnkdest_world_rep_kata_warehouse.mpn",
     "type": "elevator",
     "position": [469.603485107, 126.564102173],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_rep_green_hutt_vault_heroic",
+    "target_view": "outdoor",
+    "target_position": [-329.392211914, -293.156005859],
+    "display_name": "Nikto Sector"
   },
   {
     "name": "wnkdest_world_rep_kintan_arena_level_2.mpn",
     "type": "elevator",
     "position": [-359.981689453, -271.305511475],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_rep_green_mountains_hideout_lower",
+    "target_view": "map_hub1_rep_green_mountains_hideout_bottom",
+    "target_position": [-359.942687988, -271.301208496],
+    "display_name": "The Kintan Arena Level 3"
   },
   {
     "name": "wnkdest_world_rep_kintan_arena_level_3.mpn",
     "type": "elevator",
     "position": [-359.942687988, -271.301208496],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_rep_green_mountains_hideout_bottom",
+    "target_view": "map_hub1_rep_green_mountains_hideout_lower",
+    "target_position": [-359.981689453, -271.305511475],
+    "display_name": "The Kintan Arena Level 2"
   },
   {
     "name": "wnkdest_world_rep_kintan_arena_entrance.mpn",
     "type": "elevator",
     "position": [-353.395111084, -263.581298828],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_rep_green_mountains_hideout_upper",
+    "target_view": "outdoor",
+    "target_position": [-339.809204102, -293.155212402],
+    "display_name": "Nikto Sector"
   },
   {
     "name": "wnkdest_world_rep_kintan_arena_entrance_nikto.mpn",
     "type": "elevator",
     "position": [-339.809204102, -293.155212402],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_green_mountains_hideout_upper",
+    "target_position": [-353.395111084, -263.581298828],
+    "display_name": "The Kintan Arena"
   },
   {
     "name": "wnkdest_world_rep_morgukai_temple.mpn",
     "type": "elevator",
     "position": [166.812301636, 336.859710693],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_shared_red_section_02_room_01",
+    "target_view": "outdoor",
+    "target_position": [166.812301636, 343.292205811],
+    "display_name": "High Security Lockdown"
   },
   {
     "name": "wnkdest_world_rep_quarantine_zone.mpn",
     "type": "elevator",
     "position": [234.301895142, -332.075592041],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_quarantine_lab",
+    "target_view": "outdoor",
+    "target_position": [302.2605896, -357.894104004],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "wnkdest_world_rep_quarantine_zone_red_light.mpn",
     "type": "elevator",
     "position": [302.2605896, -357.894104004],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_green_quarantine_lab",
+    "target_position": [234.301895142, -332.075592041],
+    "display_name": "Quarantine Zone"
   },
   {
     "name": "wnkdest_bounty_ganelon_shipyard_industrial.mpn",
     "type": "elevator",
     "position": [-277.827789307, 307.410705566],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [-287.989807129, 288.362091064],
+    "display_name": "Ganelon Shipyards Dock"
   },
   {
     "name": "wnkdest_bounty_ganelon_shipyard.mpn",
     "type": "elevator",
     "position": [-287.989807129, 288.362091064],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [-277.827789307, 307.410705566],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "wnkdest_ambient_imperial_hub5_rep_research.mpn",
     "type": "elevator",
     "position": [-168.410293579, 287.981201172],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Upper Office Atrium"
   },
   {
     "name": "wnkdest_ambient_imperial_hub5_lower_office.mpn",
     "type": "elevator",
     "position": [-167.679595947, 298.704101563],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_shared_red_level_02_a",
+    "target_view": "map_hub3_shared_red_level_01",
+    "target_position": [-167.166702271, 300.230895996],
+    "display_name": "Imperial Intelligence Gadget Warehouse"
   },
   {
     "name": "wnkdest_ambient_imperial_hub5_network_sec.mpn",
     "type": "elevator",
     "position": [166.413803101, 264.975799561],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Network Access Taxi Maintenance",
+    "target_view": "map_hub4_imp_green_combat_datacron",
+    "target_position": [197.47842407226562, 243.618896484375]
   },
   {
     "name": "wnkdest_ambient_republic_hub5_gadget.mpn",
     "type": "elevator",
     "position": [-167.166702271, 300.230895996],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_shared_red_level_01",
+    "target_view": "map_hub3_shared_red_level_02_a",
+    "target_position": [-167.679595947, 298.704101563],
+    "display_name": "Lower Office Atrium"
   },
   {
     "name": "wnkdest_ambient_republic_hub5_upper_office.mpn",
     "type": "elevator",
     "position": [-168.308197021, 287.475494385],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Lower Office Atrium",
+    "target_view": "map_hub3_shared_red_level_02_a",
+    "target_position": [-183.010604858, 303.073303223]
   },
   {
     "name": "wnkdest_ambient_republic_hub5_high_sec.mpn",
     "type": "elevator",
     "position": [206.143493652, 322.20980835],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "High Profile Ward",
+    "target_view": "outdoor",
+    "target_position": [217.54586791992188, 349.0566711425781]
   },
   {
     "name": "wnkdest_smuggler_secret_shuttle.mpn",
     "type": "elevator",
     "position": [-180.496902466, 316.204193115],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_shared_red_shuttle_pad",
+    "target_view": "outdoor",
+    "target_position": [318.399688721, -348.298309326],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "wnkdest_smuggler_secret_shuttle_red_light.mpn",
     "type": "elevator",
     "position": [318.399688721, -348.298309326],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_shared_red_shuttle_pad",
+    "target_position": [-180.496902466, 316.204193115],
+    "display_name": "Secret Republic Shuttle Pad"
   },
   {
     "name": "wnkdest_smuggler_hutt_safehouse.mpn",
     "type": "elevator",
     "position": [-163.237197876, 268.891113281],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_shared_red_hutt_safehouse",
+    "target_view": "outdoor",
+    "target_position": [320.643493652, -348.192687988],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "wnkdest_consular_defense_control_industry.mpn",
     "type": "elevator",
     "position": [-252.624404907, 319.918914795],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_green_defense_wizard",
+    "target_position": [-255.217300415, 296.772094727],
+    "display_name": "Defense Network Control Center"
   },
   {
     "name": "wnkdest_world_rep_morgukai_temple_high_sec.mpn",
     "type": "elevator",
     "position": [166.812301636, 343.292205811],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_shared_red_section_02_room_01",
+    "target_position": [166.812301636, 336.859710693],
+    "display_name": "Morgukai Temple"
   },
   {
     "name": "wnkdest_smuggler_hutt_safehouse_red_light.mpn",
     "type": "elevator",
     "position": [320.643493652, -348.192687988],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_shared_red_hutt_safehouse",
+    "target_position": [-163.237197876, 268.891113281],
+    "display_name": "Hutt Cartel Safe House"
   },
   {
     "name": "wnkdest_smuggler_hitech_lab.mpn",
     "type": "elevator",
     "position": [-166.342102051, 304.312286377],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_shared_red_hitech_lab_smuggler",
+    "target_view": "outdoor",
+    "target_position": [-211.806793213, 296.058013916],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "wnkdest_smuggler_hitech_lab_industrial.mpn",
     "type": "elevator",
     "position": [-211.806793213, 296.058013916],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_shared_red_hitech_lab_smuggler",
+    "target_position": [-166.342102051, 304.312286377],
+    "display_name": "Hi-Tech Lab"
   },
   {
     "name": "wnkdest_warrior_republic_safehouse.mpn",
     "type": "elevator",
     "position": [-185.188095093, 296.294403076],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_shared_red_secret_meeting",
+    "target_view": "outdoor",
+    "target_position": [-231.933197021, 310.597198486],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "wnkdest_warrior_republic_safehouse_industrial.mpn",
     "type": "elevator",
     "position": [-231.933197021, 310.597198486],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_shared_red_secret_meeting",
+    "target_position": [-185.188095093, 296.294403076],
+    "display_name": "Republic Safe House"
   },
   {
     "name": "wnkdest_spy_droid_factory.mpn",
     "type": "elevator",
     "position": [-151.729507446, 305.009399414],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [-218.322601318, 284.999389648],
+    "display_name": "Upper Industrial Sector"
   },
   {
     "name": "wnkdest_spy_droid_factory_industrial.mpn",
     "type": "elevator",
     "position": [-218.322601318, 284.999389648],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [-151.729507446, 305.009399414],
+    "display_name": "Imperial Droid Factory"
   },
   {
     "name": "wnkdest_inquisitor_veils_safehouse.mpn",
     "type": "elevator",
     "position": [181.801605225, 336.734710693],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_shared_red_veils_safehouse",
+    "target_view": "outdoor",
+    "target_position": [175.60949707, -272.269500732],
+    "display_name": "Duros Sector"
   },
   {
     "name": "wnkdest_inquisitor_veils_safehouse_duros.mpn",
     "type": "elevator",
     "position": [175.60949707, -272.269500732],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spy_yanols_hideout.mpn",
-    "type": "elevator",
-    "position": [-157.398300171, 290.796386719],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spy_yanols_hideout_slums.mpn",
-    "type": "elevator",
-    "position": [175.378494263, -275.493591309],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_veils_safehouse",
+    "target_position": [181.801605225, 336.734710693],
+    "display_name": "The Veil's Safe House"
   },
   {
     "name": "to_red_light_sector.mpn",
     "type": "maplink",
     "position": [326.401000977, -352.016906738],
     "angle": 179.992996,
-    "level": 0
-  },
-  {
-    "name": "to_club_ufora_main.mpn",
-    "type": "maplink",
-    "position": [326.398590088, -363.214691162],
-    "angle": -179.671997,
-    "level": 0
+    "view": "map_hub2_rep_red_light_club_ufora",
+    "target_view": "outdoor",
+    "target_position": [326.413085938, -351.803405762],
+    "display_name": "Red Light Sector"
   },
   {
     "name": "to_club_ufora_main.mpn",
     "type": "maplink",
     "position": [326.413085938, -351.803405762],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rep_red_light_club_ufora",
+    "target_position": [326.401000977, -352.016906738],
+    "display_name": "Club Ufora"
   },
   {
     "name": "wnkdest_bounty_star_cluster_casino_penthouse.mpn",
     "type": "elevator",
     "position": [84.1042022705, -130.880493164],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [82.8208007813, -123.701698303],
+    "display_name": "Star Cluster Casino"
   },
   {
     "name": "wnkdest_bounty_star_cluster_casino.mpn",
     "type": "elevator",
     "position": [82.8208007813, -123.701698303],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "outdoor",
+    "target_position": [84.1042022705, -130.880493164],
+    "display_name": "Star Cluster Casino Penthouse"
   },
   {
     "name": "wnkdest_consular_defense_control.mpn",
     "type": "elevator",
     "position": [-255.217300415, 296.772094727],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_rep_green_defense_wizard",
+    "target_view": "outdoor",
+    "target_position": [-252.624404907, 319.918914795],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "wnkdest_trooper_vertica_security_industry.mpn",
     "type": "elevator",
     "position": [-246.203399658, 331.276306152],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_green_network_trooper",
+    "target_position": [-257.49810791, 290.356994629],
+    "display_name": "Club Vertica Security Station"
   },
   {
     "name": "wnkdest_trooper_vertica_security.mpn",
     "type": "elevator",
     "position": [-257.49810791, 290.356994629],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub3_rep_green_network_trooper",
+    "target_view": "outdoor",
+    "target_position": [-246.203399658, 331.276306152],
+    "display_name": "Lower Industrial Sector"
   },
   {
     "name": "to_nikto_sector.mpn",
     "type": "maplink",
     "position": [-332.088989258, -326.093811035],
     "angle": -90.672897,
-    "level": 0
+    "view": "map_hub1_rep_green_backalleys_trooper",
+    "target_view": "outdoor",
+    "target_position": [-332.402801514, -326.093505859],
+    "display_name": "Nikto Sector"
   },
   {
     "name": "to_imperial_gadget_warehouse.mpn",
     "type": "maplink",
     "position": [-192.648406982, 288.20489502],
     "angle": 90.301498,
-    "level": 0
-  },
-  {
-    "name": "to_vervegan_corp.mpn",
-    "type": "maplink",
-    "position": [-255.305099487, 336.468597412],
-    "angle": -179.610001,
-    "level": 0
-  },
-  {
-    "name": "to_nebula_communications.mpn",
-    "type": "maplink",
-    "position": [-206.261398315, 327.425415039],
-    "angle": 91.013901,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_shared_red_level_01",
+    "target_position": [-192.196395874, 288.205596924],
+    "display_name": "Imperial Intelligence Gadget Warehouse"
   },
   {
     "name": "to_high_security_lockdown.mpn",
     "type": "maplink",
     "position": [202.69140625, 339.433685303],
     "angle": 90.141602,
-    "level": 0
+    "view": "map_hub4_shared_red_hisec_lockdown_catwalks",
+    "display_name": "High Security Lockdown",
+    "target_view": "outdoor",
+    "target_position": [182.358306885, 318.196105957]
   },
   {
     "name": "to_high_security_lockdown.mpn",
     "type": "maplink",
     "position": [192.907699585, 323.600402832],
     "angle": -179.977997,
-    "level": 0
+    "view": "map_hub4_shared_red_hisec_lockdown_incinerator",
+    "target_view": "outdoor",
+    "target_position": [182.358306885, 318.196105957],
+    "display_name": "High Security Lockdown"
   },
   {
     "name": "wnkdest_datacron_shadow_town_maintenance_access_tunnels.mpn",
     "type": "elevator",
     "position": [220.721405029, 303.478790283],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_shadow_town_datacron",
+    "target_view": "map_hub4_rep_green_shadow_town_maintenance",
+    "target_position": [219.240203857, 306.788391113],
+    "display_name": "Shadow Town Maintenance Access"
   },
   {
     "name": "to_shadow_town.mpn",
     "type": "maplink",
     "position": [230.051300049, 309.49508667],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_shadow_town_maintenance",
+    "target_view": "outdoor",
+    "target_position": [271.111602783, 268.607910156],
+    "display_name": "Pleasure Barge Docks"
   },
   {
     "name": "wnkdest_datacron_shadow_town_maintenance_access.mpn",
     "type": "elevator",
     "position": [219.240203857, 306.788391113],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_rep_green_shadow_town_maintenance",
+    "target_view": "map_hub4_rep_green_shadow_town_datacron",
+    "target_position": [220.721405029, 303.478790283],
+    "display_name": "Shadow Town Access Tunnels"
   },
   {
     "name": "wnkdest_datacron_residential_catwalks_rebel_refugee.mpn",
     "type": "elevator",
     "position": [295.897705078, 46.4765014648],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_imp_duros_refugee_catwalks",
+    "display_name": "Rebel Refugee Zone",
+    "target_view": "map_hub2_imp_duros_refugee_heroic",
+    "target_position": [300.691192627, 44.4598007202]
   },
   {
     "name": "wnkdest_datacron_residential_catwalks_duros_slums.mpn",
     "type": "elevator",
     "position": [169.892105103, -269.797698975],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_imp_duros_catwalks",
+    "display_name": "Duros Sector Slums",
+    "target_view": "map_hub2_imp_duros_slums",
+    "target_position": [169.56880188, -291.498596191]
   },
   {
     "name": "wnkdest_datacron_strip_catwalk_red_light.mpn",
     "type": "elevator",
     "position": [341.346191406, -327.292510986],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_republic_green_red_light_datacron",
+    "display_name": "Red Light Sector",
+    "target_view": "outdoor",
+    "target_position": [346.313598633, -352.304595947]
   },
   {
     "name": "wnkdest_datacron_strip_catwalk_gauntlet.mpn",
     "type": "elevator",
     "position": [364.107910156, 134.69039917],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub2_rep_green_gauntlet_gang_catwalks",
+    "display_name": "Gauntlet Gang Area",
+    "target_view": "map_hub2_rep_green_gauntlet_gang_heroic",
+    "target_position": [376.187591553, 126.706001282]
   },
   {
     "name": "to_shroud_hideout_level_2.mpn",
     "type": "maplink",
     "position": [133.807403564, 332.596496582],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub4_shared_red_shroud_hideout_level_2_tunnelroom",
+    "display_name": "Shroud's Production Facility Factory Floor",
+    "target_view": "outdoor",
+    "target_position": [146.91619873, 330.984710693]
   },
   {
     "name": "to_shroud_hideout_level_2.mpn",
     "type": "maplink",
     "position": [136.015304565, 341.035003662],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_shared_red_shroud_hideout_level_2_tunnelroom",
+    "display_name": "Shroud's Production Facility Factory Floor",
+    "target_view": "outdoor",
+    "target_position": [146.91619873, 330.984710693]
   },
   {
     "name": "to_abandoned_storefront.mpn",
     "type": "maplink",
     "position": [191.782196045, 301.395111084],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_abandoned_storefront.mpn",
-    "type": "maplink",
-    "position": [188.177093506, 302.210113525],
-    "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_abandoned_storefront",
+    "target_position": [191.421096802, 301.397186279],
+    "display_name": "Abandoned Storefront"
   },
   {
     "name": "to_mercenary_training_facility.mpn",
     "type": "maplink",
     "position": [-175.803207397, 294.925811768],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub3_shared_red_shield_bunker_elevator",
+    "target_view": "outdoor",
+    "target_position": [-175.778106689, 295.488708496],
+    "display_name": "Upper Office Atrium"
   },
   {
     "name": "swoop_drag.mpn",
     "type": "quicktravel",
     "position": [-334.190490723, -341.455108643],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.swoop_drag",
     "display_name": "Swoop Bike Drag",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "arms_bazaar.mpn",
     "type": "quicktravel",
     "position": [-357.010498047, -340.777709961],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.arms_bazaar",
     "display_name": "Alien Arms Bazaar",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "transit_corridor.mpn",
     "type": "quicktravel",
     "position": [344.430999756, -353.228302002],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.transit_corridor",
     "display_name": "Transit Hub Corridor",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "imperial_warehouse.mpn",
     "type": "quicktravel",
     "position": [-225.98210144, 315.936187744],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.imperial_warehouse",
     "display_name": "Imperial Warehouse",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "prisoners_ward.mpn",
     "type": "quicktravel",
     "position": [254.939300537, 317.484893799],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.prisoners_ward",
     "display_name": "Violent Prisoners Ward",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "mercenary_training.mpn",
     "type": "quicktravel",
     "position": [-164.338394165, 293.979492188],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.mercenary_training",
     "display_name": "Mercenary Training Facility",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "coronet.mpn",
     "type": "quicktravel",
     "position": [-357.989990234, -142.868301392],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.coronet",
     "display_name": "Coronet Boulevard",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "rana_inrull.mpn",
     "type": "quicktravel",
     "position": [151.974395752, -283.130096436],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.rana_inrull",
     "display_name": "Rana'Inrull District",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "power_generation.mpn",
     "type": "quicktravel",
     "position": [-212.739700317, 316.475402832],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.power_generation",
     "display_name": "Republic Power Generation",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "production_facilities.mpn",
     "type": "quicktravel",
     "position": [-252.195602417, 313.063110352],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.production_facilities",
     "display_name": "Production Facilities",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "secured_systems.mpn",
     "type": "quicktravel",
     "position": [133.031494141, 263.978302002],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.secured_systems",
     "display_name": "Secured Systems",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "venture_plaza.mpn",
     "type": "quicktravel",
     "position": [-169.76600647, 299.890014648],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.venture_plaza",
     "display_name": "New Venture Plaza",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "map_hub3_shared_red_level_02_a"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [163.36920166, 318.992492676],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub4_shared_red_shroud_lieutenant_hideout",
+    "target_view": "outdoor",
+    "target_position": [163.76449585, 318.991912842],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_shroud_lieutenant_hideout.mpn",
     "type": "maplink",
     "position": [163.76449585, 318.991912842],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout_level_2.mpn",
-    "type": "elevator",
-    "position": [162.230499268, 319.012786865],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout.mpn",
-    "type": "elevator",
-    "position": [270.303314209, -321.094512939],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_shroud_lieutenant_hideout_level_3.mpn",
-    "type": "maplink",
-    "position": [287.214599609, -318.9453125],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout_skiff.mpn",
-    "type": "elevator",
-    "position": [411.791107178, -535.173706055],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout_skiff_link.mpn",
-    "type": "elevator",
-    "position": [280.891601563, -321.080505371],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_shroud_hideout.mpn",
-    "type": "maplink",
-    "position": [188.436096191, 302.205505371],
-    "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_shroud_lieutenant_hideout",
+    "target_position": [163.36920166, 318.992492676],
+    "display_name": "Private Landing Site Turbolift"
   },
   {
     "name": "to_network_security_district.mpn",
     "type": "maplink",
     "position": [191.421096802, 301.397186279],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_hideout.mpn",
-    "type": "elevator",
-    "position": [131.990402222, 311.672607422],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_hideout_level_2.mpn",
-    "type": "elevator",
-    "position": [184.960800171, 301.407714844],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_hideout_level_3.mpn",
-    "type": "elevator",
-    "position": [143.997802734, 330.886291504],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_shared_red_abandoned_storefront",
+    "target_view": "outdoor",
+    "target_position": [191.782196045, 301.395111084],
+    "display_name": "Network Security District"
   },
   {
     "name": "to_shroud_hideout_level_2_subroom.mpn",
     "type": "maplink",
     "position": [146.91619873, 330.984710693],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_shroud_hideout_level_2_subroom",
+    "target_position": [146.609298706, 330.985412598],
+    "display_name": "Shroud's Production Facility Reactor Room"
   },
   {
     "name": "to_shroud_hideout_level_2.mpn",
     "type": "maplink",
     "position": [146.609298706, 330.985412598],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_macrobinoculars_shroud_hideout_level_2_from_3.mpn",
-    "type": "elevator",
-    "position": [207.598495483, 337.014007568],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_shared_red_shroud_hideout_level_2_subroom",
+    "target_view": "outdoor",
+    "target_position": [146.91619873, 330.984710693],
+    "display_name": "Shroud's Production Facility Factory Floor"
   },
   {
     "name": "to_shroud_hideout_level_3.mpn",
     "type": "maplink",
     "position": [212.701293945, 351.511901855],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub4_shared_red_shroud_hideout_level_3_subroom",
+    "display_name": "Shroud's Production Facility Maintenance Level",
+    "target_view": "map_hub4_shared_red_shroud_hideout_level_3",
+    "target_position": [207.598495483, 337.014007568]
   },
   {
     "name": "to_shield_bunker.mpn",
     "type": "maplink",
     "position": [-175.778106689, 295.488708496],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_shared_red_shield_bunker_elevator",
+    "target_position": [-175.803207397, 294.925811768],
+    "display_name": "Shield Bunker Elevator"
+  },
+  {
+    "name": "hub0_poi00_mezenti_spaceport.mpn",
+    "type": "quicktravel",
+    "position": [-193.533599854, -178.949401855],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub0_poi00_mezenti_spaceport",
+    "venture": false,
+    "display_name": "Mezenti Spaceport Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub0_poi00_promenade_emp.mpn",
+    "type": "quicktravel",
+    "position": [-125.526702881, -78.5045013428],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub0_poi00_promenade_emp",
+    "venture": false,
+    "display_name": "Upper Promenade Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub1_poi01_corellian_sector.mpn",
+    "type": "quicktravel",
+    "position": [-403.338897705, -164.492492676],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub1_poi01_corellian_sector",
+    "venture": false,
+    "display_name": "Corellian Sector Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub2_poi17_duros_sector.mpn",
+    "type": "quicktravel",
+    "position": [192.23890686, -258.715606689],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub2_poi17_duros_sector",
+    "venture": false,
+    "display_name": "Duros Sector Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub0_poi00_promenade_rep.mpn",
+    "type": "quicktravel",
+    "position": [-102.005897522, -51.4878005981],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub0_poi00_promenade_rep",
+    "venture": false,
+    "display_name": "Upper Promenade Taxi",
+    "faction": "republic"
+  },
+  {
+    "name": "hub1_poi01_nikto_sector.mpn",
+    "type": "quicktravel",
+    "position": [-385.417907715, -311.701507568],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub1_poi01_nikto_sector",
+    "venture": false,
+    "display_name": "Nikto Sector Taxi",
+    "faction": "republic"
+  },
+  {
+    "name": "hub2_poi00_red_light_sector.mpn",
+    "type": "quicktravel",
+    "position": [334.197601318, -307.083312988],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub2_poi00_red_light_sector",
+    "venture": false,
+    "display_name": "Red Light Sector Taxi",
+    "faction": "republic"
+  },
+  {
+    "name": "hub3_poi01_imperial_industry.mpn",
+    "type": "quicktravel",
+    "position": [-197.512405396, 284.336090088],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub3_poi01_imperial_industry",
+    "venture": false,
+    "display_name": "Lower Industrial Sector Taxi",
+    "faction": "republic"
+  },
+  {
+    "name": "hub4_poi01_shadow_town.mpn",
+    "type": "quicktravel",
+    "position": [260.212188721, 267.675598145],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub4_poi01_shadow_town",
+    "venture": false,
+    "display_name": "Shadow Town Taxi",
+    "faction": "republic"
+  },
+  {
+    "name": "hub4_poi00_network_access_conduit.mpn",
+    "type": "quicktravel",
+    "position": [201.0, 243.399993896],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub4_poi00_network_access_conduit",
+    "venture": false,
+    "display_name": "Network Access Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub4_poi10_watcher_x_quarters.mpn",
+    "type": "quicktravel",
+    "position": [213.800003052, 366.100006104],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub4_poi10_watcher_x_quarters",
+    "venture": false,
+    "display_name": "High Profile Ward Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub0_poi00_star_cluster_barge.mpn",
+    "type": "quicktravel",
+    "position": [-78.9016036987, -92.5],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub0_poi00_star_cluster_barge",
+    "venture": false,
+    "display_name": "Lower Promenade Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "hub0_poi00_vertica_casino.mpn",
+    "type": "quicktravel",
+    "position": [-34.4939994812, -201.336196899],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub0_poi00_vertica_casino",
+    "venture": false,
+    "display_name": "Club Vertica Casino Taxi",
+    "faction": "republic"
+  },
+  {
+    "name": "hub0_poi00_star_cluster_casino.mpn",
+    "type": "quicktravel",
+    "position": [30.1348991394, -123.670097351],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.nar_shaddaa.taxi.hub0_poi00_star_cluster_casino",
+    "venture": false,
+    "display_name": "Star Cluster Casino Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "wnkdest_ambient_rebel_refugee_slums.mpn",
+    "type": "elevator",
+    "position": [169.56880188, -291.498596191],
+    "angle": 0.0,
+    "view": "map_hub2_imp_duros_slums",
+    "target_view": "map_hub2_imp_duros_refugee_heroic",
+    "target_position": [300.691192627, 44.4598007202],
+    "display_name": "Rebel Refugee Zone"
+  },
+  {
+    "name": "wnkdest_ambient_rebel_refugee.mpn",
+    "type": "elevator",
+    "position": [300.691192627, 44.4598007202],
+    "angle": 0.0,
+    "view": "map_hub2_imp_duros_refugee_heroic",
+    "target_view": "map_hub2_imp_duros_slums",
+    "target_position": [169.56880188, -291.498596191],
+    "display_name": "Duros Sector Slums"
+  },
+  {
+    "name": "wnkdest_world_imp_ukabi_base_elevator.mpn",
+    "type": "elevator",
+    "position": [-365.380615234, -186.982894897],
+    "angle": 0.0,
+    "view": "map_hub1_int_imp_exchange_base_elevator",
+    "target_view": "map_hub1_int_imp_techsector_lower_section",
+    "target_position": [-374.325195313, -213.297607422],
+    "display_name": "Ukabi's Headquarters"
+  },
+  {
+    "name": "wnkdest_world_imp_ukabi_base.mpn",
+    "type": "elevator",
+    "position": [-374.325195313, -213.297607422],
+    "angle": 0.0,
+    "view": "map_hub1_int_imp_techsector_lower_section",
+    "target_view": "map_hub1_int_imp_exchange_base_elevator",
+    "target_position": [-365.380615234, -186.982894897],
+    "display_name": "Ukabi's Headquarters Entrance"
+  },
+  {
+    "name": "wnkdest_spy_yanols_hideout.mpn",
+    "type": "elevator",
+    "position": [-157.398300171, 290.796386719],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_hub2_imp_duros_slums",
+    "target_position": [175.378494263, -275.493591309],
+    "display_name": "Duros Sector Slums"
+  },
+  {
+    "name": "wnkdest_spy_yanols_hideout_slums.mpn",
+    "type": "elevator",
+    "position": [175.378494263, -275.493591309],
+    "angle": 0.0,
+    "view": "map_hub2_imp_duros_slums",
+    "target_view": "outdoor",
+    "target_position": [-157.398300171, 290.796386719],
+    "display_name": "Yanol's Hideout"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout_level_2.mpn",
+    "type": "elevator",
+    "position": [162.230499268, 319.012786865],
+    "angle": 0.0,
+    "view": "map_hub4_shared_red_shroud_lieutenant_hideout",
+    "target_view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_2",
+    "target_position": [270.303314209, -321.094512939],
+    "display_name": "Private Landing Site - Docking Area"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout.mpn",
+    "type": "elevator",
+    "position": [270.303314209, -321.094512939],
+    "angle": 0.0,
+    "view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_2",
+    "target_view": "map_hub4_shared_red_shroud_lieutenant_hideout",
+    "target_position": [162.230499268, 319.012786865],
+    "display_name": "Private Landing Site Turbolift"
+  },
+  {
+    "name": "to_shroud_lieutenant_hideout_level_3.mpn",
+    "type": "maplink",
+    "position": [287.214599609, -318.9453125],
+    "angle": -180.0,
+    "view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_2",
+    "target_view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_3",
+    "target_position": [411.791107178, -535.173706055],
+    "display_name": "Nar Shaddaa Thoroughfare"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout_skiff.mpn",
+    "type": "elevator",
+    "position": [411.791107178, -535.173706055],
+    "angle": 0.0,
+    "view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_3",
+    "target_view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_2",
+    "target_position": [280.891601563, -321.080505371],
+    "display_name": "Private Landing Site - Docking Area"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_lieutenant_hideout_skiff_link.mpn",
+    "type": "elevator",
+    "position": [280.891601563, -321.080505371],
+    "angle": 0.0,
+    "view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_2",
+    "target_view": "map_hub4_shared_red_shroud_lieutenant_hideout_level_3",
+    "target_position": [411.791107178, -535.173706055],
+    "display_name": "Nar Shaddaa Thoroughfare"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_hideout.mpn",
+    "type": "elevator",
+    "position": [131.990402222, 311.672607422],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_shroud_hideout",
+    "target_position": [184.960800171, 301.407714844],
+    "display_name": "Shroud's Production Facility Hidden Entrance"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_hideout_level_2.mpn",
+    "type": "elevator",
+    "position": [184.960800171, 301.407714844],
+    "angle": 0.0,
+    "view": "map_hub4_shared_red_shroud_hideout",
+    "target_view": "outdoor",
+    "target_position": [131.990402222, 311.672607422],
+    "display_name": "Shroud's Production Facility Factory Floor"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_hideout_level_3.mpn",
+    "type": "elevator",
+    "position": [143.997802734, 330.886291504],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_hub4_shared_red_shroud_hideout_level_3",
+    "target_position": [207.598495483, 337.014007568],
+    "display_name": "Shroud's Production Facility Maintenance Level"
+  },
+  {
+    "name": "wnkdest_macrobinoculars_shroud_hideout_level_2_from_3.mpn",
+    "type": "elevator",
+    "position": [207.598495483, 337.014007568],
+    "angle": 0.0,
+    "view": "map_hub4_shared_red_shroud_hideout_level_3",
+    "display_name": "Shroud's Production Facility Maintenance Access",
+    "target_view": "map_hub4_shared_red_shroud_hideout_level_3_subroom",
+    "target_position": [212.701293945, 351.511901855]
+  },
+  {
+    "name": "to_republic_spaceport_level01.mpn",
+    "type": "maplink",
+    "position": [-225.009292603, -157.623794556],
+    "angle": 0.0,
+    "view": "map_int_spaceport_rep_03",
+    "target_view": "map_int_spaceport_rep_04",
+    "target_position": [-225.000106812, -157.662094116],
+    "display_name": "Spaceport Republic 04"
+  },
+  {
+    "name": "to_republic_spaceport_level01.mpn",
+    "type": "maplink",
+    "position": [-222.533096313, -182.600692749],
+    "angle": -90.0,
+    "view": "map_spaceport_rep_landingpad",
+    "target_view": "map_spaceport_rep_level_01",
+    "target_position": [-223.346603394, -182.62840271],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Plaza"
+  },
+  {
+    "name": "to_republic_landingpad.mpn",
+    "type": "maplink",
+    "position": [-223.346603394, -182.62840271],
+    "angle": 90.0,
+    "view": "map_spaceport_rep_level_01",
+    "target_view": "map_spaceport_rep_landingpad",
+    "target_position": [-222.533096313, -182.600692749],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport"
+  },
+  {
+    "name": "wnkdest_spaceport_smuggler.mpn",
+    "type": "elevator",
+    "position": [-217.716598511, -187.380096436],
+    "angle": 0.0,
+    "view": "map_spaceport_rep_landingpad",
+    "target_view": "map_int_spaceport_rep_05",
+    "target_position": [-224.996795654, -204.06880188],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport Smuggler Hangar"
+  },
+  {
+    "name": "wnkdest_spaceport_smuggler_hangar.mpn",
+    "type": "elevator",
+    "position": [-224.996795654, -204.06880188],
+    "angle": 0.0,
+    "view": "map_int_spaceport_rep_05",
+    "target_view": "map_spaceport_rep_landingpad",
+    "target_position": [-217.716598511, -187.380096436],
+    "display_name": "Nar Shaddaa: Deucalon Spaceport"
+  },
+  {
+    "name": "wnkdest_bounty_docking_bay_27_spaceport.mpn",
+    "type": "elevator",
+    "position": [-216.778701782, -174.585800171],
+    "angle": 0.0,
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_02",
+    "target_position": [-225.008895874, -157.911407471],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Docking Bay 27"
+  },
+  {
+    "name": "wnkdest_bounty_docking_bay_27.mpn",
+    "type": "elevator",
+    "position": [-225.008895874, -157.911407471],
+    "angle": 0.0,
+    "view": "map_int_spaceport_imp_02",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-216.778701782, -174.585800171],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
+  },
+  {
+    "name": "to_imperial_landingpad.mpn",
+    "type": "maplink",
+    "position": [-224.925598145, -157.669494629],
+    "angle": 0.0,
+    "view": "map_int_spaceport_imp_01",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-223.062606812, -182.583496094],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
+  },
+  {
+    "name": "wnkdest_spaceport_spy.mpn",
+    "type": "elevator",
+    "position": [-217.697097778, -187.402496338],
+    "angle": 0.0,
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_08",
+    "target_position": [-224.98840332, -204.088806152],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Imperial Agent Hangar"
+  },
+  {
+    "name": "wnkdest_spaceport_spy_hangar.mpn",
+    "type": "elevator",
+    "position": [-224.98840332, -204.088806152],
+    "angle": 0.0,
+    "view": "map_int_spaceport_imp_08",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-217.697097778, -187.402496338],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
+  },
+  {
+    "name": "to_ratharis_secret_headquarters.mpn",
+    "type": "maplink",
+    "position": [173.617202759, 233.971099854],
+    "angle": 0.0,
+    "view": "map_hub4_imp_green_combat_lv2",
+    "target_view": "outdoor",
+    "target_position": [173.627105713, 233.82069397],
+    "display_name": "Lord Rathari's Satellite Platform"
+  },
+  {
+    "name": "to_network_access_lv2.mpn",
+    "type": "maplink",
+    "position": [173.627105713, 233.82069397],
+    "angle": -180.0,
+    "view": "outdoor",
+    "target_view": "map_hub4_imp_green_combat_lv2",
+    "target_position": [173.617202759, 233.971099854],
+    "display_name": "Network Access Level 2"
+  },
+  {
+    "name": "to_abandoned_storefront.mpn",
+    "type": "maplink",
+    "position": [188.177093506, 302.210113525],
+    "angle": 90.0,
+    "view": "map_hub4_shared_red_shroud_hideout",
+    "target_view": "map_hub4_shared_red_abandoned_storefront",
+    "target_position": [188.436096191, 302.205505371],
+    "display_name": "Abandoned Storefront"
+  },
+  {
+    "name": "to_shroud_hideout.mpn",
+    "type": "maplink",
+    "position": [188.436096191, 302.205505371],
+    "angle": -90.0,
+    "view": "map_hub4_shared_red_abandoned_storefront",
+    "target_view": "map_hub4_shared_red_shroud_hideout",
+    "target_position": [188.177093506, 302.210113525],
+    "display_name": "Shroud's Production Facility Hidden Entrance"
+  },
+  {
+    "name": "to_imperial_spaceport_level01.mpn",
+    "type": "maplink",
+    "position": [-223.062606812, -182.583496094],
+    "angle": -90.0,
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_spaceport_imp_level_01",
+    "target_position": [-223.51890564, -182.585098267],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Plaza"
+  },
+  {
+    "name": "to_imperial_landingpad.mpn",
+    "type": "maplink",
+    "position": [-223.51890564, -182.585098267],
+    "angle": 90.0,
+    "view": "map_spaceport_imp_level_01",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-223.062606812, -182.583496094],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
+  },
+  {
+    "name": "wnkdest_warrior_cada_bliss_hangar_spaceport.mpn",
+    "type": "elevator",
+    "position": [-214.421005249, -174.596298218],
+    "angle": 0.0,
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_05",
+    "target_position": [-225.026901245, -204.093200684],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Cada Bliss's Hangar"
+  },
+  {
+    "name": "wnkdest_warrior_cada_bliss_hangar.mpn",
+    "type": "elevator",
+    "position": [-225.026901245, -204.093200684],
+    "angle": 0.0,
+    "view": "map_int_spaceport_imp_05",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-214.421005249, -174.596298218],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
+  },
+  {
+    "name": "wnkdest_spaceport_bounty.mpn",
+    "type": "elevator",
+    "position": [-213.494293213, -174.559997559],
+    "angle": 0.0,
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_04",
+    "target_position": [-224.993896484, -157.914794922],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport Bounty Hunter Hangar"
+  },
+  {
+    "name": "wnkdest_spaceport_bounty_hangar.mpn",
+    "type": "elevator",
+    "position": [-224.993896484, -157.914794922],
+    "angle": 0.0,
+    "view": "map_int_spaceport_imp_04",
+    "target_view": "map_spaceport_imp_landingpad",
+    "target_position": [-213.494293213, -174.559997559],
+    "display_name": "Nar Shaddaa: Mezenti Spaceport"
+  },
+  {
+    "name": "return_to_kintan_swoop_block.mpn",
+    "type": "maplink",
+    "position": [-354.788513184, -279.789001465],
+    "angle": -90.0,
+    "view": "map_hub1_rep_green_mountains_hideout_lower",
+    "target_view": "map_hub1_rep_green_damaged_casino",
+    "target_position": [-319.162811279, -266.888702393],
+    "display_name": "Fate's Hand Casino"
+  },
+  {
+    "name": "return_wnkdest_ambient_imperial_hub5_network_sec.mpn",
+    "type": "elevator",
+    "position": [197.47842407226562, 243.618896484375],
+    "angle": 180.0,
+    "view": "map_hub4_imp_green_combat_datacron",
+    "target_view": "outdoor",
+    "target_position": [166.413803101, 264.975799561],
+    "display_name": "Network Security District"
+  },
+  {
+    "name": "return_wnkdest_datacron_residential_catwalks_rebel_refugee.mpn",
+    "type": "elevator",
+    "position": [300.691192627, 44.4598007202],
+    "angle": 180.0,
+    "view": "map_hub2_imp_duros_refugee_heroic",
+    "target_view": "map_hub2_imp_duros_refugee_catwalks",
+    "target_position": [295.897705078, 46.4765014648],
+    "display_name": "Residential Catwalks"
+  },
+  {
+    "name": "return_wnkdest_datacron_residential_catwalks_duros_slums.mpn",
+    "type": "elevator",
+    "position": [169.56880188, -291.498596191],
+    "angle": 180.0,
+    "view": "map_hub2_imp_duros_slums",
+    "target_view": "map_hub2_imp_duros_catwalks",
+    "target_position": [169.892105103, -269.797698975],
+    "display_name": "Duros Sector Catwalks"
+  },
+  {
+    "name": "return_wnkdest_datacron_strip_catwalk_gauntlet.mpn",
+    "type": "elevator",
+    "position": [376.187591553, 126.706001282],
+    "angle": 180.0,
+    "view": "map_hub2_rep_green_gauntlet_gang_heroic",
+    "target_view": "map_hub2_rep_green_gauntlet_gang_catwalks",
+    "target_position": [364.107910156, 134.69039917],
+    "display_name": "Plaza Catwalks"
+  },
+  {
+    "name": "return_wnkdest_macrobinoculars_shroud_hideout_level_3.mpn",
+    "type": "elevator",
+    "position": [207.598495483, 337.014007568],
+    "angle": 180.0,
+    "view": "map_hub4_shared_red_shroud_hideout_level_3",
+    "target_view": "outdoor",
+    "target_position": [143.997802734, 330.886291504],
+    "display_name": "Shroud's Production Facility Factory Floor"
+  },
+  {
+    "name": "return_to_imperial_landingpad.mpn",
+    "type": "maplink",
+    "position": [-223.062606812, -182.583496094],
+    "angle": 180.0,
+    "view": "map_spaceport_imp_landingpad",
+    "target_view": "map_int_spaceport_imp_01",
+    "target_position": [-224.925598145, -157.669494629],
+    "display_name": "Spaceport Imperial 01"
   }
 ]

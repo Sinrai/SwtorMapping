@@ -1,1045 +1,803 @@
 {
   "zone_name": "BalmorraImp",
   "zone_slug": "balmorraimp",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 2,
+  "link_zoom_threshold": 3,
   "world_map": "map_overworld",
   "maps": [
     {
       "name": "map_arms_factory",
       "image": "maps/map_arms_factory.png",
       "bounds": [
-        [
-          99.23300170898438,
-          -59.066864013671875
-        ],
-        [
-          192.90866088867188,
-          34.608795166015625
-        ]
+        [99.23300170898438, -59.066864013671875],
+        [192.90866088867188, 34.608795166015625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Balmorran Arms Factory Power Center"
     },
     {
       "name": "map_bugtown",
       "image": "maps/map_bugtown.png",
       "bounds": [
-        [
-          -28.32465362548828,
-          -32.57977294921875
-        ],
-        [
-          77.92127227783203,
-          73.66615295410156
-        ]
+        [-28.32465362548828, -32.57977294921875],
+        [77.92127227783203, 73.66615295410156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Farnel Research Facility"
     },
     {
       "name": "map_corrupted_field",
       "image": "maps/map_corrupted_field.png",
       "bounds": [
-        [
-          28.710662841796875,
-          -113.53888702392578
-        ],
-        [
-          82.50508117675781,
-          -59.744468688964844
-        ]
+        [28.710662841796875, -113.53888702392578],
+        [82.50508117675781, -59.744468688964844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Corrupted Fields"
     },
     {
       "name": "map_hub3",
       "image": "maps/map_hub3.png",
       "bounds": [
-        [
-          -58.85833740234375,
-          -230.52468872070312
-        ],
-        [
-          90.64179992675781,
-          -81.0245590209961
-        ]
+        [-58.85833740234375, -230.52468872070312],
+        [90.64179992675781, -81.0245590209961]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Gorinth Canyon"
     },
     {
       "name": "map_int_admin_center_fl01",
       "image": "maps/map_int_admin_center_fl01.png",
       "bounds": [
-        [
-          138.40773010253906,
-          -7.570849418640137
-        ],
-        [
-          168.84596252441406,
-          22.867382049560547
-        ]
+        [138.40773010253906, -7.570849418640137],
+        [168.84596252441406, 22.867382049560547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_admin_center_fl01",
+      "display_name": "Administrative Complex"
     },
     {
       "name": "map_int_admin_center_fl02",
       "image": "maps/map_int_admin_center_fl02.png",
       "bounds": [
-        [
-          143.3871307373047,
-          -3.159435272216797
-        ],
-        [
-          176.9179229736328,
-          30.37136459350586
-        ]
+        [143.3871307373047, -3.159435272216797],
+        [176.9179229736328, 30.37136459350586]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_admin_center_fl02",
+      "display_name": "Administrative Complex Level 2"
     },
     {
       "name": "map_int_arms_factory",
       "image": "maps/map_int_arms_factory.png",
       "bounds": [
-        [
-          117.0035171508789,
-          -72.90850067138672
-        ],
-        [
-          166.69851684570312,
-          -23.21350860595703
-        ]
+        [117.0035171508789, -72.90850067138672],
+        [166.69851684570312, -23.21350860595703]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_arms_factory",
+      "display_name": "Balmorran Arms Factory"
     },
     {
       "name": "map_int_arms_factory_fl02",
       "image": "maps/map_int_arms_factory_fl02.png",
       "bounds": [
-        [
-          131.16744995117188,
-          -42.64494323730469
-        ],
-        [
-          152.0721435546875,
-          -21.740249633789062
-        ]
+        [131.16744995117188, -42.64494323730469],
+        [152.0721435546875, -21.740249633789062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_arms_factory_fl02",
+      "display_name": "Balmorran Arms Factory Level 2"
     },
     {
       "name": "map_int_basement_brig",
       "image": "maps/map_int_basement_brig.png",
       "bounds": [
-        [
-          56.73225402832031,
-          -219.0854949951172
-        ],
-        [
-          77.4935302734375,
-          -198.32420349121094
-        ]
+        [56.73225402832031, -219.0854949951172],
+        [77.4935302734375, -198.32420349121094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_basement_brig",
+      "display_name": "Outpost Victory Brig"
     },
     {
       "name": "map_int_cantina_fl01",
       "image": "maps/map_int_cantina_fl01.png",
       "bounds": [
-        [
-          -28.45640754699707,
-          -136.57884216308594
-        ],
-        [
-          -15.046289443969727,
-          -123.16871643066406
-        ]
+        [-28.45640754699707, -136.57884216308594],
+        [-15.046289443969727, -123.16871643066406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cantina_fl01",
+      "display_name": "Sunken Sarlacc Cantina"
     },
     {
       "name": "map_int_cantina_fl02",
       "image": "maps/map_int_cantina_fl02.png",
       "bounds": [
-        [
-          -25.59497833251953,
-          -133.26025390625
-        ],
-        [
-          -16.27429962158203,
-          -123.9395751953125
-        ]
+        [-25.59497833251953, -133.26025390625],
+        [-16.27429962158203, -123.9395751953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cantina_fl02",
+      "display_name": "Sunken Sarlacc Cantina Level 2"
     },
     {
       "name": "map_int_cave52_fl01",
       "image": "maps/map_int_cave52_fl01.png",
       "bounds": [
-        [
-          3.280423164367676,
-          -203.845458984375
-        ],
-        [
-          14.886212348937988,
-          -192.23968505859375
-        ]
+        [3.280423164367676, -203.845458984375],
+        [14.886212348937988, -192.23968505859375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cave52_fl01",
+      "display_name": "Cave 52"
     },
     {
       "name": "map_int_cave52_fl02",
       "image": "maps/map_int_cave52_fl02.png",
       "bounds": [
-        [
-          -7.102550506591797,
-          -220.3843994140625
-        ],
-        [
-          28.87071990966797,
-          -184.4111328125
-        ]
+        [-7.102550506591797, -220.3843994140625],
+        [28.87071990966797, -184.4111328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_cave52_fl02",
+      "display_name": "Cave 52 Level 2"
     },
     {
       "name": "map_int_command_office",
       "image": "maps/map_int_command_office.png",
       "bounds": [
-        [
-          24.335268020629883,
-          -200.7567596435547
-        ],
-        [
-          45.477569580078125,
-          -179.6144561767578
-        ]
+        [24.335268020629883, -200.7567596435547],
+        [45.477569580078125, -179.6144561767578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_command_office",
+      "display_name": "Outpost Victory Command Office"
     },
     {
       "name": "map_int_droid_facility",
       "image": "maps/map_int_droid_facility.png",
       "bounds": [
-        [
-          116.29308319091797,
-          -107.4999008178711
-        ],
-        [
-          128.86538696289062,
-          -94.9275894165039
-        ]
+        [116.29308319091797, -107.4999008178711],
+        [128.86538696289062, -94.9275894165039]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_droid_facility",
+      "display_name": "Droid Facility"
     },
     {
       "name": "map_int_fillarik_arms_and_demolitions_level_1",
       "image": "maps/map_int_fillarik_arms_and_demolitions_level_1.png",
       "bounds": [
-        [
-          -24.966800689697266,
-          -113.52397155761719
-        ],
-        [
-          -19.039199829101562,
-          -107.59637451171875
-        ]
+        [-24.966800689697266, -113.52397155761719],
+        [-19.039199829101562, -107.59637451171875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_fillarik_arms_and_demolitions_level_1",
+      "display_name": "Fillarik Arms and Demolitions"
     },
     {
       "name": "map_int_fillarik_arms_and_demolitions_level_2",
       "image": "maps/map_int_fillarik_arms_and_demolitions_level_2.png",
       "bounds": [
-        [
-          -26.202722549438477,
-          -112.09732055664062
-        ],
-        [
-          -22.804285049438477,
-          -108.69888305664062
-        ]
+        [-26.202722549438477, -112.09732055664062],
+        [-22.804285049438477, -108.69888305664062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_fillarik_arms_and_demolitions_level_2",
+      "display_name": "Fillarik Arms and Demolitions Level 2"
     },
     {
       "name": "map_int_hidden_hangar_bay",
       "image": "maps/map_int_hidden_hangar_bay.png",
       "bounds": [
-        [
-          -165.9456787109375,
-          -101.85542297363281
-        ],
-        [
-          -155.52044677734375,
-          -91.43017578125
-        ]
+        [-165.9456787109375, -101.85542297363281],
+        [-155.52044677734375, -91.43017578125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_hidden_hangar_bay",
+      "display_name": "Hidden Hangar Bay"
     },
     {
       "name": "map_int_iccc_command_post",
       "image": "maps/map_int_iccc_command_post.png",
       "bounds": [
-        [
-          -4.107827186584473,
-          -101.33699035644531
-        ],
-        [
-          -0.7960443496704102,
-          -98.02520751953125
-        ]
+        [-4.107827186584473, -101.33699035644531],
+        [-0.7960443496704102, -98.02520751953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_iccc_command_post",
+      "display_name": "ICCC Command Post"
     },
     {
       "name": "map_int_imperial_vehicle_hangar_level_1",
       "image": "maps/map_int_imperial_vehicle_hangar_level_1.png",
       "bounds": [
-        [
-          81.38180541992188,
-          -151.76683044433594
-        ],
-        [
-          88.26846313476562,
-          -144.8801727294922
-        ]
+        [81.38180541992188, -151.76683044433594],
+        [88.26846313476562, -144.8801727294922]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_imperial_vehicle_hangar_level_1",
+      "display_name": "Imperial Vehicle Hangar"
     },
     {
       "name": "map_int_imperial_vehicle_hangar_level_2",
       "image": "maps/map_int_imperial_vehicle_hangar_level_2.png",
       "bounds": [
-        [
-          82.92438507080078,
-          -152.9400177001953
-        ],
-        [
-          88.47782135009766,
-          -147.38658142089844
-        ]
+        [82.92438507080078, -152.9400177001953],
+        [88.47782135009766, -147.38658142089844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_imperial_vehicle_hangar_level_2",
+      "display_name": "Imperial Vehicle Hangar Level 2"
     },
     {
       "name": "map_int_lieutenant_treshodas_office",
       "image": "maps/map_int_lieutenant_treshodas_office.png",
       "bounds": [
-        [
-          -34.67692947387695,
-          -110.94312286376953
-        ],
-        [
-          -30.206493377685547,
-          -106.4726791381836
-        ]
+        [-34.67692947387695, -110.94312286376953],
+        [-30.206493377685547, -106.4726791381836]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_lieutenant_treshodas_office",
+      "display_name": "Lieutenant Treshoda's Office"
     },
     {
       "name": "map_int_nebray_encampment",
       "image": "maps/map_int_nebray_encampment.png",
       "bounds": [
-        [
-          -66.56616973876953,
-          -172.8974609375
-        ],
-        [
-          -45.73217010498047,
-          -152.0634765625
-        ]
+        [-66.56616973876953, -172.8974609375],
+        [-45.73217010498047, -152.0634765625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_nebray_encampment",
+      "display_name": "Neebray Garrison"
     },
     {
       "name": "map_int_nebray_warehouse",
       "image": "maps/map_int_nebray_warehouse.png",
       "bounds": [
-        [
-          -57.316925048828125,
-          -207.63177490234375
-        ],
-        [
-          -43.35697937011719,
-          -193.67181396484375
-        ]
+        [-57.316925048828125, -207.63177490234375],
+        [-43.35697937011719, -193.67181396484375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_nebray_warehouse",
+      "display_name": "Neebray Warehouse"
     },
     {
       "name": "map_int_nebray_warehouse_lower",
       "image": "maps/map_int_nebray_warehouse_lower.png",
       "bounds": [
-        [
-          -55.06189727783203,
-          -207.61708068847656
-        ],
-        [
-          -45.947731018066406,
-          -198.50291442871094
-        ]
+        [-55.06189727783203, -207.61708068847656],
+        [-45.947731018066406, -198.50291442871094]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_nebray_warehouse_lower",
+      "display_name": "Neebray Warehouse Lower Level"
     },
     {
       "name": "map_int_okara_droid_factory_fl01",
       "image": "maps/map_int_okara_droid_factory_fl01.png",
       "bounds": [
-        [
-          -119.53813171386719,
-          -177.19476318359375
-        ],
-        [
-          -93.60688781738281,
-          -151.26351928710938
-        ]
+        [-119.53813171386719, -177.19476318359375],
+        [-93.60688781738281, -151.26351928710938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_okara_droid_factory_fl01",
+      "display_name": "Okara Droid Factory"
     },
     {
       "name": "map_int_okara_droid_factory_fl02",
       "image": "maps/map_int_okara_droid_factory_fl02.png",
       "bounds": [
-        [
-          -121.56896209716797,
-          -163.93211364746094
-        ],
-        [
-          -88.77904510498047,
-          -131.14219665527344
-        ]
+        [-121.56896209716797, -163.93211364746094],
+        [-88.77904510498047, -131.14219665527344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_okara_droid_factory_fl02",
+      "display_name": "Okara Droid Factory Assembly Line"
     },
     {
       "name": "map_int_okara_droid_factory_fl03",
       "image": "maps/map_int_okara_droid_factory_fl03.png",
       "bounds": [
-        [
-          -106.05064392089844,
-          -177.16046142578125
-        ],
-        [
-          -92.50970458984375,
-          -163.6195068359375
-        ]
+        [-106.05064392089844, -177.16046142578125],
+        [-92.50970458984375, -163.6195068359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_okara_droid_factory_fl03",
+      "display_name": "Okara Droid Factory Computer Control Center"
     },
     {
       "name": "map_int_okara_droid_factory_fl04",
       "image": "maps/map_int_okara_droid_factory_fl04.png",
       "bounds": [
-        [
-          -113.9724349975586,
-          -164.43939208984375
-        ],
-        [
-          -88.66548919677734,
-          -139.1324462890625
-        ]
+        [-113.9724349975586, -164.43939208984375],
+        [-88.66548919677734, -139.1324462890625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_okara_droid_factory_fl04",
+      "display_name": "Okara Droid Factory Research and Development"
     },
     {
       "name": "map_int_okara_droid_factory_fl05",
       "image": "maps/map_int_okara_droid_factory_fl05.png",
       "bounds": [
-        [
-          -136.87075805664062,
-          -172.33218383789062
-        ],
-        [
-          -108.12223052978516,
-          -143.58364868164062
-        ]
+        [-136.87075805664062, -172.33218383789062],
+        [-108.12223052978516, -143.58364868164062]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_okara_droid_factory_fl05",
+      "display_name": "Okara Droid Factory Power Generator"
     },
     {
       "name": "map_int_outpost_victory",
       "image": "maps/map_int_outpost_victory.png",
       "bounds": [
-        [
-          27.789918899536133,
-          -202.6873321533203
-        ],
-        [
-          50.36094665527344,
-          -180.11631774902344
-        ]
+        [27.789918899536133, -202.6873321533203],
+        [50.36094665527344, -180.11631774902344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_outpost_victory",
+      "display_name": "Outpost Victory"
     },
     {
       "name": "map_int_queens_nest",
       "image": "maps/map_int_queens_nest.png",
       "bounds": [
-        [
-          32.579551696777344,
-          -238.88059997558594
-        ],
-        [
-          54.51573944091797,
-          -216.9444122314453
-        ]
+        [32.579551696777344, -238.88059997558594],
+        [54.51573944091797, -216.9444122314453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_queens_nest",
+      "display_name": "Kag'areth Queen's Nest"
     },
     {
       "name": "map_int_resistance_heroic",
       "image": "maps/map_int_resistance_heroic.png",
       "bounds": [
-        [
-          -188.22926330566406,
-          -183.03060913085938
-        ],
-        [
-          -172.1444549560547,
-          -166.94580078125
-        ]
+        [-188.22926330566406, -183.03060913085938],
+        [-172.1444549560547, -166.94580078125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_resistance_heroic",
+      "display_name": "Republic Hideout"
     },
     {
       "name": "map_int_satellite_control_tower_level_1",
       "image": "maps/map_int_satellite_control_tower_level_1.png",
       "bounds": [
-        [
-          -57.196807861328125,
-          -125.387451171875
-        ],
-        [
-          -50.82420349121094,
-          -119.01484680175781
-        ]
+        [-57.196807861328125, -125.387451171875],
+        [-50.82420349121094, -119.01484680175781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_satellite_control_tower_level_1",
+      "display_name": "Satellite Control Tower"
     },
     {
       "name": "map_int_satellite_control_tower_level_2",
       "image": "maps/map_int_satellite_control_tower_level_2.png",
       "bounds": [
-        [
-          -61.700172424316406,
-          -126.0464096069336
-        ],
-        [
-          -50.895835876464844,
-          -115.24207305908203
-        ]
+        [-61.700172424316406, -126.0464096069336],
+        [-50.895835876464844, -115.24207305908203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_satellite_control_tower_level_2",
+      "display_name": "Satellite Control Tower Level 2"
     },
     {
       "name": "map_int_sciencelab",
       "image": "maps/map_int_sciencelab.png",
       "bounds": [
-        [
-          28.806781768798828,
-          17.279972076416016
-        ],
-        [
-          48.48971939086914,
-          36.96290969848633
-        ]
+        [28.806781768798828, 17.279972076416016],
+        [48.48971939086914, 36.96290969848633]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sciencelab",
+      "display_name": "Farnel Research Facility Science Lab"
     },
     {
       "name": "map_int_sobrik_store",
       "image": "maps/map_int_sobrik_store.png",
       "bounds": [
-        [
-          -21.621883392333984,
-          -105.5978775024414
-        ],
-        [
-          -17.615577697753906,
-          -101.5915756225586
-        ]
+        [-21.621883392333984, -105.5978775024414],
+        [-17.615577697753906, -101.5915756225586]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sobrik_store",
+      "display_name": "Imperial Requisitions"
     },
     {
       "name": "map_int_sobrikarill_interior01",
       "image": "maps/map_int_sobrikarill_interior01.png",
       "bounds": [
-        [
-          -13.505875587463379,
-          -174.62196350097656
-        ],
-        [
-          -0.1279163360595703,
-          -161.24400329589844
-        ]
+        [-13.505875587463379, -174.62196350097656],
+        [-0.1279163360595703, -161.24400329589844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sobrikarill_interior01",
+      "display_name": "Workshop A6"
     },
     {
       "name": "map_int_sobrikarill_records_vault",
       "image": "maps/map_int_sobrikarill_records_vault.png",
       "bounds": [
-        [
-          -39.26047897338867,
-          -189.8892822265625
-        ],
-        [
-          -26.181224822998047,
-          -176.81002807617188
-        ]
+        [-39.26047897338867, -189.8892822265625],
+        [-26.181224822998047, -176.81002807617188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_sobrikarill_records_vault",
+      "display_name": "Gorinth Records Vault"
     },
     {
       "name": "map_int_terrorist_training",
       "image": "maps/map_int_terrorist_training.png",
       "bounds": [
-        [
-          11.794708251953125,
-          -233.1925048828125
-        ],
-        [
-          37.98115539550781,
-          -207.00604248046875
-        ]
+        [11.794708251953125, -233.1925048828125],
+        [37.98115539550781, -207.00604248046875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_terrorist_training",
+      "display_name": "Talon's Reach Training Outpost"
     },
     {
       "name": "map_int_toxic_heroic",
       "image": "maps/map_int_toxic_heroic.png",
       "bounds": [
-        [
-          -88.25204467773438,
-          -8.290499687194824
-        ],
-        [
-          -73.7115478515625,
-          6.250000953674316
-        ]
+        [-88.25204467773438, -8.290499687194824],
+        [-73.7115478515625, 6.250000953674316]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_toxic_heroic",
+      "display_name": "Waste Processing"
     },
     {
       "name": "map_int_trench_tech_cave",
       "image": "maps/map_int_trench_tech_cave.png",
       "bounds": [
-        [
-          -27.896484375,
-          -207.5075225830078
-        ],
-        [
-          -12.373047828674316,
-          -191.9840850830078
-        ]
+        [-27.896484375, -207.5075225830078],
+        [-12.373047828674316, -191.9840850830078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_trench_tech_cave",
+      "display_name": "Trench Tech Cave"
     },
     {
       "name": "map_int_troida_military_workshop_level_1",
       "image": "maps/map_int_troida_military_workshop_level_1.png",
       "bounds": [
-        [
-          -11.540755271911621,
-          -188.12144470214844
-        ],
-        [
-          -5.589005470275879,
-          -182.16969299316406
-        ]
+        [-11.540755271911621, -188.12144470214844],
+        [-5.589005470275879, -182.16969299316406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_troida_military_workshop_level_1",
+      "display_name": "Troida Military Workshop Hangar"
     },
     {
       "name": "map_int_troida_military_workshop_level_2",
       "image": "maps/map_int_troida_military_workshop_level_2.png",
       "bounds": [
-        [
-          -7.778938293457031,
-          -187.10220336914062
-        ],
-        [
-          -4.310707092285156,
-          -183.63397216796875
-        ]
+        [-7.778938293457031, -187.10220336914062],
+        [-4.310707092285156, -183.63397216796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_troida_military_workshop_level_2",
+      "display_name": "Troida Military Workshop Hangar Level 2"
     },
     {
       "name": "map_int_vault305",
       "image": "maps/map_int_vault305.png",
       "bounds": [
-        [
-          102.12239074707031,
-          -26.777996063232422
-        ],
-        [
-          136.79412841796875,
-          7.893745422363281
-        ]
+        [102.12239074707031, -26.777996063232422],
+        [136.79412841796875, 7.893745422363281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_vault305",
+      "display_name": "Vault 305"
     },
     {
       "name": "map_int_vogel_lab",
       "image": "maps/map_int_vogel_lab.png",
       "bounds": [
-        [
-          -15.276168823242188,
-          31.922576904296875
-        ],
-        [
-          8.207130432128906,
-          55.40587615966797
-        ]
+        [-15.276168823242188, 31.922576904296875],
+        [8.207130432128906, 55.40587615966797]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_vogel_lab",
+      "display_name": "Farnel Research Facility Industrial Complex"
     },
     {
       "name": "map_markaran",
       "image": "maps/map_markaran.png",
       "bounds": [
-        [
-          -215.90428161621094,
-          -181.45401000976562
-        ],
-        [
-          -34.56925964355469,
-          -0.118988037109375
-        ]
+        [-215.90428161621094, -181.45401000976562],
+        [-34.56925964355469, -0.118988037109375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Markaran Plains"
     },
     {
       "name": "map_overworld",
       "image": "maps/map_overworld.png",
       "bounds": [
-        [
-          -211.505615234375,
-          -279.2664794921875
-        ],
-        [
-          200.69070434570312,
-          132.9298553466797
-        ]
+        [-211.505615234375, -279.2664794921875],
+        [200.69070434570312, 132.9298553466797]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Balmorra"
     },
     {
       "name": "map_sobrik",
       "image": "maps/map_sobrik.png",
       "bounds": [
-        [
-          -40.67290115356445,
-          -134.73489379882812
-        ],
-        [
-          8.69729995727539,
-          -85.36468505859375
-        ]
+        [-40.67290115356445, -134.73489379882812],
+        [8.69729995727539, -85.36468505859375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Sobrik"
     },
     {
       "name": "map_sobrik_imperial_hq_inquisitor",
       "image": "maps/map_sobrik_imperial_hq_inquisitor.png",
       "bounds": [
-        [
-          -12.23007869720459,
-          -94.62560272216797
-        ],
-        [
-          -7.740006446838379,
-          -90.13553619384766
-        ]
+        [-12.23007869720459, -94.62560272216797],
+        [-7.740006446838379, -90.13553619384766]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_sobrik_imperial_hq_inquisitor",
+      "display_name": "Imperial Headquarters"
     },
     {
       "name": "map_sobrik_imperial_intel_bounty",
       "image": "maps/map_sobrik_imperial_intel_bounty.png",
       "bounds": [
-        [
-          -4.721063613891602,
-          -96.60502624511719
-        ],
-        [
-          -0.26156067848205566,
-          -92.14552307128906
-        ]
+        [-4.721063613891602, -96.60502624511719],
+        [-0.26156067848205566, -92.14552307128906]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_sobrik_imperial_intel_bounty",
+      "display_name": "Imperial Intelligence"
     },
     {
       "name": "map_sobrik_malavai_quinn_warrior",
       "image": "maps/map_sobrik_malavai_quinn_warrior.png",
       "bounds": [
-        [
-          -10.815248489379883,
-          -107.49906921386719
-        ],
-        [
-          -5.218690872192383,
-          -101.90251159667969
-        ]
+        [-10.815248489379883, -107.49906921386719],
+        [-5.218690872192383, -101.90251159667969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_sobrik_malavai_quinn_warrior",
+      "display_name": "Malavai Quinn's Office"
     },
     {
       "name": "map_spaceport_bounty_hunter_hangar",
       "image": "maps/map_spaceport_bounty_hunter_hangar.png",
       "bounds": [
-        [
-          -16.07483673095703,
-          -111.54335021972656
-        ],
-        [
-          12.510818481445312,
-          -82.95768737792969
-        ]
+        [-16.07483673095703, -111.54335021972656],
+        [12.510818481445312, -82.95768737792969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_bounty_hunter_hangar",
+      "display_name": "Balmorra: Sobrik Spaceport Bounty Hunter Hangar"
     },
     {
       "name": "map_spaceport_docking_bay_59",
       "image": "maps/map_spaceport_docking_bay_59.png",
       "bounds": [
-        [
-          -5.515674591064453,
-          -101.00328063964844
-        ],
-        [
-          23.09229850769043,
-          -72.39530944824219
-        ]
+        [-5.515674591064453, -101.00328063964844],
+        [23.09229850769043, -72.39530944824219]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Balmorra: Sobrik Spaceport Hangar Bay 59"
     },
     {
       "name": "map_spaceport_hangar_03_level_2",
       "image": "maps/map_spaceport_hangar_03_level_2.png",
       "bounds": [
-        [
-          -57.083213806152344,
-          -101.03775024414062
-        ],
-        [
-          -28.44469451904297,
-          -72.39923095703125
-        ]
+        [-57.083213806152344, -101.03775024414062],
+        [-28.44469451904297, -72.39923095703125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Balmorra: Sobrik Spaceport Hangar Bay 61"
     },
     {
       "name": "map_spaceport_imperial_agent_hangar",
       "image": "maps/map_spaceport_imperial_agent_hangar.png",
       "bounds": [
-        [
-          -15.886615753173828,
-          -111.50320434570312
-        ],
-        [
-          12.646869659423828,
-          -82.9697265625
-        ]
+        [-15.886615753173828, -111.50320434570312],
+        [12.646869659423828, -82.9697265625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Balmorra: Sobrik Spaceport Imperial Agent Hangar"
     },
     {
       "name": "map_spaceport_main_level_1",
       "image": "maps/map_spaceport_main_level_1.png",
       "bounds": [
-        [
-          -29.72905158996582,
-          -95.85090637207031
-        ],
-        [
-          -4.273794174194336,
-          -70.39564514160156
-        ]
+        [-29.72905158996582, -95.85090637207031],
+        [-4.273794174194336, -70.39564514160156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Balmorra: Sobrik Spaceport"
     },
     {
       "name": "map_spaceport_main_level_2",
       "image": "maps/map_spaceport_main_level_2.png",
       "bounds": [
-        [
-          -20.87442398071289,
-          -84.29473114013672
-        ],
-        [
-          -13.056575775146484,
-          -76.47687530517578
-        ]
+        [-20.87442398071289, -84.29473114013672],
+        [-13.056575775146484, -76.47687530517578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_2",
+      "display_name": "Balmorra: Sobrik Spaceport Observation"
     },
     {
       "name": "map_spaceport_sith_inquisitor_hangar",
       "image": "maps/map_spaceport_sith_inquisitor_hangar.png",
       "bounds": [
-        [
-          -46.719913482666016,
-          -111.60813903808594
-        ],
-        [
-          -18.057613372802734,
-          -82.94584655761719
-        ]
+        [-46.719913482666016, -111.60813903808594],
+        [-18.057613372802734, -82.94584655761719]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_sith_inquisitor_hangar",
+      "display_name": "Balmorra: Sobrik Spaceport Sith Inquisitor Hangar"
     },
     {
       "name": "map_spaceport_sith_warrior_hangar",
       "image": "maps/map_spaceport_sith_warrior_hangar.png",
       "bounds": [
-        [
-          -46.65837097167969,
-          -111.54330444335938
-        ],
-        [
-          -18.08704376220703,
-          -82.97198486328125
-        ]
+        [-46.65837097167969, -111.54330444335938],
+        [-18.08704376220703, -82.97198486328125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_spaceport_main_level_1",
+      "display_name": "Balmorra: Sobrik Spaceport Sith Warrior Hangar"
     },
     {
       "name": "map_sundari",
       "image": "maps/map_sundari.png",
       "bounds": [
-        [
-          69.91403198242188,
-          -173.89939880371094
-        ],
-        [
-          200.63455200195312,
-          -43.17887878417969
-        ]
+        [69.91403198242188, -173.89939880371094],
+        [200.63455200195312, -43.17887878417969]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Sundari Flatlands"
     }
-  ]
+  ],
+  "default_zoom": 1
 }

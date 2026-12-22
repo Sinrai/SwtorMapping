@@ -4,2511 +4,3273 @@
     "type": "maplink",
     "position": [53.8215026855, 53.3871994019],
     "angle": -178.141998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_hostile_population",
+    "target_position": [53.8045005798, 54.5023994446],
+    "display_name": "Cell Block 923-A Security Cell"
   },
   {
     "name": "to_hub1_juxtaposition.mpn",
     "type": "maplink",
     "position": [158.135192871, 102.898399353],
     "angle": 89.123596,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_juxtaposition",
+    "target_position": [158.687896729, 102.926002502],
+    "display_name": "Prison Transfer and Processing"
   },
   {
     "name": "to_hub1_most_wanted.mpn",
     "type": "maplink",
     "position": [43.8059997559, 43.9006004333],
     "angle": -90.954102,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_most_wanted",
+    "target_position": [43.3656005859, 43.9028015137],
+    "display_name": "Cell Block 923"
   },
   {
     "name": "to_hub1_nyranos_hideout.mpn",
     "type": "maplink",
     "position": [41.4559020996, 128.12890625],
     "angle": -86.072502,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_nyranos_hideout",
+    "target_position": [41.0612030029, 128.10269165],
+    "display_name": "Condemned Caverns"
   },
   {
     "name": "to_hub1_overrun_pod.mpn",
     "type": "maplink",
     "position": [104.780899048, 173.756500244],
     "angle": 179.436996,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_overrun_pod",
+    "target_position": [104.818199158, 174.76550293],
+    "display_name": "Melicoste's Bunker"
   },
   {
     "name": "to_hub1_overrun_pod_4.mpn",
     "type": "maplink",
     "position": [105.695503235, 141.113204956],
     "angle": -89.691498,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_overrun_pod_04",
+    "target_position": [105.25920105, 141.132293701],
+    "display_name": "Secured Cell Block"
   },
   {
     "name": "to_hub1_overrun_pod_2.mpn",
     "type": "maplink",
     "position": [119.408294678, 173.742706299],
     "angle": -179.684006,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_overrun_pod_2",
+    "target_position": [119.397003174, 174.673797607],
+    "display_name": "Republic Prison Block South"
   },
   {
     "name": "to_hub1_overrun_pod_3.mpn",
     "type": "maplink",
     "position": [125.224098206, 146.9894104],
     "angle": -88.590202,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_overrun_pod_3",
+    "target_position": [123.801902771, 146.965698242],
+    "display_name": "Overrun Cell Block"
   },
   {
     "name": "to_hub1_rakota_open_vault_1.mpn",
     "type": "maplink",
     "position": [79.5294036865, 157.342407227],
     "angle": 89.219101,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rak_open_vault1",
+    "target_position": [80.3158035278, 157.42590332],
+    "display_name": "Vault K-66"
   },
   {
     "name": "to_hub1_rakota_open_vault_2.mpn",
     "type": "maplink",
     "position": [81.3315963745, 92.6558990479],
     "angle": 91.189697,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rak_open_vault2",
+    "target_position": [81.7942962646, 92.6963043213],
+    "display_name": "Vault K-23"
   },
   {
     "name": "to_hub1_rendezvous.mpn",
     "type": "maplink",
     "position": [28.6199951172, 146.432098389],
     "angle": -90.509598,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rendezvous_cave",
+    "target_position": [27.9225006104, 146.492492676],
+    "display_name": "Rendezvous Cave"
   },
   {
     "name": "to_hub1_republic_armory.mpn",
     "type": "maplink",
     "position": [118.908096313, 73.1511993408],
     "angle": -44.847,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rep_armory",
+    "target_position": [117.976303101, 72.1929016113],
+    "display_name": "Republic Armory"
   },
   {
     "name": "to_hub1_rugar_01.mpn",
     "type": "maplink",
     "position": [124.840194702, 107.644996643],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub1_int_rugar_01",
+    "target_position": [124.814796448, 107.261703491],
+    "display_name": "Republic Guardpost Delta"
   },
   {
     "name": "to_hub2_death_spiral.mpn",
     "type": "maplink",
     "position": [-27.7552947998, 33.9597015381],
     "angle": 136.179993,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_death_spiral",
+    "target_position": [-26.7801055908, 35.011100769],
+    "display_name": "Primary Monitoring Station"
   },
   {
     "name": "to_hub2_hazard_waste.mpn",
     "type": "maplink",
     "position": [-26.8003997803, 224.817703247],
     "angle": -88.186996,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_haz_waste",
+    "target_position": [-27.1287994385, 224.820007324],
+    "display_name": "Hazardous Waste Facility"
   },
   {
     "name": "to_hub2_overrun_republic_base.mpn",
     "type": "maplink",
     "position": [-115.060501099, 32.9970016479],
     "angle": -90.155701,
-    "level": 0
+    "view": "map_hub2_int_overrun_rep_base_access",
+    "target_view": "map_hub2_int_overrun_rep_base",
+    "target_position": [-114.972900391, 32.8496017456],
+    "display_name": "Overrun Republic Base"
   },
   {
     "name": "to_hub2_rakota_blown_prison.mpn",
     "type": "maplink",
     "position": [-80.9071044922, -63.0625991821],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub2_int_rak_blown_prison",
+    "target_position": [-80.9477996826, -63.5436019897],
+    "display_name": "Vault S-31"
   },
   {
     "name": "to_hub2_rakota_blow_vault.mpn",
     "type": "maplink",
     "position": [-173.22088623, 101.523399353],
     "angle": -90.245102,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_rak_blowvault_01",
+    "target_position": [-174.009002686, 101.553604126],
+    "display_name": "Trandoshan Vault"
   },
   {
     "name": "to_hub2_rakota_sealed_vault_1.mpn",
     "type": "maplink",
     "position": [-111.279998779, 19.8115997314],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "outdoor",
+    "target_view": "map_hub2_int_rak_sealed_vault_01",
+    "target_position": [-112.074302673, 19.6247997284],
+    "display_name": "Vault S-86"
   },
   {
     "name": "to_hub2_rattataki_hideout.mpn",
     "type": "maplink",
     "position": [3.91189575195, 115.619903564],
     "angle": 92.880997,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_rattataki_hideout",
+    "target_position": [4.52760314941, 115.827201843],
+    "display_name": "Rodian Caverns"
   },
   {
     "name": "to_hub2_records_room.mpn",
     "type": "maplink",
     "position": [-4.8845000267, 228.00630188],
     "angle": 90.345299,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_smuggler_aid.mpn",
-    "type": "maplink",
-    "position": [-69.412399292, 151.097900391],
-    "angle": -44.263,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_records_room",
+    "target_position": [-4.24380016327, 228.000701904],
+    "display_name": "High Security Storage"
   },
   {
     "name": "to_hub2_war_games.mpn",
     "type": "maplink",
     "position": [-27.8069000244, 19.4423999786],
     "angle": 45.417198,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_war_games",
+    "target_position": [-26.7718048096, 18.4724006653],
+    "display_name": "Republic Detention Compound"
   },
   {
     "name": "to_hub2_war_games_lv2.mpn",
     "type": "maplink",
     "position": [-19.7364959717, 18.3941993713],
     "angle": -88.902199,
-    "level": 0
+    "view": "map_hub2_int_war_games",
+    "target_view": "map_hub2_int_war_games_lv2",
+    "target_position": [-20.1932983398, 18.3941993713],
+    "display_name": "Republic Detention Compound Level 2"
   },
   {
     "name": "to_hub2_war_games.mpn",
     "type": "maplink",
     "position": [-20.1932983398, 18.3941993713],
     "angle": 89.615097,
-    "level": 0
+    "view": "map_hub2_int_war_games_lv2",
+    "target_view": "map_hub2_int_war_games",
+    "target_position": [-19.7364959717, 18.3941993713],
+    "display_name": "Republic Detention Compound"
   },
   {
     "name": "to_hub2_water_filtration.mpn",
     "type": "maplink",
     "position": [-89.2852020264, 135.019897461],
     "angle": -130.417999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_water_filtration",
+    "target_position": [-90.0718994141, 135.807296753],
+    "display_name": "Water Filtration System"
   },
   {
     "name": "to_hub2_red1_vault_1.mpn",
     "type": "maplink",
     "position": [-77.9341964722, 209.49130249],
     "angle": -88.942001,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_red1_int_vault_01",
+    "target_position": [-78.6651000977, 209.50050354],
+    "display_name": "Excavated Rakata Vault"
   },
   {
     "name": "to_hub3_aggravated_assault.mpn",
     "type": "maplink",
     "position": [-231.451293945, 58.8133010864],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_ghost_in_the_walls.mpn",
-    "type": "maplink",
-    "position": [-154.31640625, -23.8521995544],
-    "angle": -90.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_aggravated_assault",
+    "target_position": [-231.50050354, 57.2611999512],
+    "display_name": "Cell Block 2018"
   },
   {
     "name": "to_hub3_maxsec_cell_block_3_warrior.mpn",
     "type": "maplink",
     "position": [-182.297393799, -190.76739502],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_int_maxsec_cellblock3",
+    "target_view": "map_hub3_int_maxsec_cellblock3_warrior",
+    "target_position": [-182.302597046, -191.255203247],
+    "display_name": "Esh-kha Sanctuary Maximum Security Block J-8"
   },
   {
     "name": "to_hub3_maxsec_cell_block_3.mpn",
     "type": "maplink",
     "position": [-182.302597046, -191.255203247],
     "angle": -179.434998,
-    "level": 0
+    "view": "map_hub3_int_maxsec_cellblock3_warrior",
+    "target_view": "map_hub3_int_maxsec_cellblock3",
+    "target_position": [-182.297393799, -190.76739502],
+    "display_name": "Esh-kha Sanctuary"
   },
   {
     "name": "to_hub3_rakota_maxsec_junction.mpn",
     "type": "maplink",
     "position": [-224.223114014, -47.4184036255],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_maxsec_junction",
+    "target_position": [-224.217803955, -48.2657012939],
+    "display_name": "Maximum Security Thoroughfare"
   },
   {
     "name": "to_hub3_rakota_prison_1.mpn",
     "type": "maplink",
     "position": [-219.943695068, -176.361297607],
     "angle": -89.383102,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_01",
+    "target_position": [-220.696304321, -176.425003052],
+    "display_name": "Maximum Security Block J-7"
   },
   {
     "name": "to_hub3_rakota_prison_1.mpn",
     "type": "maplink",
     "position": [-244.592102051, -119.34400177],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_01",
+    "target_position": [-244.572906494, -119.889099121],
+    "display_name": "Maximum Security Block J-7"
   },
   {
     "name": "to_hub3_rakota_prison_5b.mpn",
     "type": "maplink",
     "position": [-196.798904419, -120.867500305],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_05b",
+    "target_position": [-196.82220459, -121.222099304],
+    "display_name": "Ancient Access Tunnel"
   },
   {
     "name": "to_hub3_rakota_prison_5b.mpn",
     "type": "maplink",
     "position": [-206.333206177, -136.446395874],
     "angle": 179.876007,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_05b",
+    "target_position": [-206.343597412, -136.030303955],
+    "display_name": "Ancient Access Tunnel"
   },
   {
     "name": "to_hub3_republic_base.mpn",
     "type": "maplink",
     "position": [-195.084991455, 82.916305542],
     "angle": -179.748001,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_republic_base",
+    "target_position": [-194.962310791, 84.0581970215],
+    "display_name": "Quarantine Zone"
   },
   {
     "name": "to_hub3_taking_on_the_asylum.mpn",
     "type": "maplink",
     "position": [-251.310211182, 37.7155990601],
     "angle": 179.817993,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_takingontheasylum",
+    "target_position": [-251.284698486, 39.0195007324],
+    "display_name": "Maximum Security Pod J-P4 Quarantine Cell"
   },
   {
     "name": "to_hub3_mnemonia.mpn",
     "type": "maplink",
     "position": [-184.105102539, 46.6758918762],
     "angle": 90.022102,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_red2_cave_01.mpn",
-    "type": "maplink",
-    "position": [-247.919311523, -181.132995605],
-    "angle": 90.206596,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_mnemonia_lv1",
+    "target_position": [-182.9269104, 46.686000824],
+    "display_name": "Maximum Security Tech Center"
   },
   {
     "name": "to_hub3_slicing_the_net.mpn",
     "type": "maplink",
     "position": [-224.040405273, 3.1875],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_slicing_the_net_lv1",
+    "target_position": [-224.027694702, 2.87509989738],
+    "display_name": "Maximum Security Pod J-P7"
   },
   {
     "name": "to_hub3_taking_on_the_asylum_2.mpn",
     "type": "maplink",
     "position": [-218.304199219, 9.42510032654],
     "angle": 89.635201,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_taking_on_the_asylum2_lv1",
+    "target_position": [-216.969802856, 9.42560005188],
+    "display_name": "Maximum Security Pod J-P8 Psychiatric Unit"
   },
   {
     "name": "to_hub4_high_tech_security_center.mpn",
     "type": "maplink",
     "position": [34.9469985962, -247.795898438],
     "angle": 90.051804,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_high_tech_security_center",
+    "target_position": [35.5401000977, -247.818893433],
+    "display_name": "Stasis Block 44"
   },
   {
     "name": "to_hub4_ancient_monster.mpn",
     "type": "maplink",
     "position": [10.8236999512, -159.649093628],
     "angle": 90.072403,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_ancient_monster",
+    "target_position": [11.4432001114, -159.597396851],
+    "display_name": "Beast Vault Z-26"
   },
   {
     "name": "to_hub4_escape_ship_vault.mpn",
     "type": "maplink",
     "position": [27.1472930908, -168.176895142],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_escape_ship_vault",
+    "target_position": [27.4398002625, -168.188201904],
+    "display_name": "Vault 806"
   },
   {
     "name": "to_hub4_rakota_breeder.mpn",
     "type": "maplink",
     "position": [-105.95401001, -285.476989746],
     "angle": -90.346603,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_breeder",
+    "target_position": [-106.407104492, -285.393096924],
+    "display_name": "Esh-kha Tactical Center"
   },
   {
     "name": "to_hub4_rakota_dread_master.mpn",
     "type": "maplink",
     "position": [-103.358001709, -164.652099609],
     "angle": -179.737,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_dread_master",
+    "target_position": [-103.311897278, -164.25289917],
+    "display_name": "Vault 914"
   },
   {
     "name": "to_hub4_rakota_failsafe.mpn",
     "type": "maplink",
     "position": [-44.5733032227, -141.103103638],
     "angle": 179.753998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_failsafe",
+    "target_position": [-44.4772949219, -139.866195679],
+    "display_name": "Suspension Tank Chamber"
   },
   {
     "name": "to_hub4_rakota_fortress.mpn",
     "type": "maplink",
     "position": [-54.6085968018, -217.303497314],
     "angle": -90.245796,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_fortress",
+    "target_position": [-55.6972961426, -217.283905029],
+    "display_name": "Cave-Under-Tree"
   },
   {
     "name": "to_hub4_rakota_mother_machine.mpn",
     "type": "maplink",
     "position": [42.7631988525, -270.519714355],
     "angle": 89.836502,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_mother_machine",
+    "target_position": [43.1074981689, -270.520690918],
+    "display_name": "Vault of the Mother Machine"
   },
   {
     "name": "to_hub4_rakota_poi16_stasis.mpn",
     "type": "maplink",
     "position": [-7.00630187988, -181.565704346],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_poi16_stasis",
+    "target_position": [-7.00330018997, -182.244796753],
+    "display_name": "The Tomb of Hallow Voice"
   },
   {
     "name": "to_hub4_rakota_poi2.mpn",
     "type": "maplink",
     "position": [-87.3080978394, -111.77230072],
     "angle": -179.863007,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_poi2",
+    "target_position": [-87.3354034424, -111.283599854],
+    "display_name": "Esh-kha Warrior Barracks"
   },
   {
     "name": "to_hub4_rakota_poi25.mpn",
     "type": "maplink",
     "position": [-2.68479919434, -239.188690186],
     "angle": 179.619003,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_poi25_01",
+    "target_position": [-2.695499897, -238.454193115],
+    "display_name": "The Lower Halls"
   },
   {
     "name": "to_hub4_rakota_poi26_tomb.mpn",
     "type": "maplink",
     "position": [-26.1779937744, -142.431503296],
     "angle": -89.5802,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_poi26_tomb",
+    "target_position": [-27.323600769, -142.389892578],
+    "display_name": "Esh-kha Stasis Vault"
   },
   {
     "name": "to_hub4_rakota_poi3.mpn",
     "type": "maplink",
     "position": [-92.2070007324, -147.998001099],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_poi3",
+    "target_position": [-92.212097168, -148.604202271],
+    "display_name": "Power Relay Vault"
   },
   {
     "name": "to_hub4_rakota_prison_1b.mpn",
     "type": "maplink",
     "position": [-121.483001709, -196.684906006],
     "angle": -89.917,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_prison_01b",
+    "target_position": [-121.949897766, -196.796005249],
+    "display_name": "Esh-kha Salvage Vault"
   },
   {
     "name": "to_hub4_rakota_razer_vault.mpn",
     "type": "maplink",
     "position": [-3.78100585938, -132.291000366],
     "angle": -179.981003,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_razer_vault",
+    "target_position": [-3.74930000305, -131.725402832],
+    "display_name": "The Burning Way"
   },
   {
     "name": "to_hub4_rakota_storage_vault.mpn",
     "type": "maplink",
     "position": [-118.308013916, -266.093688965],
     "angle": -90.170097,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_storage_vault",
+    "target_position": [-118.898101807, -266.074707031],
+    "display_name": "Forbidden Weapons Vault"
   },
   {
     "name": "to_hub4_rakota_poi14_natural_cave.mpn",
     "type": "maplink",
     "position": [-18.9458007813, -361.92880249],
     "angle": 90.554604,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_rak_poi14_nat_cave",
+    "target_position": [-18.484500885, -361.967498779],
+    "display_name": "Caves of Elshuu"
   },
   {
     "name": "to_hub4_rakota_poi9.mpn",
     "type": "maplink",
     "position": [-45.8415985107, -374.085784912],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_rak_poi9",
+    "target_position": [-45.8064002991, -374.669403076],
+    "display_name": "Stasis Vault 113"
   },
   {
     "name": "to_hub4_red2_cave.mpn",
     "type": "maplink",
     "position": [-66.9721069336, -360.431304932],
     "angle": -90.1334,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_cave",
+    "target_position": [-67.4954986572, -360.398590088],
+    "display_name": "The Greater Menagerie"
   },
   {
     "name": "to_hub4_red_2_natural_cave.mpn",
     "type": "maplink",
     "position": [-3.6575012207, -309.335113525],
     "angle": -179.925995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_int_naturalcave_poi2",
+    "target_position": [-3.66380310059, -308.695404053],
+    "display_name": "Deep Caverns"
   },
   {
     "name": "to_hub4_red_2_poi3.mpn",
     "type": "maplink",
     "position": [0.154205322266, -328.677001953],
     "angle": 89.981102,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_int_poi3",
+    "target_position": [0.852500021458, -328.713592529],
+    "display_name": "Rakata Machine Caves"
   },
   {
     "name": "to_hub4_red_2_poi6.mpn",
     "type": "maplink",
     "position": [-78.3970947266, -341.17010498],
     "angle": -90.088203,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_red2_poi6",
+    "target_position": [-78.7976074219, -341.164794922],
+    "display_name": "Transporter Control Center"
   },
   {
     "name": "to_hub3_rakota_eshkha_depot.mpn",
     "type": "maplink",
     "position": [-191.695602417, -112.208297729],
     "angle": 89.136597,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_eshkha_depot",
+    "target_position": [-191.300994873, -112.229598999],
+    "display_name": "Esh-kha Supply Depot"
   },
   {
     "name": "to_hub3_rakota_eshkha_depot_level_2.mpn",
     "type": "maplink",
     "position": [-175.277496338, -114.092498779],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub3_int_rak_eshkha_depot",
+    "target_view": "map_hub3_int_rak_eshkha_depot_lv2",
+    "target_position": [-174.741088867, -114.112197876],
+    "display_name": "Esh-kha Supply Depot Level 2"
   },
   {
     "name": "to_hub3_rakota_eshkha_depot.mpn",
     "type": "maplink",
     "position": [-174.741088867, -114.112197876],
     "angle": -90.103302,
-    "level": 0
+    "view": "map_hub3_int_rak_eshkha_depot_lv2",
+    "target_view": "map_hub3_int_rak_eshkha_depot",
+    "target_position": [-175.277496338, -114.092498779],
+    "display_name": "Esh-kha Supply Depot"
   },
   {
     "name": "to_hub3_rakota_eshkha_depot.mpn",
     "type": "maplink",
     "position": [-174.741088867, -110.097595215],
     "angle": -88.857201,
-    "level": 0
+    "view": "map_hub3_int_rak_eshkha_depot_lv2",
+    "target_view": "map_hub3_int_rak_eshkha_depot",
+    "target_position": [-175.277496338, -110.094497681],
+    "display_name": "Esh-kha Supply Depot"
   },
   {
     "name": "to_hub3_rakota_eshkha_depot_level_2.mpn",
     "type": "maplink",
     "position": [-175.277496338, -110.094497681],
     "angle": 89.969002,
-    "level": 0
+    "view": "map_hub3_int_rak_eshkha_depot",
+    "target_view": "map_hub3_int_rak_eshkha_depot_lv2",
+    "target_position": [-174.741088867, -110.097595215],
+    "display_name": "Esh-kha Supply Depot Level 2"
   },
   {
     "name": "to_hub3_maxsec_cellblock_4.mpn",
     "type": "maplink",
     "position": [-171.916397095, -92.237701416],
     "angle": 89.511497,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_maxsec_cellblock4",
+    "target_position": [-171.621902466, -92.2445983887],
+    "display_name": "Meeting Place"
   },
   {
     "name": "to_hub3_rakota_eshkha_vault_1.mpn",
     "type": "maplink",
     "position": [-244.831695557, -112.632400513],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_eshkha_vault_01",
+    "target_position": [-244.803894043, -113.084098816],
+    "display_name": "Esh-kha Vault"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-224.217803955, -48.2657012939],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "map_hub3_int_rak_maxsec_junction",
+    "target_view": "outdoor",
+    "target_position": [-224.223114014, -47.4184036255],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-230.988006592, 9.5235004425],
     "angle": 89.9506,
-    "level": 0
+    "view": "map_hub3_int_mass_assassin",
+    "target_view": "outdoor",
+    "target_position": [-230.582092285, 9.52000045776],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3_mass_assassin.mpn",
     "type": "maplink",
     "position": [-230.582092285, 9.52000045776],
     "angle": -89.3619,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_mass_assassin",
+    "target_position": [-230.988006592, 9.5235004425],
+    "display_name": "Maximum Security Pod J-P9 Access"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-216.969802856, 9.42560005188],
     "angle": -89.813004,
-    "level": 0
+    "view": "map_hub3_taking_on_the_asylum2_lv1",
+    "target_view": "outdoor",
+    "target_position": [-218.304199219, 9.42510032654],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-224.027694702, 2.87509989738],
     "angle": 179.559006,
-    "level": 0
+    "view": "map_hub3_slicing_the_net_lv1",
+    "target_view": "outdoor",
+    "target_position": [-224.040405273, 3.1875],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [43.3656005859, 43.9028015137],
     "angle": 90.374199,
-    "level": 0
+    "view": "map_hub1_int_most_wanted",
+    "target_view": "outdoor",
+    "target_position": [43.8059997559, 43.9006004333],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [53.8045005798, 54.5023994446],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_int_hostile_population",
+    "target_view": "outdoor",
+    "target_position": [53.8215026855, 53.3871994019],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [81.7942962646, 92.6963043213],
     "angle": -90.095901,
-    "level": 0
+    "view": "map_hub1_int_rak_open_vault2",
+    "target_view": "outdoor",
+    "target_position": [81.3315963745, 92.6558990479],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [124.814796448, 107.261703491],
     "angle": -179.931,
-    "level": 0
+    "view": "map_hub1_int_rugar_01",
+    "target_view": "outdoor",
+    "target_position": [124.840194702, 107.644996643],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [158.687896729, 102.926002502],
     "angle": -89.904297,
-    "level": 0
+    "view": "map_hub1_int_juxtaposition",
+    "target_view": "outdoor",
+    "target_position": [158.135192871, 102.898399353],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [165.523605347, 151.980300903],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_int_impbase",
+    "target_view": "outdoor",
+    "target_position": [165.673492432, 151.143707275],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [123.801902771, 146.965698242],
     "angle": 90.140999,
-    "level": 0
+    "view": "map_hub1_int_overrun_pod_3",
+    "target_view": "outdoor",
+    "target_position": [125.224098206, 146.9894104],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [119.397003174, 174.673797607],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_int_overrun_pod_2",
+    "target_view": "outdoor",
+    "target_position": [119.408294678, 173.742706299],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [104.818199158, 174.76550293],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_int_overrun_pod",
+    "target_view": "outdoor",
+    "target_position": [104.780899048, 173.756500244],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [105.25920105, 141.132293701],
     "angle": 90.335602,
-    "level": 0
+    "view": "map_hub1_int_overrun_pod_04",
+    "target_view": "outdoor",
+    "target_position": [105.695503235, 141.113204956],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [80.3158035278, 157.42590332],
     "angle": -89.281601,
-    "level": 0
+    "view": "map_hub1_int_rak_open_vault1",
+    "target_view": "outdoor",
+    "target_position": [79.5294036865, 157.342407227],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [41.0612030029, 128.10269165],
     "angle": 90.041901,
-    "level": 0
+    "view": "map_hub1_int_nyranos_hideout",
+    "target_view": "outdoor",
+    "target_position": [41.4559020996, 128.12890625],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [27.9225006104, 146.492492676],
     "angle": 88.173401,
-    "level": 0
+    "view": "map_hub1_int_rendezvous_cave",
+    "target_view": "outdoor",
+    "target_position": [28.6199951172, 146.432098389],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-4.24380016327, 228.000701904],
     "angle": -89.514,
-    "level": 0
+    "view": "map_hub2_int_records_room",
+    "target_view": "outdoor",
+    "target_position": [-4.8845000267, 228.00630188],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-27.1287994385, 224.820007324],
     "angle": 90.039001,
-    "level": 0
+    "view": "map_hub2_int_haz_waste",
+    "target_view": "outdoor",
+    "target_position": [-26.8003997803, 224.817703247],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-78.6651000977, 209.50050354],
     "angle": 89.446198,
-    "level": 0
+    "view": "map_hub2_red1_int_vault_01",
+    "target_view": "outdoor",
+    "target_position": [-77.9341964722, 209.49130249],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-55.2509994507, 165.506896973],
     "angle": -45.912899,
-    "level": 0
+    "view": "map_hub2_int_strangescience_access",
+    "target_view": "outdoor",
+    "target_position": [-55.4063987732, 165.358398438],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-69.9879989624, 165.782897949],
-    "angle": 45.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2.mpn",
-    "type": "maplink",
-    "position": [-70.0231018066, 150.477401733],
-    "angle": 135.0,
-    "level": 0
+    "angle": 45,
+    "view": "map_hub2_int_scorpiosanctions_access",
+    "target_view": "outdoor",
+    "target_position": [-69.6784973145, 165.460403442],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-90.0718994141, 135.807296753],
-    "angle": 45.0,
-    "level": 0
+    "angle": 45,
+    "view": "map_hub2_int_water_filtration",
+    "target_view": "outdoor",
+    "target_position": [-89.2852020264, 135.019897461],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-174.009002686, 101.553604126],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub2_int_rak_blowvault_01",
+    "target_view": "outdoor",
+    "target_position": [-173.22088623, 101.523399353],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [4.52760314941, 115.827201843],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "map_hub2_int_rattataki_hideout",
+    "target_view": "outdoor",
+    "target_position": [3.91189575195, 115.619903564],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-26.7801055908, 35.011100769],
     "angle": -47.770199,
-    "level": 0
+    "view": "map_hub2_int_death_spiral",
+    "target_view": "outdoor",
+    "target_position": [-27.7552947998, 33.9597015381],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-26.7718048096, 18.4724006653],
-    "angle": -135.0,
-    "level": 0
+    "angle": -135,
+    "view": "map_hub2_int_war_games",
+    "target_view": "outdoor",
+    "target_position": [-27.8069000244, 19.4423999786],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-61.2038993835, -18.1441001892],
     "angle": 179.975006,
-    "level": 0
+    "view": "map_hub2_int_rak_gendai_consular_access",
+    "target_view": "outdoor",
+    "target_position": [-61.1861991882, -17.8108005524],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-80.9477996826, -63.5436019897],
-    "angle": 180.0,
-    "level": 0
+    "angle": 180,
+    "view": "map_hub2_int_rak_blown_prison",
+    "target_view": "outdoor",
+    "target_position": [-80.9071044922, -63.0625991821],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-112.074302673, 19.6247997284],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub2_int_rak_sealed_vault_01",
+    "target_view": "outdoor",
+    "target_position": [-111.279998779, 19.8115997314],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-111.437194824, 32.5088005066],
     "angle": 89.698196,
-    "level": 0
+    "view": "map_hub2_int_overrun_rep_base_access",
+    "target_view": "outdoor",
+    "target_position": [-110.912101746, 32.5041999817],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub3_rakota_passthrough_1.mpn",
     "type": "maplink",
     "position": [-148.839706421, 37.5414009094],
     "angle": 49.2038,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_pass_through_01",
+    "target_position": [-148.438903809, 37.1030006409],
+    "display_name": "Converted Vault"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-148.438903809, 37.1030006409],
     "angle": -130.076004,
-    "level": 0
-  },
-  {
-    "name": "to_hub3.mpn",
-    "type": "maplink",
-    "position": [-154.932312012, -23.8347015381],
-    "angle": 89.866402,
-    "level": 0
+    "view": "map_hub3_int_rak_pass_through_01",
+    "target_view": "outdoor",
+    "target_position": [-148.839706421, 37.5414009094],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-182.9269104, 46.686000824],
     "angle": -91.3274,
-    "level": 0
+    "view": "map_hub3_mnemonia_lv1",
+    "target_view": "outdoor",
+    "target_position": [-184.105102539, 46.6758918762],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3_legerdemain.mpn",
     "type": "maplink",
     "position": [-195.787689209, 46.6948013306],
     "angle": -89.4245,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_legerdemain",
+    "target_position": [-196.025405884, 46.6988983154],
+    "display_name": "Maximum Security Pod J-P1 Droid Maintenance Facility"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-196.025405884, 46.6988983154],
     "angle": 89.763901,
-    "level": 0
+    "view": "map_hub3_int_legerdemain",
+    "target_view": "outdoor",
+    "target_position": [-195.787689209, 46.6948013306],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-231.50050354, 57.2611999512],
     "angle": 179.875,
-    "level": 0
+    "view": "map_hub3_int_aggravated_assault",
+    "target_view": "outdoor",
+    "target_position": [-231.451293945, 58.8133010864],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-251.284698486, 39.0195007324],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_int_takingontheasylum",
+    "target_view": "outdoor",
+    "target_position": [-251.310211182, 37.7155990601],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-3.66380310059, -308.695404053],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_red2_int_naturalcave_poi2",
+    "target_view": "outdoor",
+    "target_position": [-3.6575012207, -309.335113525],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [0.852500021458, -328.713592529],
     "angle": -89.515701,
-    "level": 0
+    "view": "map_hub4_red2_int_poi3",
+    "target_view": "outdoor",
+    "target_position": [0.154205322266, -328.677001953],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-18.484500885, -361.967498779],
     "angle": -89.417999,
-    "level": 0
+    "view": "map_hub4_rak_poi14_nat_cave",
+    "target_view": "outdoor",
+    "target_position": [-18.9458007813, -361.92880249],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-45.8064002991, -374.669403076],
-    "angle": 180.0,
-    "level": 0
+    "angle": 180,
+    "view": "map_hub4_rak_poi9",
+    "target_view": "outdoor",
+    "target_position": [-45.8415985107, -374.085784912],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-67.4954986572, -360.398590088],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub4_red2_cave",
+    "target_view": "outdoor",
+    "target_position": [-66.9721069336, -360.431304932],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-78.7976074219, -341.164794922],
     "angle": 89.849403,
-    "level": 0
+    "view": "map_hub4_red2_poi6",
+    "target_view": "outdoor",
+    "target_position": [-78.3970947266, -341.17010498],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-106.407104492, -285.393096924],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub4_int_rak_breeder",
+    "target_view": "outdoor",
+    "target_position": [-105.95401001, -285.476989746],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-118.898101807, -266.074707031],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub4_int_rak_storage_vault",
+    "target_view": "outdoor",
+    "target_position": [-118.308013916, -266.093688965],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-55.6972961426, -217.283905029],
     "angle": -89.510399,
-    "level": 0
+    "view": "map_hub4_int_rak_fortress",
+    "target_view": "outdoor",
+    "target_position": [-54.6085968018, -217.303497314],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-44.4772949219, -139.866195679],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_rak_failsafe",
+    "target_view": "outdoor",
+    "target_position": [-44.5733032227, -141.103103638],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-194.962310791, 84.0581970215],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_int_republic_base",
+    "target_view": "outdoor",
+    "target_position": [-195.084991455, 82.916305542],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [117.976303101, 72.1929016113],
     "angle": 133.660004,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_legerdemain2.mpn",
-    "type": "maplink",
-    "position": [-243.700286865, 29.7378005981],
-    "angle": 89.809799,
-    "level": 0
-  },
-  {
-    "name": "to_hub3.mpn",
-    "type": "maplink",
-    "position": [-242.028289795, 29.7286987305],
-    "angle": -89.695198,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_rakota_open_vault_1_inquisitor.mpn",
-    "type": "maplink",
-    "position": [106.091201782, 163.421096802],
-    "angle": 179.835999,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_rakota_open_vault_1.mpn",
-    "type": "maplink",
-    "position": [106.091697693, 163.739303589],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_hub1_int_rep_armory",
+    "target_view": "outdoor",
+    "target_position": [118.908096313, 73.1511993408],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [25.5652999878, 127.2213974],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub1_generators_knight",
+    "target_view": "outdoor",
+    "target_position": [26.0928039551, 127.214996338],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_generators_knight.mpn",
     "type": "maplink",
     "position": [26.0928039551, 127.214996338],
     "angle": -88.866402,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_generators_knight",
+    "target_position": [25.5652999878, 127.2213974],
+    "display_name": "South Power Generator Facility"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [98.5931015015, 23.5410995483],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "map_hub1_rep_base_world",
+    "target_view": "outdoor",
+    "target_position": [98.6002044678, 23.9995002747],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_rep_base_world_lower.mpn",
     "type": "maplink",
     "position": [98.0715026855, 20.2292003632],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_rep_base_world",
+    "target_view": "map_hub1_rep_base_world_lower",
+    "target_position": [98.1283035278, 20.202999115],
+    "display_name": "Prison Command Center"
   },
   {
     "name": "to_hub1_rep_base_world.mpn",
     "type": "maplink",
     "position": [98.1283035278, 20.202999115],
     "angle": 179.949005,
-    "level": 0
+    "view": "map_hub1_rep_base_world_lower",
+    "target_view": "map_hub1_rep_base_world",
+    "target_position": [98.0715026855, 20.2292003632],
+    "display_name": "Prison Command Center Access"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [117.507202148, 19.071100235],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "map_hub1_rep_base_poi9",
+    "target_view": "outdoor",
+    "target_position": [117.505599976, 19.3801002502],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_rep_base_poi9_lower.mpn",
     "type": "maplink",
     "position": [117.013000488, 14.1657009125],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_rep_base_poi9",
+    "target_view": "map_hub1_rep_base_poi9_lower",
+    "target_position": [117.0052948, 14.2287006378],
+    "display_name": "Prison Administration Center Marshall Cavarat's Security Station"
   },
   {
     "name": "to_hub1_rep_base_poi9.mpn",
     "type": "maplink",
     "position": [117.0052948, 14.2287006378],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_rep_base_poi9_lower",
+    "target_view": "map_hub1_rep_base_poi9",
+    "target_position": [117.013000488, 14.1657009125],
+    "display_name": "Prison Administration Center Command"
   },
   {
     "name": "to_hub4_rakota_power_core_access.mpn",
     "type": "maplink",
     "position": [14.2400970459, -168.145202637],
     "angle": 90.645798,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_rakota_power_core.mpn",
-    "type": "maplink",
-    "position": [21.1315002441, -168.199401855],
-    "angle": 89.252296,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_rakota_power_core_access.mpn",
-    "type": "maplink",
-    "position": [21.0018005371, -168.293395996],
-    "angle": -179.238998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_power_core_access",
+    "target_position": [14.6957998276, -168.151901245],
+    "display_name": "Central Power Core Access Lift"
   },
   {
     "name": "to_hub1_rep_base_world.mpn",
     "type": "maplink",
     "position": [98.6002044678, 23.9995002747],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_base_world",
+    "target_position": [98.5931015015, 23.5410995483],
+    "display_name": "Prison Command Center Access"
   },
   {
     "name": "to_hub1_rep_base_poi9.mpn",
     "type": "maplink",
     "position": [117.505599976, 19.3801002502],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub1_rep_base_poi9",
+    "target_position": [117.507202148, 19.071100235],
+    "display_name": "Prison Administration Center Command"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-21.1103000641, 231.337905884],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_central_power",
+    "target_view": "outdoor",
+    "target_position": [-21.1282997131, 230.941696167],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_central_power.mpn",
     "type": "maplink",
     "position": [-21.1282997131, 230.941696167],
     "angle": -178.667999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_central_power",
+    "target_position": [-21.1103000641, 231.337905884],
+    "display_name": "Prison Industrial Facility"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-77.6013031006, -240.082901001],
     "angle": -0.483318,
-    "level": 0
+    "view": "map_hub4_int_imperial_launchpoint",
+    "target_view": "outdoor",
+    "target_position": [-77.6824035645, -240.705810547],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_imperial_launchpoint.mpn",
     "type": "maplink",
     "position": [-77.6824035645, -240.705810547],
     "angle": 171.042007,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_imperial_launchpoint",
+    "target_position": [-77.6013031006, -240.082901001],
+    "display_name": "Deep Launchpoint Transporter"
   },
   {
     "name": "to_hub3_republic_maxsec_security_block_2.mpn",
     "type": "maplink",
     "position": [-181.739196777, -78.5015029907],
     "angle": 88.746201,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_rakota_poi25.mpn",
-    "type": "maplink",
-    "position": [8.92300415039, -230.194091797],
-    "angle": -89.662003,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_rakota_poi25_lower.mpn",
-    "type": "maplink",
-    "position": [9.07249450684, -230.18939209],
-    "angle": 90.035202,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rep_maxsec_securityblock2",
+    "target_position": [-181.437896729, -78.5369033813],
+    "display_name": "Maximum Security Block J-9"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-150.488311768, -35.470703125],
     "angle": 179.882004,
-    "level": 0
+    "view": "map_hub3_max_sec_ops_center",
+    "target_view": "outdoor",
+    "target_position": [-150.489807129, -35.084197998],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3_max_sec_ops_center.mpn",
     "type": "maplink",
     "position": [-150.489807129, -35.084197998],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_max_sec_ops_center",
+    "target_position": [-150.488311768, -35.470703125],
+    "display_name": "Maximum Security Ops Center Republic Command Center"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-176.030593872, -30.5643997192],
     "angle": -88.859001,
-    "level": 0
+    "view": "map_hub3_geothermal_plant",
+    "target_view": "outdoor",
+    "target_position": [-176.280212402, -30.5626983643],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3_geothermal_plant.mpn",
     "type": "maplink",
     "position": [-176.280212402, -30.5626983643],
     "angle": 90.2929,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_geothermal_plant",
+    "target_position": [-176.030593872, -30.5643997192],
+    "display_name": "Geothermal Plant Generator Control"
   },
   {
     "name": "to_hub2_rattataki_holding_cell.mpn",
     "type": "maplink",
     "position": [-9.21690368652, 65.1031036377],
     "angle": -179.852997,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_rattataki_holding_cell",
+    "target_position": [-9.20559692383, 65.603302002],
+    "display_name": "Rattataki Block Alpha"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-9.20559692383, 65.603302002],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_rattataki_holding_cell",
+    "target_view": "outdoor",
+    "target_position": [-9.21690368652, 65.1031036377],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub3_excavated_teleporter.mpn",
     "type": "maplink",
     "position": [-140.809295654, -30.4648971558],
     "angle": 89.358803,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_excavated_teleporter",
+    "target_position": [-140.332397461, -30.4709014893],
+    "display_name": "Excavated Transport Center"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-140.332397461, -30.4709014893],
     "angle": -90.284798,
-    "level": 0
+    "view": "map_hub3_excavated_teleporter",
+    "target_view": "outdoor",
+    "target_position": [-140.809295654, -30.4648971558],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub3_rakota_prison_4b.mpn",
     "type": "maplink",
     "position": [-227.605697632, -153.994293213],
     "angle": -92.264702,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_04b",
+    "target_position": [-227.901306152, -154.019302368],
+    "display_name": "Maximum Security Power Center"
   },
   {
     "name": "to_hub3_rakota_eshkha_leaderhall.mpn",
     "type": "maplink",
     "position": [-208.651992798, -106.091201782],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_eshkha_leaderhall",
+    "target_position": [-208.962493896, -106.082496643],
+    "display_name": "Esh-kha Leadership Hall"
   },
   {
     "name": "to_hub3_rakota_maxsec_cave_02_teleporter.mpn",
     "type": "maplink",
     "position": [-177.429794312, -88.7409973145],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "outdoor",
+    "target_view": "map_hub3_rak_maxsec_cave_02_teleporter",
+    "target_position": [-177.391403198, -88.3911972046],
+    "display_name": "Outer Tomb Transport Chamber"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-2.81629943848, 199.175796509],
     "angle": -89.388603,
-    "level": 0
+    "view": "map_hub2_int_republic_lab",
+    "target_view": "outdoor",
+    "target_position": [-3.24409484863, 199.199905396],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_republic_lab.mpn",
     "type": "maplink",
     "position": [-3.24409484863, 199.199905396],
     "angle": 89.625198,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_republic_lab",
+    "target_position": [-2.81629943848, 199.175796509],
+    "display_name": "Overrun Republic Lab"
   },
   {
     "name": "to_hub4_vault_tyrant.mpn",
     "type": "maplink",
     "position": [-24.1392974854, -170.362792969],
     "angle": -89.042099,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_vault_tyrant",
+    "target_position": [-24.4885005951, -170.360702515],
+    "display_name": "Vault of the Tyrant"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [37.0837020874, 93.2241973877],
     "angle": 90.171204,
-    "level": 0
+    "view": "map_hub1_int_overrun_cave",
+    "target_view": "outdoor",
+    "target_position": [37.5690002441, 93.2308044434],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_overrun_cave.mpn",
     "type": "maplink",
     "position": [37.5690002441, 93.2308044434],
     "angle": -89.6623,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_overrun_cave",
+    "target_position": [37.0837020874, 93.2241973877],
+    "display_name": "Overrun Cave"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [135.654296875, 107.143699646],
     "angle": -179.507004,
-    "level": 0
+    "view": "map_hub1_int_detainee_processing",
+    "target_view": "outdoor",
+    "target_position": [135.667999268, 107.583297729],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_detainee_processing.mpn",
     "type": "maplink",
     "position": [135.667999268, 107.583297729],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub1_int_detainee_processing",
+    "target_position": [135.654296875, 107.143699646],
+    "display_name": "Detainee Processing Center"
   },
   {
     "name": "to_hub3_solitary_confinement.mpn",
     "type": "maplink",
     "position": [-224.025390625, 15.3213996887],
     "angle": 179.660995,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_solitary_confinement",
+    "target_position": [-224.019989014, 15.6557006836],
+    "display_name": "Solitary Confinement"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-224.019989014, 15.6557006836],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_int_solitary_confinement",
+    "target_view": "outdoor",
+    "target_position": [-224.025390625, 15.3213996887],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub4_subject_13.mpn",
     "type": "maplink",
     "position": [21.2156982422, -290.442108154],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_subject_13",
+    "target_position": [21.1704006195, -290.84588623],
+    "display_name": "Subject 13 Confinement"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-95.1060028076, 256.749603271],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_southern_rakata_transporter",
+    "target_view": "outdoor",
+    "target_position": [-95.1007995605, 256.267700195],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_southern_rakata_transporter.mpn",
     "type": "maplink",
     "position": [-95.1007995605, 256.267700195],
     "angle": -178.274002,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_southern_rakata_transporter",
+    "target_position": [-95.1060028076, 256.749603271],
+    "display_name": "Southern Rakata Transporter"
   },
   {
     "name": "to_hub4_lower_prison_magma_transport.mpn",
     "type": "maplink",
     "position": [35.1730003357, -281.494995117],
     "angle": 0.148319,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_lower_prison_magma_transport",
+    "target_position": [35.1814002991, -281.981811523],
+    "display_name": "Lower Prison Magma Transport"
   },
   {
     "name": "to_hub4_lower_prison_outer_transport.mpn",
     "type": "maplink",
     "position": [-114.715911865, -200.517303467],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_lower_prison_outer_transport",
+    "target_position": [-114.691200256, -200.913696289],
+    "display_name": "Lower Prison Outer Transport"
   },
   {
     "name": "to_hub3_ancient_transport_center.mpn",
     "type": "maplink",
     "position": [-148.65838623, 73.9654998779],
     "angle": 179.432007,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_ancient_transport_center",
+    "target_position": [-148.622497559, 74.4449996948],
+    "display_name": "Ancient Transport Center"
   },
   {
     "name": "to_hub3.mpn",
     "type": "maplink",
     "position": [-148.622497559, 74.4449996948],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_ancient_transport_center",
+    "target_view": "outdoor",
+    "target_position": [-148.65838623, 73.9654998779],
+    "display_name": "Maximum Security Section"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-14.3627929688, -312.025085449],
     "angle": 90.053703,
-    "level": 0
+    "view": "map_hub4_frozen_transport_center",
+    "target_view": "outdoor",
+    "target_position": [-13.8583984375, -311.999786377],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_frozen_transport_center.mpn",
     "type": "maplink",
     "position": [-13.8583984375, -311.999786377],
     "angle": -90.793404,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_frozen_transport_center",
+    "target_position": [-14.3627929688, -312.025085449],
+    "display_name": "Frozen Transport Center"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-157.638397217, 167.400497437],
     "angle": 19.669001,
-    "level": 0
+    "view": "map_hub2_western_rakata_transporter",
+    "target_view": "outdoor",
+    "target_position": [-157.470489502, 166.848388672],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_western_rakata_transporter.mpn",
     "type": "maplink",
     "position": [-157.470489502, 166.848388672],
     "angle": -150.098999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_western_rakata_transporter",
+    "target_position": [-157.638397217, 167.400497437],
+    "display_name": "Western Rakata Transporter"
   },
   {
     "name": "to_hub4_upper_transport_center.mpn",
     "type": "maplink",
     "position": [-7.66040039063, -148.808303833],
     "angle": -179.067001,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_upper_transport_center",
+    "target_position": [-7.66590023041, -148.258895874],
+    "display_name": "Upper Transport Center"
   },
   {
     "name": "to_hub4_lower_transport_center.mpn",
     "type": "maplink",
     "position": [-99.9212036133, -121.846801758],
     "angle": -89.105103,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_lower_transport_center",
+    "target_position": [-100.308898926, -121.842002869],
+    "display_name": "Lower Transport Center"
   },
   {
     "name": "to_hub3_rakata_transport_center.mpn",
     "type": "maplink",
     "position": [-236.185211182, -107.736206055],
     "angle": 87.7295,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_rakata_transport_center",
+    "target_position": [-235.664001465, -107.736999512],
+    "display_name": "Rakata Transport Center"
   },
   {
     "name": "to_hub2_gendai_vault.mpn",
     "type": "maplink",
     "position": [-108.675689697, 161.211608887],
     "angle": -178.945999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_gendai_vault",
+    "target_position": [-108.661712646, 161.63180542],
+    "display_name": "Gen'dai Vault"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-108.661712646, 161.63180542],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_gendai_vault",
+    "target_view": "outdoor",
+    "target_position": [-108.675689697, 161.211608887],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_detainee_transport.mpn",
     "type": "maplink",
     "position": [-87.1824951172, 187.668502808],
     "angle": -179.501007,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_detainee_transport",
+    "target_position": [-87.1766967773, 188.042694092],
+    "display_name": "Lord Raxxus's Cell Block"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-87.1766967773, 188.042694092],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_detainee_transport",
+    "target_view": "outdoor",
+    "target_position": [-87.1824951172, 187.668502808],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_vault_s138.mpn",
     "type": "maplink",
     "position": [-159.909606934, 143.075805664],
     "angle": 179.664993,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_vault_s138",
+    "target_position": [-159.912902832, 143.622497559],
+    "display_name": "Vault S-138"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-159.912902832, 143.622497559],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_vault_s138",
+    "target_view": "outdoor",
+    "target_position": [-159.909606934, 143.075805664],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-142.041687012, 161.680297852],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_int_gand_vault",
+    "target_view": "outdoor",
+    "target_position": [-142.065704346, 161.30859375],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub2_gand_vault.mpn",
     "type": "maplink",
     "position": [-142.065704346, 161.30859375],
     "angle": -179.561996,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_gand_vault",
+    "target_position": [-142.041687012, 161.680297852],
+    "display_name": "Gand Vault"
   },
   {
     "name": "to_hub4_jedi_containment.mpn",
     "type": "maplink",
     "position": [-75.5885009766, -291.118988037],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_jedi_containment",
+    "target_position": [-75.5937042236, -291.471496582],
+    "display_name": "Jedi Containment Vault"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-75.5937042236, -291.471496582],
     "angle": 179.253998,
-    "level": 0
+    "view": "map_hub4_int_jedi_containment",
+    "target_view": "outdoor",
+    "target_position": [-75.5885009766, -291.118988037],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_republic_prisoner.mpn",
     "type": "maplink",
     "position": [-62.6264038086, -276.00201416],
     "angle": 89.304001,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_republic_prisoner",
+    "target_position": [-62.2559051514, -276.014007568],
+    "display_name": "Republic Prisoner Vault"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-62.2559051514, -276.014007568],
     "angle": -90.597,
-    "level": 0
+    "view": "map_hub4_republic_prisoner",
+    "target_view": "outdoor",
+    "target_position": [-62.6264038086, -276.00201416],
+    "display_name": "The Tomb"
   },
   {
     "name": "subject_13.mpn",
     "type": "maplink",
     "position": [25.0637969971, -298.790893555],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_subject_13",
+    "display_name": "The Tomb",
+    "target_view": "outdoor",
+    "target_position": [21.2156982422, -290.442108154]
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-89.6327056885, -315.353210449],
     "angle": 90.292099,
-    "level": 0
+    "view": "map_hub4_int_overrun_machine_vault",
+    "target_view": "outdoor",
+    "target_position": [-89.195602417, -315.350708008],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_overrun_machine_vault.mpn",
     "type": "maplink",
     "position": [-89.195602417, -315.350708008],
     "angle": -90.179298,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub4_int_overrun_machine_vault",
+    "target_position": [-89.6327056885, -315.353210449],
+    "display_name": "Overrun Machine Vault"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [168.466903687, 143.699310303],
     "angle": -90.427803,
-    "level": 0
+    "view": "map_hub1_int_imperial_lodgement",
+    "target_view": "outdoor",
+    "target_position": [168.183303833, 143.705291748],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_imperial_lodgement.mpn",
     "type": "maplink",
     "position": [168.183303833, 143.705291748],
     "angle": 90.722504,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_imperial_lodgement",
+    "target_position": [168.466903687, 143.699310303],
+    "display_name": "Lord Medechas's Command Center"
   },
   {
     "name": "to_hub3_rakota_maxsec_cellblock_1.mpn",
     "type": "maplink",
     "position": [-268.173492432, -96.9076004028],
     "angle": -90.291298,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_maxsec_cellblock1",
+    "target_position": [-268.738189697, -96.8741989136],
+    "display_name": "Stasis Vault 109"
   },
   {
     "name": "to_hub1_imperial_base.mpn",
     "type": "maplink",
     "position": [165.673492432, 151.143707275],
     "angle": 179.964005,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_int_impbase",
+    "target_position": [165.523605347, 151.980300903],
+    "display_name": "Imperial Lodgment Command Center"
   },
   {
     "name": "to_hub2_stealth_trooper_bunker.mpn",
     "type": "maplink",
     "position": [-80.867401123, 239.858901978],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub2_stealth_trooper_bunker",
+    "target_position": [-80.8551025391, 239.54119873],
+    "display_name": "Stealth Trooper Bunker"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-80.8551025391, 239.54119873],
     "angle": 179.912994,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_red1_vault_1_lower.mpn",
-    "type": "maplink",
-    "position": [-88.0014038086, 209.493606567],
-    "angle": -89.764801,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_red1_vault_1.mpn",
-    "type": "maplink",
-    "position": [-88.0744018555, 209.509002686],
-    "angle": 90.279701,
-    "level": 0
+    "view": "map_hub2_stealth_trooper_bunker",
+    "target_view": "outdoor",
+    "target_position": [-80.867401123, 239.858901978],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub3_rakota_key_keepers_lair.mpn",
     "type": "maplink",
     "position": [-233.026596069, -93.2115020752],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_key_keepers_lair",
+    "target_position": [-232.743103027, -93.1889038086],
+    "display_name": "Key Keeper's Lair"
   },
   {
     "name": "to_hub1.mpn",
     "type": "maplink",
     "position": [121.233802795, 34.0209999084],
     "angle": -89.9058,
-    "level": 0
+    "view": "map_hub1_amikabs_cell",
+    "target_view": "outdoor",
+    "target_position": [121.090698242, 34.0182991028],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub1_amikabs_cell.mpn",
     "type": "maplink",
     "position": [121.090698242, 34.0182991028],
     "angle": 90.257896,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub1_amikabs_cell",
+    "target_position": [121.233802795, 34.0209999084],
+    "display_name": "Amikab's Cell"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-178.512496948, -149.026397705],
     "angle": -89.621597,
-    "level": 0
+    "view": "map_hub3_rak_maxsec_cave_03_rep_teleporter",
+    "target_view": "outdoor",
+    "target_position": [-178.793304443, -149.022293091],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-180.889801025, -136.520706177],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_int_rak_prison_05",
+    "target_view": "outdoor",
+    "target_position": [-180.787902832, -136.853103638],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-206.343597412, -136.030303955],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_int_rak_prison_05b",
+    "target_view": "outdoor",
+    "target_position": [-206.333206177, -136.446395874],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-227.901306152, -154.019302368],
     "angle": 89.329002,
-    "level": 0
+    "view": "map_hub3_int_rak_prison_04b",
+    "target_view": "outdoor",
+    "target_position": [-227.605697632, -153.994293213],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-220.696304321, -176.425003052],
     "angle": 90.133102,
-    "level": 0
+    "view": "map_hub3_int_rak_prison_01",
+    "target_view": "outdoor",
+    "target_position": [-219.943695068, -176.361297607],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-182.205596924, -183.989196777],
     "angle": -179.662003,
-    "level": 0
+    "view": "map_hub3_int_maxsec_cellblock3",
+    "target_view": "outdoor",
+    "target_position": [-182.159500122, -183.749206543],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave02.mpn",
     "type": "maplink",
     "position": [-181.437896729, -78.5369033813],
     "angle": -89.823799,
-    "level": 0
+    "view": "map_hub3_rep_maxsec_securityblock2",
+    "target_view": "outdoor",
+    "target_position": [-181.739196777, -78.5015029907],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave02.mpn",
     "type": "maplink",
     "position": [-177.391403198, -88.3911972046],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub3_rak_maxsec_cave_02_teleporter",
+    "target_view": "outdoor",
+    "target_position": [-177.429794312, -88.7409973145],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave02.mpn",
     "type": "maplink",
     "position": [-171.621902466, -92.2445983887],
     "angle": -90.145103,
-    "level": 0
+    "view": "map_hub3_int_maxsec_cellblock4",
+    "target_view": "outdoor",
+    "target_position": [-171.916397095, -92.237701416],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave02.mpn",
     "type": "maplink",
     "position": [-191.300994873, -112.229598999],
     "angle": -90.353401,
-    "level": 0
+    "view": "map_hub3_int_rak_eshkha_depot",
+    "target_view": "outdoor",
+    "target_position": [-191.695602417, -112.208297729],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave02.mpn",
     "type": "maplink",
     "position": [-196.82220459, -121.222099304],
     "angle": 179.932007,
-    "level": 0
+    "view": "map_hub3_int_rak_prison_05b",
+    "target_view": "outdoor",
+    "target_position": [-196.798904419, -120.867500305],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave02.mpn",
     "type": "maplink",
     "position": [-208.962493896, -106.082496643],
     "angle": 90.639702,
-    "level": 0
+    "view": "map_hub3_int_rak_eshkha_leaderhall",
+    "target_view": "outdoor",
+    "target_position": [-208.651992798, -106.091201782],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave01.mpn",
     "type": "maplink",
     "position": [-244.803894043, -113.084098816],
     "angle": 179.979004,
-    "level": 0
+    "view": "map_hub3_int_rak_eshkha_vault_01",
+    "target_view": "outdoor",
+    "target_position": [-244.831695557, -112.632400513],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave01.mpn",
     "type": "maplink",
     "position": [-244.572906494, -119.889099121],
     "angle": 179.811996,
-    "level": 0
+    "view": "map_hub3_int_rak_prison_01",
+    "target_view": "outdoor",
+    "target_position": [-244.592102051, -119.34400177],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave01.mpn",
     "type": "maplink",
     "position": [-235.664001465, -107.736999512],
     "angle": -90.481697,
-    "level": 0
+    "view": "map_hub3_rakata_transport_center",
+    "target_view": "outdoor",
+    "target_position": [-236.185211182, -107.736206055],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave01.mpn",
     "type": "maplink",
     "position": [-232.743103027, -93.1889038086],
     "angle": -90.768097,
-    "level": 0
+    "view": "map_hub3_int_rak_key_keepers_lair",
+    "target_view": "outdoor",
+    "target_position": [-233.026596069, -93.2115020752],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave01.mpn",
     "type": "maplink",
     "position": [-268.738189697, -96.8741989136],
     "angle": 90.047897,
-    "level": 0
+    "view": "map_hub3_int_rak_maxsec_cellblock1",
+    "target_view": "outdoor",
+    "target_position": [-268.173492432, -96.9076004028],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub3_maxsec_caves_submap_cave03.mpn",
     "type": "maplink",
     "position": [-177.693603516, -171.906295776],
     "angle": -89.7565,
-    "level": 0
+    "view": "map_hub3_rak_maxsec_cave_03_imp_teleporter",
+    "target_view": "outdoor",
+    "target_position": [-178.086898804, -171.94859314],
+    "display_name": "Ancient Prison Caverns"
   },
   {
     "name": "to_hub2_overrun_republic_base_access.mpn",
     "type": "maplink",
     "position": [-114.972900391, 32.8496017456],
     "angle": -89.674301,
-    "level": 0
+    "view": "map_hub2_int_overrun_rep_base",
+    "target_view": "map_hub2_int_overrun_rep_base_access",
+    "target_position": [-115.060501099, 32.9970016479],
+    "display_name": "Overrun Republic Base Access"
   },
   {
     "name": "to_hub2_overrun_republic_base_access.mpn",
     "type": "maplink",
     "position": [-110.912101746, 32.5041999817],
     "angle": -89.674599,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_overrun_rep_base_access",
+    "target_position": [-111.437194824, 32.5088005066],
+    "display_name": "Overrun Republic Base Access"
   },
   {
     "name": "to_hub1_rep_base_world_lower.mpn",
     "type": "maplink",
     "position": [92.868598938, 16.6049003601],
     "angle": -90.219398,
-    "level": 0
+    "view": "map_hub1_rep_base_world_lower_balcony",
+    "target_view": "map_hub1_rep_base_world_lower",
+    "target_position": [92.5664978027, 16.6040992737],
+    "display_name": "Prison Command Center"
   },
   {
     "name": "to_hub1_rep_base_world_lower.mpn",
     "type": "maplink",
     "position": [91.2459030151, 12.6056995392],
     "angle": 90.805298,
-    "level": 0
+    "view": "map_hub1_rep_base_world_lower_balcony",
+    "target_view": "map_hub1_rep_base_world_lower",
+    "target_position": [91.5895996094, 12.6169996262],
+    "display_name": "Prison Command Center"
   },
   {
     "name": "to_hub1_rep_base_world_lower_balcony.mpn",
     "type": "maplink",
     "position": [92.5664978027, 16.6040992737],
     "angle": 89.988098,
-    "level": 0
+    "view": "map_hub1_rep_base_world_lower",
+    "target_view": "map_hub1_rep_base_world_lower_balcony",
+    "target_position": [92.868598938, 16.6049003601],
+    "display_name": "Prison Command Center Security Mezzanine"
   },
   {
     "name": "to_hub1_rep_base_world_lower_balcony.mpn",
     "type": "maplink",
     "position": [91.5895996094, 12.6169996262],
     "angle": -90.169502,
-    "level": 0
+    "view": "map_hub1_rep_base_world_lower",
+    "target_view": "map_hub1_rep_base_world_lower_balcony",
+    "target_position": [91.2459030151, 12.6056995392],
+    "display_name": "Prison Command Center Security Mezzanine"
   },
   {
     "name": "to_hub1_rep_base_world_lower.mpn",
     "type": "maplink",
     "position": [86.8038024902, 14.1703996658],
     "angle": 179.606003,
-    "level": 0
+    "view": "map_hub1_rep_base_world_lower_balcony",
+    "target_view": "map_hub1_rep_base_world_lower",
+    "target_position": [86.8000030518, 14.5271997452],
+    "display_name": "Prison Command Center"
   },
   {
     "name": "to_hub1_rep_base_world_lower_balcony.mpn",
     "type": "maplink",
     "position": [86.8000030518, 14.5271997452],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub1_rep_base_world_lower",
+    "target_view": "map_hub1_rep_base_world_lower_balcony",
+    "target_position": [86.8038024902, 14.1703996658],
+    "display_name": "Prison Command Center Security Mezzanine"
   },
   {
     "name": "to_hub4_submap_imperial_west.mpn",
     "type": "maplink",
     "position": [-103.311897278, -164.25289917],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_rak_dread_master",
+    "target_view": "outdoor",
+    "target_position": [-103.358001709, -164.652099609],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_imperial_west.mpn",
     "type": "maplink",
     "position": [-121.949897766, -196.796005249],
     "angle": 89.8759,
-    "level": 0
+    "view": "map_hub4_int_rak_prison_01b",
+    "target_view": "outdoor",
+    "target_position": [-121.483001709, -196.684906006],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_imperial_west.mpn",
     "type": "maplink",
     "position": [-114.691200256, -200.913696289],
     "angle": 179.235992,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_hidden.mpn",
-    "type": "maplink",
-    "position": [-95.9632034302, -178.641906738],
-    "angle": 88.544296,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_submap_imperial_west_hidden.mpn",
-    "type": "maplink",
-    "position": [-95.6361999512, -178.654693604],
-    "angle": -91.116203,
-    "level": 0
+    "view": "map_hub4_lower_prison_outer_transport",
+    "target_view": "outdoor",
+    "target_position": [-114.715911865, -200.517303467],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub3_rakota_maxsec_cave_03_imp_teleporter.mpn",
     "type": "maplink",
     "position": [-178.086898804, -171.94859314],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "outdoor",
+    "target_view": "map_hub3_rak_maxsec_cave_03_imp_teleporter",
+    "target_position": [-177.693603516, -171.906295776],
+    "display_name": "Power Center Imperial Transport"
   },
   {
     "name": "to_hub3_rakota_maxsec_cave_03_rep_teleporter.mpn",
     "type": "maplink",
     "position": [-178.793304443, -149.022293091],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "outdoor",
+    "target_view": "map_hub3_rak_maxsec_cave_03_rep_teleporter",
+    "target_position": [-178.512496948, -149.026397705],
+    "display_name": "Power Center Republic Transport"
   },
   {
     "name": "to_hub2.mpn",
     "type": "maplink",
     "position": [-90.6072998047, -33.4654006958],
     "angle": 90.205597,
-    "level": 0
+    "view": "map_hub2_datacron_endurance",
+    "target_view": "outdoor",
+    "target_position": [119.408294678, 173.742706299],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub4_submap_imperial_east.mpn",
     "type": "maplink",
     "position": [35.5401000977, -247.818893433],
     "angle": -90.249702,
-    "level": 0
+    "view": "map_hub4_high_tech_security_center",
+    "target_view": "outdoor",
+    "target_position": [34.9469985962, -247.795898438],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_imperial_east.mpn",
     "type": "maplink",
     "position": [43.1074981689, -270.520690918],
     "angle": -89.680496,
-    "level": 0
+    "view": "map_hub4_int_rak_mother_machine",
+    "target_view": "outdoor",
+    "target_position": [42.7631988525, -270.519714355],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_imperial_east.mpn",
     "type": "maplink",
     "position": [35.1814002991, -281.981811523],
     "angle": -179.628998,
-    "level": 0
+    "view": "map_hub4_lower_prison_magma_transport",
+    "target_view": "outdoor",
+    "target_position": [35.1730003357, -281.494995117],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_imperial_east.mpn",
     "type": "maplink",
     "position": [21.1704006195, -290.84588623],
     "angle": -179.820007,
-    "level": 0
+    "view": "map_hub4_int_subject_13",
+    "target_view": "outdoor",
+    "target_position": [21.2156982422, -290.442108154],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_imperial_east.mpn",
     "type": "maplink",
     "position": [-2.695499897, -238.454193115],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_hidden.mpn",
-    "type": "maplink",
-    "position": [-15.7258996964, -261.000305176],
-    "angle": -89.024803,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_submap_imperial_east_hidden.mpn",
-    "type": "maplink",
-    "position": [-16.1629009247, -260.993011475],
-    "angle": 90.495903,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_hidden.mpn",
-    "type": "maplink",
-    "position": [-75.0243988037, -135.337203979],
-    "angle": 90.996002,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_submap_republic_west_hidden.mpn",
-    "type": "maplink",
-    "position": [-74.4970016479, -135.322799683],
-    "angle": -90.003998,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_rak_poi25_01",
+    "target_view": "outdoor",
+    "target_position": [-2.68479919434, -239.188690186],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_west.mpn",
     "type": "maplink",
     "position": [-92.212097168, -148.604202271],
     "angle": 179.919006,
-    "level": 0
+    "view": "map_hub4_int_rak_poi3",
+    "target_view": "outdoor",
+    "target_position": [-92.2070007324, -147.998001099],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_west.mpn",
     "type": "maplink",
     "position": [-111.592399597, -139.396102905],
     "angle": 90.010399,
-    "level": 0
+    "view": "map_hub3_int_rak_maxsec_cave_01a",
+    "target_view": "outdoor",
+    "target_position": [-111.006103516, -139.392501831],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_west.mpn",
     "type": "maplink",
     "position": [-100.308898926, -121.842002869],
     "angle": 90.288597,
-    "level": 0
+    "view": "map_hub4_lower_transport_center",
+    "target_view": "outdoor",
+    "target_position": [-99.9212036133, -121.846801758],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_west.mpn",
     "type": "maplink",
     "position": [-87.3354034424, -111.283599854],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_rak_poi2",
+    "target_view": "outdoor",
+    "target_position": [-87.3080978394, -111.77230072],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [-24.4885005951, -170.360702515],
     "angle": 90.179901,
-    "level": 0
+    "view": "map_hub4_int_vault_tyrant",
+    "target_view": "outdoor",
+    "target_position": [-24.1392974854, -170.362792969],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [-7.66590023041, -148.258895874],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_upper_transport_center",
+    "target_view": "outdoor",
+    "target_position": [-7.66040039063, -148.808303833],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [-3.74930000305, -131.725402832],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_rak_razer_vault",
+    "target_view": "outdoor",
+    "target_position": [-3.78100585938, -132.291000366],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [11.4432001114, -159.597396851],
     "angle": -90.044403,
-    "level": 0
+    "view": "map_hub4_int_ancient_monster",
+    "target_view": "outdoor",
+    "target_position": [10.8236999512, -159.649093628],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [14.6957998276, -168.151901245],
     "angle": -90.363701,
-    "level": 0
+    "view": "map_hub4_int_rak_power_core_access",
+    "target_view": "outdoor",
+    "target_position": [14.2400970459, -168.145202637],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [27.4398002625, -168.188201904],
     "angle": -90.291199,
-    "level": 0
+    "view": "map_hub4_int_escape_ship_vault",
+    "target_view": "outdoor",
+    "target_position": [27.1472930908, -168.176895142],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [-7.00330018997, -182.244796753],
     "angle": -179.936996,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_hidden.mpn",
-    "type": "maplink",
-    "position": [-31.9118995667, -168.984100342],
-    "angle": -89.946602,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_submap_republic_east_hidden.mpn",
-    "type": "maplink",
-    "position": [-32.2719993591, -168.992202759],
-    "angle": 90.697403,
-    "level": 0
+    "view": "map_hub4_int_rak_poi16_stasis",
+    "target_view": "outdoor",
+    "target_position": [-7.00630187988, -181.565704346],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub2_rakota_gendai_consular_access.mpn",
     "type": "maplink",
     "position": [-61.1861991882, -17.8108005524],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spy_hub2_special_projects_access.mpn",
-    "type": "elevator",
-    "position": [-71.8833999634, 167.595703125],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub2_int_rak_gendai_consular_access",
+    "target_position": [-61.2038993835, -18.1441001892],
+    "display_name": "Vault S-54 Access"
   },
   {
     "name": "to_hub2_scorpio_sanctions_access.mpn",
     "type": "maplink",
     "position": [-69.6784973145, 165.460403442],
     "angle": -134.309006,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spy_hub2_special_projects.mpn",
-    "type": "elevator",
-    "position": [-71.6951980591, 167.402694702],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_inquisitor_hub2_strange_science_access.mpn",
-    "type": "elevator",
-    "position": [-53.5871009827, 167.224502563],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_scorpiosanctions_access",
+    "target_position": [-69.9879989624, 165.782897949],
+    "display_name": "Prison Medical Center Access"
   },
   {
     "name": "to_hub2_strange_science_access.mpn",
     "type": "maplink",
     "position": [-55.4063987732, 165.358398438],
     "angle": 134.751999,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_inquisitor_hub2_strange_science.mpn",
-    "type": "elevator",
-    "position": [-53.5242004395, 167.292297363],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub2_int_strangescience_access",
+    "target_position": [-55.2509994507, 165.506896973],
+    "display_name": "Primary Research Center Access"
   },
   {
     "name": "wnkdest_bounty_hub2_central_power_generator_room.mpn",
     "type": "elevator",
     "position": [-23.8624992371, 246.204101563],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_central_power_lower",
+    "target_view": "map_hub2_central_power",
+    "target_position": [-24.0028991699, 246.188201904],
+    "display_name": "Prison Industrial Facility"
   },
   {
     "name": "wnkdest_bounty_hub2_central_power.mpn",
     "type": "elevator",
     "position": [-24.0028991699, 246.188201904],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_trooper_lobby.mpn",
-    "type": "elevator",
-    "position": [63.2429008484, 40.4118995667],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_trooper.mpn",
-    "type": "elevator",
-    "position": [65.7918014526, 40.4052009583],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_smuggler_lobby.mpn",
-    "type": "elevator",
-    "position": [50.7523994446, 40.4039993286],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_smuggler.mpn",
-    "type": "elevator",
-    "position": [48.2507019043, 40.409198761],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_knight_lobby.mpn",
-    "type": "elevator",
-    "position": [55.2957000732, 46.6643981934],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_knight.mpn",
-    "type": "elevator",
-    "position": [52.0047988892, 47.8014984131],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_consular_lobby.mpn",
-    "type": "elevator",
-    "position": [58.6957015991, 46.7503013611],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_republic_garage_consular.mpn",
-    "type": "elevator",
-    "position": [62.0041999817, 47.7759017944],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_central_power",
+    "target_view": "map_hub2_central_power_lower",
+    "target_position": [-23.8624992371, 246.204101563],
+    "display_name": "Prison Industrial Facility Generator Room"
   },
   {
     "name": "wnkdest_republic_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [56.9133987427, 26.2856998444],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_garage_republic_lobby",
+    "target_view": "outdoor",
+    "target_position": [112.99710083, 26.7698001862],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "wnkdest_republic_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [112.99710083, 26.7698001862],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_inquisitor_lobby.mpn",
-    "type": "elevator",
-    "position": [258.697509766, 46.6999015808],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_inquisitor.mpn",
-    "type": "elevator",
-    "position": [262.001708984, 47.7708015442],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_warrior_lobby.mpn",
-    "type": "elevator",
-    "position": [255.300003052, 46.7103996277],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_warrior.mpn",
-    "type": "elevator",
-    "position": [252.002700806, 47.7477989197],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_agent_lobby.mpn",
-    "type": "elevator",
-    "position": [250.760498047, 40.4006004333],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_agent.mpn",
-    "type": "elevator",
-    "position": [248.251296997, 40.4037017822],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
-    "type": "elevator",
-    "position": [263.243896484, 40.4113998413],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_imperial_garage_bounty.mpn",
-    "type": "elevator",
-    "position": [265.744506836, 40.4016990662],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "display_name": "Belsavis: Republic Orbital Station",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [56.9133987427, 26.2856998444]
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_lobby.mpn",
     "type": "elevator",
     "position": [256.393005371, 26.3588008881],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_garage_imperial_lobby",
+    "target_view": "outdoor",
+    "target_position": [168.713699341, 138.33039856],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "wnkdest_imperial_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [168.713699341, 138.33039856],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "display_name": "Belsavis: Imperial Orbital Station",
+    "target_view": "map_garage_imperial_lobby",
+    "target_position": [256.393005371, 26.3588008881]
   },
   {
     "name": "wnkdest_agent_megasecurity_ward_tomb.mpn",
     "type": "elevator",
     "position": [11.9032001495, -260.164306641],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_rak_megasecurity",
+    "target_position": [11.9043998718, -260.145812988],
+    "display_name": "Megasecurity Ward 23"
   },
   {
     "name": "wnkdest_agent_megasecurity_ward.mpn",
     "type": "elevator",
     "position": [11.9043998718, -260.145812988],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_consular_vault_s54_access.mpn",
-    "type": "elevator",
-    "position": [-61.197101593, -26.8971996307],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_consular_vault_s54.mpn",
-    "type": "elevator",
-    "position": [-61.1949996948, -25.4519996643],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_rak_megasecurity",
+    "target_view": "outdoor",
+    "target_position": [11.9032001495, -260.164306641],
+    "display_name": "The Tomb"
   },
   {
     "name": "wnkdest_trooper_labor_camp_entrance.mpn",
     "type": "elevator",
     "position": [-86.0398025513, 94.9525985718],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub2_int_overwhelmingforce",
+    "target_position": [-86.06590271, 94.8772964478],
+    "display_name": "Labor Camp"
   },
   {
     "name": "wnkdest_trooper_labor_camp.mpn",
     "type": "elevator",
     "position": [-86.06590271, 94.8772964478],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_warrior_maximum_security_pod_jp9_access.mpn",
-    "type": "elevator",
-    "position": [-239.517700195, 5.81890010834],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_warrior_maximum_security_pod_jp9.mpn",
-    "type": "elevator",
-    "position": [-239.522003174, 5.81059980392],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub2_int_overwhelmingforce",
+    "target_view": "outdoor",
+    "target_position": [-86.0398025513, 94.9525985718],
+    "display_name": "High Security Section"
   },
   {
     "name": "to_hub4_submap_republic_east.mpn",
     "type": "maplink",
     "position": [-27.323600769, -142.389892578],
     "angle": 89.7211,
-    "level": 0
+    "view": "map_hub4_int_rak_poi26_tomb",
+    "target_view": "outdoor",
+    "target_position": [-26.1779937744, -142.431503296],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_shroud_lieutenant_hideout.mpn",
     "type": "maplink",
     "position": [15.9580001831, -224.571304321],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_shroud_lieutenant_hideout",
+    "target_position": [15.9556999207, -224.958206177],
+    "display_name": "Breached Vault"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [15.9556999207, -224.958206177],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "map_hub4_int_shroud_lieutenant_hideout",
+    "target_view": "outdoor",
+    "target_position": [15.9580001831, -224.571304321],
+    "display_name": "The Tomb"
   },
   {
     "name": "wnkdest_shared_shroud_lieutenant_hideout_entrance.mpn",
     "type": "elevator",
     "position": [19.8626995087, -226.500198364],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_shared_shroud_lieutenant_hideout_lower_level.mpn",
-    "type": "elevator",
-    "position": [117.990600586, -186.04460144],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_shared_dreadguard_hideout.mpn",
-    "type": "elevator",
-    "position": [64.7323989868, -171.299499512],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_shared_dreadguard_hideout_level_2.mpn",
-    "type": "elevator",
-    "position": [5.51730012894, -187.606399536],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_shroud_lieutenant_hideout",
+    "display_name": "Shroud Safehouse",
+    "target_view": "map_hub4_int_shroud_lieutenant_hideout_level_2",
+    "target_position": [117.990600586, -186.04460144]
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [9.43210029602, -189.166503906],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "map_hub4_int_dreadguard_hideout",
+    "target_view": "outdoor",
+    "target_position": [9.42800045013, -189.456100464],
+    "display_name": "The Tomb"
   },
   {
     "name": "to_hub4_dreadguard_hideout.mpn",
     "type": "maplink",
     "position": [9.42800045013, -189.456100464],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "outdoor",
+    "target_view": "map_hub4_int_dreadguard_hideout",
+    "target_position": [9.43210029602, -189.166503906],
+    "display_name": "Ruptured Vault"
   },
   {
     "name": "to_hub4.mpn",
     "type": "maplink",
     "position": [-72.4990997314, -314.36920166],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_shield_bunker_lower.mpn",
-    "type": "elevator",
-    "position": [-69.8359985352, -311.595489502],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_shield_bunker_upper.mpn",
-    "type": "elevator",
-    "position": [-73.8908996582, -317.13848877],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_rep.mpn",
-    "type": "maplink",
-    "position": [16.817899704, 71.0067977905],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_rep.mpn",
-    "type": "maplink",
-    "position": [15.7826004028, 70.9879989624],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_imp.mpn",
-    "type": "maplink",
-    "position": [16.4444999695, 158.110198975],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub1_imp.mpn",
-    "type": "maplink",
-    "position": [15.9693002701, 158.086502075],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_rep.mpn",
-    "type": "maplink",
-    "position": [-132.522994995, -8.34259986877],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_rep.mpn",
-    "type": "maplink",
-    "position": [-132.134292603, -8.46170043945],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub2_imp.mpn",
-    "type": "maplink",
-    "position": [-132.967300415, 72.8607025146],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_imp.mpn",
-    "type": "maplink",
-    "position": [-131.759902954, 72.9365005493],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_maxsec_caves_submap_cave02_rep.mpn",
-    "type": "maplink",
-    "position": [-196.984603882, -69.6061019897],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_rakota_maxsec_junction_rep.mpn",
-    "type": "maplink",
-    "position": [-196.963897705, -69.9410018921],
-    "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_maxsec_caves_submap_cave01_imp.mpn",
-    "type": "maplink",
-    "position": [-244.198501587, -70.6481018066],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_rakota_maxsec_junction_imp.mpn",
-    "type": "maplink",
-    "position": [-244.198806763, -71.0941009521],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "map_hub4_shield_bunker_interior",
+    "target_view": "outdoor",
+    "target_position": [105.695503235, 141.113204956],
+    "display_name": "Minimum Security Section"
   },
   {
     "name": "to_hub3_rakota_prison_5_rep.mpn",
     "type": "maplink",
     "position": [-180.787902832, -136.853103638],
-    "angle": -180.0,
-    "level": 0
+    "angle": -180,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_05",
+    "target_position": [-180.889801025, -136.520706177],
+    "display_name": "Passage to the Scar"
   },
   {
     "name": "to_hub3_maxsec_cell_block_3_imp.mpn",
     "type": "maplink",
     "position": [-182.159500122, -183.749206543],
-    "angle": 0.0,
-    "level": 0
+    "angle": 0,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_maxsec_cellblock3",
+    "target_position": [-182.205596924, -183.989196777],
+    "display_name": "Esh-kha Sanctuary"
   },
   {
     "name": "to_hub3_transition_imp.mpn",
     "type": "maplink",
     "position": [-161.448303223, -182.344604492],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub3_int_maxsec_cellblock3",
+    "target_view": "outdoor",
+    "target_position": [-160.928207397, -182.337600708],
+    "display_name": "The Scar"
   },
   {
     "name": "to_hub3_transition_rep.mpn",
     "type": "maplink",
     "position": [-164.12260437, -136.721298218],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_hub3_int_rak_prison_05",
+    "target_view": "outdoor",
+    "target_position": [-163.451293945, -136.69039917],
+    "display_name": "The Scar"
   },
   {
     "name": "to_hub3_rakota_prison_5_rep.mpn",
     "type": "maplink",
     "position": [-163.451293945, -136.69039917],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_prison_05",
+    "target_position": [-164.12260437, -136.721298218],
+    "display_name": "Passage to the Scar"
   },
   {
     "name": "to_hub3_rakota_prison_5_rep.mpn",
     "type": "maplink",
     "position": [-160.928207397, -182.337600708],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub3_transition_imp.mpn",
-    "type": "maplink",
-    "position": [-134.807098389, -178.60369873],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hub4_submap_imperial_west_imp.mpn",
-    "type": "maplink",
-    "position": [-135.220199585, -178.627502441],
-    "angle": 90.0,
-    "level": 0
+    "angle": -90,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_maxsec_cellblock3",
+    "target_position": [-161.448303223, -182.344604492],
+    "display_name": "Esh-kha Sanctuary"
   },
   {
     "name": "to_hub3_transition_rep.mpn",
     "type": "maplink",
     "position": [-134.973693848, -136.194793701],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "map_hub3_int_rak_maxsec_cave_01a",
+    "target_view": "outdoor",
+    "target_position": [-135.874694824, -136.199493408],
+    "display_name": "The Scar"
   },
   {
     "name": "to_hub3_rakota_maxsec_cave_1a_rep.mpn",
     "type": "maplink",
     "position": [-135.874694824, -136.199493408],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_maxsec_cave_01a",
+    "target_position": [-134.973693848, -136.194793701],
+    "display_name": "Esh-kha Interrogation Chamber"
   },
   {
     "name": "to_hub3_rakota_maxsec_cave_1a_rep.mpn",
     "type": "maplink",
     "position": [-111.006103516, -139.392501831],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_hk24_cell.mpn",
-    "type": "maplink",
-    "position": [-58.7714004517, 82.5261001587],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_maxsec_cave_01a",
+    "target_position": [-111.592399597, -139.396102905],
+    "display_name": "Esh-kha Interrogation Chamber"
   },
   {
     "name": "to_high_security_ele.mpn",
     "type": "maplink",
     "position": [-49.3657989502, 82.508102417],
-    "angle": -90.0,
-    "level": 0
+    "angle": -90,
+    "view": "outdoor",
+    "target_view": "map_basilisk_buddy_elevator",
+    "target_position": [-50.3103981018, 82.4926986694],
+    "display_name": "Special Security Elevator"
   },
   {
     "name": "to_world.mpn",
     "type": "maplink",
     "position": [-50.3103981018, 82.4926986694],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_high_security.mpn",
-    "type": "maplink",
-    "position": [-59.5443000793, 82.556098938],
-    "angle": 90.0,
-    "level": 0
+    "angle": 90,
+    "view": "map_basilisk_buddy_elevator",
+    "target_view": "outdoor",
+    "target_position": [-49.3657989502, 82.508102417],
+    "display_name": "High Security Section"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [-14.1107997894, 228.50970459],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.imp.bind_points.bind_point_1",
     "display_name": "Prison Maintenance Facilities",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-67.4732971191, 170.782501221],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.imp.bind_points.bind_point_2",
     "display_name": "Scientific Research Compound",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-202.049606323, 43.807800293],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.imp.bind_points.bind_point_3",
     "display_name": "Prison Tech Station",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [-192.507003784, 77.7078018188],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.imp.bind_points.bind_point_4",
     "display_name": "Isolation Area",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_5.mpn",
     "type": "quicktravel",
     "position": [-229.6302948, 11.8294000626],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.imp.bind_points.bind_point_5",
     "display_name": "Special Restraint Cells",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_6.mpn",
     "type": "quicktravel",
     "position": [35.7452011108, -288.589813232],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.imp.bind_points.bind_point_6",
     "display_name": "Magma Transport",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "map_hub4_lower_prison_magma_transport"
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [-82.6238021851, -60.8828010559],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.rep.bind_points.bind_point_1",
     "display_name": "Secure Vaults",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-37.307800293, 44.4546012878],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.rep.bind_points.bind_point_2",
     "display_name": "Rattataki Battlewoods",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-87.1835021973, 92.5692977905],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.rep.bind_points.bind_point_3",
     "display_name": "Maxsec Main Access",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [-228.652999878, -17.1200008392],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.rep.bind_points.bind_point_4",
     "display_name": "Ancient Prison Approach",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_5.mpn",
     "type": "quicktravel",
     "position": [-253.949005127, 45.6144981384],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.rep.bind_points.bind_point_5",
     "display_name": "Ultraviolent Offenders Containment",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_6.mpn",
     "type": "quicktravel",
     "position": [-6.9388999939, -141.765792847],
-    "angle": 0.0,
-    "level": 0,
+    "angle": 0,
     "template": "mpn.ventures.challenge_mode.belsavis.rep.bind_points.bind_point_6",
     "display_name": "Upper Transport Center",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "map_hub4_upper_transport_center"
+  },
+  {
+    "name": "taxi_h1_e1_poi01_imperial_lodgement_emp.mpn",
+    "type": "quicktravel",
+    "position": [157.007003784, 140.410293579],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h1_e1_poi01_imperial_lodgement_emp",
+    "venture": false,
+    "display_name": "Imperial Lodgement Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h2_e1_poi02_imperial_command_post_emp.mpn",
+    "type": "quicktravel",
+    "position": [-6.59829711914, 159.611907959],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h2_e1_poi02_imperial_command_post_emp",
+    "venture": false,
+    "display_name": "Imperial Command Post Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h3_e1_poi01_imperial_frontline_camp_emp.mpn",
+    "type": "quicktravel",
+    "position": [-146.708312988, 60.2228012085],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h3_e1_poi01_imperial_frontline_camp_emp",
+    "venture": false,
+    "display_name": "Imperial Frontline Camp Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h1_r1_poi09_prison_administration_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [119.934501648, 29.6089000702],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h1_r1_poi09_prison_administration_center_rep",
+    "venture": false,
+    "display_name": "Prison Administration Center Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h2_r1_poi01_republic_watchtower_rep.mpn",
+    "type": "quicktravel",
+    "position": [-9.20399475098, 58.4727020264],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h2_r1_poi01_republic_watchtower_rep",
+    "venture": false,
+    "display_name": "Republic Watchtower Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h3_r1_poi03_republic_ops_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [-156.38949585, -34.3020019531],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h3_r1_poi03_republic_ops_center_rep",
+    "venture": false,
+    "display_name": "Ops Center Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h1_r1_poi13_republic_guardpost_beta_rep.mpn",
+    "type": "quicktravel",
+    "position": [43.479801178, 79.7239990234],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h1_r1_poi13_republic_guardpost_beta_rep",
+    "venture": false,
+    "display_name": "Republic Guardpost Beta Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h1_e1_poi15_resettlement_camps_emp.mpn",
+    "type": "quicktravel",
+    "position": [77.2340011597, 108.268096924],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h1_e1_poi15_resettlement_camps_emp",
+    "venture": false,
+    "display_name": "Resettlement Camps Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_h5_r1_poi09_upper_experiment_checkpoint_rep.mpn",
+    "type": "quicktravel",
+    "position": [-164.058197021, 112.229698181],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h5_r1_poi09_upper_experiment_checkpoint_rep",
+    "venture": false,
+    "display_name": "Republic Wilderness Outpost Speeder",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h4_r1_lower_transport_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [-107.209999084, -119.08769989],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.teleporter_h4_r1_lower_transport_center_rep",
+    "venture": false,
+    "display_name": "Lower Transport Center",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h4_r1_upper_transport_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [-4.5327000618, -141.331497192],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.teleporter_h4_r1_upper_transport_center_rep",
+    "venture": false,
+    "display_name": "Upper Transport Center",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h3_e1_ancient_transport_center_imp.mpn",
+    "type": "quicktravel",
+    "position": [-145.620407104, 81.3044967651],
+    "angle": 0,
+    "view": "map_hub3_ancient_transport_center",
+    "template": "mpn.location.belsavis.taxi.teleporter_h3_e1_ancient_transport_center_imp",
+    "venture": false,
+    "display_name": "Ancient Transport Center",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h3_e1_imperial_power_center_transporter_imp.mpn",
+    "type": "quicktravel",
+    "position": [-170.738204956, -175.067703247],
+    "angle": 0,
+    "view": "map_hub3_rak_maxsec_cave_03_imp_teleporter",
+    "template": "mpn.location.belsavis.taxi.teleporter_h3_e1_imperial_power_center_transporter_imp",
+    "venture": false,
+    "display_name": "Imperial Power Center Transport",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h3_e1_rakata_transport_center_imp.mpn",
+    "type": "quicktravel",
+    "position": [-229.238006592, -111.721000671],
+    "angle": 0,
+    "view": "map_hub3_rakata_transport_center",
+    "template": "mpn.location.belsavis.taxi.teleporter_h3_e1_rakata_transport_center_imp",
+    "venture": false,
+    "display_name": "Rakata Transport Center",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h3_r1_excavated_transport_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [-133.38079834, -33.5176010132],
+    "angle": 0,
+    "view": "map_hub3_excavated_teleporter",
+    "template": "mpn.location.belsavis.taxi.teleporter_h3_r1_excavated_transport_center_rep",
+    "venture": false,
+    "display_name": "Excavated Transport Center",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h3_r1_outer_tomb_transport_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [-174.436294556, -81.356300354],
+    "angle": 0,
+    "view": "map_hub3_rak_maxsec_cave_02_teleporter",
+    "template": "mpn.location.belsavis.taxi.teleporter_h3_r1_outer_tomb_transport_center_rep",
+    "venture": false,
+    "display_name": "Outer Tomb Transport Center",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h3_r1_republic_power_center_transport_rep.mpn",
+    "type": "quicktravel",
+    "position": [-171.543502808, -152.074798584],
+    "angle": 0,
+    "view": "map_hub3_rak_maxsec_cave_03_rep_teleporter",
+    "template": "mpn.location.belsavis.taxi.teleporter_h3_r1_republic_power_center_transport_rep",
+    "venture": false,
+    "display_name": "Republic Power Center Transport",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h4_e1_lower_prison_magma_transport_imp.mpn",
+    "type": "quicktravel",
+    "position": [33.4230003357, -289.312988281],
+    "angle": 0,
+    "view": "map_hub4_lower_prison_magma_transport",
+    "template": "mpn.location.belsavis.taxi.teleporter_h4_e1_lower_prison_magma_transport_imp",
+    "venture": false,
+    "display_name": "Lower Prison Magma Transport",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h4_e1_lower_prison_out_transport_imp.mpn",
+    "type": "quicktravel",
+    "position": [-117.793296814, -207.904800415],
+    "angle": 0,
+    "view": "map_hub4_lower_prison_outer_transport",
+    "template": "mpn.location.belsavis.taxi.teleporter_h4_e1_lower_prison_out_transport_imp",
+    "venture": false,
+    "display_name": "Lower Prison Outer Transport",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h5_e1_deep_launchpoint_transport_imp.mpn",
+    "type": "quicktravel",
+    "position": [-76.7105026245, -234.382202148],
+    "angle": 0,
+    "view": "map_hub4_int_imperial_launchpoint",
+    "template": "mpn.location.belsavis.taxi.teleporter_h5_e1_deep_launchpoint_transport_imp",
+    "venture": false,
+    "display_name": "Deep Launchpoint Transport",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h5_e1_souther_rakata_transport_imp.mpn",
+    "type": "quicktravel",
+    "position": [-92.0807037354, 263.791107178],
+    "angle": 0,
+    "view": "map_hub2_southern_rakata_transporter",
+    "template": "mpn.location.belsavis.taxi.teleporter_h5_e1_souther_rakata_transport_imp",
+    "venture": false,
+    "display_name": "Southern Rakata Transport",
+    "faction": "imperial"
+  },
+  {
+    "name": "teleporter_h5_r1_frozen_transport_center_rep.mpn",
+    "type": "quicktravel",
+    "position": [-21.23279953, -308.988189697],
+    "angle": 0,
+    "view": "map_hub4_frozen_transport_center",
+    "template": "mpn.location.belsavis.taxi.teleporter_h5_r1_frozen_transport_center_rep",
+    "venture": false,
+    "display_name": "Frozen Transport Center",
+    "faction": "republic"
+  },
+  {
+    "name": "teleporter_h5_r1_western_rakata_transport_rep.mpn",
+    "type": "quicktravel",
+    "position": [-157.2552948, 174.875198364],
+    "angle": 0,
+    "view": "map_hub2_western_rakata_transporter",
+    "template": "mpn.location.belsavis.taxi.teleporter_h5_r1_western_rakata_transport_rep",
+    "venture": false,
+    "display_name": "Western Rakata Transport",
+    "faction": "republic"
+  },
+  {
+    "name": "taxi_h5_e1_poi02_shear_imperial_outpost_emp.mpn",
+    "type": "quicktravel",
+    "position": [-89.9160995483, 214.799697876],
+    "angle": 0,
+    "view": "outdoor",
+    "template": "mpn.location.belsavis.taxi.taxi_h5_e1_poi02_shear_imperial_outpost_emp",
+    "venture": false,
+    "display_name": "Imperial Domination Outpost Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "wnkdest_shared_shroud_lieutenant_hideout_lower_level.mpn",
+    "type": "elevator",
+    "position": [117.990600586, -186.04460144],
+    "angle": 0,
+    "view": "map_hub4_int_shroud_lieutenant_hideout_level_2",
+    "display_name": "Breached Vault",
+    "target_view": "map_hub4_int_shroud_lieutenant_hideout",
+    "target_position": [19.8626995087, -226.500198364]
+  },
+  {
+    "name": "wnkdest_shared_dreadguard_hideout.mpn",
+    "type": "elevator",
+    "position": [64.7323989868, -171.299499512],
+    "angle": 0,
+    "view": "map_hub4_int_dreadguard_hideout_level_2",
+    "target_view": "map_hub4_int_dreadguard_hideout",
+    "target_position": [5.51730012894, -187.606399536],
+    "display_name": "Ruptured Vault"
+  },
+  {
+    "name": "wnkdest_shared_dreadguard_hideout_level_2.mpn",
+    "type": "elevator",
+    "position": [5.51730012894, -187.606399536],
+    "angle": 0,
+    "view": "map_hub4_int_dreadguard_hideout",
+    "target_view": "map_hub4_int_dreadguard_hideout_level_2",
+    "target_position": [64.7323989868, -171.299499512],
+    "display_name": "Dread Guard Sanctum"
+  },
+  {
+    "name": "to_hub3_maxsec_caves_submap_cave02_rep.mpn",
+    "type": "maplink",
+    "position": [-196.984603882, -69.6061019897],
+    "angle": 0,
+    "view": "map_hub3_int_rak_maxsec_junction",
+    "target_view": "outdoor",
+    "target_position": [-196.963897705, -69.9410018921],
+    "display_name": "Ancient Prison Caverns"
+  },
+  {
+    "name": "to_hub3_rakota_maxsec_junction_rep.mpn",
+    "type": "maplink",
+    "position": [-196.963897705, -69.9410018921],
+    "angle": 180,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_maxsec_junction",
+    "target_position": [-196.984603882, -69.6061019897],
+    "display_name": "Maximum Security Thoroughfare"
+  },
+  {
+    "name": "to_hub3_maxsec_caves_submap_cave01_imp.mpn",
+    "type": "maplink",
+    "position": [-244.198501587, -70.6481018066],
+    "angle": 0,
+    "view": "map_hub3_int_rak_maxsec_junction",
+    "target_view": "outdoor",
+    "target_position": [-244.198806763, -71.0941009521],
+    "display_name": "Ancient Prison Caverns"
+  },
+  {
+    "name": "to_hub3_rakota_maxsec_junction_imp.mpn",
+    "type": "maplink",
+    "position": [-244.198806763, -71.0941009521],
+    "angle": -180,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_rak_maxsec_junction",
+    "target_position": [-244.198501587, -70.6481018066],
+    "display_name": "Maximum Security Thoroughfare"
+  },
+  {
+    "name": "to_hub3_red2_cave_01.mpn",
+    "type": "maplink",
+    "position": [-247.919311523, -181.132995605],
+    "angle": 90.206596,
+    "view": "outdoor",
+    "display_name": "Ancient Prison Caverns"
+  },
+  {
+    "name": "to_hub3_legerdemain2.mpn",
+    "type": "maplink",
+    "position": [-243.700286865, 29.7378005981],
+    "angle": 89.809799,
+    "view": "outdoor",
+    "target_view": "map_hub3_int_legerdemain",
+    "target_position": [-242.028289795, 29.7286987305],
+    "display_name": "Maximum Security Pod J-P1 Droid Maintenance Facility"
+  },
+  {
+    "name": "to_hub3.mpn",
+    "type": "maplink",
+    "position": [-242.028289795, 29.7286987305],
+    "angle": -89.695198,
+    "view": "map_hub3_int_legerdemain",
+    "target_view": "outdoor",
+    "target_position": [-243.700286865, 29.7378005981],
+    "display_name": "Maximum Security Section"
+  },
+  {
+    "name": "to_hub1_rakota_open_vault_1_inquisitor.mpn",
+    "type": "maplink",
+    "position": [106.091201782, 163.421096802],
+    "angle": 179.835999,
+    "view": "map_hub1_int_rak_open_vault1",
+    "target_view": "map_hub1_int_rak_open_vault1_inquisitor",
+    "target_position": [106.091697693, 163.739303589],
+    "display_name": "Vault K-66 Nikto Hideout"
+  },
+  {
+    "name": "to_hub1_rakota_open_vault_1.mpn",
+    "type": "maplink",
+    "position": [106.091697693, 163.739303589],
+    "angle": 0.0,
+    "view": "map_hub1_int_rak_open_vault1_inquisitor",
+    "target_view": "map_hub1_int_rak_open_vault1",
+    "target_position": [106.091201782, 163.421096802],
+    "display_name": "Vault K-66"
+  },
+  {
+    "name": "to_hub2_smuggler_aid.mpn",
+    "type": "maplink",
+    "position": [-69.412399292, 151.097900391],
+    "angle": -44.263,
+    "view": "outdoor",
+    "target_view": "map_garage_republic_airlock_smuggler",
+    "target_position": [48.2507019043, 40.409198761],
+    "display_name": "Belsavis: Republic Orbital Station Smuggler Airlock"
+  },
+  {
+    "name": "wnkdest_republic_garage_smuggler_lobby.mpn",
+    "type": "elevator",
+    "position": [50.7523994446, 40.4039993286],
+    "angle": 0.0,
+    "view": "map_garage_republic_lobby",
+    "target_view": "map_garage_republic_airlock_smuggler",
+    "target_position": [48.2507019043, 40.409198761],
+    "display_name": "Belsavis: Republic Orbital Station Smuggler Airlock"
+  },
+  {
+    "name": "wnkdest_republic_garage_smuggler.mpn",
+    "type": "elevator",
+    "position": [48.2507019043, 40.409198761],
+    "angle": 0.0,
+    "view": "map_garage_republic_airlock_smuggler",
+    "target_view": "map_garage_republic_lobby",
+    "target_position": [50.7523994446, 40.4039993286],
+    "display_name": "Belsavis: Republic Orbital Station"
+  },
+  {
+    "name": "return_to_hub2_smuggler_aid.mpn",
+    "type": "maplink",
+    "position": [48.2507019043, 40.409198761],
+    "angle": 135.737,
+    "view": "map_garage_republic_airlock_smuggler",
+    "target_view": "outdoor",
+    "target_position": [-69.412399292, 151.097900391],
+    "display_name": "High Security Section"
   }
 ]

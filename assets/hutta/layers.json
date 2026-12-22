@@ -1,0 +1,323 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "gajoru_the_vault_guardian",
+          "name": "Gajoru The Vault Guardian",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            552,
+            710
+          ]
+        },
+        {
+          "id": "bounty_hunter_d_nar",
+          "name": "Bounty Hunter D'nar",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            737,
+            -6
+          ]
+        },
+        {
+          "id": "sludge_kintan",
+          "name": "Sludge Kintan",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            197,
+            540
+          ]
+        },
+        {
+          "id": "grahuur",
+          "name": "Grahuur",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -72,
+            393
+          ]
+        },
+        {
+          "id": "m_78_the_harvester",
+          "name": "M-78 \"The Harvester\"",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -216,
+            959
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "akk_dog",
+          "name": "Akk Dog",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "xuvva",
+          "name": "Xuvva",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "chemilizard",
+          "name": "Chemilizard",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "evocii_history",
+          "name": "Evocii History",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "carbonite_freezing",
+          "name": "Carbonite Freezing",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            717,
+            702
+          ]
+        },
+        {
+          "id": "evocii_tribes",
+          "name": "Evocii Tribes",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "evocii_exile",
+          "name": "Evocii Exile",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "evocar",
+          "name": "Evocar",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "varl",
+          "name": "Varl",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            553,
+            581
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_nem_ro_s_cantina_found_jiguuna",
+          "name": "Nem'ro's Cantina Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            -442,
+            277
+          ]
+        },
+        {
+          "id": "classic_imperial_fa_athra_s_palace_visited",
+          "name": "Fa'athra's Palace Visited",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic"
+        },
+        {
+          "id": "expert_imperial_gajoru_the_vault_guardian",
+          "name": "Gajoru The Vault Guardian",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            552,
+            710
+          ]
+        },
+        {
+          "id": "expert_imperial_bounty_hunter_d_nar",
+          "name": "Bounty Hunter D'nar",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            737,
+            -6
+          ]
+        },
+        {
+          "id": "expert_imperial_sludge_kintan",
+          "name": "Sludge Kintan",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            197,
+            540
+          ]
+        },
+        {
+          "id": "expert_imperial_grahuur",
+          "name": "Grahuur",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -72,
+            393
+          ]
+        },
+        {
+          "id": "expert_imperial_m_78_the_harvester",
+          "name": "M-78 \"The Harvester\"",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -216,
+            959
+          ]
+        },
+        {
+          "id": "expert_imperial_muckworks_level_2_reached",
+          "name": "Muckworks Level 2 Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -427,
+            -44
+          ],
+          "interior": "map_int_runoff_factory_basement"
+        }
+      ]
+    }
+  ]
+}

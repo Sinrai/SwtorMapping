@@ -1,0 +1,654 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "deshor_the_tactician",
+          "name": "Deshor the Tactician",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1683,
+            84
+          ]
+        },
+        {
+          "id": "sith_lord_towe",
+          "name": "Sith Lord Towe",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1224,
+            35
+          ],
+          "interior": "map_int_hub2imp_house_03"
+        },
+        {
+          "id": "sand_people_zealot",
+          "name": "Sand People Zealot",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -135,
+            -1758
+          ]
+        },
+        {
+          "id": "kortawa_the_hunt_master",
+          "name": "Kortawa the Hunt Master",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1972,
+            573
+          ]
+        },
+        {
+          "id": "brenak_the_strategist",
+          "name": "Brenak the Strategist",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1576,
+            -1958
+          ]
+        },
+        {
+          "id": "frenzied_scyk",
+          "name": "Frenzied Scyk",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1434,
+            -1638
+          ]
+        },
+        {
+          "id": "chief_roh_saren_the_red",
+          "name": "Chief Roh'Saren the Red",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            249,
+            -1851
+          ]
+        },
+        {
+          "id": "chief_garrok",
+          "name": "Chief Garrok",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1536,
+            -1552
+          ]
+        },
+        {
+          "id": "nekra_the_warlord",
+          "name": "Nekra the Warlord",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1587,
+            -1527
+          ]
+        },
+        {
+          "id": "jedi_master_seigford_grey",
+          "name": "Jedi Master Seigford Grey",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            888,
+            -622
+          ]
+        },
+        {
+          "id": "polarin_the_war_marshal",
+          "name": "Polarin the War Marshal",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2030,
+            -1357
+          ],
+          "interior": "map_int_overrun_militia_warehouse_level_2"
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "scyk",
+          "name": "Scyk",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bantha",
+          "name": "Bantha",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "womp_rat",
+          "name": "Womp Rat",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "dewback",
+          "name": "Dewback",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "wraid",
+          "name": "Wraid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "sandtusker",
+          "name": "Sandtusker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "reek",
+          "name": "Reek",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "duneclaw",
+          "name": "Duneclaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "rill",
+          "name": "Rill",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "sand_demon",
+          "name": "Sand Demon",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "krayt_dragon",
+          "name": "Krayt Dragon",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1231,
+            -786
+          ]
+        },
+        {
+          "id": "history_of_tatooine",
+          "name": "History of Tatooine",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            609,
+            3576
+          ],
+          "interior": "map_mosisla_spaceport_main_level_1"
+        },
+        {
+          "id": "womp_rat_fever",
+          "name": "Womp Rat Fever",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_sarlacc",
+          "name": "The Sarlacc",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_shared_sarlacc_pit_visited_dune_sea",
+          "name": "Sarlacc Pit Visited",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            -1338,
+            -1945
+          ]
+        },
+        {
+          "id": "classic_imperial_kortawa_located_severin_mesa_windfarms",
+          "name": "Kortawa Located",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            1126,
+            -555
+          ]
+        },
+        {
+          "id": "classic_republic_kortawa_found_severin_mesa_windfarms",
+          "name": "Kortawa Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            1126,
+            -555
+          ]
+        },
+        {
+          "id": "expert_imperial_kortawa_the_hunt_master",
+          "name": "Kortawa the Hunt Master",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1972,
+            573
+          ]
+        },
+        {
+          "id": "expert_republic_kortawa_the_hunt_master",
+          "name": "Kortawa the Hunt Master",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1972,
+            573
+          ]
+        },
+        {
+          "id": "expert_imperial_chief_roh_saren_the_red",
+          "name": "Chief Roh'Saren the Red",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            249,
+            -1851
+          ]
+        },
+        {
+          "id": "expert_republic_chief_roh_saren_the_red",
+          "name": "Chief Roh'Saren the Red",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            249,
+            -1851
+          ]
+        },
+        {
+          "id": "expert_imperial_chief_garrok",
+          "name": "Chief Garrok",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1536,
+            -1552
+          ]
+        },
+        {
+          "id": "expert_republic_chief_garrok",
+          "name": "Chief Garrok",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1536,
+            -1552
+          ]
+        },
+        {
+          "id": "expert_imperial_cybernecrotic_director_antayen",
+          "name": "Cybernecrotic Director Antayen",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2034,
+            -234
+          ],
+          "interior": "map_int_hub4_techcave_02_level_02"
+        },
+        {
+          "id": "expert_republic_cybernecrotic_director_antayen",
+          "name": "Cybernecrotic Director Antayen",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2034,
+            -234
+          ],
+          "interior": "map_int_hub4_techcave_02_level_02"
+        },
+        {
+          "id": "expert_imperial_nekra_the_warlord",
+          "name": "Nekra the Warlord",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1587,
+            -1527
+          ]
+        },
+        {
+          "id": "expert_republic_nekra_the_warlord",
+          "name": "Nekra the Warlord",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1587,
+            -1527
+          ]
+        },
+        {
+          "id": "expert_imperial_deshor_the_tactician",
+          "name": "Deshor the Tactician",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1683,
+            84
+          ]
+        },
+        {
+          "id": "expert_republic_deshor_the_tactician",
+          "name": "Deshor the Tactician",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1683,
+            84
+          ]
+        },
+        {
+          "id": "expert_imperial_sand_people_zealot",
+          "name": "Sand People Zealot",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -135,
+            -1758
+          ]
+        },
+        {
+          "id": "expert_republic_sand_people_zealot",
+          "name": "Sand People Zealot",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -135,
+            -1758
+          ]
+        },
+        {
+          "id": "expert_imperial_brenak_the_strategist",
+          "name": "Brenak the Strategist",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1576,
+            -1958
+          ]
+        },
+        {
+          "id": "expert_republic_brenak_the_strategist",
+          "name": "Brenak the Strategist",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1576,
+            -1958
+          ]
+        },
+        {
+          "id": "expert_imperial_frenzied_scyk",
+          "name": "Frenzied Scyk",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1434,
+            -1638
+          ]
+        },
+        {
+          "id": "expert_republic_frenzied_scyk",
+          "name": "Frenzied Scyk",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1434,
+            -1638
+          ]
+        },
+        {
+          "id": "expert_shared_chieftain_bloodgouge_s_hut_found",
+          "name": "Chieftain Bloodgouge's Hut Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert",
+          "coord": [
+            2277,
+            574
+          ],
+          "interior": "map_int_hub2imp_cave_03"
+        },
+        {
+          "id": "expert_shared_motesta_oasis_discovered",
+          "name": "Motesta Oasis Discovered",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert",
+          "coord": [
+            -2387,
+            -741
+          ]
+        },
+        {
+          "id": "expert_republic_sith_lord_towe",
+          "name": "Sith Lord Towe",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1224,
+            35
+          ],
+          "interior": "map_int_hub2imp_house_03"
+        }
+      ]
+    }
+  ]
+}

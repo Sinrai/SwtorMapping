@@ -17,7 +17,7 @@
     <header class="sidebar-header">
       <div>
         <h1>Asset editor</h1>
-        <p class="sidebar-subtitle">Regions, mapnotes, layers, and links</p>
+        <p class="sidebar-subtitle">Regions, interiors, mapnotes, and links</p>
       </div>
       <a class="viewer-link" id="viewerLink" href="./" target="_blank" rel="noopener noreferrer">Viewer</a>
     </header>
@@ -38,6 +38,10 @@
         <input id="zoomThresholdInput" type="number" step="0.1" />
       </label>
       <label class="field">
+        <span>Link zoom threshold</span>
+        <input id="linkZoomThresholdInput" type="number" step="0.1" />
+      </label>
+      <label class="field">
         <span>Default zoom</span>
         <input id="defaultZoomInput" type="number" step="0.1" placeholder="Fit map" />
       </label>
@@ -45,11 +49,8 @@
         <button type="button" class="secondary-btn" id="useCurrentZoomBtn">Use current zoom</button>
       </div>
       <label class="field">
-        <span>World map display</span>
-        <select id="worldMapDisplaySelect">
-          <option value="always">Always on</option>
-          <option value="viewer">Viewer behavior</option>
-        </select>
+        <span>Preview view</span>
+        <select id="viewSelect"></select>
       </label>
     </section>
 
@@ -62,6 +63,18 @@
       <span>Filter</span>
       <input id="filterInput" type="search" placeholder="Search by name" />
     </label>
+    <label class="field">
+      <span>Show</span>
+      <select id="listFilterSelect">
+        <option value="all">All</option>
+        <option value="unpaired">Unpaired links</option>
+        <option value="missing-interior">Maps with no interior</option>
+      </select>
+    </label>
+
+    <div class="inspector-actions merge-actions">
+      <button type="button" class="secondary-btn" id="mergeInteriorsBtn">Merge selected interiors</button>
+    </div>
 
     <div id="itemList" class="item-list"></div>
 

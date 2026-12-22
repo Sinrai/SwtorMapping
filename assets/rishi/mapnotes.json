@@ -4,833 +4,668 @@
     "type": "quicktravel",
     "position": [31.8379993439, -184.152801514],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi05_rishi_village_rep",
     "display_name": "Rishii Village",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_poi05_rishi_village_emp.mpn",
     "type": "quicktravel",
     "position": [31.8409996033, -184.147903442],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi05_rishi_village_emp",
     "display_name": "Rishii Village",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_poi01_raiders_cove_emp.mpn",
     "type": "quicktravel",
     "position": [100.88079834, 49.7974014282],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_raiders_cove_emp",
     "display_name": "Raider's Cove",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_poi01_raiders_cove_rep.mpn",
     "type": "quicktravel",
     "position": [100.873100281, 49.8025016785],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_raiders_cove_rep",
     "display_name": "Raider's Cove",
     "faction": "republic",
-    "venture": false
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [99.4525985718, 50.7820014954],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_port.mpn",
-    "type": "maplink",
-    "position": [99.4496994019, 50.0239982605],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [95.4000015259, 44.4191017151],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [95.8366012573, 44.4151000977],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [93.7945022583, 39.2182006836],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [92.924697876, 39.1310005188],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [99.0015029907, 34.2028007507],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [99.7442016602, 34.1847991943],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [96.3070983887, 25.6543998718],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [95.745300293, 25.6450996399],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [99.1955032349, 18.1137008667],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [100.233398438, 18.10779953],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [92.4191970825, 18.1464004517],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [93.0027008057, 18.1669998169],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [101.174102783, 10.3535003662],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [101.176597595, 10.8114004135],
-    "angle": 3e-06,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [95.8441009521, 8.74460029602],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_old.mpn",
-    "type": "maplink",
-    "position": [96.4248962402, 8.74769973755],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_old.mpn",
-    "type": "maplink",
-    "position": [100.927902222, 1.02600002289],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [100.885002136, 0.45759999752],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_beach.mpn",
-    "type": "maplink",
-    "position": [106.54070282, 5.14470005035],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [106.899597168, 5.14799976349],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_old.mpn",
-    "type": "maplink",
-    "position": [96.4672012329, 11.1014003754],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [95.9856033325, 11.0641002655],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [97.6502990723, 3.66869997978],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [102.147003174, -0.108099997044],
-    "angle": -135.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_old.mpn",
-    "type": "maplink",
-    "position": [101.46320343, 0.869700014591],
-    "angle": 0.0,
-    "level": 0
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "to_raiders_warehouse_lower.mpn",
     "type": "maplink",
     "position": [82.1886978149, -7.49329996109],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_warehouse01",
+    "target_position": [82.1845016479, -8.05280017853],
+    "display_name": "Warehouse"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [82.1845016479, -8.05280017853],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_warehouse01",
+    "target_view": "outdoor",
+    "target_position": [82.1886978149, -7.49329996109],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_raiders_warehouse_lower.mpn",
     "type": "maplink",
     "position": [88.3248977661, -11.8367004395],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_warehouse01",
+    "target_position": [87.7655029297, -11.8325004578],
+    "display_name": "Warehouse"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [87.7655029297, -11.8325004578],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_warehouse01",
+    "target_view": "outdoor",
+    "target_position": [88.3248977661, -11.8367004395],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_raiders_warehouse_lower.mpn",
     "type": "maplink",
     "position": [86.1846008301, -15.5391998291],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_warehouse01",
+    "target_position": [86.1887969971, -14.9799003601],
+    "display_name": "Warehouse"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [86.1887969971, -14.9799003601],
     "angle": 2.6e-05,
-    "level": 0
+    "view": "map_hub01_raiders_cove_warehouse01",
+    "target_view": "outdoor",
+    "target_position": [86.1846008301, -15.5391998291],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_raiders_warehouse_lower.mpn",
     "type": "maplink",
     "position": [79.3487014771, -11.8316001892],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_warehouse02",
+    "target_view": "map_hub01_raiders_cove_warehouse01",
+    "target_position": [78.8813018799, -11.8305997849],
+    "display_name": "Warehouse"
   },
   {
     "name": "to_raiders_warehouse_upper.mpn",
     "type": "maplink",
     "position": [78.8813018799, -11.8305997849],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_warehouse01",
+    "target_view": "map_hub01_raiders_cove_warehouse02",
+    "target_position": [79.3487014771, -11.8316001892],
+    "display_name": "Warehouse Office Floor"
   },
   {
     "name": "to_raiders_cantina_upper.mpn",
     "type": "maplink",
     "position": [63.9818992615, 1.40380001068],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_cantina_01",
+    "target_position": [63.9346008301, 1.08350002766],
+    "display_name": "Blaster's Path Cantina"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [63.9346008301, 1.08350002766],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_cantina_01",
+    "target_view": "outdoor",
+    "target_position": [63.9818992615, 1.40380001068],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_raiders_cantina_lower.mpn",
     "type": "maplink",
     "position": [66.6390991211, -1.66939997673],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_cantina_01",
+    "target_view": "map_hub01_raiders_cove_cantina_rear",
+    "target_position": [65.9806976318, -2.36520004272],
+    "display_name": "Blaster's Path Cantina Rear"
   },
   {
     "name": "to_raiders_cantina_upper.mpn",
     "type": "maplink",
     "position": [65.9806976318, -2.36520004272],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_cantina_rear",
+    "target_view": "map_hub01_raiders_cove_cantina_01",
+    "target_position": [66.6390991211, -1.66939997673],
+    "display_name": "Blaster's Path Cantina"
   },
   {
     "name": "to_raiders_cantina_rear.mpn",
     "type": "maplink",
     "position": [64.0390014648, -8.19499969482],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_cantina_rear",
+    "target_position": [64.6560974121, -8.1920003891],
+    "display_name": "Blaster's Path Cantina Rear"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [64.6560974121, -8.1920003891],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cantina_lower.mpn",
-    "type": "maplink",
-    "position": [65.0876998901, -7.2076997757],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cantina_rear.mpn",
-    "type": "maplink",
-    "position": [65.087097168, -6.78739976883],
-    "angle": 2e-06,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_old.mpn",
-    "type": "maplink",
-    "position": [98.040397644, 3.65799999237],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_beach.mpn",
-    "type": "maplink",
-    "position": [108.784599304, 8.68719959259],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [109.354797363, 8.71210002899],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_old.mpn",
-    "type": "maplink",
-    "position": [37.9315986633, -1.17100000381],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_jungle_paths.mpn",
-    "type": "maplink",
-    "position": [38.5447006226, -0.863900005817],
-    "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [80.68409729, 10.2718000412],
-    "angle": 135.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_upper.mpn",
-    "type": "maplink",
-    "position": [80.9961013794, 10.5827999115],
-    "angle": -45.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_cantina_rear",
+    "target_view": "outdoor",
+    "target_position": [64.0390014648, -8.19499969482],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_class_arc_market_alley.mpn",
     "type": "maplink",
     "position": [102.415397644, 34.461101532],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_marketalley",
+    "target_position": [103.190498352, 34.4589004517],
+    "display_name": "Market Alley"
   },
   {
     "name": "to_raiders_cove_upper.mpn",
     "type": "maplink",
     "position": [103.190498352, 34.4589004517],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_marketalley",
+    "target_view": "outdoor",
+    "target_position": [102.415397644, 34.461101532],
+    "display_name": "Raider's Cove Trade Port"
   },
   {
     "name": "to_class_arc_marketway.mpn",
     "type": "maplink",
     "position": [110.224998474, 34.9919013977],
     "angle": 30.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_marketalley",
+    "target_view": "map_hub01_raiders_cove_marketway",
+    "target_position": [110.648696899, 34.2821998596],
+    "display_name": "Safehouse"
   },
   {
     "name": "to_class_arc_market_alley.mpn",
     "type": "maplink",
     "position": [110.648696899, 34.2821998596],
     "angle": -150.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_marketway",
+    "target_view": "map_hub01_raiders_cove_marketalley",
+    "target_position": [110.224998474, 34.9919013977],
+    "display_name": "Market Alley"
   },
   {
     "name": "to_class_smuggler_int.mpn",
     "type": "maplink",
     "position": [125.209999084, 16.1502990723],
     "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_raiders_cove_lower.mpn",
-    "type": "maplink",
-    "position": [104.792098999, 17.6247997284],
-    "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Private Dock"
   },
   {
     "name": "to_class_trooper_int.mpn",
     "type": "maplink",
     "position": [91.5929031372, 2.81699991226],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_hideaway",
+    "target_position": [91.0528030396, 2.80040001869],
+    "display_name": "Hideaway House"
   },
   {
     "name": "to_class_warrior_int.mpn",
     "type": "maplink",
     "position": [91.5988006592, 2.81599998474],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Raider's Cove Trade Port"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [91.0528030396, 2.80040001869],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_hideaway",
+    "target_view": "outdoor",
+    "target_position": [91.5929031372, 2.81699991226],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_class_inquisitor_int.mpn",
     "type": "maplink",
     "position": [57.6044006348, -12.8148002625],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_archive",
+    "target_position": [57.5996017456, -13.4448003769],
+    "display_name": "Raider's Cove Data Archives"
   },
   {
     "name": "to_class_consular_int.mpn",
     "type": "maplink",
     "position": [57.6016998291, -12.8028001785],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [57.5996017456, -13.4448003769],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_archive",
+    "target_view": "outdoor",
+    "target_position": [57.6044006348, -12.8148002625],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_raiders_cove_old.mpn",
     "type": "maplink",
     "position": [43.4332008362, -2.14610004425],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_raiders_cove_orgus",
+    "target_view": "outdoor",
+    "target_position": [43.4346008301, -1.51320004463],
+    "display_name": "Raider's Cove"
   },
   {
     "name": "to_class_knight_int.mpn",
     "type": "maplink",
     "position": [43.4346008301, -1.51320004463],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_orgus",
+    "target_position": [43.4332008362, -2.14610004425],
+    "display_name": "Old House"
   },
   {
     "name": "to_jungle_cave.mpn",
     "type": "maplink",
     "position": [-7.82450008392, -33.6162986755],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_jungle_cave",
+    "target_position": [-6.93170022964, -33.6254997253],
+    "display_name": "Jungle Cave"
   },
   {
     "name": "to_jungle_paths.mpn",
     "type": "maplink",
     "position": [-6.93170022964, -33.6254997253],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub01_jungle_cave",
+    "target_view": "outdoor",
+    "target_position": [-7.82450008392, -33.6162986755],
+    "display_name": "Horizon Island"
   },
   {
     "name": "to_agressor_int.mpn",
     "type": "maplink",
     "position": [-82.3015975952, -18.1285991669],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_nova_blade_base",
+    "target_position": [-82.2967987061, -19.0338993073],
+    "display_name": "The Aggressor"
   },
   {
     "name": "to_jungle_paths.mpn",
     "type": "maplink",
     "position": [-82.2967987061, -19.0338993073],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_nova_blade_base",
+    "target_view": "outdoor",
+    "target_position": [-82.3015975952, -18.1285991669],
+    "display_name": "Horizon Island"
   },
   {
     "name": "to_rishii_hut_int.mpn",
     "type": "maplink",
     "position": [23.4885997772, -181.798599243],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub02_rishii_chief",
+    "target_position": [24.3537998199, -181.816802979],
+    "display_name": "Rishii Hut"
   },
   {
     "name": "to_rishii_island.mpn",
     "type": "maplink",
     "position": [24.3537998199, -181.816802979],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub02_rishii_chief",
+    "target_view": "outdoor",
+    "target_position": [23.4885997772, -181.798599243],
+    "display_name": "Sky Ridge Island"
   },
   {
     "name": "to_rishii_beast.mpn",
     "type": "maplink",
     "position": [-6.22539997101, -216.972000122],
     "angle": -87.260696,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub02_legendary_beast",
+    "target_position": [-7.20699977875, -217.01550293],
+    "display_name": "Devouring Cavern"
   },
   {
     "name": "to_rishii_island.mpn",
     "type": "maplink",
     "position": [-7.20699977875, -217.01550293],
     "angle": 92.310097,
-    "level": 0
+    "view": "map_hub02_legendary_beast",
+    "target_view": "outdoor",
+    "target_position": [-6.22539997101, -216.972000122],
+    "display_name": "Sky Ridge Island"
   },
   {
     "name": "to_revan_base_int.mpn",
     "type": "maplink",
     "position": [-16.6054000854, -261.821014404],
     "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub02_revanite_base",
+    "target_position": [-17.5440998077, -261.824798584],
+    "display_name": "Revanite Command Center"
   },
   {
     "name": "to_rishii_island.mpn",
     "type": "maplink",
     "position": [-17.5440998077, -261.824798584],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub02_revanite_base",
+    "target_view": "outdoor",
+    "target_position": [-16.6054000854, -261.821014404],
+    "display_name": "Sky Ridge Island"
   },
   {
     "name": "to_revan_rep_bunker_upper.mpn",
     "type": "maplink",
     "position": [-69.4302978516, -194.391296387],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub02_bunker_rep01",
+    "target_position": [-68.5647964478, -194.408599854],
+    "display_name": "Bunker"
   },
   {
     "name": "to_rishii_island.mpn",
     "type": "maplink",
     "position": [-68.5647964478, -194.408599854],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub02_bunker_rep01",
+    "target_view": "outdoor",
+    "target_position": [-69.4302978516, -194.391296387],
+    "display_name": "Sky Ridge Island"
   },
   {
     "name": "to_revan_emp_bunker_upper.mpn",
     "type": "maplink",
     "position": [-61.6403007507, -164.39100647],
     "angle": -180.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub02_bunker_emp01",
+    "target_position": [-61.6329994202, -163.689102173],
+    "display_name": "Bunker"
   },
   {
     "name": "to_rishii_island.mpn",
     "type": "maplink",
     "position": [-61.6329994202, -163.689102173],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub02_bunker_emp01",
+    "target_view": "outdoor",
+    "target_position": [-61.6403007507, -164.39100647],
+    "display_name": "Sky Ridge Island"
   },
   {
     "name": "to_jungle_cave.mpn",
     "type": "maplink",
     "position": [12.0017995834, -23.2896995544],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_jungle_cave",
+    "target_position": [11.8982000351, -24.7602005005],
+    "display_name": "Jungle Cave"
   },
   {
     "name": "to_jungle_paths.mpn",
     "type": "maplink",
     "position": [11.8982000351, -24.7602005005],
     "angle": -180.0,
-    "level": 0
+    "view": "map_hub01_jungle_cave",
+    "display_name": "Horizon Island",
+    "target_view": "outdoor",
+    "target_position": [12.0017995834, -23.2896995544]
   },
   {
     "name": "to_revan_rep_bunker_lower.mpn",
     "type": "maplink",
     "position": [-66.5283966064, -195.772201538],
     "angle": -90.0,
-    "level": 0
+    "view": "map_hub02_bunker_rep01",
+    "target_view": "map_hub02_bunker_rep02",
+    "target_position": [-66.8186035156, -195.770706177],
+    "display_name": "Bunker Lower Floor"
   },
   {
     "name": "to_revan_rep_bunker_upper.mpn",
     "type": "maplink",
     "position": [-66.8186035156, -195.770706177],
     "angle": 90.0,
-    "level": 0
+    "view": "map_hub02_bunker_rep02",
+    "target_view": "map_hub02_bunker_rep01",
+    "target_position": [-66.5283966064, -195.772201538],
+    "display_name": "Bunker"
   },
   {
     "name": "to_revan_emp_bunker_lower.mpn",
     "type": "maplink",
     "position": [-60.2697982788, -161.579696655],
     "angle": 0.0,
-    "level": 0
+    "view": "map_hub02_bunker_emp01",
+    "target_view": "map_hub02_bunker_emp02",
+    "target_position": [-60.2743988037, -161.920593262],
+    "display_name": "Bunker Lower Floor"
   },
   {
     "name": "to_revan_emp_bunker_upper.mpn",
     "type": "maplink",
     "position": [-60.2743988037, -161.920593262],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_slave_island_real.mpn",
-    "type": "maplink",
-    "position": [-17.4738998413, -31.8980998993],
-    "angle": 30.0,
-    "level": 0
-  },
-  {
-    "name": "to_slave_island.mpn",
-    "type": "maplink",
-    "position": [-17.4736003876, -31.8990001678],
-    "angle": -58.492901,
-    "level": 0
-  },
-  {
-    "name": "to_skyline_falls_depot_real.mpn",
-    "type": "maplink",
-    "position": [312.116210938, -165.216705322],
-    "angle": -15.0,
-    "level": 0
-  },
-  {
-    "name": "to_skyline_falls_depot.mpn",
-    "type": "maplink",
-    "position": [312.114593506, -165.218597412],
-    "angle": -105.0,
-    "level": 0
+    "view": "map_hub02_bunker_emp02",
+    "target_view": "map_hub02_bunker_emp01",
+    "target_position": [-60.2697982788, -161.579696655],
+    "display_name": "Bunker"
   },
   {
     "name": "to_raiders_warehouse_lower.mpn",
     "type": "maplink",
     "position": [82.1900024414, -7.49329996109],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_class_smuggler_int.mpn",
-    "type": "maplink",
-    "position": [103.726196289, 17.5837001801],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "blood_hunt_exit.mpn",
-    "type": "maplink",
-    "position": [106.446800232, 41.6464004517],
-    "angle": -90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_hub01_raiders_cove_warehouse01",
+    "target_position": [82.1845016479, -8.05280017853],
+    "display_name": "Warehouse"
   },
   {
     "name": "bind_point_poi02_nova_blade_trade_depot_emp.mpn",
     "type": "quicktravel",
     "position": [-18.2889995575, -31.4375],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi02_nova_blade_trade_depot_emp",
     "display_name": "Nova Blade Trade Depot",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_poi02_nova_blade_trade_depot_rep.mpn",
     "type": "quicktravel",
     "position": [-18.2903003693, -31.4342002869],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi02_nova_blade_trade_depot_rep",
     "display_name": "Nova Blade Trade Depot",
     "faction": "republic",
-    "venture": false
-  },
-  {
-    "name": "to_blood_hunt.mpn",
-    "type": "maplink",
-    "position": [108.051902771, 41.6194992065],
-    "angle": 90.0,
-    "level": 0
-  },
-  {
-    "name": "to_battle_of_rishi.mpn",
-    "type": "maplink",
-    "position": [34.1426010132, -174.815505981],
-    "angle": 135.0,
-    "level": 0
-  },
-  {
-    "name": "to_class_smuggler_int.mpn",
-    "type": "maplink",
-    "position": [103.880996704, 17.5645999908],
-    "angle": 90.0,
-    "level": 0
+    "venture": false,
+    "view": "outdoor"
   },
   {
     "name": "bind_point_poi01_blasters_path_emp.mpn",
     "type": "quicktravel",
     "position": [64.4522018433, -0.165099993348],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_blasters_path_emp",
     "display_name": "Blaster's Path Cantina",
     "faction": "imperial",
-    "venture": false
+    "venture": false,
+    "view": "map_hub01_raiders_cove_cantina_01"
   },
   {
     "name": "bind_point_poi01_blasters_path_rep.mpn",
     "type": "quicktravel",
     "position": [64.4531021118, -0.164499998093],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_blasters_path_rep",
     "display_name": "Blaster's Path Cantina",
     "faction": "republic",
-    "venture": false
+    "venture": false,
+    "view": "map_hub01_raiders_cove_cantina_01"
   },
   {
     "name": "imp_bind_gorge.mpn",
     "type": "quicktravel",
     "position": [30.1658000946, 20.0939006805],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_gorge",
     "display_name": "Gorge Hollow River Pass",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "rep_bind_gorge.mpn",
     "type": "quicktravel",
     "position": [17.5408992767, 18.8052005768],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_gorge",
     "display_name": "Gorge Hollow River Pass",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "imp_bind_jungle.mpn",
     "type": "quicktravel",
     "position": [-73.1317977905, -1.9021999836],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_jungle",
     "display_name": "Western Jungle Expanse",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "rep_bind_jungle.mpn",
     "type": "quicktravel",
     "position": [-67.8985977173, 1.77100002766],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_jungle",
     "display_name": "Western Jungle Expanse",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "imp_bind_campnorth.mpn",
     "type": "quicktravel",
     "position": [-53.4347000122, -187.076705933],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_campnorth",
     "display_name": "Revanite Camps - North",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "rep_bind_campnorth.mpn",
     "type": "quicktravel",
     "position": [-47.8723983765, -193.501296997],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_campnorth",
     "display_name": "Revanite Camps - North",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "imp_bind_stronghold.mpn",
     "type": "quicktravel",
     "position": [-21.1352996826, -276.918212891],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_stronghold",
     "display_name": "Revanite Valley Stronghold",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "rep_bind_stronghold.mpn",
     "type": "quicktravel",
     "position": [-12.7054004669, -272.189697266],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_stronghold",
     "display_name": "Revanite Valley Stronghold",
     "faction": "republic",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
+  },
+  {
+    "name": "taxi_poi05_okuawa_beach.mpn",
+    "type": "quicktravel",
+    "position": [9.5655002594, -149.091903687],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.exp.02.rishi.taxi.taxi_poi05_okuawa_beach",
+    "venture": false,
+    "display_name": "South Ridge Beach",
+    "faction": "shared"
+  },
+  {
+    "name": "to_battle_of_rishi.mpn",
+    "type": "maplink",
+    "position": [34.1426010132, -174.815505981],
+    "angle": 135.0,
+    "view": "outdoor",
+    "display_name": "Sky Ridge Island"
   }
 ]

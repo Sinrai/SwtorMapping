@@ -12,8 +12,10 @@ from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
+REVIEW_PATH = ROOT / "outdoor_review.json"
 SLUG_RE = re.compile(r"^[a-z0-9_]+$")
 ZONE_ROUTE_RE = re.compile(r"^/api/zones/([a-z0-9_]+)/(zone|mapnotes)$")
+DECISION_VALUES = {"accept", "reject"}
 
 
 def format_json_compact_numeric_arrays(data: object) -> str:
@@ -73,6 +75,13 @@ def validate_zone_payload(payload: object, slug: str) -> dict:
             float(default_zoom)
         except (TypeError, ValueError) as exc:
             raise ValueError("default_zoom must be a number or null.") from exc
+    for threshold_name in ("region_zoom_threshold", "link_zoom_threshold"):
+        threshold = payload.get(threshold_name)
+        if threshold is not None:
+            try:
+                float(threshold)
+            except (TypeError, ValueError) as exc:
+                raise ValueError(f"{threshold_name} must be a number.") from exc
     names = set()
     for index, map_def in enumerate(maps):
         if not isinstance(map_def, dict):
@@ -90,6 +99,17 @@ def validate_zone_payload(payload: object, slug: str) -> dict:
             or not all(isinstance(pair, list) and len(pair) == 2 for pair in bounds)
         ):
             raise ValueError(f"maps[{index}].bounds must be [[minX, minY], [maxX, maxY]].")
+        role = map_def.get("role")
+        if role not in {"world", "outdoor", "interior"}:
+            raise ValueError(f'maps[{index}].role must be "world", "outdoor", or "interior".')
+        interior = map_def.get("interior")
+        if role == "interior":
+            if not isinstance(interior, str) or not interior:
+                raise ValueError(f"maps[{index}].interior is required when role is interior.")
+        elif interior not in (None, ""):
+            raise ValueError(f"maps[{index}].interior must be null unless role is interior.")
+        else:
+            map_def["interior"] = None
     if world_map and world_map not in names:
         raise ValueError(f'world_map "{world_map}" is not in maps.')
     payload["zone_slug"] = slug
@@ -105,7 +125,51 @@ def validate_mapnotes_payload(payload: object) -> list:
         position = entry.get("position")
         if not isinstance(position, list) or len(position) < 2:
             raise ValueError(f"mapnotes[{index}].position must be [x, z].")
+        view = entry.get("view")
+        if view is not None and (not isinstance(view, str) or not view):
+            raise ValueError(f"mapnotes[{index}].view must be a non-empty string.")
+        target_view = entry.get("target_view")
+        if target_view is not None and (not isinstance(target_view, str) or not target_view):
+            raise ValueError(f"mapnotes[{index}].target_view must be a non-empty string.")
+        target_position = entry.get("target_position")
+        if target_position is not None and (
+            not isinstance(target_position, list) or len(target_position) < 2
+        ):
+            raise ValueError(f"mapnotes[{index}].target_position must be [x, z].")
     return payload
+
+
+def load_review() -> dict:
+    if not REVIEW_PATH.is_file():
+        return {"decisions": {}}
+    try:
+        data = json.loads(REVIEW_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {"decisions": {}}
+    decisions = data.get("decisions") if isinstance(data, dict) else None
+    if not isinstance(decisions, dict):
+        return {"decisions": {}}
+    cleaned = {}
+    for key, value in decisions.items():
+        if isinstance(key, str) and value in DECISION_VALUES:
+            cleaned[key] = value
+    return {"decisions": cleaned}
+
+
+def validate_review_payload(payload: object) -> dict:
+    if not isinstance(payload, dict):
+        raise ValueError("Review payload must be an object.")
+    decisions = payload.get("decisions")
+    if not isinstance(decisions, dict):
+        raise ValueError("decisions must be an object.")
+    cleaned = {}
+    for key, value in decisions.items():
+        if not isinstance(key, str) or "/" not in key:
+            raise ValueError("Each decision key must be zone/map.")
+        if value not in DECISION_VALUES:
+            raise ValueError('Each decision must be "accept" or "reject".')
+        cleaned[key] = value
+    return {"decisions": cleaned}
 
 
 def atomic_write(path: Path, text: str) -> None:
@@ -123,7 +187,7 @@ class MapRequestHandler(SimpleHTTPRequestHandler):
 
     def end_headers(self) -> None:
         path = urlparse(self.path).path
-        if path.endswith((".json", ".js", ".css", ".html")) or path in {"/", "/editor.html"}:
+        if path.endswith((".json", ".js", ".css", ".html")) or path in {"/", "/editor.html", "/review.html"}:
             self.send_header("Cache-Control", "no-store")
         super().end_headers()
 
@@ -150,10 +214,29 @@ class MapRequestHandler(SimpleHTTPRequestHandler):
         if parsed.path == "/api/zones":
             self._send_json(200, {"zones": list_zones()})
             return
+        if parsed.path == "/api/outdoor-review":
+            self._send_json(200, load_review())
+            return
         super().do_GET()
 
     def do_PUT(self) -> None:
         parsed = urlparse(self.path)
+        if parsed.path == "/api/outdoor-review":
+            try:
+                data = validate_review_payload(self._read_json_body())
+                atomic_write(REVIEW_PATH, json.dumps(data, indent=2) + "\n")
+            except json.JSONDecodeError:
+                self._send_json(400, {"error": "Request body is not valid JSON."})
+                return
+            except ValueError as exc:
+                self._send_json(400, {"error": str(exc)})
+                return
+            except OSError as exc:
+                self._send_json(500, {"error": str(exc)})
+                return
+            self._send_json(200, {"ok": True, "file": "outdoor_review.json"})
+            return
+
         match = ZONE_ROUTE_RE.fullmatch(unquote(parsed.path))
         if not match:
             self._send_json(404, {"error": "Unknown API route."})
@@ -165,7 +248,7 @@ class MapRequestHandler(SimpleHTTPRequestHandler):
             payload = self._read_json_body()
             if kind == "zone":
                 data = validate_zone_payload(payload, slug)
-                atomic_write(zone_dir / "zone.json", json.dumps(data, indent=2) + "\n")
+                atomic_write(zone_dir / "zone.json", format_json_compact_numeric_arrays(data))
             else:
                 data = validate_mapnotes_payload(payload)
                 atomic_write(zone_dir / "mapnotes.json", format_json_compact_numeric_arrays(data))
@@ -194,6 +277,7 @@ def main() -> int:
     server = ThreadingHTTPServer((args.host, args.port), MapRequestHandler)
     print(f"Viewer: http://{args.host}:{args.port}/")
     print(f"Editor: http://{args.host}:{args.port}/editor.html")
+    print(f"Review: http://{args.host}:{args.port}/review.html")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

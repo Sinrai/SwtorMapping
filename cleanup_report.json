@@ -1,0 +1,6913 @@
+[
+  {
+    "zone": "alderaan",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 122,
+    "unpaired_links": [
+      "to_hub4_imperial_tech_cave.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_hub3.mpn",
+      "to_hub3.mpn",
+      "to_hub1_imperial.mpn",
+      "to_hub3.mpn",
+      "to_hub3.mpn",
+      "to_hub3.mpn",
+      "to_hub3.mpn",
+      "to_hub5.mpn",
+      "to_hub5.mpn",
+      "to_hub2_republic.mpn",
+      "to_hub2_republic.mpn",
+      "to_hub1_republic.mpn",
+      "to_hub2_republic.mpn",
+      "to_hub4_rep.mpn",
+      "to_hub4_imp.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_h3_house_rist_ent",
+        "from": "map_h3_house_rist_ent",
+        "into": "map_h3_house_rist_ent_hall",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_hub1_rep_hangar_trooper",
+        "from": "map_hub1_rep_hangar_trooper",
+        "into": "map_hub1rg_spaceport",
+        "overlap": 0.0042
+      },
+      {
+        "map": "map_hub1_rep_hangar_knight",
+        "from": "map_hub1_rep_hangar_knight",
+        "into": "map_hub1rg_spaceport",
+        "overlap": 0.0045
+      },
+      {
+        "map": "map_hub4_int_panteer_lower",
+        "from": "map_hub4_int_panteer_lower",
+        "into": "map_hub4_int_panteer",
+        "overlap": 0.0072
+      },
+      {
+        "map": "map_hub4_int_panteer_holo",
+        "from": "map_hub4_int_panteer_holo",
+        "into": "map_hub4_int_panteer",
+        "overlap": 0.0095
+      },
+      {
+        "map": "map_hub1_int_hangar_inquisitor",
+        "from": "map_hub1_int_hangar_inquisitor",
+        "into": "map_hub1_spaceport_imp_entrance",
+        "overlap": 0.0115
+      },
+      {
+        "map": "map_hub1_int_hangar_bounty",
+        "from": "map_hub1_int_hangar_bounty",
+        "into": "map_hub1_spaceport_imp_entrance",
+        "overlap": 0.0122
+      },
+      {
+        "map": "map_hub1_rep_hangar_skavaks",
+        "from": "map_hub1_rep_hangar_skavaks",
+        "into": "map_hub1rg_spaceport",
+        "overlap": 0.0211
+      },
+      {
+        "map": "map_hub1_int_thul_palace_stateroom",
+        "from": "map_hub1_int_thul_palace_stateroom",
+        "into": "map_hub1_int_thul_palace",
+        "overlap": 0.0188
+      },
+      {
+        "map": "map_hub1_int_thul_palace_store_room",
+        "from": "map_hub1_int_thul_palace_store_room",
+        "into": "map_hub1_int_thul_palace",
+        "overlap": 0.0224
+      },
+      {
+        "map": "map_hub1_int_spaceport_imp_smuggler",
+        "from": "map_hub1_int_spaceport_imp_smuggler",
+        "into": "map_hub4_spaceport_courtyard",
+        "overlap": 0.0236
+      },
+      {
+        "map": "map_hub1_int_cortess_upper",
+        "from": "map_hub1_int_cortess_upper",
+        "into": "map_hub1_int_cortess",
+        "overlap": 0.0399
+      },
+      {
+        "map": "map_h1_organa_palace_lower_west_mid",
+        "from": "map_h1_organa_palace_lower_west_mid",
+        "into": "map_h1_organa_palace",
+        "overlap": 0.0418
+      },
+      {
+        "map": "map_h3_house_rist_rehanna",
+        "from": "map_h3_house_rist_rehanna",
+        "into": "map_h3_house_rist_ent_hall",
+        "overlap": 0.0156
+      }
+    ],
+    "removed_merged_links": [
+      "to_hub1_organa_palace.mpn",
+      "to_hub1_organa_palace_lower_west_mid.mpn",
+      "to_hub1_cortess_upper.mpn",
+      "to_hub1_cortess.mpn",
+      "to_hub1_thul_palace.mpn",
+      "to_hub1_thul_palace_store_room.mpn",
+      "to_hub3_house_rist.mpn",
+      "to_hub3_house_rist_rehanna_residence.mpn",
+      "wnkdest_spaceport_knight.mpn",
+      "wnkdest_spaceport_knight_hangar.mpn",
+      "wnkdest_smuggler_hangar_rs32_spaceport.mpn",
+      "wnkdest_smuggler_hangar_rs32.mpn",
+      "wnkdest_spaceport_trooper.mpn",
+      "wnkdest_spaceport_trooper_hangar.mpn",
+      "wnkdest_spaceport_bounty.mpn",
+      "wnkdest_spaceport_bounty_hangar.mpn",
+      "wnkdest_spaceport_inquisitor.mpn",
+      "wnkdest_spaceport_inquisitor_hangar.mpn",
+      "wnkdest_panteer_holo_archives_castle.mpn",
+      "wnkdest_panteer_holo_archives.mpn",
+      "wnkdest_panteer_throne_room_castle.mpn",
+      "wnkdest_panteer_throne_room.mpn",
+      "wnkdest_smuggler_thul_spaceport_courtyard.mpn",
+      "wnkdest_smuggler_thul_spaceport.mpn",
+      "to_hub1_thul_palace.mpn",
+      "to_hub1_thul_palace_stateroom.mpn",
+      "wnkdest_rist_upper.mpn",
+      "wnkdest_rist_lower.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_to_hub3_thul_meeting_room_2.mpn",
+        "view": "map_hub3_int_thul_meeting_room_02",
+        "target_view": "map_hub3_int_thul_meeting_room"
+      },
+      {
+        "name": "return_to_hub4_panteer.mpn",
+        "view": "map_hub4_int_panteer",
+        "target_view": "map_hub4_int_panteer_stairway"
+      },
+      {
+        "name": "return_to_hub4_thul_courtyard.mpn",
+        "view": "map_hub4_thul_courtyard",
+        "target_view": "map_hub3_int_thul_meeting_room"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_h1_organa_palace",
+          "map_h1_organa_palace_intelroom"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1_organa_palace_intelroom",
+          "map_h1_organa_palace_lower_west_mid"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1_organa_palace_intelroom",
+          "map_h1_organa_palace_stairway"
+        ],
+        "overlap": 0.19
+      },
+      {
+        "maps": [
+          "map_h1_organa_palace_intelroom",
+          "map_h1_organa_palace_upper_west_mid"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1_organa_palace_intelroom",
+          "map_h1_rep_cantina"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1_organa_palace_intelroom",
+          "map_h1_rep_cantina_lv2"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h2_rep_argenatt_lab",
+          "map_h3_house_rist_lower"
+        ],
+        "overlap": 0.102
+      },
+      {
+        "maps": [
+          "map_h2_rep_mensaav_lab_",
+          "map_h3_house_rist_lower"
+        ],
+        "overlap": 0.026
+      },
+      {
+        "maps": [
+          "map_h2_rep_mensaav_lab_",
+          "map_h3_house_rist_lv_02"
+        ],
+        "overlap": 0.008
+      },
+      {
+        "maps": [
+          "map_h3_house_rist_ent_hall",
+          "map_h3_house_rist_lv_02"
+        ],
+        "overlap": 0.029
+      },
+      {
+        "maps": [
+          "map_h3_house_rist_lower",
+          "map_h3_int_gengessell_generator"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_h3_house_rist_lv_02",
+          "map_h3_house_rist_rehanna"
+        ],
+        "overlap": 0.205
+      },
+      {
+        "maps": [
+          "map_h3_int_house_rist_tunnel",
+          "map_hub4_int_lord_nefarid_hideout"
+        ],
+        "overlap": 0.107
+      },
+      {
+        "maps": [
+          "map_h4_gearbox_bunker",
+          "map_hub1_int_cortess_upper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_agent",
+          "map_hub1_int_hangar_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_agent",
+          "map_hub1_int_hangar_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_agent",
+          "map_hub1_spaceport_imp_entrance"
+        ],
+        "overlap": 0.237
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_agent",
+          "map_hub1_spaceport_imp_entrance_top"
+        ],
+        "overlap": 0.056
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_bounty",
+          "map_hub1_int_hangar_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_bounty",
+          "map_hub1_int_hangar_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_bounty",
+          "map_hub1_spaceport_imp_entrance_top"
+        ],
+        "overlap": 0.051
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_inquisitor",
+          "map_hub1_spaceport_imp_entrance_top"
+        ],
+        "overlap": 0.054
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_warrior",
+          "map_hub1_spaceport_imp_entrance"
+        ],
+        "overlap": 0.234
+      },
+      {
+        "maps": [
+          "map_hub1_int_hangar_warrior",
+          "map_hub1_spaceport_imp_entrance_top"
+        ],
+        "overlap": 0.052
+      },
+      {
+        "maps": [
+          "map_hub1_int_house_girard",
+          "map_hub1_int_thul_palace_basement"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_spaceport_imp_smuggler",
+          "map_hub1_spaceport_imp_entrance"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_thul_palace",
+          "map_hub3_int_thul_meeting_room_02"
+        ],
+        "overlap": 0.015
+      },
+      {
+        "maps": [
+          "map_hub1_int_thul_palace_stateroom",
+          "map_hub4_thul_courtyard"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_rep_hangar_consular",
+          "map_hub1rg_spaceport"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub1_rep_hangar_knight",
+          "map_hub1rg_spaceport"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_hub1_rep_hangar_skavaks",
+          "map_hub1rg_spaceport_upper"
+        ],
+        "overlap": 0.056
+      },
+      {
+        "maps": [
+          "map_hub1_rep_hangar_smuggler",
+          "map_hub1rg_spaceport"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_hub1_rep_hangar_trooper",
+          "map_hub1rg_spaceport"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub1_spaceport_imp_entrance",
+          "map_hub4_spaceport_courtyard"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub2_int_anzaada_upper",
+          "map_hub2_int_overrun_mine_3"
+        ],
+        "overlap": 0.025
+      },
+      {
+        "maps": [
+          "map_hub3_int_thul_meeting_room",
+          "map_hub4_thul_courtyard"
+        ],
+        "overlap": 0.13
+      },
+      {
+        "maps": [
+          "map_hub4_elysium",
+          "map_hub4_elysium_heroic"
+        ],
+        "overlap": 0.069
+      },
+      {
+        "maps": [
+          "map_hub4_int_panteer",
+          "map_hub4_int_panteer_lower"
+        ],
+        "overlap": 0.066
+      },
+      {
+        "maps": [
+          "map_hub4_int_panteer_balcony",
+          "map_hub4_int_panteer_holo"
+        ],
+        "overlap": 0.061
+      },
+      {
+        "maps": [
+          "map_hub4_int_panteer_balcony",
+          "map_hub4_int_panteer_lower"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_int_panteer_holo",
+          "map_hub4_int_panteer_lower"
+        ],
+        "overlap": 0.011
+      },
+      {
+        "maps": [
+          "map_hub4_int_panteer_lower",
+          "map_hub4_int_panteer_upper"
+        ],
+        "overlap": 0.08
+      }
+    ]
+  },
+  {
+    "zone": "balmorraimp",
+    "world": 1,
+    "outdoor": 7,
+    "interior": 53,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_gorinth_plateau_no_minimap.mpn",
+      "to_sobrik_no_minimap.mpn",
+      "to_markaran_plains_no_minimap.mpn",
+      "to_gorinth_plateau_no_minimap.mpn",
+      "to_sundari_flatlands_no_minimap.mpn",
+      "to_gorinth_plateau_no_minimap.mpn",
+      "to_gorinth_plateau_no_minimap.mpn",
+      "to_sundari_flatlands_no_minimap.mpn",
+      "to_corrupted_field.mpn",
+      "to_sundari_flatlands.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_spaceport_docking_bay_59",
+        "from": "map_spaceport_docking_bay_59",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0039
+      },
+      {
+        "map": "map_spaceport_hangar_03_level_2",
+        "from": "map_spaceport_hangar_03_level_2",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.004
+      },
+      {
+        "map": "map_spaceport_imperial_agent_hangar",
+        "from": "map_spaceport_imperial_agent_hangar",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0204
+      },
+      {
+        "map": "map_spaceport_sith_warrior_hangar",
+        "from": "map_spaceport_sith_warrior_hangar",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0227
+      }
+    ],
+    "removed_merged_links": [
+      "wnkdest_spaceport_spy_hangar.mpn",
+      "wnkdest_spaceport_spy.mpn",
+      "wnkdest_spaceport_warrior.mpn",
+      "wnkdest_spaceport_warrior_hangar.mpn",
+      "wnkdest_warrior_bay61_spaceport.mpn",
+      "wnkdest_bounty_bay59_spaceport.mpn",
+      "wnkdest_bounty_bay59_hangar.mpn",
+      "wnkdest_warrior_bay61_hangar.mpn"
+    ],
+    "repaired_return_links": [
+      "to_cave_52_level_1.mpn"
+    ],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_int_admin_center_fl01",
+          "map_int_vault305"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_arms_factory",
+          "map_int_vault305"
+        ],
+        "overlap": 0.059
+      },
+      {
+        "maps": [
+          "map_int_arms_factory_fl02",
+          "map_int_vault305"
+        ],
+        "overlap": 0.065
+      },
+      {
+        "maps": [
+          "map_int_cave52_fl02",
+          "map_int_outpost_victory"
+        ],
+        "overlap": 0.039
+      },
+      {
+        "maps": [
+          "map_int_fillarik_arms_and_demolitions_level_1",
+          "map_int_sobrik_store"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_iccc_command_post",
+          "map_sobrik_imperial_intel_bounty"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_iccc_command_post",
+          "map_sobrik_malavai_quinn_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_okara_droid_factory_fl02",
+          "map_int_okara_droid_factory_fl03"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_okara_droid_factory_fl03",
+          "map_int_okara_droid_factory_fl04"
+        ],
+        "overlap": 0.061
+      },
+      {
+        "maps": [
+          "map_int_sobrik_store",
+          "map_spaceport_bounty_hunter_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_sobrik_store",
+          "map_spaceport_imperial_agent_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_sobrik_imperial_intel_bounty",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.083
+      },
+      {
+        "maps": [
+          "map_sobrik_malavai_quinn_warrior",
+          "map_spaceport_docking_bay_59"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_bounty_hunter_hangar",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.235
+      },
+      {
+        "maps": [
+          "map_spaceport_bounty_hunter_hangar",
+          "map_spaceport_main_level_2"
+        ],
+        "overlap": 0.066
+      },
+      {
+        "maps": [
+          "map_spaceport_bounty_hunter_hangar",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_docking_bay_59",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.045
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar_03_level_2",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.046
+      },
+      {
+        "maps": [
+          "map_spaceport_imperial_agent_hangar",
+          "map_spaceport_main_level_2"
+        ],
+        "overlap": 0.061
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_1",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.232
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_2",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.062
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_2",
+          "map_spaceport_sith_warrior_hangar"
+        ],
+        "overlap": 0.06
+      }
+    ]
+  },
+  {
+    "zone": "balmorrarep",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 53,
+    "unpaired_links": [
+      "to_balmorran_arms_factory_level_1.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_markaran_heroic.mpn",
+      "to_markaran_plains_hidden.mpn",
+      "to_markaran_plains_hidden_submap_taxi.mpn",
+      "to_sundari_flatlands_submap_taxi_lower.mpn",
+      "to_sundari_flatlands_hidden.mpn",
+      "to_sundari_flatlands_hidden.mpn",
+      "to_sundari_flatlands_submap_taxi_upper.mpn",
+      "to_markaran_plains_hidden_submap_taxi_lower.mpn",
+      "to_markaran_plains_hidden.mpn",
+      "to_gorinth_plateau_submap_taxi.mpn",
+      "to_gorinth_plateau_hidden.mpn",
+      "to_markaran_plains_no_minimap.mpn",
+      "to_markaran_plains_no_minimap.mpn",
+      "to_sobrik_no_minimaps.mpn",
+      "to_gorinth_plateau_no_minimaps.mpn",
+      "to_sundari_flatlands_no_minimaps.mpn",
+      "to_gorinth_plateau_no_minimaps.mpn",
+      "to_sundari_flatlands_no_minimaps.mpn",
+      "to_gorinth_plateau_no_minimaps.mpn",
+      "to_gorinth_plateau_no_minimaps.mpn",
+      "to_gorinth_plateau_no_minimaps.mpn",
+      "to_markaran_plains_no_minimap.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_republic_airlock_consular",
+        "from": "map_garage_republic_airlock_consular",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_knight",
+        "from": "map_garage_republic_airlock_knight",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_smuggler",
+        "from": "map_garage_republic_airlock_smuggler",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_trooper",
+        "from": "map_garage_republic_airlock_trooper",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_spaceport_hangar59",
+        "from": "map_spaceport_hangar59",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.005
+      },
+      {
+        "map": "map_int_imperial_hq_trooper",
+        "from": "map_int_imperial_hq_trooper",
+        "into": "map_int_imperial_hq_fl01",
+        "overlap": 0.0086
+      },
+      {
+        "map": "map_spaceport_hangar_03_level_2",
+        "from": "map_spaceport_hangar_03_level_2",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0089
+      },
+      {
+        "map": "map_int_queens_nest_datacron",
+        "from": "map_int_queens_nest_datacron",
+        "into": "map_int_queens_nest",
+        "overlap": 0.0263
+      },
+      {
+        "map": "map_int_imperial_hq_smuggler",
+        "from": "map_int_imperial_hq_smuggler",
+        "into": "map_int_imperial_hq_fl01",
+        "overlap": 0.0329
+      },
+      {
+        "map": "map_int_arms_factory_trooper",
+        "from": "map_int_arms_factory_trooper",
+        "into": "map_int_arms_factory",
+        "overlap": 0.0357
+      }
+    ],
+    "removed_merged_links": [
+      "to_baf_trooper.mpn",
+      "to_balmorran_arms_factory_level_1.mpn",
+      "to_imperial_headquarters_level_1.mpn",
+      "to_imperial_headquarters_trooper.mpn",
+      "to_imperial_headquarters_smuggler.mpn",
+      "to_imperial_headquarters_level_1.mpn",
+      "to_kagareth_queens_nest.mpn",
+      "to_kagareth_queens_nest.mpn",
+      "wnkdest_spaceport_hangar_61.mpn",
+      "wnkdest_spaceport_hangar_61_spaceport.mpn",
+      "wnkdest_spaceport_hangar_59.mpn",
+      "wnkdest_spaceport_hangar_59_spaceport.mpn",
+      "wnkdest_republic_garage_trooper_lobby.mpn",
+      "wnkdest_republic_garage_trooper.mpn",
+      "wnkdest_republic_garage_consular.mpn",
+      "wnkdest_republic_garage_consular_lobby.mpn",
+      "wnkdest_republic_garage_knight_lobby.mpn",
+      "wnkdest_republic_garage_knight.mpn",
+      "wnkdest_republic_garage_smuggler_lobby.mpn",
+      "wnkdest_republic_garage_smuggler.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_airlock_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_airlock_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_arms_factory_barrager",
+          "map_int_arms_factory_trooper_lower"
+        ],
+        "overlap": 0.039
+      },
+      {
+        "maps": [
+          "map_int_cantina_fl01",
+          "map_int_imperial_hq_fl01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_cave52_fl02",
+          "map_int_sobrikarill_records_vault"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_command_office",
+          "map_int_sobrikarill_records_vault"
+        ],
+        "overlap": 0.01
+      },
+      {
+        "maps": [
+          "map_int_imperial_hq_fl01",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_imperial_hq_fl02",
+          "map_int_satellite_control_tower_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_imperial_hq_fl02",
+          "map_int_satellite_control_tower_level_2"
+        ],
+        "overlap": 0.015
+      },
+      {
+        "maps": [
+          "map_int_imperial_hq_fl02",
+          "map_spaceport_main_level_2"
+        ],
+        "overlap": 0.139
+      },
+      {
+        "maps": [
+          "map_int_okara_droid_factory_fl02",
+          "map_int_okara_droid_factory_fl03"
+        ],
+        "overlap": 0.021
+      },
+      {
+        "maps": [
+          "map_int_okara_droid_factory_fl03",
+          "map_int_okara_droid_factory_fl04"
+        ],
+        "overlap": 0.055
+      },
+      {
+        "maps": [
+          "map_int_outpost_victory",
+          "map_int_sobrikarill_records_vault"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar59",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.05
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar_03_level_2",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.072
+      }
+    ]
+  },
+  {
+    "zone": "belsavis",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 150,
+    "unpaired_links": [
+      "to_hub3_red2_cave_01.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_hub3_ghost_in_the_walls.mpn",
+      "to_hub2.mpn",
+      "to_hub3.mpn",
+      "to_hub4_hidden.mpn",
+      "to_hub4_submap_imperial_west_hidden.mpn",
+      "to_hub4_hidden.mpn",
+      "to_hub4_submap_imperial_east_hidden.mpn",
+      "to_hub4_hidden.mpn",
+      "to_hub4_submap_republic_west_hidden.mpn",
+      "to_hub4_hidden.mpn",
+      "to_hub4_submap_republic_east_hidden.mpn",
+      "to_hub2_rep.mpn",
+      "to_hub1_rep.mpn",
+      "to_hub2_imp.mpn",
+      "to_hub1_imp.mpn",
+      "to_hub2_rep.mpn",
+      "to_hub3_rep.mpn",
+      "to_hub2_imp.mpn",
+      "to_hub3_imp.mpn",
+      "to_hub3_transition_imp.mpn",
+      "to_hub4_submap_imperial_west_imp.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_imperial_airlock_agent",
+        "from": "map_garage_imperial_airlock_agent",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_bounty",
+        "from": "map_garage_imperial_airlock_bounty",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_inquisitor",
+        "from": "map_garage_imperial_airlock_inquisitor",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_warrior",
+        "from": "map_garage_imperial_airlock_warrior",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_consular",
+        "from": "map_garage_republic_airlock_consular",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_knight",
+        "from": "map_garage_republic_airlock_knight",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_trooper",
+        "from": "map_garage_republic_airlock_trooper",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_hub2_red1_int_vault_01_lower",
+        "from": "map_hub2_red1_int_vault_01_lower",
+        "into": "map_hub2_red1_int_vault_01",
+        "overlap": 0.0096
+      },
+      {
+        "map": "map_hub2_int_strangescience",
+        "from": "map_hub2_int_strangescience",
+        "into": "map_hub2_int_strangescience_access",
+        "overlap": 0.0147
+      },
+      {
+        "map": "map_hub4_int_rak_poi25_01_lower",
+        "from": "map_hub4_int_rak_poi25_01_lower",
+        "into": "map_hub4_int_rak_poi25_01",
+        "overlap": 0.0172
+      },
+      {
+        "map": "map_hub2_int_rak_gendai_consular",
+        "from": "map_hub2_int_rak_gendai_consular",
+        "into": "map_hub2_int_rak_gendai_consular_access",
+        "overlap": 0.0184
+      },
+      {
+        "map": "map_basilisk_buddy_bel",
+        "from": "map_basilisk_buddy_bel",
+        "into": "map_basilisk_buddy_elevator",
+        "overlap": 0.0236
+      },
+      {
+        "map": "map_hub4_int_rak_power_core",
+        "from": "map_hub4_int_rak_power_core",
+        "into": "map_hub4_int_rak_power_core_access",
+        "overlap": 0.0269
+      },
+      {
+        "map": "map_hub3_int_mass_assassin_lower",
+        "from": "map_hub3_int_mass_assassin_lower",
+        "into": "map_hub3_int_mass_assassin",
+        "overlap": 0.0302
+      },
+      {
+        "map": "map_hub2_int_scorpiosanctions",
+        "from": "map_hub2_int_scorpiosanctions",
+        "into": "map_hub2_int_scorpiosanctions_access",
+        "overlap": 0.0315
+      },
+      {
+        "map": "map_shield_bunker",
+        "from": "map_shield_bunker",
+        "into": "map_hub4_shield_bunker_interior",
+        "overlap": 0.0486
+      }
+    ],
+    "removed_merged_links": [
+      "to_hub4_rakota_power_core.mpn",
+      "to_hub4_rakota_power_core_access.mpn",
+      "to_hub4_rakota_poi25.mpn",
+      "to_hub4_rakota_poi25_lower.mpn",
+      "to_hub2_red1_vault_1_lower.mpn",
+      "to_hub2_red1_vault_1.mpn",
+      "wnkdest_spy_hub2_special_projects_access.mpn",
+      "wnkdest_spy_hub2_special_projects.mpn",
+      "wnkdest_inquisitor_hub2_strange_science_access.mpn",
+      "wnkdest_inquisitor_hub2_strange_science.mpn",
+      "wnkdest_republic_garage_trooper_lobby.mpn",
+      "wnkdest_republic_garage_trooper.mpn",
+      "wnkdest_republic_garage_knight_lobby.mpn",
+      "wnkdest_republic_garage_knight.mpn",
+      "wnkdest_republic_garage_consular_lobby.mpn",
+      "wnkdest_republic_garage_consular.mpn",
+      "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+      "wnkdest_imperial_garage_inquisitor.mpn",
+      "wnkdest_imperial_garage_warrior_lobby.mpn",
+      "wnkdest_imperial_garage_warrior.mpn",
+      "wnkdest_imperial_garage_agent_lobby.mpn",
+      "wnkdest_imperial_garage_agent.mpn",
+      "wnkdest_imperial_garage_bounty_lobby.mpn",
+      "wnkdest_imperial_garage_bounty.mpn",
+      "wnkdest_consular_vault_s54_access.mpn",
+      "wnkdest_consular_vault_s54.mpn",
+      "wnkdest_warrior_maximum_security_pod_jp9_access.mpn",
+      "wnkdest_warrior_maximum_security_pod_jp9.mpn",
+      "wnkdest_shield_bunker_lower.mpn",
+      "wnkdest_shield_bunker_upper.mpn",
+      "to_hk24_cell.mpn",
+      "to_high_security.mpn"
+    ],
+    "repaired_return_links": [
+      "subject_13.mpn"
+    ],
+    "added_return_links": [
+      {
+        "name": "return_to_hub2_smuggler_aid.mpn",
+        "view": "map_garage_republic_airlock_smuggler",
+        "target_view": "outdoor"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_garage_imperial_airlock_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_bounty",
+          "map_garage_imperial_airlock_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_warrior",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_airlock_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_hub1_int_hostile_population"
+        ],
+        "overlap": 0.041
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_airlock_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_lobby",
+          "map_hub1_int_most_wanted"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_generators_knight",
+          "map_hub2_int_rattataki_hideout"
+        ],
+        "overlap": 0.094
+      },
+      {
+        "maps": [
+          "map_hub1_int_hostile_population",
+          "map_hub1_int_most_wanted"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_hostile_population",
+          "map_hub2_int_rattataki_hideout"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_most_wanted",
+          "map_hub2_int_death_spiral"
+        ],
+        "overlap": 0.091
+      },
+      {
+        "maps": [
+          "map_hub1_int_most_wanted",
+          "map_hub2_int_war_games"
+        ],
+        "overlap": 0.034
+      },
+      {
+        "maps": [
+          "map_hub1_int_nyranos_hideout",
+          "map_hub2_int_rattataki_hideout"
+        ],
+        "overlap": 0.036
+      },
+      {
+        "maps": [
+          "map_hub1_int_overrun_pod",
+          "map_hub1_int_rak_open_vault1_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_overrun_pod_04",
+          "map_hub1_int_overrun_pod_3"
+        ],
+        "overlap": 0.149
+      },
+      {
+        "maps": [
+          "map_hub1_int_overrun_pod_2",
+          "map_hub1_int_rak_open_vault1_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_rak_open_vault2",
+          "map_hub1_int_rep_armory"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_rep_base_world",
+          "map_hub1_rep_base_world_lower_balcony"
+        ],
+        "overlap": 0.094
+      },
+      {
+        "maps": [
+          "map_hub2_central_power",
+          "map_hub2_int_records_room"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_central_power_lower",
+          "map_hub2_int_records_room"
+        ],
+        "overlap": 0.059
+      },
+      {
+        "maps": [
+          "map_hub2_int_death_spiral",
+          "map_hub2_int_war_games_lv2"
+        ],
+        "overlap": 0.091
+      },
+      {
+        "maps": [
+          "map_hub2_int_overrun_rep_base",
+          "map_hub2_int_rak_sealed_vault_01"
+        ],
+        "overlap": 0.041
+      },
+      {
+        "maps": [
+          "map_hub2_int_overrun_rep_base_access",
+          "map_hub2_int_rak_sealed_vault_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_int_rak_blown_prison",
+          "map_hub4_int_rak_poi26_tomb"
+        ],
+        "overlap": 0.003
+      },
+      {
+        "maps": [
+          "map_hub2_int_rak_blowvault_01",
+          "map_hub3_int_aggravated_assault"
+        ],
+        "overlap": 0.125
+      },
+      {
+        "maps": [
+          "map_hub2_int_rak_blowvault_01",
+          "map_hub3_mnemonia_lv1"
+        ],
+        "overlap": 0.015
+      },
+      {
+        "maps": [
+          "map_hub3_int_aggravated_assault",
+          "map_hub3_int_legerdemain"
+        ],
+        "overlap": 0.066
+      },
+      {
+        "maps": [
+          "map_hub3_int_aggravated_assault",
+          "map_hub3_int_takingontheasylum"
+        ],
+        "overlap": 0.089
+      },
+      {
+        "maps": [
+          "map_hub3_int_mass_assassin",
+          "map_hub3_slicing_the_net_lv1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_int_mass_assassin_lower",
+          "map_hub3_int_solitary_confinement"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_int_maxsec_cellblock3",
+          "map_hub3_rak_maxsec_cave_03_imp_teleporter"
+        ],
+        "overlap": 0.02
+      },
+      {
+        "maps": [
+          "map_hub3_int_maxsec_cellblock4",
+          "map_hub3_int_rak_eshkha_depot"
+        ],
+        "overlap": 0.055
+      },
+      {
+        "maps": [
+          "map_hub3_int_maxsec_cellblock4",
+          "map_hub3_int_rak_eshkha_depot_lv2"
+        ],
+        "overlap": 0.025
+      },
+      {
+        "maps": [
+          "map_hub3_int_maxsec_cellblock4",
+          "map_hub3_rak_maxsec_cave_02_teleporter"
+        ],
+        "overlap": 0.107
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_depot",
+          "map_hub3_int_rak_prison_05"
+        ],
+        "overlap": 0.125
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_depot",
+          "map_hub3_int_rak_prison_05b"
+        ],
+        "overlap": 0.009
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_depot_lv2",
+          "map_hub3_int_rak_prison_05"
+        ],
+        "overlap": 0.044
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_leaderhall",
+          "map_hub3_int_rak_eshkha_vault_01"
+        ],
+        "overlap": 0.143
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_leaderhall",
+          "map_hub3_int_rak_prison_05b"
+        ],
+        "overlap": 0.097
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_vault_01",
+          "map_hub3_int_rak_maxsec_junction"
+        ],
+        "overlap": 0.106
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_eshkha_vault_01",
+          "map_hub3_int_rak_prison_01"
+        ],
+        "overlap": 0.095
+      },
+      {
+        "maps": [
+          "map_hub3_int_rak_maxsec_cave_01a",
+          "map_hub4_int_rak_dread_master"
+        ],
+        "overlap": 0.081
+      },
+      {
+        "maps": [
+          "map_hub3_int_solitary_confinement",
+          "map_hub3_taking_on_the_asylum2_lv1"
+        ],
+        "overlap": 0.084
+      },
+      {
+        "maps": [
+          "map_hub4_high_tech_security_center",
+          "map_hub4_int_rak_mother_machine"
+        ],
+        "overlap": 0.137
+      },
+      {
+        "maps": [
+          "map_hub4_int_dreadguard_hideout",
+          "map_hub4_int_rak_fortress"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_hub4_int_dreadguard_hideout",
+          "map_hub4_int_rak_power_core"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_int_escape_ship_vault",
+          "map_hub4_int_rak_power_core_access"
+        ],
+        "overlap": 0.117
+      },
+      {
+        "maps": [
+          "map_hub4_int_escape_ship_vault",
+          "map_hub4_int_rak_razer_vault"
+        ],
+        "overlap": 0.029
+      },
+      {
+        "maps": [
+          "map_hub4_int_overrun_machine_vault",
+          "map_hub4_int_rak_breeder"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_int_overrun_machine_vault",
+          "map_shield_bunker"
+        ],
+        "overlap": 0.036
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_fortress",
+          "map_hub4_int_rak_poi25_01_lower"
+        ],
+        "overlap": 0.148
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_fortress",
+          "map_hub4_int_vault_tyrant"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_megasecurity",
+          "map_hub4_int_rak_mother_machine"
+        ],
+        "overlap": 0.012
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_megasecurity",
+          "map_hub4_int_rak_poi16_stasis"
+        ],
+        "overlap": 0.068
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_poi16_stasis",
+          "map_hub4_int_rak_power_core"
+        ],
+        "overlap": 0.061
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_poi16_stasis",
+          "map_hub4_int_vault_tyrant"
+        ],
+        "overlap": 0.104
+      },
+      {
+        "maps": [
+          "map_hub4_int_rak_poi26_tomb",
+          "map_hub4_int_rak_power_core"
+        ],
+        "overlap": 0.017
+      }
+    ]
+  },
+  {
+    "zone": "corellia",
+    "world": 1,
+    "outdoor": 18,
+    "interior": 164,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_hub1_imperial.mpn",
+      "to_hub1_imperial_czerka_island.mpn",
+      "to_hub1_imperial.mpn",
+      "to_hub1_imperial_czerka_island.mpn",
+      "to_hub1_republic.mpn",
+      "to_hub4_citadel_rakton_automated_approach.mpn",
+      "to_hub4_citadel_rakton_infantry_approach.mpn",
+      "to_hub4_port_pevaria.mpn",
+      "to_hub4.mpn",
+      "to_hub4_gardens_council_courtyard.mpn",
+      "to_hub4.mpn",
+      "to_hub1_republic_submap_east_hidden.mpn",
+      "to_hub1_republic_hidden.mpn",
+      "to_hub1_republic_submap_east_hidden.mpn",
+      "to_hub1_republic_hidden.mpn",
+      "to_hub1_imperial_submap_taxi_incorp_islands_west.mpn",
+      "to_hub1_imperial_hidden.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_hub4_darth_barass_lair_chamber",
+        "from": "map_hub4_darth_barass_lair_chamber",
+        "into": "map_hub4_gardens_council_chamber",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_hub1_republic_cantina_knight",
+        "from": "map_hub1_republic_cantina_knight",
+        "into": "map_hub1_republic_rusty_freighter_cantina",
+        "overlap": 0.0007
+      },
+      {
+        "map": "map_hub3_bakvalen_hall",
+        "from": "map_hub3_bakvalen_hall",
+        "into": "map_hub3_bakvalen_hall_courtyard",
+        "overlap": 0.0009
+      },
+      {
+        "map": "map_hub1_imperial_spaceport_agent",
+        "from": "map_hub1_imperial_spaceport_agent",
+        "into": "map_hub1_imperial_spaceport",
+        "overlap": 0.0038
+      },
+      {
+        "map": "map_hub1_republic_spaceport_trooper",
+        "from": "map_hub1_republic_spaceport_trooper",
+        "into": "map_hub1_republic_spaceport",
+        "overlap": 0.0039
+      },
+      {
+        "map": "map_hub1_imperial_spaceport_warrior",
+        "from": "map_hub1_imperial_spaceport_warrior",
+        "into": "map_hub1_imperial_spaceport",
+        "overlap": 0.0042
+      },
+      {
+        "map": "map_hub1_republic_spaceport_knight",
+        "from": "map_hub1_republic_spaceport_knight",
+        "into": "map_hub1_republic_spaceport",
+        "overlap": 0.0044
+      },
+      {
+        "map": "map_hub2_selonian_dens",
+        "from": "map_hub2_selonian_dens",
+        "into": "map_hub2_selonian_tunnel_network",
+        "overlap": 0.0065
+      },
+      {
+        "map": "map_hub1_imperial_spaceport_world",
+        "from": "map_hub1_imperial_spaceport_world",
+        "into": "map_hub1_imperial_spaceport",
+        "overlap": 0.0169
+      },
+      {
+        "map": "map_hub1_republic_spaceport_world",
+        "from": "map_hub1_republic_spaceport_world",
+        "into": "map_hub1_republic_spaceport",
+        "overlap": 0.0441
+      },
+      {
+        "map": "map_hub3_museum_alien_history",
+        "from": "map_hub3_museum_alien_history",
+        "into": "map_hub3_selonian_tunnels_smuggler",
+        "overlap": 0.0084
+      },
+      {
+        "map": "map_hub4_speakers_courtyard",
+        "from": "map_hub4_speakers_courtyard",
+        "into": "map_hub4_holdout_room",
+        "overlap": 0.0094
+      },
+      {
+        "map": "map_hub2_fuel_refinery",
+        "from": "map_hub2_fuel_refinery",
+        "into": "map_hub2_selonian_tunnel_network",
+        "overlap": 0.0122
+      },
+      {
+        "map": "map_hub1_republic_safehouses_smuggler_02",
+        "from": "map_hub1_republic_safehouses_smuggler_02",
+        "into": "map_hub1_republic_rusty_freighter_cantina",
+        "overlap": 0.0153
+      },
+      {
+        "map": "map_hub2_murthils_tunnels",
+        "from": "map_hub2_murthils_tunnels",
+        "into": "map_hub2_selonian_tunnel_network",
+        "overlap": 0.0283
+      },
+      {
+        "map": "map_hub2_corellian_resistance_rear",
+        "from": "map_hub2_corellian_resistance_rear",
+        "into": "map_hub2_corellian_resistance_front",
+        "overlap": 0.0292
+      },
+      {
+        "map": "map_hub4_press_room",
+        "from": "map_hub4_press_room",
+        "into": "map_hub4_holdout_room",
+        "overlap": 0.0009
+      }
+    ],
+    "removed_merged_links": [
+      "to_hub1_republic_cantina_knight.mpn",
+      "to_hub1_republic_safehouses_smuggler_02.mpn",
+      "to_hub2_selonian_dens.mpn",
+      "to_hub2_selonian_tunnel_network.mpn",
+      "to_hub2_corellian_resistance_rear.mpn",
+      "to_hub2_corellian_resistance_front.mpn",
+      "to_hub2_fuel_refinery.mpn",
+      "to_hub2_selonian_tunnel_network.mpn",
+      "to_hub2_murthils_tunnels.mpn",
+      "to_hub2_selonian_tunnel_network.mpn",
+      "to_hub3_bakvalen_hall.mpn",
+      "to_hub4_speakers_courtyard.mpn",
+      "to_hub4_press_room.mpn",
+      "to_hub4_speakers_courtyard.mpn",
+      "to_hub3_bakvalen_hall_courtyard.mpn",
+      "to_hub1_republic_rusty_freighter_cantina.mpn",
+      "to_hub1_republic_rusty_freighter_cantina.mpn",
+      "to_hub4_holdout_room.mpn",
+      "to_hub4_holdout_room.mpn",
+      "to_hub3_museum_alien_history.mpn",
+      "to_hub3_selonian_tunnels_smuggler.mpn",
+      "wnkdest_world_imperial_charnus_hangar.mpn",
+      "wnkdest_imperial_spaceport_agent.mpn",
+      "wnkdest_imperial_spaceport_agent_lobby.mpn",
+      "wnkdest_imperial_spaceport_warrior_lobby.mpn",
+      "wnkdest_imperial_spaceport_warrior.mpn",
+      "wnkdest_imperial_spaceport_darth_charnus_lobby.mpn",
+      "wnkdest_imperial_spaceport_darth_charnus.mpn",
+      "wnkdest_republic_spaceport_knight_lobby.mpn",
+      "wnkdest_republic_spaceport_knight.mpn",
+      "wnkdest_republic_spaceport_trooper_lobby.mpn",
+      "wnkdest_republic_spaceport_trooper.mpn",
+      "wnkdest_republic_spaceport_general_aves_lobby.mpn",
+      "wnkdest_republic_spaceport_general_aves.mpn",
+      "wnkdest_warrior_barass_entity_chamber.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_wnkdest_consular_cave.mpn",
+        "view": "map_hub1_republic_drizan_consular",
+        "target_view": "map_hub4_consular_cave"
+      },
+      {
+        "name": "return_wnkdest_world_imperial_tears_of_taris.mpn",
+        "view": "map_hub1_imperial_spaceport",
+        "target_view": "map_hub1_imperial_tears_of_taris"
+      },
+      {
+        "name": "return_wnkdest_trooper_blastfield_shipyards.mpn",
+        "view": "map_hub1_republic_residential_trooper",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_wnkdest_knight_battle_cruiser_eclipse_legislative.mpn",
+        "view": "map_hub4_dreadnaught",
+        "target_view": "map_hub4_main_govt_bldg"
+      },
+      {
+        "name": "return_wnkdest_smuggler_labor_valley.mpn",
+        "view": "map_hub2_caicos_factory_smuggler",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_wnkdest_smuggler_caicos_droid_factory.mpn",
+        "view": "map_hub2_baharen_factory",
+        "target_view": "map_hub2_caicos_factory_smuggler"
+      },
+      {
+        "name": "return_wnkdest_trooper_burning_apartment.mpn",
+        "view": "map_hub2_abandoned_factory_trooper",
+        "target_view": "map_hub1_republic_residential_trooper"
+      },
+      {
+        "name": "return_wnkdest_knight_battle_cruiser_eclipse_cruiser.mpn",
+        "view": "map_hub1_republic_star_cruiser_knight",
+        "target_view": "map_hub4_dreadnaught"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_hub1_imperial_cec_bldg",
+          "map_hub1_imperial_cec_bldg_upper"
+        ],
+        "overlap": 0.328
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_cec_island_entrance",
+          "map_hub1_imperial_spaceport_inquisitor"
+        ],
+        "overlap": 0.096
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_cec_island_entrance",
+          "map_hub1_imperial_spaceport_warrior"
+        ],
+        "overlap": 0.096
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_int_poi_11",
+          "map_hub1_imperial_spaceport_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_int_poi_11",
+          "map_hub1_imperial_spaceport_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport",
+          "map_hub1_imperial_spaceport_agent"
+        ],
+        "overlap": 0.044
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport",
+          "map_hub1_imperial_spaceport_bounty"
+        ],
+        "overlap": 0.044
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport",
+          "map_hub1_imperial_spaceport_inquisitor"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport",
+          "map_hub1_imperial_spaceport_warrior"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport_inquisitor",
+          "map_hub1_imperial_warrior_landing_a"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport_inquisitor",
+          "map_hub1_imperial_warrior_landing_a_elevator"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport_upper",
+          "map_hub1_imperial_spaceport_world"
+        ],
+        "overlap": 0.062
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport_warrior",
+          "map_hub1_imperial_warrior_landing_a"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_imperial_spaceport_warrior",
+          "map_hub1_imperial_warrior_landing_a_elevator"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_republic_base",
+          "map_hub1_republic_star_cruiser_knight"
+        ],
+        "overlap": 0.057
+      },
+      {
+        "maps": [
+          "map_hub1_republic_cantina_knight",
+          "map_hub1_republic_rusty_freighter_cantina"
+        ],
+        "overlap": 0.003
+      },
+      {
+        "maps": [
+          "map_hub1_republic_captured_smuggler",
+          "map_hub1_republic_rooftop_access"
+        ],
+        "overlap": 0.046
+      },
+      {
+        "maps": [
+          "map_hub1_republic_rendilis_corp",
+          "map_hub1_republic_rusty_freighter_cantina"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_republic_selonian_tunnels",
+          "map_hub1_republic_tunnel_knight"
+        ],
+        "overlap": 0.146
+      },
+      {
+        "maps": [
+          "map_hub1_republic_spaceport",
+          "map_hub1_republic_spaceport_consular"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub1_republic_spaceport",
+          "map_hub1_republic_spaceport_knight"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_hub1_republic_spaceport",
+          "map_hub1_republic_spaceport_smuggler"
+        ],
+        "overlap": 0.045
+      },
+      {
+        "maps": [
+          "map_hub1_republic_spaceport",
+          "map_hub1_republic_spaceport_trooper"
+        ],
+        "overlap": 0.045
+      },
+      {
+        "maps": [
+          "map_hub1_republic_spaceport_upper",
+          "map_hub1_republic_spaceport_world"
+        ],
+        "overlap": 0.049
+      },
+      {
+        "maps": [
+          "map_hub2_camp_jari_orez",
+          "map_hub2_toxic_smoke_zone_a"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_corellia_chemical",
+          "map_hub2_rebel_strongpoint_b"
+        ],
+        "overlap": 0.013
+      },
+      {
+        "maps": [
+          "map_hub2_datacron_passage",
+          "map_hub2_moff_zakars_landing_facility"
+        ],
+        "overlap": 0.077
+      },
+      {
+        "maps": [
+          "map_hub2_fuel_refinery",
+          "map_hub2_murthils_tunnels"
+        ],
+        "overlap": 0.025
+      },
+      {
+        "maps": [
+          "map_hub2_moff_zakars_landing_pad",
+          "map_hub2_moff_zakars_shuttle"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_bakvalen_hall",
+          "map_hub3_bakvalen_hall_courtyard"
+        ],
+        "overlap": 0.005
+      },
+      {
+        "maps": [
+          "map_hub3_datacron_thoroughfare",
+          "map_hub3_imperial_command"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_datacron_thoroughfare",
+          "map_hub3_imperial_garrison_lower"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_gowix_corp",
+          "map_hub3_imperial_garrison"
+        ],
+        "overlap": 0.025
+      },
+      {
+        "maps": [
+          "map_hub3_imperial_command",
+          "map_hub3_starship_museum"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_imperial_garrison",
+          "map_hub3_museum_alien_history"
+        ],
+        "overlap": 0.058
+      },
+      {
+        "maps": [
+          "map_hub3_korvalus_tower",
+          "map_hub3_korvalus_tower_landing"
+        ],
+        "overlap": 0.006
+      },
+      {
+        "maps": [
+          "map_hub3_korvalus_tower_landing",
+          "map_hub3_korvalus_tower_upper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_republic_safehouse",
+          "map_hub3_science_museum"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_hub3_starship_museum",
+          "map_hub3_starship_museum_roof"
+        ],
+        "overlap": 0.211
+      },
+      {
+        "maps": [
+          "map_hub3_zoo_imperial_outpost_ilun_office",
+          "map_hub3_zoo_imperial_outpost_shadow_office"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_citadel_bastion",
+          "map_hub4_citadel_bastion_gate"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_citadel_bastion",
+          "map_hub4_tunnel_citadel"
+        ],
+        "overlap": 0.013
+      },
+      {
+        "maps": [
+          "map_hub4_darth_barass_lair_chamber",
+          "map_hub4_darth_barass_lair_upper"
+        ],
+        "overlap": 0.082
+      },
+      {
+        "maps": [
+          "map_hub4_darth_barass_lair_chamber",
+          "map_hub4_gardens_council_chamber"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_drall_library",
+          "map_hub4_govt_plaza_inquistor_upper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_holdout_room",
+          "map_hub4_moff_pyrons_hq"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_moff_pyrons_hq",
+          "map_hub4_vowrawns_safehouse"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_press_room",
+          "map_hub4_speakers_courtyard"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_hub4_tunnel_citadel",
+          "map_hub4_vanguard_hangar_b"
+        ],
+        "overlap": 0.132
+      },
+      {
+        "maps": [
+          "map_hub4_vanguard_hangar_a",
+          "map_hub4_vanguard_hangar_b"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "coruscant",
+    "world": 1,
+    "outdoor": 33,
+    "interior": 23,
+    "unpaired_links": [
+      "wnkdest_jedi_temple_level_1.mpn",
+      "wnkdest_works_right.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_spaceport_level_1.mpn",
+      "to_spaceport_level_1.mpn",
+      "to_spaceport_level_1.mpn",
+      "to_spaceport_level_1.mpn",
+      "to_senate_tower_level_1.mpn",
+      "to_secured_holovault.mpn",
+      "to_black_sun_territory.mpn",
+      "to_black_sun_territory.mpn",
+      "to_black_sun_territory.mpn",
+      "to_dealers_den_cantina_level_1.mpn",
+      "to_galactic_market_taxi_station_level_2.mpn",
+      "to_merchants_guild_warehouse.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_back_alleys.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_ugnaught_workshop.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_merchants_guild_shop.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_cybernetics_laboratory.mpn",
+      "to_jedi_temple_level_1.mpn",
+      "to_the_high_corridor.mpn",
+      "to_jedi_archives.mpn",
+      "to_jedi_temple_level_1.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_dancers_quarters.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_justicar_computer_lab.mpn",
+      "to_justicar_science_lab_level_1.mpn",
+      "to_black_sun_headquarters.mpn",
+      "to_galactic_market_concourse.mpn",
+      "to_galactic_market_concourse.mpn",
+      "to_galactic_market_concourse.mpn",
+      "to_galactic_market_concourse.mpn",
+      "to_docking_bay_74.mpn",
+      "to_docking_bay_67.mpn",
+      "to_docking_bay_62.mpn",
+      "to_docking_bay_79.mpn",
+      "to_spaceport_level_1.mpn",
+      "to_nemodian_coalition.mpn",
+      "to_republic_barricade.mpn",
+      "to_justicar_main.mpn",
+      "to_justicar_main.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_merchants_guild_main.mpn",
+      "to_senate_taxi.mpn",
+      "to_senate_taxi.mpn",
+      "to_black_sun_clinic.mpn",
+      "to_black_sun_territory.mpn",
+      "to_justicar_main.mpn",
+      "to_justicar_heroic.mpn",
+      "to_jedi_temple_level_1.mpn",
+      "to_jedi_temple_matrix_room.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_int_spaceport_level_02_hangar_04",
+        "from": "map_int_spaceport_level_02_hangar_04",
+        "into": "map_int_spaceport_arrival_hangar",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_int_spaceport_level_02_hangar_02",
+        "from": "map_int_spaceport_level_02_hangar_02",
+        "into": "map_int_spaceport_level_02",
+        "overlap": 0.0013
+      },
+      {
+        "map": "map_int_spaceport_level_02_hangar_01",
+        "from": "map_int_spaceport_level_02_hangar_01",
+        "into": "map_int_spaceport_level_02",
+        "overlap": 0.0031
+      }
+    ],
+    "removed_merged_links": [
+      "to_spaceport_level_2.mpn",
+      "to_spaceport_level_2.mpn",
+      "to_docking_bay_84.mpn",
+      "to_docking_bay_82.mpn",
+      "wnkdest_spaceport_shuttle_hangar_right.mpn",
+      "wnkdest_spaceport_shuttle_hangar_left.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_wnkdest_spaceport_shuttle_left.mpn",
+        "view": "map_int_spaceport_arrival_hangar",
+        "target_view": "outdoor"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_blacksun_hydro",
+          "map_blacksun_jaxo_apartment"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_blacksun_hydro",
+          "map_int_blacksun_cantina_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub_jedi_temple_level_02",
+          "map_int_jedi_temple_wing_03"
+        ],
+        "overlap": 0.042
+      },
+      {
+        "maps": [
+          "map_int_justicar_heroic_upper",
+          "map_int_justicar_prison_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_senate_tower_level_02",
+          "map_senate_commerical_district"
+        ],
+        "overlap": 0.04
+      },
+      {
+        "maps": [
+          "map_int_spaceport_arrival_hangar",
+          "map_int_spaceport_level_02"
+        ],
+        "overlap": 0.206
+      },
+      {
+        "maps": [
+          "map_int_spaceport_arrival_hangar",
+          "map_int_spaceport_level_02_hangar_04"
+        ],
+        "overlap": 0.02
+      },
+      {
+        "maps": [
+          "map_int_spaceport_level_02",
+          "map_int_spaceport_level_02_hangar_02"
+        ],
+        "overlap": 0.049
+      },
+      {
+        "maps": [
+          "map_int_spaceport_level_02",
+          "map_int_spaceport_level_02_hangar_04"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_int_spaceport_level_02_hangar_01",
+          "map_int_spaceport_level_02_hangar_02"
+        ],
+        "overlap": 0.037
+      }
+    ]
+  },
+  {
+    "zone": "crash_site_outpost",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 10,
+    "unpaired_links": [
+      "wonka_speeder_to_geothermal.mpn",
+      "wonka_speeder_to_glacial.mpn",
+      "wonka_speeder_to_sporefall.mpn",
+      "wonka_maintenance_to_sporefall.mpn",
+      "wonka_maintenance_to_central.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "maplink_to_snow_cave.mpn",
+      "maplink_to_snow_biome.mpn",
+      "maplink_to_base_camp.mpn",
+      "maplink_to_snow_cave.mpn",
+      "maplink_to_waterfall_caves.mpn",
+      "maplink_to_wisteria_biome.mpn",
+      "maplink_to_base_camp_perimeter.mpn",
+      "maplink_to_base_camp_perimeter.mpn",
+      "maplink_to_base_camp.mpn",
+      "maplink_to_base_camp_perimeter.mpn",
+      "maplink_to_base_camp_perimeter.mpn",
+      "maplink_to_base_camp_perimeter.mpn",
+      "maplink_to_base_camp_perimeter.mpn",
+      "maplink_to_snow_biome.mpn",
+      "maplink_to_waterfall_caves.mpn",
+      "maplink_to_snow_biome.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "abandoned_control_center",
+        "from": "abandoned_control_center",
+        "into": "wisteria_interior",
+        "overlap": 0.0
+      },
+      {
+        "map": "ship_central_interior",
+        "from": "ship_central_interior",
+        "into": "wisteria_interior",
+        "overlap": 0.0044
+      }
+    ],
+    "removed_merged_links": [
+      "maplink_to_wisteria_interior.mpn",
+      "maplink_to_central_ship_interior.mpn",
+      "maplink_to_wisteria_interior.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "abandoned_control_center",
+          "snow_interior"
+        ],
+        "overlap": 0.037
+      },
+      {
+        "maps": [
+          "abandoned_control_center",
+          "wisteria_interior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "ship_central_interior",
+          "waterfall_caves_interior"
+        ],
+        "overlap": 0.268
+      },
+      {
+        "maps": [
+          "ship_central_interior",
+          "wisteria_interior"
+        ],
+        "overlap": 0.077
+      },
+      {
+        "maps": [
+          "staging_room",
+          "waterfall_caves_interior"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "dromund_kaas",
+    "world": 1,
+    "outdoor": 5,
+    "interior": 50,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_kaas_city_hidden.mpn",
+      "to_the_unfinished_colossus_hidden.mpn",
+      "to_the_citadel_exterior_submap_hidden.mpn",
+      "to_the_citadel_exterior_hidden.mpn",
+      "to_dromund_kaas_no_minimap.mpn",
+      "to_dromund_kaas_no_minimap.mpn",
+      "to_dark_temple_approach_no_minimap.mpn",
+      "to_kaas_city_no_minimap.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_int_colossus_reliquary",
+        "from": "map_int_colossus_reliquary",
+        "into": "map_int_colossus_tunnel",
+        "overlap": 0.0022
+      },
+      {
+        "map": "map_spaceport_hangar_03_level_2",
+        "from": "map_spaceport_hangar_03_level_2",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0041
+      },
+      {
+        "map": "map_spaceport_hangar_01_level_1",
+        "from": "map_spaceport_hangar_01_level_1",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0043
+      },
+      {
+        "map": "map_spaceport_imperial_agent_hangar",
+        "from": "map_spaceport_imperial_agent_hangar",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0209
+      },
+      {
+        "map": "map_spaceport_sith_warrior_hangar",
+        "from": "map_spaceport_sith_warrior_hangar",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0198
+      },
+      {
+        "map": "map_int_citadel_center_chamber",
+        "from": "map_int_citadel_center_chamber",
+        "into": "map_int_citadel_center_fl03",
+        "overlap": 0.0163
+      },
+      {
+        "map": "map_int_citadel_east_secure_holo",
+        "from": "map_int_citadel_east_secure_holo",
+        "into": "map_int_citadel_east_fl02",
+        "overlap": 0.0398
+      },
+      {
+        "map": "map_int_grathan_estate_level_2",
+        "from": "map_int_grathan_estate_level_2",
+        "into": "map_int_grathan_estate_level_1",
+        "overlap": 0.0416
+      }
+    ],
+    "removed_merged_links": [
+      "to_grathan_estate_level_2.mpn",
+      "to_grathan_estate_level_1.mpn",
+      "to_colossus_reliquary.mpn",
+      "to_colossus_tunnel.mpn",
+      "to_darth_thanaton_meditation.mpn",
+      "to_sith_consulate_level_3.mpn",
+      "to_imperial_command_level_2.mpn",
+      "to_imperial_command_secure_holo.mpn",
+      "wnkdest_spaceport_arrival_hangar.mpn",
+      "wnkdest_spaceport_arrival.mpn",
+      "wnkdest_spaceport_warrior.mpn",
+      "wnkdest_spaceport_warrior_hangar.mpn",
+      "wnkdest_spaceport_spy.mpn",
+      "wnkdest_spaceport_spy_hangar.mpn",
+      "wnkdest_spaceport_quest_bounty.mpn",
+      "wnkdest_spaceport_quest_bounty_hangar.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_wnkdest_spaceport_private_hangar.mpn",
+        "view": "map_spaceport_main_level_1",
+        "target_view": "map_spaceport_hangar_01_level_2"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_int_citadel_center_chamber",
+          "map_int_citadel_center_fl02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_citadel_center_fl03",
+          "map_int_citadel_east_fl01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_colossus_reliquary",
+          "map_int_colossus_tunnel"
+        ],
+        "overlap": 0.114
+      },
+      {
+        "maps": [
+          "map_int_darktemple_chamber_inquisitor",
+          "map_int_darktemple_fl02"
+        ],
+        "overlap": 0.001
+      },
+      {
+        "maps": [
+          "map_int_shroud_lieutenant_hideout",
+          "map_int_the_emperors_gate"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_bounty_hunter_hangar",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.237
+      },
+      {
+        "maps": [
+          "map_spaceport_bounty_hunter_hangar",
+          "map_spaceport_main_level_2"
+        ],
+        "overlap": 0.057
+      },
+      {
+        "maps": [
+          "map_spaceport_bounty_hunter_hangar",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar_01_level_1",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.049
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar_01_level_2",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar_03_level_2",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.046
+      },
+      {
+        "maps": [
+          "map_spaceport_imperial_agent_hangar",
+          "map_spaceport_main_level_2"
+        ],
+        "overlap": 0.056
+      },
+      {
+        "maps": [
+          "map_spaceport_imperial_agent_hangar",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_1",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.234
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_2",
+          "map_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.057
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_2",
+          "map_spaceport_sith_warrior_hangar"
+        ],
+        "overlap": 0.053
+      }
+    ]
+  },
+  {
+    "zone": "hoth",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 104,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_hub1_republic_no_minimaps.mpn",
+      "to_hub5_no_minimaps.mpn",
+      "to_hub1_imperial_no_minimaps.mpn",
+      "to_hub5_no_minimaps.mpn",
+      "to_hub1_republic_hidden_submap_taxi_aurek.mpn",
+      "to_hub1_republic_hidden.mpn",
+      "to_hub1_republic_hidden_submap_taxi_cresh.mpn",
+      "to_hub1_republic_hidden.mpn",
+      "to_hub5_hidden_submap_taxi_drifthills_republic.mpn",
+      "to_hub5_hidden.mpn",
+      "to_hub5_hidden_submap_taxi_jagged_republic.mpn",
+      "to_hub5_hidden.mpn",
+      "to_hub5_hidden.mpn",
+      "to_hub5_hidden_submap_taxi_drifthills_imperial.mpn",
+      "to_hub5_hidden.mpn",
+      "to_hub5_hidden_submap_taxi_jagged_imperial.mpn",
+      "to_hub1_imperial_hidden.mpn",
+      "to_hub1_imperial_hidden_submap_taxi_dorn.mpn",
+      "to_hub1_imperial_hidden.mpn",
+      "to_hub1_imperial_hidden_submap_taxi_forward.mpn",
+      "to_hub3_no_minimaps_rep.mpn",
+      "to_hub2_no_minimaps_rep.mpn",
+      "to_hub3_no_minimaps_rep.mpn",
+      "to_hub4_no_minimaps_rep.mpn",
+      "to_hub3_no_minimaps_imp.mpn",
+      "to_hub3_no_minimaps_imp.mpn",
+      "to_hub4_no_minimaps_imp.mpn",
+      "to_hub4_no_minimaps_imp.mpn",
+      "to_hub2_no_minimaps_imp.mpn",
+      "to_hub1_imperial_imp_only.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_hub1_green_int_rep_rm_10",
+        "from": "map_hub1_green_int_rep_rm_10",
+        "into": "map_hub1_green_int_rep_rm_10_upper",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_hub3_red2_pirate_dungeon",
+        "from": "map_hub3_red2_pirate_dungeon",
+        "into": "map_hub3_red2_poi_a4",
+        "overlap": 0.0002
+      },
+      {
+        "map": "map_hub4_green_dreadnought_agent",
+        "from": "map_hub4_green_dreadnought_agent",
+        "into": "map_hub4_green_dreadnought_aft",
+        "overlap": 0.0003
+      },
+      {
+        "map": "map_hub4_green_dreadnought_warrior",
+        "from": "map_hub4_green_dreadnought_warrior",
+        "into": "map_hub4_green_dreadnought_aft",
+        "overlap": 0.0009
+      },
+      {
+        "map": "map_hub4_green_dreadnought_inquisitor",
+        "from": "map_hub4_green_dreadnought_inquisitor",
+        "into": "map_hub4_green_dreadnought_aft",
+        "overlap": 0.0019
+      },
+      {
+        "map": "map_hub3_green_white_smelting_lower",
+        "from": "map_hub3_green_white_smelting_lower",
+        "into": "map_hub3_green_white_smelting",
+        "overlap": 0.0044
+      },
+      {
+        "map": "map_hub4_green_dreadnought_smuggler",
+        "from": "map_hub4_green_dreadnought_smuggler",
+        "into": "map_hub4_green_dreadnought_fore",
+        "overlap": 0.0044
+      },
+      {
+        "map": "map_hub4_green_dreadnought_trooper",
+        "from": "map_hub4_green_dreadnought_trooper",
+        "into": "map_hub4_green_dreadnought_fore",
+        "overlap": 0.0049
+      },
+      {
+        "map": "map_hub2_int_white_maw_geothermal_world",
+        "from": "map_hub2_int_white_maw_geothermal_world",
+        "into": "map_hub2_int_white_maw_geothermal_plant",
+        "overlap": 0.0051
+      },
+      {
+        "map": "map_hub4_green_dreadnought_consular",
+        "from": "map_hub4_green_dreadnought_consular",
+        "into": "map_hub4_green_dreadnought_fore",
+        "overlap": 0.0055
+      },
+      {
+        "map": "map_hub3_green_white_maw_pow_lower",
+        "from": "map_hub3_green_white_maw_pow_lower",
+        "into": "map_hub3_green_white_maw_pow",
+        "overlap": 0.0079
+      },
+      {
+        "map": "map_hub4_green_dreadnought_knight",
+        "from": "map_hub4_green_dreadnought_knight",
+        "into": "map_hub4_green_dreadnought_fore",
+        "overlap": 0.0204
+      },
+      {
+        "map": "map_hub3_green_int_shared_room_10",
+        "from": "map_hub3_green_int_shared_room_10",
+        "into": "map_hub3_green_int_shared_room_10_access",
+        "overlap": 0.0228
+      },
+      {
+        "map": "map_hub3_int_impoutpostcave_lower",
+        "from": "map_hub3_int_impoutpostcave_lower",
+        "into": "map_hub3_int_impoutpostcave_upper",
+        "overlap": 0.0251
+      },
+      {
+        "map": "map_hub1_green_imp_rm_10_lower",
+        "from": "map_hub1_green_imp_rm_10_lower",
+        "into": "map_hub1_green_imp_rm_10",
+        "overlap": 0.0294
+      },
+      {
+        "map": "map_hub2_int_white_maw_geothermal_consular",
+        "from": "map_hub2_int_white_maw_geothermal_consular",
+        "into": "map_hub2_int_white_maw_geothermal_plant",
+        "overlap": 0.0351
+      },
+      {
+        "map": "map_hub2_int_white_maw_geothermal_bounty",
+        "from": "map_hub2_int_white_maw_geothermal_bounty",
+        "into": "map_hub2_int_white_maw_geothermal_plant",
+        "overlap": 0.0428
+      }
+    ],
+    "removed_merged_links": [
+      "to_hub1_green_imperial_room_10_lower.mpn",
+      "to_hub1_green_imperial_room_10.mpn",
+      "to_hub3_green_white_maw_pow.mpn",
+      "to_hub3_green_white_maw_pow_lower.mpn",
+      "to_hub3_imperial_outpost_cave_lower.mpn",
+      "to_hub3_imperial_outpost_cave_upper.mpn",
+      "to_hub3_ice_spine_lab.mpn",
+      "to_hub4_green_dreadnought_aft.mpn",
+      "to_hub4_green_dreadnought_warrior.mpn",
+      "to_hub4_green_dreadnought_aft.mpn",
+      "to_hub4_green_dreadnought_agent.mpn",
+      "to_hub4_green_dreadnought_aft.mpn",
+      "to_hub4_green_dreadnought_inquisitor.mpn",
+      "to_hub4_green_dreadnought_fore.mpn",
+      "to_hub4_green_dreadnought_consular.mpn",
+      "to_hub4_green_dreadnought_fore.mpn",
+      "to_hub4_green_dreadnought_trooper.mpn",
+      "to_hub4_green_dreadnought_fore.mpn",
+      "to_hub4_green_dreadnought_smuggler.mpn",
+      "to_hub4_green_dreadnought_fore.mpn",
+      "to_hub4_green_dreadnought_knight.mpn",
+      "to_hub2_whitemaw_geothermal_plant.mpn",
+      "to_hub2_whitemaw_geothermal_bounty.mpn",
+      "to_hub2_whitemaw_geothermal_consular.mpn",
+      "to_hub2_whitemaw_geothermal_plant.mpn",
+      "to_hub2_whitemaw_geothermal_plant.mpn",
+      "to_hub2_whitemaw_geothermal_world.mpn",
+      "to_hub3_green_white_smelting.mpn",
+      "to_hub3_green_white_smelting_lower.mpn",
+      "to_hub3_green_shared_room_10_access.mpn",
+      "wnkdest_terror_brigade_compound_holdout.mpn",
+      "wnkdest_terror_brigade_compound_access.mpn",
+      "wnkdest_crescent_canyon_mine.mpn",
+      "wnkdest_crescent_canyon_mine_lower.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_garage_imperial_airlock_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_bounty",
+          "map_garage_imperial_airlock_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_inquisitor",
+          "map_hub3_green_int_shared_inner"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_warrior",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_hub3_green_int_shared_inner"
+        ],
+        "overlap": 0.1
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_airlock_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_airlock_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_lobby",
+          "map_hub2_shared_techcave6"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_green_int_rep_rm_10",
+          "map_hub1_green_int_rep_rm_10_upper"
+        ],
+        "overlap": 0.03
+      },
+      {
+        "maps": [
+          "map_hub1_green_int_rep_room_8",
+          "map_hub1_green_int_rep_upper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_green_mainhall",
+          "map_hub1_imp_cave"
+        ],
+        "overlap": 0.026
+      },
+      {
+        "maps": [
+          "map_hub1_int_rep_room_4",
+          "map_hub1_techcave_3_lower_lab"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_red_overrun_rep_pow",
+          "map_hub1_red_wampa_cave"
+        ],
+        "overlap": 0.131
+      },
+      {
+        "maps": [
+          "map_hub1_red_wampa_cave",
+          "map_hub2_red_int_ice_cave_a"
+        ],
+        "overlap": 0.057
+      },
+      {
+        "maps": [
+          "map_hub1_rep_storage_facility",
+          "map_hub2_red_int_ice_cave_a"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_hub1_techcave_3",
+          "map_hub1_techcave_3_lower_lab"
+        ],
+        "overlap": 0.011
+      },
+      {
+        "maps": [
+          "map_hub1_techcave_3_lower_lab",
+          "map_hub2_consular"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_consular",
+          "map_hub2_int_pirate_cave"
+        ],
+        "overlap": 0.083
+      },
+      {
+        "maps": [
+          "map_hub2_crashed_ship_salvage",
+          "map_hub2_int_white_maw_mining"
+        ],
+        "overlap": 0.12
+      },
+      {
+        "maps": [
+          "map_hub2_imp_inner",
+          "map_hub2_int_white_maw_geothermal_bounty"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_int_white_maw_geothermal_bounty",
+          "map_hub2_int_white_maw_geothermal_consular"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_int_white_maw_geothermal_bounty",
+          "map_hub2_int_white_maw_geothermal_world"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_int_white_maw_geothermal_plant",
+          "map_hub3_int_impoutpostcave_lower"
+        ],
+        "overlap": 0.005
+      },
+      {
+        "maps": [
+          "map_hub2_int_white_maw_geothermal_world",
+          "map_hub3_int_impoutpostcave_lower"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_int_white_maw_geothermal_world",
+          "map_hub3_int_impoutpostcave_upper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_int_white_maw_mining",
+          "map_hub3_int_impoutpostcave_upper"
+        ],
+        "overlap": 0.083
+      },
+      {
+        "maps": [
+          "map_hub2_pleasureden_caveroom",
+          "map_hub2_pleasureden_wampa_cave"
+        ],
+        "overlap": 0.175
+      },
+      {
+        "maps": [
+          "map_hub3_agent_wampa_cave",
+          "map_hub3_int_impoutpostcave_lower"
+        ],
+        "overlap": 0.101
+      },
+      {
+        "maps": [
+          "map_hub3_agent_wampa_cave",
+          "map_hub3_int_impoutpostcave_upper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_green_int_crashed_ship",
+          "map_hub3_ice_palace_crypt"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_green_int_shared_room_10",
+          "map_hub3_green_white_smelting_lower"
+        ],
+        "overlap": 0.04
+      },
+      {
+        "maps": [
+          "map_hub3_green_poi16",
+          "map_hub3_red2_pirate_dungeon"
+        ],
+        "overlap": 0.065
+      },
+      {
+        "maps": [
+          "map_hub3_green_shared_int_sis_outpost",
+          "map_hub3_int_room18"
+        ],
+        "overlap": 0.072
+      },
+      {
+        "maps": [
+          "map_hub3_green_white_smelting",
+          "map_hub3_green_white_smelting_lower"
+        ],
+        "overlap": 0.132
+      },
+      {
+        "maps": [
+          "map_hub3_int_crashed_ship",
+          "map_hub3_red2_pirate_dungeon"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_green_coldstone_canyon",
+          "map_hub4_green_coldstone_canyon_south"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_hub4_green_coldstone_canyon",
+          "map_hub4_green_shared_poi21_int"
+        ],
+        "overlap": 0.306
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_aft",
+          "map_hub4_green_dreadnought_agent"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_aft",
+          "map_hub4_green_dreadnought_bounty"
+        ],
+        "overlap": 0.154
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_aft",
+          "map_hub4_green_dreadnought_inquisitor"
+        ],
+        "overlap": 0.064
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_consular",
+          "map_hub4_green_dreadnought_fore_upper"
+        ],
+        "overlap": 0.11
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_consular",
+          "map_hub4_green_dreadnought_inquisitor"
+        ],
+        "overlap": 0.032
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_consular",
+          "map_hub4_green_dreadnought_smuggler"
+        ],
+        "overlap": 0.022
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_fore",
+          "map_hub4_green_dreadnought_knight"
+        ],
+        "overlap": 0.112
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_fore",
+          "map_hub4_green_dreadnought_smuggler"
+        ],
+        "overlap": 0.142
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_fore_upper",
+          "map_hub4_green_dreadnought_knight"
+        ],
+        "overlap": 0.129
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_fore_upper",
+          "map_hub4_green_dreadnought_smuggler"
+        ],
+        "overlap": 0.252
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_fore_upper",
+          "map_hub4_green_dreadnought_trooper"
+        ],
+        "overlap": 0.119
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_inquisitor",
+          "map_hub4_green_dreadnought_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_green_dreadnought_smuggler",
+          "map_hub4_green_dreadnought_trooper"
+        ],
+        "overlap": 0.1
+      }
+    ]
+  },
+  {
+    "zone": "hutta",
+    "world": 1,
+    "outdoor": 0,
+    "interior": 35,
+    "unpaired_links": [
+      "wnkdest_faathra_level_3.mpn",
+      "wonkavator.mpn"
+    ],
+    "removed_outdoor_transitions": [],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_int_spaceport_hangar_02",
+        "from": "map_int_spaceport_hangar_02",
+        "into": "map_int_spaceport_spaceport",
+        "overlap": 0.0041
+      },
+      {
+        "map": "map_int_spaceport_hangar_01",
+        "from": "map_int_spaceport_hangar_01",
+        "into": "map_int_spaceport_spaceport",
+        "overlap": 0.0116
+      }
+    ],
+    "removed_merged_links": [
+      "to_jiguuna_spaceport.mpn",
+      "to_spaceport_hangar_01.mpn",
+      "to_jiguuna_spaceport.mpn",
+      "to_spaceport_hangar_02.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_imp_minboosa_to_hutta.mpn",
+        "view": "map_garage_imperial_bounty",
+        "target_view": "map_int_spaceport_spaceport"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_imperial_agent",
+          "map_garage_imperial_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_bounty",
+          "map_garage_imperial_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_garage_imperial_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_act_i_spy_eagles_hideout",
+          "map_int_nomen_karrs_safehouse"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_gas_mining_facility_level_1",
+          "map_int_gas_processing_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_gas_mining_facility_level_1",
+          "map_int_gas_processing_level_2"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_gas_mining_facility_level_1",
+          "map_int_small_mining_operations_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_gas_mining_facility_level_2",
+          "map_int_gas_processing_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_gas_mining_facility_level_2",
+          "map_int_small_mining_operations_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_jigunna_house_01",
+          "map_int_jigunna_house_02"
+        ],
+        "overlap": 0.01
+      },
+      {
+        "maps": [
+          "map_int_nemros_palace_level_1",
+          "map_int_spaceport_spaceport"
+        ],
+        "overlap": 0.01
+      },
+      {
+        "maps": [
+          "map_int_sewer_tunnel",
+          "map_int_small_mining_operations_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_sewer_tunnel",
+          "map_int_small_mining_operations_level_2"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_sewer_tunnel",
+          "map_int_small_mining_operations_level_basement"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "ilum",
+    "world": 1,
+    "outdoor": 5,
+    "interior": 29,
+    "unpaired_links": [
+      "comlink_droid.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_kaleesh_crystal_mines.mpn",
+      "to_republic_base.mpn",
+      "to_cross_shelf_corridor.mpn",
+      "to_cross_shelf_corridor.mpn",
+      "to_western_shelf.mpn",
+      "to_eastern_shelf.mpn",
+      "to_eastern_shelf.mpn",
+      "to_eastern_shelf.mpn",
+      "to_eastern_shelf_hidden.mpn",
+      "to_eastern_shelf_submap_republic_base_camp_hidden.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_imperial_agent",
+        "from": "map_garage_imperial_agent",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_bounty",
+        "from": "map_garage_imperial_bounty",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_inquisitor",
+        "from": "map_garage_imperial_inquisitor",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_warrior",
+        "from": "map_garage_imperial_warrior",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_consular",
+        "from": "map_garage_republic_consular",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_knight",
+        "from": "map_garage_republic_knight",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_smuggler",
+        "from": "map_garage_republic_smuggler",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_trooper",
+        "from": "map_garage_republic_trooper",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_jedi_temple",
+        "from": "map_jedi_temple",
+        "into": "map_temple_escape_tunnel",
+        "overlap": 0.0233
+      }
+    ],
+    "removed_merged_links": [
+      "to_temple_escape_tunnel.mpn",
+      "to_jedi_temple.mpn",
+      "wnkdest_imperial_garage_agent_lobby.mpn",
+      "wnkdest_imperial_garage_agent.mpn",
+      "wnkdest_imperial_garage_warrior_lobby.mpn",
+      "wnkdest_imperial_garage_warrior.mpn",
+      "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+      "wnkdest_imperial_garage_inquisitor.mpn",
+      "wnkdest_imperial_garage_bounty_lobby.mpn",
+      "wnkdest_imperial_garage_bounty.mpn",
+      "wnkdest_republic_garage_trooper_lobby.mpn",
+      "wnkdest_republic_garage_trooper.mpn",
+      "wnkdest_republic_garage_consular_lobby.mpn",
+      "wnkdest_republic_garage_consular.mpn",
+      "wnkdest_republic_garage_knight_lobby.mpn",
+      "wnkdest_republic_garage_knight.mpn",
+      "wnkdest_republic_garage_smuggler_lobby.mpn",
+      "wnkdest_republic_garage_smuggler.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_dreadguard_hideout_level_2",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.028
+      },
+      {
+        "maps": [
+          "map_dreadguard_hideout_level_2",
+          "map_temple_escape_tunnel"
+        ],
+        "overlap": 0.132
+      },
+      {
+        "maps": [
+          "map_garage_imperial_agent",
+          "map_garage_imperial_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_bounty",
+          "map_garage_imperial_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_garage_imperial_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_jedi_temple"
+        ],
+        "overlap": 0.137
+      },
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_garage_republic_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_knight",
+          "map_garage_republic_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_smuggler",
+          "map_mining_foreman_camp"
+        ],
+        "overlap": 0.037
+      }
+    ]
+  },
+  {
+    "zone": "korriban",
+    "world": 1,
+    "outdoor": 0,
+    "interior": 27,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_imperial_agent",
+        "from": "map_garage_imperial_agent",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_bounty",
+        "from": "map_garage_imperial_bounty",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_inquisitor",
+        "from": "map_garage_imperial_inquisitor",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_warrior",
+        "from": "map_garage_imperial_warrior",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_int_tomb01_warrior",
+        "from": "map_int_tomb01_warrior",
+        "into": "map_int_tomb01_floor01",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_int_sith_academy_tomb",
+        "from": "map_int_sith_academy_tomb",
+        "into": "map_int_sith_academy_floor01",
+        "overlap": 0.0023
+      },
+      {
+        "map": "map_int_tomb04_dashade_inquisitor",
+        "from": "map_int_tomb04_dashade_inquisitor",
+        "into": "map_int_tomb04_entry",
+        "overlap": 0.0056
+      },
+      {
+        "map": "map_int_tomb01_inquisitor",
+        "from": "map_int_tomb01_inquisitor",
+        "into": "map_int_tomb01_floor01",
+        "overlap": 0.011
+      },
+      {
+        "map": "map_int_tomb04_cavern_warrior",
+        "from": "map_int_tomb04_cavern_warrior",
+        "into": "map_int_tomb04_entry",
+        "overlap": 0.0141
+      }
+    ],
+    "removed_merged_links": [
+      "to_sith_academy_tomb.mpn",
+      "to_sith_academy_floor_1.mpn",
+      "to_tomb_4_entry.mpn",
+      "to_tomb_4_cavern_warrior.mpn",
+      "to_tomb_4_dashade_inquisitor.mpn",
+      "to_tomb_4_entry.mpn",
+      "to_tomb_1_level_1.mpn",
+      "to_tomb_1_inquisitor.mpn",
+      "to_tomb_1_level_1.mpn",
+      "to_tomb_1_warrior.mpn",
+      "wnkdest_imperial_garage_spy_lobby.mpn",
+      "wnkdest_imperial_garage_spy.mpn",
+      "wnkdest_imperial_garage_bounty_lobby.mpn",
+      "wnkdest_imperial_garage_bounty.mpn",
+      "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+      "wnkdest_imperial_garage_inquisitor.mpn",
+      "wnkdest_imperial_garage_warrior_lobby.mpn",
+      "wnkdest_imperial_garage_warrior.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_imperial_agent",
+          "map_garage_imperial_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_bounty",
+          "map_garage_imperial_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_garage_imperial_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_lord_khresius_compound",
+          "map_int_tomb02_reliquary"
+        ],
+        "overlap": 0.103
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_floor01",
+          "map_int_sith_academy_tomb"
+        ],
+        "overlap": 0.062
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_floor01",
+          "map_int_tomb01_floor01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_floor01",
+          "map_int_tomb01_floor02"
+        ],
+        "overlap": 0.094
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_floor02",
+          "map_int_sith_academy_tomb"
+        ],
+        "overlap": 0.067
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_floor02",
+          "map_int_tomb01_floor02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_floor03",
+          "map_int_sith_academy_tomb"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_sith_academy_tomb",
+          "map_int_tomb01_floor01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_starting_area_page1",
+          "map_int_tomb01_floor02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_starting_area_page1",
+          "map_int_tomb04_entry"
+        ],
+        "overlap": 0.037
+      },
+      {
+        "maps": [
+          "map_int_tomb01_floor01",
+          "map_int_tomb01_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_tomb01_floor01",
+          "map_int_tomb03_ruins"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_tomb01_floor02",
+          "map_int_tomb03_ruins"
+        ],
+        "overlap": 0.099
+      },
+      {
+        "maps": [
+          "map_int_tomb01_floor02",
+          "map_int_tomb04_entry"
+        ],
+        "overlap": 0.013
+      },
+      {
+        "maps": [
+          "map_int_tomb01_inquisitor",
+          "map_int_tomb01_warrior"
+        ],
+        "overlap": 0.128
+      },
+      {
+        "maps": [
+          "map_int_tomb03_archives",
+          "map_int_tomb03_ruins"
+        ],
+        "overlap": 0.302
+      },
+      {
+        "maps": [
+          "map_int_tomb03_archives",
+          "map_int_tomb03_vault"
+        ],
+        "overlap": 0.033
+      },
+      {
+        "maps": [
+          "map_int_tomb03_entry",
+          "map_int_tomb03_vault"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_tomb03_ruins",
+          "map_int_tomb03_vault"
+        ],
+        "overlap": 0.246
+      },
+      {
+        "maps": [
+          "map_int_tomb04_bottom_floor",
+          "map_int_tomb04_cavern_warrior"
+        ],
+        "overlap": 0.262
+      }
+    ]
+  },
+  {
+    "zone": "makeb",
+    "world": 1,
+    "outdoor": 18,
+    "interior": 69,
+    "unpaired_links": [
+      "uplink_location.mpn",
+      "wnkdest_ads_imp_bs_midpoint.mpn",
+      "wnkdest_imp_space_garage_garage.mpn",
+      "to_ship_warrior.mpn",
+      "to_ship_sorcerer.mpn",
+      "to_ship_bounty_hunter.mpn",
+      "to_ship_agent.mpn",
+      "to_ship_knight.mpn",
+      "to_ship_consular.mpn",
+      "to_shp_smuggler.mpn",
+      "to_ship_trooper.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_avestas_plantation.mpn",
+      "to_the_fingers.mpn",
+      "to_the_fingers.mpn",
+      "to_aboro_mesa.mpn",
+      "to_aboro_mesa.mpn",
+      "to_brakan_mesa.mpn",
+      "to_gh7_submap.mpn"
+    ],
+    "removed_hidden_taxi_links": [
+      "to_ios_hidden.mpn"
+    ],
+    "merged_interiors": [
+      {
+        "map": "map_gravity_hook_7_loading_ring",
+        "from": "map_gravity_hook_7_loading_ring",
+        "into": "map_gravity_hook_7_docking_ring",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_tarlem_shuttle_pads_landing_pad",
+        "from": "map_tarlem_shuttle_pads_landing_pad",
+        "into": "map_tarlem_shuttle_pads",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_the_storm_carrier_engineering_deck",
+        "from": "map_the_storm_carrier_engineering_deck",
+        "into": "map_the_storm_carrier",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_hutt_embassy_landing_pad",
+        "from": "map_hutt_embassy_landing_pad",
+        "into": "map_hutt_embassy",
+        "overlap": 0.0024
+      },
+      {
+        "map": "map_tarlem_oasis_cantina_landing_pad",
+        "from": "map_tarlem_oasis_cantina_landing_pad",
+        "into": "map_tarlem_oasis_cantina",
+        "overlap": 0.0082
+      },
+      {
+        "map": "map_toborros_palace",
+        "from": "map_toborros_palace",
+        "into": "map_toborros_palace_secret_passage",
+        "overlap": 0.0158
+      },
+      {
+        "map": "map_mayoral_residence_landing_pad",
+        "from": "map_mayoral_residence_landing_pad",
+        "into": "map_mayoral_residence",
+        "overlap": 0.0189
+      }
+    ],
+    "removed_merged_links": [
+      "wnkdest_rep_toborros_palace.mpn",
+      "wnkdest_gravity_hook_7_loading_ring.mpn",
+      "wnkdest_gravity_hook_7_docking_ring.mpn",
+      "wnkdest_storm_carrier_engineering_deck.mpn",
+      "wnkdest_storm_carrier.mpn",
+      "to_mayoral_residence_landing_pad.mpn",
+      "to_hutt_embassy.mpn",
+      "to_hutt_embassy_landing_pad.mpn",
+      "to_tarlem_shuttle_pads.mpn",
+      "to_tarlem_shuttle_pads_landing_pad.mpn",
+      "to_tarlem_oasis_cantina.mpn",
+      "to_tarlem_oasis_canitina_landing_pad.mpn",
+      "to_mayoral_residence.mpn",
+      "wnkdest_rep_to_toborros_palace.mpn",
+      "wnkdest_first_toborro_secret_door_secret_passage.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_wnkdest_stronghold_one_vault_command_center.mpn",
+        "view": "map_stronghold_one_vault",
+        "target_view": "map_stronghold_one_command_center"
+      },
+      {
+        "name": "return_wnkdest_stronghold_one_volcano_mesa.mpn",
+        "view": "map_stronghold_one",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_to_crash_site_shuttle.mpn",
+        "view": "map_tarlem_shuttle_pads",
+        "target_view": "map_imp_space_garage"
+      },
+      {
+        "name": "return_to_third_eye_command_deck.mpn",
+        "view": "map_third_eye_command_deck",
+        "target_view": "map_the_third_eye"
+      },
+      {
+        "name": "return_wnkdest_first_toborro_secret_door_hutt_strongholds.mpn",
+        "view": "map_toborros_palace_secret_passage",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_wnkdest_imp_space_garage_landing_zone.mpn",
+        "view": "map_imp_space_garage",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_to_gravity_hook_7_hidden.mpn",
+        "view": "map_gravity_hook_7_docking_ring",
+        "target_view": "outdoor"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_arc_construction_site_supply_tunnel",
+          "map_giants_spear_wilds"
+        ],
+        "overlap": 0.098
+      },
+      {
+        "maps": [
+          "map_communications_bunker_72",
+          "map_gravity_hook_7_docking_ring"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_giants_spear_wilds",
+          "map_the_giants_spear"
+        ],
+        "overlap": 0.291
+      },
+      {
+        "maps": [
+          "map_gravity_hook_4_docking_ring",
+          "map_gravity_hook_4_loading_ring"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_gravity_hook_7_docking_ring",
+          "map_gravity_hook_7_loading_ring"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_gravity_hook_7_docking_ring",
+          "map_imp_space_garage"
+        ],
+        "overlap": 0.012
+      },
+      {
+        "maps": [
+          "map_hutt_embassy",
+          "map_hutt_embassy_landing_pad"
+        ],
+        "overlap": 0.026
+      },
+      {
+        "maps": [
+          "map_tarlem_shuttle_pads",
+          "map_tarlem_shuttle_pads_landing_pad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_toborros_palace",
+          "map_toborros_palace_courtyard"
+        ],
+        "overlap": 0.097
+      }
+    ]
+  },
+  {
+    "zone": "nar_shaddaa",
+    "world": 1,
+    "outdoor": 46,
+    "interior": 143,
+    "unpaired_links": [
+      "wnkdest_ambient_imperial_hub5_rep_research.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_promenade_lower.mpn",
+      "to_promenade_office_rep.mpn",
+      "to_promenade_lower.mpn",
+      "to_promenade_lower.mpn",
+      "to_promenade_lower.mpn",
+      "to_hutt_data_center.mpn",
+      "to_terror_cells_communications.mpn",
+      "to_promenade_upper.mpn",
+      "to_promenade_upper.mpn",
+      "to_promenade_upper.mpn",
+      "to_eidolon_armaments.mpn",
+      "to_agrilat_district.mpn",
+      "to_agrilat_district.mpn",
+      "to_ugnaught_clan_warehouse.mpn",
+      "to_umbarra_plaza.mpn",
+      "to_duros_plaza.mpn",
+      "to_network_access.mpn",
+      "to_network_access.mpn",
+      "to_holowan_showroom.mpn",
+      "to_network_security_district.mpn",
+      "to_network_security_district.mpn",
+      "to_pleasure_barge_docks_shadow.mpn",
+      "to_lazhaes_lab.mpn",
+      "to_nikto_pleasure_barge.mpn",
+      "to_chemflex_labs.mpn",
+      "to_republic_research_division.mpn",
+      "to_high_security_lockdown.mpn",
+      "to_network_security_district.mpn",
+      "to_krayt_den.mpn",
+      "to_agrilat_district.mpn",
+      "to_setsyn_commodities.mpn",
+      "to_duros_sector.mpn",
+      "to_duros_sector.mpn",
+      "to_rebel_slave_stronghold.mpn",
+      "to_republic_industrial_sector.mpn",
+      "to_republic_industrial_sector.mpn",
+      "to_network_access.mpn",
+      "to_sawtooth_salvage.mpn",
+      "to_nikto_sector.mpn",
+      "to_nikto_sector.mpn",
+      "to_power_guard_cybernetics.mpn",
+      "to_red_light_sector.mpn",
+      "to_shadow_town.mpn",
+      "to_republic_industrial_sector.mpn",
+      "to_republic_research_division.mpn",
+      "to_high_security_lockdown.mpn",
+      "to_high_security_lockdown.mpn",
+      "to_network_security_district.mpn",
+      "to_eidolons_safehouse.mpn",
+      "to_shadow_town.mpn",
+      "to_prison_databank_heroic.mpn",
+      "to_high_security_lockdown.mpn",
+      "to_vervegan_corp.mpn",
+      "to_nebula_communications.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_hub5_shared_01_jedi_training_camp",
+        "from": "map_hub5_shared_01_jedi_training_camp",
+        "into": "map_hub3_shared_red_level_02_a",
+        "overlap": 0.0003
+      },
+      {
+        "map": "map_hub1_promenade_sis_safehouse",
+        "from": "map_hub1_promenade_sis_safehouse",
+        "into": "map_hub1_promenade_sis_hall",
+        "overlap": 0.0003
+      },
+      {
+        "map": "map_hub2_rep_green_alleys_a5",
+        "from": "map_hub2_rep_green_alleys_a5",
+        "into": "map_hub2_rep_red_light_club_ufora",
+        "overlap": 0.0009
+      },
+      {
+        "map": "map_hub3_shared_red_imp_torture",
+        "from": "map_hub3_shared_red_imp_torture",
+        "into": "map_hub3_shared_red_level_01",
+        "overlap": 0.0012
+      },
+      {
+        "map": "map_hub3_imp_green_revans_secret_facility",
+        "from": "map_hub3_imp_green_revans_secret_facility",
+        "into": "map_hub3_imp_green_revans_secret_facility_public",
+        "overlap": 0.005
+      },
+      {
+        "map": "map_hub3_rep_green_extermination",
+        "from": "map_hub3_rep_green_extermination",
+        "into": "map_hub3_rep_green_warehouse",
+        "overlap": 0.0234
+      },
+      {
+        "map": "map_hub1_rep_green_hutt_vault_small_heroic",
+        "from": "map_hub1_rep_green_hutt_vault_small_heroic",
+        "into": "map_hub1_rep_green_hutt_vault_heroic",
+        "overlap": 0.0249
+      },
+      {
+        "map": "map_hub5_shared_01_interrogation",
+        "from": "map_hub5_shared_01_interrogation",
+        "into": "map_hub3_shared_red_level_01",
+        "overlap": 0.0162
+      }
+    ],
+    "removed_merged_links": [
+      "to_labor_district.mpn",
+      "to_pharmalux_waste.mpn",
+      "to_imperial_reeducation_center.mpn",
+      "to_club_ufora.mpn",
+      "to_imperial_gadget_warehouse.mpn",
+      "to_imperial_reeducation_center.mpn",
+      "to_lower_office_atrium.mpn",
+      "to_jedi_training_camp.mpn",
+      "to_imperial_gadget_warehouse.mpn",
+      "to_imperial_interrogation_chamber.mpn",
+      "to_imperial_reeducation_center.mpn",
+      "to_revans_secret_facility.mpn",
+      "to_revans_secret_facility_public.mpn",
+      "to_hutt_vault_small_heroic.mpn",
+      "to_hutt_vault_heroic.mpn",
+      "wnkdest_knight_sis_safehouse_level_2.mpn",
+      "wnkdest_knight_sis_safehouse.mpn",
+      "to_club_ufora_main.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_to_kintan_swoop_block.mpn",
+        "view": "map_hub1_rep_green_mountains_hideout_lower",
+        "target_view": "map_hub1_rep_green_damaged_casino"
+      },
+      {
+        "name": "return_wnkdest_ambient_imperial_hub5_network_sec.mpn",
+        "view": "map_hub4_imp_green_combat_datacron",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_wnkdest_datacron_residential_catwalks_rebel_refugee.mpn",
+        "view": "map_hub2_imp_duros_refugee_heroic",
+        "target_view": "map_hub2_imp_duros_refugee_catwalks"
+      },
+      {
+        "name": "return_wnkdest_datacron_residential_catwalks_duros_slums.mpn",
+        "view": "map_hub2_imp_duros_slums",
+        "target_view": "map_hub2_imp_duros_catwalks"
+      },
+      {
+        "name": "return_wnkdest_datacron_strip_catwalk_gauntlet.mpn",
+        "view": "map_hub2_rep_green_gauntlet_gang_heroic",
+        "target_view": "map_hub2_rep_green_gauntlet_gang_catwalks"
+      },
+      {
+        "name": "return_wnkdest_macrobinoculars_shroud_hideout_level_3.mpn",
+        "view": "map_hub4_shared_red_shroud_hideout_level_3",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_to_imperial_landingpad.mpn",
+        "view": "map_spaceport_imp_landingpad",
+        "target_view": "map_int_spaceport_imp_01"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_event_1x3_abandoned_taxi_pad",
+          "map_hub4_shared_red_shroud_hideout_level_3"
+        ],
+        "overlap": 0.042
+      },
+      {
+        "maps": [
+          "map_hub1_int_imp_exchange_base_01",
+          "map_hub4_shared_red_imp_implant_lab"
+        ],
+        "overlap": 0.016
+      },
+      {
+        "maps": [
+          "map_hub1_int_imp_exchange_base_01",
+          "map_hub4_shared_red_rep_broadcast_tower"
+        ],
+        "overlap": 0.108
+      },
+      {
+        "maps": [
+          "map_hub1_int_imp_exchange_base_03",
+          "map_hub4_shared_red_imp_implant_lab"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_int_imp_exchange_base_03",
+          "map_hub4_shared_red_rep_broadcast_tower"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_promenade_cantina_backroom",
+          "map_hub1_promenade_office_droid_hall"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_promenade_cantina_backroom",
+          "map_hub1_promenade_upper_inquistor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_promenade_huttsgiving_cantina",
+          "map_hub1_promenade_upper_cooking_minigame"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_shared_red_section_02_room_01",
+          "map_hub4_shared_red_veils_safehouse"
+        ],
+        "overlap": 0.021
+      },
+      {
+        "maps": [
+          "map_hub2_imp_duros_agent_med_lab",
+          "map_hub2_imp_duros_warrior_hutt_house"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_rep_green_a6_smuggler",
+          "map_hub2_rep_green_lancerhq_inquisitor"
+        ],
+        "overlap": 0.093
+      },
+      {
+        "maps": [
+          "map_hub2_rep_green_alleys_a5",
+          "map_hub2_rep_red_light_club_ufora"
+        ],
+        "overlap": 0.107
+      },
+      {
+        "maps": [
+          "map_hub2_rep_green_strip_hostile_trooper",
+          "map_hub2_rep_green_taxi_red_light"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_rep_green_strip_hostile_trooper",
+          "map_hub2_republic_green_red_light_datacron"
+        ],
+        "overlap": 0.004
+      },
+      {
+        "maps": [
+          "map_hub2_shared_red_hitech_lab_smuggler",
+          "map_hub3_shared_red_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_imp_green_meridian_hall",
+          "map_hub3_imp_green_warrior_stronghold"
+        ],
+        "overlap": 0.027
+      },
+      {
+        "maps": [
+          "map_hub3_imp_green_meridian_hall",
+          "map_hub3_rep_green_defense_wizard"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_hub3_imp_green_warrior_stronghold",
+          "map_hub3_rep_green_warehouse"
+        ],
+        "overlap": 0.037
+      },
+      {
+        "maps": [
+          "map_hub3_rep_green_defense_wizard",
+          "map_hub3_rep_green_dreadguard_knight"
+        ],
+        "overlap": 0.035
+      },
+      {
+        "maps": [
+          "map_hub3_rep_green_defense_wizard",
+          "map_hub3_rep_green_warehouse"
+        ],
+        "overlap": 0.118
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_hutt_safehouse",
+          "map_shield_bunker"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_imp_torture",
+          "map_hub3_shared_red_level_01"
+        ],
+        "overlap": 0.033
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_imp_torture",
+          "map_shield_bunker"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_level_01",
+          "map_hub3_shared_red_steelfast"
+        ],
+        "overlap": 0.113
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_level_02_a",
+          "map_hub5_shared_01_jedi_training_camp"
+        ],
+        "overlap": 0.003
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_shuttle_pad",
+          "map_hub3_shared_red_steelfast"
+        ],
+        "overlap": 0.006
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_shuttle_pad",
+          "map_hub5_shared_01_interrogation"
+        ],
+        "overlap": 0.081
+      },
+      {
+        "maps": [
+          "map_hub3_shared_red_steelfast",
+          "map_shield_bunker"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_imp_green_imperial_datacenter",
+          "map_hub4_imp_green_paladius_sanctuary"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_fain_hideout",
+          "map_hub4_rep_green_power_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_fain_hideout",
+          "map_hub4_rep_green_shadow_town_maintenance"
+        ],
+        "overlap": 0.063
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_fain_hideout_elevator",
+          "map_hub4_rep_green_power_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_fain_hideout_elevator",
+          "map_hub4_rep_green_shadow_town_maintenance"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_guard_tower",
+          "map_hub4_rep_green_power_trooper"
+        ],
+        "overlap": 0.071
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_power_trooper",
+          "map_hub4_rep_green_shadow_town_maintenance"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_shadow_town_datacron",
+          "map_hub4_rep_green_shadow_town_maintenance"
+        ],
+        "overlap": 0.328
+      },
+      {
+        "maps": [
+          "map_hub4_rep_green_shadow_town_datacron",
+          "map_hub4_shared_red_imp_explosives_lab"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_abandoned_storefront",
+          "map_hub4_shared_red_shroud_hideout"
+        ],
+        "overlap": 0.089
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_hisec_lockdown_catwalks",
+          "map_hub4_shared_red_rep_broadcast_tower"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_hisec_lockdown_catwalks",
+          "map_hub4_shared_red_shroud_hideout_level_3"
+        ],
+        "overlap": 0.012
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_hisec_lockdown_incinerator",
+          "map_hub4_shared_red_rep_broadcast_tower"
+        ],
+        "overlap": 0.063
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_hutt_data_haven",
+          "map_hub4_shared_red_shroud_hideout_level_2_subroom"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_hutt_data_haven",
+          "map_hub4_shared_red_shroud_lieutenant_hideout"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_imp_implant_lab",
+          "map_hub4_shared_red_rep_broadcast_tower"
+        ],
+        "overlap": 0.124
+      },
+      {
+        "maps": [
+          "map_hub4_shared_red_shroud_hideout_level_2_subroom",
+          "map_hub4_shared_red_shroud_hideout_level_2_tunnelroom"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub5_shared_01_interrogation",
+          "map_hub5_shared_01_jedi_training_camp"
+        ],
+        "overlap": 0.277
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_01",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_01",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_01",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.004
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_01",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.018
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_01",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_01",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.013
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_02",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.02
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_02",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_02",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.004
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_02",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_02",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_02",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.012
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_03",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_03",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_03",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_03",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_03",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_03",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_04",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_04",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_04",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_04",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_04",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_04",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_05",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.02
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_05",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_06",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.02
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_06",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_07",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_07",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_08",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_imp_08",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_01",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_01",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_01",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_01",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_01",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_01",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_02",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_02",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_02",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.002
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_02",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_02",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_02",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_03",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_03",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_03",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.004
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_03",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.018
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_03",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_03",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.013
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_04",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_04",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_04",
+          "map_spaceport_imp_level_02"
+        ],
+        "overlap": 0.004
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_04",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.018
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_04",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_04",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.013
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_05",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_05",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_06",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_06",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_07",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_07",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.018
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_08",
+          "map_spaceport_imp_landingpad"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_spaceport_rep_08",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.018
+      },
+      {
+        "maps": [
+          "map_spaceport_imp_landingpad",
+          "map_spaceport_imp_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_imp_landingpad",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.015
+      },
+      {
+        "maps": [
+          "map_spaceport_imp_landingpad",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_imp_level_01",
+          "map_spaceport_rep_landingpad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_spaceport_rep_landingpad",
+          "map_spaceport_rep_level_01"
+        ],
+        "overlap": 0.003
+      },
+      {
+        "maps": [
+          "map_spaceport_rep_landingpad",
+          "map_spaceport_rep_level_02"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "ord_mantell",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 44,
+    "unpaired_links": [
+      "to_shuttle_bay.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_fort_garnik_hidden.mpn",
+      "to_fort_garnik_hidden.mpn",
+      "to_mannett_point_hidden.mpn",
+      "to_talloran_village_hidden.mpn",
+      "to_talloran_village_hidden.mpn",
+      "to_drelliad_village_hidden.mpn",
+      "to_oradam_village_hidden.mpn",
+      "to_oradam_village_hidden.mpn",
+      "to_fort_garnik_hidden.mpn",
+      "to_savrip_island_hidden.mpn",
+      "to_ord_mantell_no_minimaps.mpn",
+      "to_ord_mantell_submap_talloran_north_no_minimaps.mpn",
+      "to_ord_mantell_no_minimaps.mpn",
+      "to_ord_mantell_submap_garnik_north_no_minimaps.mpn",
+      "to_ord_mantell_submap_garnik_northwest_no_minimaps.mpn",
+      "to_ord_mantell_submap_garnik_northwest_no_minimaps.mpn",
+      "to_ord_mantell_submap_garnik_northwest_no_minimaps.mpn",
+      "to_ord_mantell_no_minimaps.mpn",
+      "to_ord_mantell_submap_garnik_north_no_minimaps.mpn",
+      "to_ord_mantell_submap_garnik_northwest_no_minimaps.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_int_mannett_point_enemy_base_basement_01",
+        "from": "map_int_mannett_point_enemy_base_basement_01",
+        "into": "map_int_mannett_point_enemy_base_ground_floor",
+        "overlap": 0.0451
+      }
+    ],
+    "removed_merged_links": [
+      "wnkdest_separatists_base.mpn",
+      "wnkdest_separatists_base_level_2.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_to_separatists_base_level_1.mpn",
+        "view": "map_int_volcano_base_floor_01",
+        "target_view": "map_int_mannett_point_enemy_base_basement_02"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_garage_republic_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_int_volcano_base_landing_pad"
+        ],
+        "overlap": 0.09
+      },
+      {
+        "maps": [
+          "map_garage_republic_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_knight",
+          "map_garage_republic_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_garnik_building_01",
+          "map_int_garnik_building_02_floor_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_garnik_building_02_floor_01",
+          "map_int_garnik_building_03"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_garnik_building_03",
+          "map_int_garnik_spaceport"
+        ],
+        "overlap": 0.079
+      },
+      {
+        "maps": [
+          "map_int_garnik_building_03",
+          "map_int_garnik_warehouse_01_floor_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_mannett_point_cave_base_floor_01",
+          "map_int_mannett_point_enemy_base_basement_02b"
+        ],
+        "overlap": 0.026
+      },
+      {
+        "maps": [
+          "map_int_mannett_point_cave_base_floor_02",
+          "map_int_mannett_point_enemy_base_basement_01"
+        ],
+        "overlap": 0.119
+      },
+      {
+        "maps": [
+          "map_int_mannett_point_enemy_base_basement_02",
+          "map_int_mannett_point_enemy_base_basement_02b"
+        ],
+        "overlap": 0.129
+      },
+      {
+        "maps": [
+          "map_int_oradam_building_02_floor_01",
+          "map_int_oradam_building_03"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_oradam_building_03",
+          "map_int_oradam_store_01_floor_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_oradam_building_03",
+          "map_int_oradam_store_01_floor_02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_volcano_base_floor_00",
+          "map_int_volcano_base_landing_pad"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_volcano_base_floor_02",
+          "map_int_volcano_base_landing_pad"
+        ],
+        "overlap": 0.335
+      }
+    ]
+  },
+  {
+    "zone": "quesh",
+    "world": 1,
+    "outdoor": 0,
+    "interior": 69,
+    "unpaired_links": [
+      "wonkavator.mpn"
+    ],
+    "removed_outdoor_transitions": [],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_imperial_airlock_agent",
+        "from": "map_garage_imperial_airlock_agent",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_bounty",
+        "from": "map_garage_imperial_airlock_bounty",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_inquisitor",
+        "from": "map_garage_imperial_airlock_inquisitor",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_warrior",
+        "from": "map_garage_imperial_airlock_warrior",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_consular",
+        "from": "map_garage_republic_airlock_consular",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_knight",
+        "from": "map_garage_republic_airlock_knight",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_smuggler",
+        "from": "map_garage_republic_airlock_smuggler",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_trooper",
+        "from": "map_garage_republic_airlock_trooper",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_que_int_queshshowdown",
+        "from": "map_que_int_queshshowdown",
+        "into": "map_que_int_queshshowdown_factory_small",
+        "overlap": 0.0184
+      },
+      {
+        "map": "map_int_shroud_lieutenant_hideout_sewer",
+        "from": "map_int_shroud_lieutenant_hideout_sewer",
+        "into": "map_int_shroud_lieutenant_hideout",
+        "overlap": 0.0291
+      }
+    ],
+    "removed_merged_links": [
+      "to_hub2_factory_small.mpn",
+      "to_quesh_venom_refinery.mpn",
+      "wnkdest_imperial_garage_agent_lobby.mpn",
+      "wnkdest_imperial_garage_agent.mpn",
+      "wnkdest_imperial_garage_warrior_lobby.mpn",
+      "wnkdest_imperial_garage_warrior.mpn",
+      "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+      "wnkdest_imperial_garage_inquisitor.mpn",
+      "wnkdest_imperial_garage_bounty_lobby.mpn",
+      "wnkdest_imperial_garage_bounty.mpn",
+      "wnkdest_republic_garage_trooper_lobby.mpn",
+      "wnkdest_republic_garage_trooper.mpn",
+      "wnkdest_republic_garage_consular_lobby.mpn",
+      "wnkdest_republic_garage_consular.mpn",
+      "wnkdest_republic_garage_knight_lobby.mpn",
+      "wnkdest_republic_garage_knight.mpn",
+      "wnkdest_republic_garage_smuggler_lobby.mpn",
+      "wnkdest_republic_garage_smuggler.mpn",
+      "to_shroud_lieutenant_hideout.mpn",
+      "to_shroud_lieutenant_hideout_sewer.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_garage_imperial_airlock_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_int_rep_base_warehouse_upper"
+        ],
+        "overlap": 0.009
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_bounty",
+          "map_garage_imperial_airlock_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_warrior",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_airlock_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_airlock_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_que_int_agent_shadowarsenal",
+          "map_que_int_agent_shadowarsenal_entrance"
+        ],
+        "overlap": 0.256
+      },
+      {
+        "maps": [
+          "map_que_int_agent_shadowarsenal_entrance",
+          "map_que_int_agent_shadowarsenal_upper"
+        ],
+        "overlap": 0.095
+      },
+      {
+        "maps": [
+          "map_que_int_imp_command_big_room",
+          "map_que_int_war_outpost"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_que_int_imp_outpost_warehouse",
+          "map_que_int_republic_mine"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "rishi",
+    "world": 1,
+    "outdoor": 9,
+    "interior": 19,
+    "unpaired_links": [
+      "to_class_smuggler_int.mpn",
+      "to_class_warrior_int.mpn",
+      "to_class_consular_int.mpn",
+      "to_battle_of_rishi.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_port.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_old.mpn",
+      "to_raiders_cove_old.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_beach.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_old.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_old.mpn",
+      "to_raiders_cove_old.mpn",
+      "to_raiders_cove_beach.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_old.mpn",
+      "to_jungle_paths.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_raiders_cove_upper.mpn",
+      "to_raiders_cove_lower.mpn",
+      "to_slave_island_real.mpn",
+      "to_slave_island.mpn",
+      "to_skyline_falls_depot_real.mpn",
+      "to_skyline_falls_depot.mpn",
+      "to_class_smuggler_int.mpn",
+      "blood_hunt_exit.mpn",
+      "to_blood_hunt.mpn",
+      "to_class_smuggler_int.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_hub01_raiders_cove_cantina02",
+        "from": "map_hub01_raiders_cove_cantina02",
+        "into": "map_hub01_raiders_cove_cantina_rear",
+        "overlap": 0.003
+      }
+    ],
+    "removed_merged_links": [
+      "to_raiders_cantina_lower.mpn",
+      "to_raiders_cantina_rear.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_hub01_raiders_cove_cantina_01",
+          "map_hub01_raiders_cove_cantina_rear"
+        ],
+        "overlap": 0.319
+      }
+    ]
+  },
+  {
+    "zone": "ryloth",
+    "world": 1,
+    "outdoor": 7,
+    "interior": 5,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "maplink_to_hutt_territory.mpn",
+      "maplink_to_sacred_site.mpn",
+      "maplink_to_hutt_territory.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_sacred_site.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_hutt_territory.mpn",
+      "maplink_to_sacred_site.mpn",
+      "maplink_to_hutt_territory.mpn",
+      "maplink_to_mines.mpn",
+      "maplink_to_mines.mpn",
+      "maplink_to_sacred_site.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_exterior.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_slot_canyons.mpn",
+      "maplink_to_slot_canyons.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_exterior.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_city_hub.mpn",
+      "maplink_to_exterior.mpn",
+      "maplink_to_highlands.mpn",
+      "maplink_to_slot_canyons.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [],
+    "removed_merged_links": [],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_maplink_ground_to_platform_2.mpn",
+        "view": "sky_platform_2",
+        "target_view": "sky_platform_1"
+      },
+      {
+        "name": "return_maplink_ground_to_palace.mpn",
+        "view": "sky_palace",
+        "target_view": "sky_platform_2"
+      }
+    ],
+    "chain_candidates": []
+  },
+  {
+    "zone": "tarisimp",
+    "world": 1,
+    "outdoor": 4,
+    "interior": 61,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_hub3.mpn",
+      "to_aurek_house_level_2.mpn",
+      "to_aurek_house_level_1.mpn",
+      "to_hub2_no_minimaps.mpn",
+      "to_hub1_no_minimaps.mpn",
+      "to_hub3_no_minimaps.mpn",
+      "to_hub1_no_minimaps.mpn",
+      "to_hub4_no_minimaps.mpn",
+      "to_hub1_no_minimaps.mpn",
+      "to_hub3_no_minimaps.mpn",
+      "to_hub4_no_minimaps.mpn",
+      "to_hub2_no_minimaps.mpn",
+      "to_hub3_no_minimaps.mpn",
+      "to_hub3_hidden.mpn",
+      "to_hub3_submap_tower_taxi.mpn",
+      "to_hub3_submap_dawn_taxi.mpn",
+      "to_hub3_hidden.mpn",
+      "to_hub3_hidden.mpn",
+      "to_hub2_submap_border_taxi.mpn",
+      "to_hub2_hidden.mpn",
+      "to_hub2_submap_75th_taxi.mpn",
+      "to_hub2_hidden.mpn",
+      "to_hub1_submap_bomber_taxi.mpn",
+      "to_hub1_hidden.mpn",
+      "to_hub1_submap_lake_taxi.mpn",
+      "to_hub1_hidden.mpn",
+      "to_hub3_submap_alpha_taxi.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_imperial_airlock_agent",
+        "from": "map_garage_imperial_airlock_agent",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_bounty",
+        "from": "map_garage_imperial_airlock_bounty",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_inquisitor",
+        "from": "map_garage_imperial_airlock_inquisitor",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_warrior",
+        "from": "map_garage_imperial_airlock_warrior",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_int_hub4_needles_field_lab",
+        "from": "map_int_hub4_needles_field_lab",
+        "into": "map_int_hub4_transport_station5",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_spaceport_hangar_42",
+        "from": "map_spaceport_hangar_42",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.004
+      },
+      {
+        "map": "map_int_hub3_rasaaran_storage_subfloor1",
+        "from": "map_int_hub3_rasaaran_storage_subfloor1",
+        "into": "map_int_hub3_rasaaran_storage",
+        "overlap": 0.0081
+      },
+      {
+        "map": "map_int_hub3_bashun_lower",
+        "from": "map_int_hub3_bashun_lower",
+        "into": "map_int_hub3_bashun",
+        "overlap": 0.0221
+      },
+      {
+        "map": "map_int_hub1_olaris_sar_headquarters_lower",
+        "from": "map_int_hub1_olaris_sar_headquarters_lower",
+        "into": "map_int_hub1_olaris_sar_headquarters",
+        "overlap": 0.0484
+      }
+    ],
+    "removed_merged_links": [
+      "to_rasaaran_storage_subfloor.mpn",
+      "to_rasaaran_storage.mpn",
+      "to_needles_field_lab.mpn",
+      "to_transport_station_5.mpn",
+      "to_bashuns_holdout.mpn",
+      "to_bashuns_holdout_lower.mpn",
+      "to_sar_headquarters.mpn",
+      "to_sar_headquarters_lower.mpn",
+      "wnkdest_imperial_garage_agent_lobby.mpn",
+      "wnkdest_imperial_garage_agent.mpn",
+      "wnkdest_imperial_garage_warrior_lobby.mpn",
+      "wnkdest_imperial_garage_warrior.mpn",
+      "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+      "wnkdest_imperial_garage_inquisitor.mpn",
+      "wnkdest_imperial_garage_bounty_lobby.mpn",
+      "wnkdest_imperial_garage_bounty.mpn",
+      "wnkdest_docking_bay_42_lobby.mpn",
+      "wnkdest_docking_bay_42.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_garage_imperial_airlock_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_bounty",
+          "map_garage_imperial_airlock_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_warrior",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub2_gadon_highway",
+          "map_int_hub2_republic_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_district7_lower",
+          "map_int_hub1_lovodl_outpost"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_district7_lower",
+          "map_int_hub3_chemworks"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_district7_lower",
+          "map_int_hub3_rasaaran_storage_subfloor1"
+        ],
+        "overlap": 0.093
+      },
+      {
+        "maps": [
+          "map_int_hub1_junction",
+          "map_int_hub2_endar_spire"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_lovodl_outpost",
+          "map_int_hub3_chemworks"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_olaris_sar_headquarters",
+          "map_int_hub1_republic_building_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_olaris_sar_headquarters_lower",
+          "map_int_hub1_republic_building_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_rakalor_warrens",
+          "map_int_hub2_pirate_base"
+        ],
+        "overlap": 0.006
+      },
+      {
+        "maps": [
+          "map_int_hub1_rakalor_warrens",
+          "map_int_hub2_power_plant"
+        ],
+        "overlap": 0.121
+      },
+      {
+        "maps": [
+          "map_int_hub1_second_colonial",
+          "map_int_hub3_rasaaran_storage"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub2_pirate_base",
+          "map_int_hub2_power_plant_lower"
+        ],
+        "overlap": 0.014
+      },
+      {
+        "maps": [
+          "map_int_hub2_power_plant",
+          "map_int_hub2_shattered_pipes"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub3_bashun_lower",
+          "map_int_hub3_durant_compound"
+        ],
+        "overlap": 0.079
+      },
+      {
+        "maps": [
+          "map_int_hub3_rasaaran_storage",
+          "map_int_hub3_rasaaran_storage_subfloor1"
+        ],
+        "overlap": 0.093
+      },
+      {
+        "maps": [
+          "map_int_hub4_armor_depot_level1",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.016
+      },
+      {
+        "maps": [
+          "map_int_hub4_armor_depot_level2",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub4_armor_depot_level3",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.043
+      },
+      {
+        "maps": [
+          "map_int_hub4_needles_field_lab",
+          "map_int_hub4_transport_station5"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub4_super_reactor",
+          "map_int_hub4_the_vault"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_int_hub4_tarisian_archive",
+          "map_int_hub4_the_vault"
+        ],
+        "overlap": 0.021
+      },
+      {
+        "maps": [
+          "map_spaceport_hangar_42",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.046
+      }
+    ]
+  },
+  {
+    "zone": "tarisrep",
+    "world": 1,
+    "outdoor": 4,
+    "interior": 49,
+    "unpaired_links": [
+      "to_republic_cantina_level_2.mpn",
+      "camera_rakghouls.mpn"
+    ],
+    "removed_outdoor_transitions": [
+      "to_draay_house_level_1.mpn",
+      "to_draay_house_level_2.mpn",
+      "to_draay_house_level_1.mpn",
+      "to_brell_sediment.mpn",
+      "to_sinking_city_no_minimaps.mpn",
+      "to_sinking_city_submap_kanner_taxi.mpn",
+      "to_sinking_city_hidden.mpn",
+      "to_sinking_city_submap_aurek_taxi.mpn",
+      "to_sinking_city_hidden.mpn",
+      "to_tularan_marsh_submap_brejiks_taxi.mpn",
+      "to_tularan_marsh_hidden.mpn",
+      "to_tularan_marsh_submap_lytle_taxi.mpn",
+      "to_tularan_marsh_hidden.mpn",
+      "to_tularan_marsh_submap_morne_taxi.mpn",
+      "to_tularan_marsh_hidden.mpn",
+      "to_brell_sediment_no_minimaps.mpn",
+      "to_ersatz_wetlands_no_minimaps.mpn",
+      "to_tularan_marsh_no_minimaps.mpn",
+      "to_brell_sediment_no_minimaps.mpn",
+      "to_sinking_city_no_minimaps.mpn",
+      "to_brell_sediment_no_minimaps.mpn",
+      "to_sinking_city_no_minimaps.mpn",
+      "to_tularan_marsh_no_minimaps.mpn",
+      "to_ersatz_wetlands_no_minimaps.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_int_hub4_needles_field_lab",
+        "from": "map_int_hub4_needles_field_lab",
+        "into": "map_int_hub4_transport_station5",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_spaceport_trooper_hangar",
+        "from": "map_spaceport_trooper_hangar",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0041
+      },
+      {
+        "map": "map_spaceport_jedi_knight_hangar",
+        "from": "map_spaceport_jedi_knight_hangar",
+        "into": "map_spaceport_main_level_1",
+        "overlap": 0.0042
+      },
+      {
+        "map": "map_int_hub3_rasaaran_storage_subfloor1",
+        "from": "map_int_hub3_rasaaran_storage_subfloor1",
+        "into": "map_int_hub3_rasaaran_storage",
+        "overlap": 0.0082
+      },
+      {
+        "map": "map_int_hub2_fallenspire_subfloor1",
+        "from": "map_int_hub2_fallenspire_subfloor1",
+        "into": "map_int_hub2_fallenspire_stronghold",
+        "overlap": 0.0299
+      }
+    ],
+    "removed_merged_links": [
+      "to_fallenspire_stronghold_subfloor.mpn",
+      "to_fallenspire_stronghold.mpn",
+      "to_rasaaran_storage_subfloor.mpn",
+      "to_rasaaran_storage.mpn",
+      "to_transport_station_5.mpn",
+      "to_needles_field_lab.mpn",
+      "wnkdest_spaceport_knight.mpn",
+      "wnkdest_spaceport_knight_hangar.mpn",
+      "wnkdest_spaceport_trooper.mpn",
+      "wnkdest_spaceport_trooper_hangar.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_to_dynamet.mpn",
+        "view": "map_int_hub2_dynamet",
+        "target_view": "map_int_hub2_dynamet_datacron"
+      },
+      {
+        "name": "return_to_dynamet_general_hospital_lvl2.mpn",
+        "view": "map_int_hub2_dynamet_general_lvl2",
+        "target_view": "outdoor"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_int_hub1_dr_goderas_hideout",
+          "map_int_hub3_deaths_claw_haven"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_locust_hideout_heroic",
+          "map_int_hub1_olaris_house2_basement"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_locust_hideout_heroic",
+          "map_int_hub1_olaris_house2_floor1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_locust_hideout_heroic",
+          "map_int_hub1_olaris_sar_headquarters"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_olaris_house_floor1",
+          "map_int_hub1_republic_cantina_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_olaris_house_floor2",
+          "map_int_hub1_republic_cantina_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub1_olaris_sar_headquarters",
+          "map_spaceport_jedi_consular_hangar"
+        ],
+        "overlap": 0.006
+      },
+      {
+        "maps": [
+          "map_int_hub1_olaris_sar_headquarters",
+          "map_spaceport_trooper_hangar"
+        ],
+        "overlap": 0.006
+      },
+      {
+        "maps": [
+          "map_int_hub1_republic_cantina_level_1",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub2_endar_spire",
+          "map_int_hub2_fallenspire_stronghold"
+        ],
+        "overlap": 0.004
+      },
+      {
+        "maps": [
+          "map_int_hub2_fallenspire_stronghold",
+          "map_int_hub2_tarisianrise_level_01"
+        ],
+        "overlap": 0.063
+      },
+      {
+        "maps": [
+          "map_int_hub2_fallenspire_subfloor1",
+          "map_int_hub4_super_reactor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub3_chemworks",
+          "map_int_hub3_godera_lab_subfloor1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub3_godera_lab_subfloor1",
+          "map_int_hub3_imperial_research_bunker"
+        ],
+        "overlap": 0.005
+      },
+      {
+        "maps": [
+          "map_int_hub3_godera_lab_subfloor1",
+          "map_int_hub3_rasaaran_storage_subfloor1"
+        ],
+        "overlap": 0.088
+      },
+      {
+        "maps": [
+          "map_int_hub3_imperial_research_bunker",
+          "map_int_hub3_rasaaran_storage_subfloor1"
+        ],
+        "overlap": 0.089
+      },
+      {
+        "maps": [
+          "map_int_hub4_needles_field_lab",
+          "map_int_hub4_transport_station5"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub4_super_reactor",
+          "map_int_hub4_the_vault"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_spaceport_jedi_consular_hangar",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_spaceport_jedi_knight_hangar",
+          "map_spaceport_main_level_1"
+        ],
+        "overlap": 0.046
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_1",
+          "map_spaceport_smuggler_hangar"
+        ],
+        "overlap": 0.046
+      },
+      {
+        "maps": [
+          "map_spaceport_main_level_1",
+          "map_spaceport_trooper_hangar"
+        ],
+        "overlap": 0.048
+      }
+    ]
+  },
+  {
+    "zone": "tatooine",
+    "world": 1,
+    "outdoor": 5,
+    "interior": 141,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "txt_anchorhead.mpn",
+      "to_tatooine_hidden.mpn",
+      "to_anchorhead_hidden.mpn",
+      "to_tatooine_hidden.mpn",
+      "to_mos_ila_hidden.mpn",
+      "to_jundland_hidden.mpn",
+      "to_tatooine_hidden.mpn",
+      "txt_jundland.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_varath.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_ridgeside.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_rennar.mpn",
+      "to_jundland_submap_mosanek.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_salara.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_dreviad.mpn",
+      "to_jundland_submap_karnori.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_largona.mpn",
+      "to_jundland_hidden.mpn",
+      "to_the_dune_sea_no_minimap.mpn",
+      "to_jundland_no_minimap.mpn",
+      "to_the_dune_sea_no_minimap.mpn",
+      "to_jundland_submap_southern_chasm_no_minimap.mpn",
+      "to_jundland_submap_southern_chasm_hidden.mpn",
+      "to_jundland_hidden.mpn",
+      "to_jundland_submap_southern_chasm_hidden.mpn",
+      "to_the_dune_sea_hidden.mpn",
+      "to_the_dune_sea_submap_outpost_zaroshe.mpn",
+      "to_the_dune_sea_hidden.mpn",
+      "to_the_dune_sea_submap_ghost_cell.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_anchorhead_rep_heroic_lower",
+        "from": "map_anchorhead_rep_heroic_lower",
+        "into": "map_anchorhead_rep_heroic",
+        "overlap": 0.0002
+      },
+      {
+        "map": "map_int_hub3_esus_mesa",
+        "from": "map_int_hub3_esus_mesa",
+        "into": "map_int_hub3_cave_02",
+        "overlap": 0.0004
+      },
+      {
+        "map": "map_anchor_spaceport_jedi_consular_hangar",
+        "from": "map_anchor_spaceport_jedi_consular_hangar",
+        "into": "map_anchor_spaceport_main_level_1",
+        "overlap": 0.0041
+      },
+      {
+        "map": "map_anchor_spaceport_jedi_knight_hangar",
+        "from": "map_anchor_spaceport_jedi_knight_hangar",
+        "into": "map_anchor_spaceport_main_level_1",
+        "overlap": 0.0043
+      },
+      {
+        "map": "map_mosisla_spaceport_hangar_03_level_1",
+        "from": "map_mosisla_spaceport_hangar_03_level_1",
+        "into": "map_mosisla_spaceport_main_level_1",
+        "overlap": 0.0045
+      },
+      {
+        "map": "map_mosisla_spaceport_sith_inquisitor_hangar",
+        "from": "map_mosisla_spaceport_sith_inquisitor_hangar",
+        "into": "map_mosisla_spaceport_main_level_1",
+        "overlap": 0.0219
+      },
+      {
+        "map": "map_mosisla_spaceport_imperial_agent_hangar",
+        "from": "map_mosisla_spaceport_imperial_agent_hangar",
+        "into": "map_mosisla_spaceport_main_level_1",
+        "overlap": 0.0119
+      },
+      {
+        "map": "map_anchor_spaceport_hangar_02_level_2",
+        "from": "map_anchor_spaceport_hangar_02_level_2",
+        "into": "map_anchor_spaceport_main_level_1",
+        "overlap": 0.0223
+      }
+    ],
+    "removed_merged_links": [
+      "to_hub3_cave_02.mpn",
+      "to_hub3_esus_mesa.mpn",
+      "to_anchorhead_rep_heroic_lower.mpn",
+      "to_anchorhead_rep_heroic.mpn",
+      "wnkdest_bounty_hangar64_spaceport.mpn",
+      "wnkdest_bounty_hangar64.mpn",
+      "wnkdest_spaceport_inquisitor.mpn",
+      "wnkdest_spaceport_inquisitor_hangar.mpn",
+      "wnkdest_spaceport_spy.mpn",
+      "wnkdest_spaceport_spy_hangar.mpn",
+      "wnkdest_spaceport_knight.mpn",
+      "wnkdest_spaceport_knight_hangar.mpn",
+      "wnkdest_spaceport_consular.mpn",
+      "wnkdest_spaceport_consular_hangar.mpn",
+      "to_anchorhead_spaceport_from_hangar_03_level_1.mpn",
+      "to_anchorhead_spaceport_hangar_03_level_1.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [
+      {
+        "name": "return_txt_poi_mos_ila_spaceport.mpn",
+        "view": "map_mosisla_spaceport_main_level_2",
+        "target_view": "outdoor"
+      },
+      {
+        "name": "return_txt_poi_anchorhead_spaceport.mpn",
+        "view": "map_anchor_spaceport_main_level_2",
+        "target_view": "outdoor"
+      }
+    ],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_anchor_spaceport_hangar_02_level_1",
+          "map_anchor_spaceport_main_level_1"
+        ],
+        "overlap": 0.235
+      },
+      {
+        "maps": [
+          "map_anchor_spaceport_hangar_02_level_1",
+          "map_anchor_spaceport_main_level_2"
+        ],
+        "overlap": 0.058
+      },
+      {
+        "maps": [
+          "map_anchor_spaceport_hangar_02_level_2",
+          "map_anchor_spaceport_main_level_2"
+        ],
+        "overlap": 0.058
+      },
+      {
+        "maps": [
+          "map_anchor_spaceport_jedi_consular_hangar",
+          "map_anchor_spaceport_main_level_1"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_anchor_spaceport_jedi_knight_hangar",
+          "map_anchor_spaceport_main_level_1"
+        ],
+        "overlap": 0.047
+      },
+      {
+        "maps": [
+          "map_anchor_spaceport_main_level_1",
+          "map_anchor_spaceport_smuggler_hangar"
+        ],
+        "overlap": 0.048
+      },
+      {
+        "maps": [
+          "map_anchor_spaceport_main_level_1",
+          "map_anchor_spaceport_trooper_hangar"
+        ],
+        "overlap": 0.052
+      },
+      {
+        "maps": [
+          "map_int_anchorhead_house_01",
+          "map_int_anchorhead_mayor_office"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub2imp_cantina_01_level_01",
+          "map_int_hub2imp_medbay_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub2imp_house_03",
+          "map_int_hub2imp_house_04"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub2rep_medical_02",
+          "map_shield_bunker"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_01_level_01",
+          "map_int_hub3_warehouse_02_level_02"
+        ],
+        "overlap": 0.036
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_01_level_02",
+          "map_int_hub3_warehouse_02_level_02"
+        ],
+        "overlap": 0.023
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_02",
+          "map_int_hub3_esus_mesa"
+        ],
+        "overlap": 0.101
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_03",
+          "map_int_hub3_house_04"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_04",
+          "map_int_hub3_esus_mesa"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_05",
+          "map_int_hub4_landing_pad"
+        ],
+        "overlap": 0.005
+      },
+      {
+        "maps": [
+          "map_int_hub3_cave_06",
+          "map_int_hub3_techcave_01"
+        ],
+        "overlap": 0.134
+      },
+      {
+        "maps": [
+          "map_int_hub3_czerka_techcave_01_level_02",
+          "map_int_hub4_landing_pad"
+        ],
+        "overlap": 0.067
+      },
+      {
+        "maps": [
+          "map_int_hub3_house_01",
+          "map_int_hub3_warehouse_01_level_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_hub4_house_04",
+          "map_int_hub4_techcave_01"
+        ],
+        "overlap": 0.082
+      },
+      {
+        "maps": [
+          "map_int_hub4_landing_pad",
+          "map_int_hub4_republic_tunnel"
+        ],
+        "overlap": 0.137
+      },
+      {
+        "maps": [
+          "map_int_mosisla_cantina_01_level_01",
+          "map_mosisla_spaceport_hangar_03_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_mosisla_cantina_01_level_01",
+          "map_mosisla_spaceport_hangar_03_level_2"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_mosisla_cantina_01_level_02",
+          "map_mosisla_spaceport_hangar_03_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_mosisla_cantina_01_level_02",
+          "map_mosisla_spaceport_hangar_03_level_2"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_mosisla_house_02",
+          "map_mosisla_spaceport_bounty_hunter_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_mosisla_house_02",
+          "map_mosisla_spaceport_imperial_agent_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_overrun_militia_shelter_level_1",
+          "map_int_overrun_militia_warehouse_level_1"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_bounty_hunter_hangar",
+          "map_mosisla_spaceport_main_level_1"
+        ],
+        "overlap": 0.235
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_bounty_hunter_hangar",
+          "map_mosisla_spaceport_main_level_2"
+        ],
+        "overlap": 0.054
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_bounty_hunter_hangar",
+          "map_mosisla_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_bounty_hunter_hangar",
+          "map_mosisla_spaceport_sith_warrior_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_hangar_03_level_1",
+          "map_mosisla_spaceport_main_level_1"
+        ],
+        "overlap": 0.049
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_hangar_03_level_2",
+          "map_mosisla_spaceport_main_level_1"
+        ],
+        "overlap": 0.053
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_imperial_agent_hangar",
+          "map_mosisla_spaceport_main_level_2"
+        ],
+        "overlap": 0.054
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_imperial_agent_hangar",
+          "map_mosisla_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_imperial_agent_hangar",
+          "map_mosisla_spaceport_sith_warrior_hangar"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_main_level_1",
+          "map_mosisla_spaceport_sith_warrior_hangar"
+        ],
+        "overlap": 0.236
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_main_level_2",
+          "map_mosisla_spaceport_sith_inquisitor_hangar"
+        ],
+        "overlap": 0.053
+      },
+      {
+        "maps": [
+          "map_mosisla_spaceport_main_level_2",
+          "map_mosisla_spaceport_sith_warrior_hangar"
+        ],
+        "overlap": 0.053
+      }
+    ]
+  },
+  {
+    "zone": "tython",
+    "world": 1,
+    "outdoor": 3,
+    "interior": 21,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_tython.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [],
+    "removed_merged_links": [],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_consular",
+          "map_garage_republic_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_knight",
+          "map_garage_republic_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_smuggler",
+          "map_int_kaleth_cave01"
+        ],
+        "overlap": 0.01
+      },
+      {
+        "maps": [
+          "map_int_fleshraider_jkcave01",
+          "map_int_lower_hollows"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_int_forge_approach_acropolis",
+          "map_int_forge_approach_cave01"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "voss",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 105,
+    "unpaired_links": [],
+    "removed_outdoor_transitions": [
+      "to_hub1_no_minimaps.mpn",
+      "to_hub4_no_minimaps.mpn",
+      "to_hub1_hidden.mpn",
+      "to_hub1_submap_pilgrim_hidden.mpn",
+      "to_hub2_submap_south_no_minimaps.mpn",
+      "to_hub2_submap_south_no_minimaps.mpn",
+      "to_hub2_submap_south_hidden.mpn",
+      "to_hub2_hidden.mpn"
+    ],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [
+      {
+        "map": "map_garage_imperial_airlock_agent",
+        "from": "map_garage_imperial_airlock_agent",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_bounty",
+        "from": "map_garage_imperial_airlock_bounty",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_inquisitor",
+        "from": "map_garage_imperial_airlock_inquisitor",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_imperial_airlock_warrior",
+        "from": "map_garage_imperial_airlock_warrior",
+        "into": "map_garage_imperial_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_consular",
+        "from": "map_garage_republic_airlock_consular",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_knight",
+        "from": "map_garage_republic_airlock_knight",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_smuggler",
+        "from": "map_garage_republic_airlock_smuggler",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_garage_republic_airlock_trooper",
+        "from": "map_garage_republic_airlock_trooper",
+        "into": "map_garage_republic_lobby",
+        "overlap": 0.0
+      },
+      {
+        "map": "map_hub4_dark_heart_agent",
+        "from": "map_hub4_dark_heart_agent",
+        "into": "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2",
+        "overlap": 0.0001
+      },
+      {
+        "map": "map_hub4_dark_heart_consular",
+        "from": "map_hub4_dark_heart_consular",
+        "into": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+        "overlap": 0.0009
+      },
+      {
+        "map": "map_hub4_dark_heart_knight",
+        "from": "map_hub4_dark_heart_knight",
+        "into": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+        "overlap": 0.0108
+      },
+      {
+        "map": "map_hub4_dark_heart_smuggler",
+        "from": "map_hub4_dark_heart_smuggler",
+        "into": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+        "overlap": 0.0233
+      },
+      {
+        "map": "map_hub4_dark_heart_bounty_hunter",
+        "from": "map_hub4_dark_heart_bounty_hunter",
+        "into": "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2",
+        "overlap": 0.0137
+      },
+      {
+        "map": "map_hub4_dark_heart_warrior",
+        "from": "map_hub4_dark_heart_warrior",
+        "into": "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2",
+        "overlap": 0.0178
+      },
+      {
+        "map": "map_h1r2_interior_overrun_facility",
+        "from": "map_h1r2_interior_overrun_facility",
+        "into": "map_h1r2_interior_overrun_facility_top",
+        "overlap": 0.043
+      },
+      {
+        "map": "map_shield_bunker",
+        "from": "map_shield_bunker",
+        "into": "map_hub2_shield_bunker_interior",
+        "overlap": 0.0469
+      }
+    ],
+    "removed_merged_links": [
+      "to_overrun_facility.mpn",
+      "to_overrun_facility_top.mpn",
+      "to_hub4_dark_heart_bounty_hunter.mpn",
+      "to_dark_heart_spy_hall.mpn",
+      "to_dark_heart_spy_hall.mpn",
+      "to_hub4_dark_heart_agent.mpn",
+      "to_dark_heart_spy_hall.mpn",
+      "to_hub4_dark_heart_warrior.mpn",
+      "to_hub4_dark_heart_consular.mpn",
+      "to_dark_heart_entrance_hall.mpn",
+      "to_dark_heart_entrance_hall.mpn",
+      "to_hub4_dark_heart_knight.mpn",
+      "to_hub4_dark_heart_smuggler.mpn",
+      "to_dark_heart_entrance_hall.mpn",
+      "wnkdest_republic_garage_trooper_lobby.mpn",
+      "wnkdest_republic_garage_trooper.mpn",
+      "wnkdest_imperial_garage_bounty_lobby.mpn",
+      "wnkdest_imperial_garage_bounty.mpn",
+      "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+      "wnkdest_imperial_garage_inquisitor.mpn",
+      "wnkdest_imperial_garage_warrior_lobby.mpn",
+      "wnkdest_imperial_garage_warrior.mpn",
+      "wnkdest_imperial_garage_agent_lobby.mpn",
+      "wnkdest_imperial_garage_agent.mpn",
+      "wnkdest_republic_garage_consular_lobby.mpn",
+      "wnkdest_republic_garage_consular.mpn",
+      "wnkdest_republic_garage_knight_lobby.mpn",
+      "wnkdest_republic_garage_knight.mpn",
+      "wnkdest_republic_garage_smuggler_lobby.mpn",
+      "wnkdest_republic_garage_smuggler.mpn",
+      "wnkdest_shield_bunker_lower.mpn",
+      "wnkdest_shield_bunker_upper.mpn"
+    ],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_corrupted_field_tunnel_eastern",
+          "map_hub3_int_gormak_cave_settlement"
+        ],
+        "overlap": 0.064
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_garage_imperial_airlock_warrior"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_agent",
+          "map_h4g_interior_poi2_secret_bomb_dig_site_05"
+        ],
+        "overlap": 0.086
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_bounty",
+          "map_garage_imperial_airlock_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_inquisitor",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_warrior",
+          "map_garage_imperial_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_imperial_airlock_warrior",
+          "map_h4g_interior_poi2_secret_bomb_dig_site_05"
+        ],
+        "overlap": 0.125
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_h4g_interior_poi2_secret_bomb_dig_site_05"
+        ],
+        "overlap": 0.01
+      },
+      {
+        "maps": [
+          "map_garage_imperial_lobby",
+          "map_voss_creepycave_kerrianslair_room_main_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_airlock_trooper"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_consular",
+          "map_h1g_interior_bounty_hunter_instance_03"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_airlock_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_garage_republic_airlock_knight",
+          "map_garage_republic_lobby"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1g_interior_abandoned_gormak_outpost_08",
+          "map_h1g_interior_warrior_instance_01"
+        ],
+        "overlap": 0.007
+      },
+      {
+        "maps": [
+          "map_h1g_interior_abandoned_gormak_outpost_08_top",
+          "map_h1g_interior_warrior_instance_01"
+        ],
+        "overlap": 0.147
+      },
+      {
+        "maps": [
+          "map_h1g_interior_abandoned_gormak_outpost_08_top",
+          "map_int_h1g_group_content_room1b"
+        ],
+        "overlap": 0.011
+      },
+      {
+        "maps": [
+          "map_h1g_interior_abandoned_gormak_outpost_08_top",
+          "map_vosska_alien_enclave_consular"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1g_interior_bounty_hunter_instance_03",
+          "map_hub1_spirit_world"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h1g_interior_bounty_hunter_instance_03",
+          "map_voss_naturalcave_ruin01_hall_main_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h3g10_interior",
+          "map_h3g11_interior_02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h3g10_interior",
+          "map_h3g_interior_stronghold_imp_05"
+        ],
+        "overlap": 0.03
+      },
+      {
+        "maps": [
+          "map_h3g11_interior_02",
+          "map_h3g12_gormak_religious_cave_trooper_02"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h3g11_interior_02",
+          "map_h3g_interior_stronghold_imp_05"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h3g12_gormak_religious_cave_trooper_02",
+          "map_h3g_interior_stronghold_imp_05"
+        ],
+        "overlap": 0.035
+      },
+      {
+        "maps": [
+          "map_h3g8_interior_gormakhq_dungeon_and_battery_arena_hallway_05",
+          "map_h3g_interior_stronghold_imp_05_mid"
+        ],
+        "overlap": 0.139
+      },
+      {
+        "maps": [
+          "map_h3g_interior_stronghold_imp_05_mid",
+          "map_h3g_interior_warrior_instance_04"
+        ],
+        "overlap": 0.031
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2",
+          "map_hub4_dark_heart_agent"
+        ],
+        "overlap": 0.01
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2",
+          "map_hub4_dark_heart_smuggler"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+          "map_hub4_dark_heart_bounty_hunter"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+          "map_hub4_dark_heart_consular"
+        ],
+        "overlap": 0.05
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+          "map_hub4_dark_heart_inquisitor"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+          "map_hub4_dark_heart_smuggler"
+        ],
+        "overlap": 0.132
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+          "map_hub4_dark_heart_warrior"
+        ],
+        "overlap": 0.076
+      },
+      {
+        "maps": [
+          "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall",
+          "map_hub4_spirit_world_dark_heart"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub1_spirit_world",
+          "map_voss_naturalcave_mausoleum_main"
+        ],
+        "overlap": 0.087
+      },
+      {
+        "maps": [
+          "map_hub2_int_imperialhouse_a_01",
+          "map_hub2_int_imperialhouse_b_01"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_dark_heart_agent",
+          "map_hub4_dark_heart_consular"
+        ],
+        "overlap": 0.0
+      },
+      {
+        "maps": [
+          "map_hub4_dark_heart_agent",
+          "map_hub4_dark_heart_inquisitor"
+        ],
+        "overlap": 0.045
+      },
+      {
+        "maps": [
+          "map_hub4_dark_heart_consular",
+          "map_hub4_dark_heart_smuggler"
+        ],
+        "overlap": 0.067
+      },
+      {
+        "maps": [
+          "map_hub4_the_dead_hollow",
+          "map_voss_creepycave_natural_main_01"
+        ],
+        "overlap": 0.128
+      },
+      {
+        "maps": [
+          "map_voss_creepycave_grim_main",
+          "map_voss_creepycave_vile_main_01"
+        ],
+        "overlap": 0.132
+      },
+      {
+        "maps": [
+          "map_voss_naturalcave_mausoleum_main",
+          "map_voss_naturalcave_ruin01_hall_main_01"
+        ],
+        "overlap": 0.114
+      }
+    ]
+  },
+  {
+    "zone": "yavin4",
+    "world": 1,
+    "outdoor": 7,
+    "interior": 10,
+    "unpaired_links": [
+      "wnkdest_forgotten_terrace.mpn",
+      "wnkdest_forgotten_terrace_fake.mpn"
+    ],
+    "removed_outdoor_transitions": [],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [],
+    "removed_merged_links": [],
+    "repaired_return_links": [],
+    "added_return_links": [],
+    "chain_candidates": [
+      {
+        "maps": [
+          "map_cave_04",
+          "map_cave_05"
+        ],
+        "overlap": 0.0
+      }
+    ]
+  },
+  {
+    "zone": "ziost",
+    "world": 1,
+    "outdoor": 6,
+    "interior": 11,
+    "unpaired_links": [
+      "poi_barren_outpost.mpn",
+      "to_ship.mpn",
+      "to_ship.mpn",
+      "poi_military_outpost.mpn",
+      "poi_landing_zone.mpn"
+    ],
+    "removed_outdoor_transitions": [],
+    "removed_hidden_taxi_links": [],
+    "merged_interiors": [],
+    "removed_merged_links": [],
+    "repaired_return_links": [
+      "wnkdest_rep_space_garage_garage.mpn",
+      "text_shuttle.mpn"
+    ],
+    "added_return_links": [],
+    "chain_candidates": []
+  }
+]

@@ -1,0 +1,328 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "maltok",
+          "name": "Maltok",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1347,
+            -149
+          ]
+        },
+        {
+          "id": "jedi_master_berr_irichmin",
+          "name": "Jedi Master Berr Irichmin",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1956,
+            476
+          ]
+        },
+        {
+          "id": "reclamation_forerunner",
+          "name": "Reclamation Forerunner",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            329,
+            911
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "nexu",
+          "name": "Nexu",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "rakghoul",
+          "name": "Rakghoul",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "ferrazid_hound",
+          "name": "Ferrazid Hound",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "nekghoul",
+          "name": "Nekghoul",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bogstalker",
+          "name": "Bogstalker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "rakghoul_disease",
+          "name": "Rakghoul Disease",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -445,
+            -361
+          ]
+        },
+        {
+          "id": "republic_reconstruction",
+          "name": "Republic Reconstruction",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1999,
+            525
+          ]
+        },
+        {
+          "id": "malak_s_attack",
+          "name": "Malak's Attack",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            808,
+            -148
+          ],
+          "interior": "map_int_hub4_the_vault"
+        },
+        {
+          "id": "taris_pre_bombardment",
+          "name": "Taris (Pre-bombardment)",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1033,
+            -25
+          ]
+        },
+        {
+          "id": "environment_of_taris",
+          "name": "Environment of Taris",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            291,
+            -74
+          ]
+        },
+        {
+          "id": "jedi_civil_war",
+          "name": "Jedi Civil War",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            348,
+            -751
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_flesh_eating_rakghoul_found_dynamet_hospital",
+          "name": "Flesh-Eating Rakghoul Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            -386,
+            -365
+          ]
+        },
+        {
+          "id": "classic_imperial_master_berr_found_republic_resettlement_zone",
+          "name": "Master Berr Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            -1039,
+            957
+          ],
+          "interior": "map_int_hub1_second_colonial"
+        },
+        {
+          "id": "expert_imperial_maltok",
+          "name": "Maltok",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1347,
+            -149
+          ]
+        },
+        {
+          "id": "expert_imperial_jedi_master_berr_irichmin",
+          "name": "Jedi Master Berr Irichmin",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1956,
+            476
+          ]
+        },
+        {
+          "id": "expert_imperial_dread_seeded_rakghoul_nightmare",
+          "name": "Dread-Seeded Rakghoul Nightmare",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            222,
+            -980
+          ]
+        },
+        {
+          "id": "expert_imperial_reclamation_forerunner",
+          "name": "Reclamation Forerunner",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            329,
+            911
+          ]
+        },
+        {
+          "id": "expert_imperial_defeated_jedi_found",
+          "name": "Defeated Jedi Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_imperial_gadon_s_superhighway_reached",
+          "name": "Gadon's Superhighway Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert"
+        }
+      ]
+    }
+  ]
+}

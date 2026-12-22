@@ -1,0 +1,357 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "xoltyr_n_lson",
+          "name": "Xoltyr N'lson",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1978,
+            1634
+          ]
+        },
+        {
+          "id": "large_tusk_greatmaw",
+          "name": "Large Tusk Greatmaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            686,
+            1547
+          ]
+        },
+        {
+          "id": "ot_17_eliminator_droid",
+          "name": "OT-17 Eliminator Droid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -704,
+            1350
+          ]
+        },
+        {
+          "id": "colicoid_queen",
+          "name": "Colicoid Queen",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -354,
+            -285
+          ],
+          "interior": "map_int_queens_nest"
+        },
+        {
+          "id": "ot_15_eradicator_droid",
+          "name": "OT-15 Eradicator Droid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -244,
+            1889
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "zeldrate",
+          "name": "Zeldrate",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bormu",
+          "name": "Bormu",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "mutated_colicoid",
+          "name": "Mutated Colicoid",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "wingmaw",
+          "name": "Wingmaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "the_barrager",
+          "name": "The Barrager",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "imperial_subjugation",
+          "name": "Imperial Subjugation",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1665,
+            1748
+          ]
+        },
+        {
+          "id": "balmorran_corporations",
+          "name": "Balmorran Corporations",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_invasion_of_balmorra",
+          "name": "The Invasion of Balmorra",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1264,
+            679
+          ],
+          "interior": "map_int_arms_factory_barrager"
+        },
+        {
+          "id": "republic_relations_with_balmorra",
+          "name": "Republic Relations with Balmorra",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            276,
+            -192
+          ]
+        },
+        {
+          "id": "balmorran_pollution",
+          "name": "Balmorran Pollution",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -719,
+            448
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_republic_xoltyr_n_lson_found_stillwater_estuary",
+          "name": "Xoltyr N'lson Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            -1978,
+            1634
+          ]
+        },
+        {
+          "id": "classic_republic_imperial_colonel_found_balmorran_arms_factory",
+          "name": "Imperial Colonel Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "classic",
+          "coord": [
+            1230,
+            893
+          ],
+          "interior": "map_int_command_bunker"
+        },
+        {
+          "id": "expert_republic_xoltyr_n_lson",
+          "name": "Xoltyr N'lson",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1978,
+            1634
+          ]
+        },
+        {
+          "id": "expert_republic_large_tusk_greatmaw",
+          "name": "Large Tusk Greatmaw",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            686,
+            1547
+          ]
+        },
+        {
+          "id": "expert_republic_ot_17_eliminator_droid",
+          "name": "OT-17 Eliminator Droid",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -704,
+            1350
+          ]
+        },
+        {
+          "id": "expert_republic_colicoid_queen",
+          "name": "Colicoid Queen",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -354,
+            -285
+          ],
+          "interior": "map_int_queens_nest"
+        },
+        {
+          "id": "expert_republic_ot_15_eradicator_droid",
+          "name": "OT-15 Eradicator Droid",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -244,
+            1889
+          ]
+        },
+        {
+          "id": "expert_republic_colicoid_queen_s_lair_reached",
+          "name": "Colicoid Queen's Lair Reached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -396,
+            -307
+          ],
+          "interior": "map_int_queens_nest"
+        },
+        {
+          "id": "expert_republic_hangar_59_breached",
+          "name": "Hangar 59 Breached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert"
+        }
+      ]
+    }
+  ]
+}

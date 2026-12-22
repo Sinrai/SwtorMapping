@@ -1,0 +1,424 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "sharpclaw",
+          "name": "Sharpclaw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -840,
+            1451
+          ]
+        },
+        {
+          "id": "field_commander_tripton",
+          "name": "Field Commander Tripton",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1712,
+            334
+          ]
+        },
+        {
+          "id": "rose_maanki",
+          "name": "Rose Maanki",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            176,
+            1114
+          ]
+        },
+        {
+          "id": "lord_inath",
+          "name": "Lord Inath",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -512,
+            898
+          ]
+        },
+        {
+          "id": "fallen_lord",
+          "name": "Fallen Lord",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1878,
+            -179
+          ]
+        },
+        {
+          "id": "yozusk_platesmasher",
+          "name": "Yozusk Platesmasher",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -221,
+            1776
+          ]
+        },
+        {
+          "id": "h_8",
+          "name": "H-8",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1013,
+            1174
+          ]
+        },
+        {
+          "id": "inciter_martonn",
+          "name": "Inciter Martonn",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            631,
+            1226
+          ]
+        },
+        {
+          "id": "karric_soik",
+          "name": "Karric Soik",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -312,
+            1653
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "jurgoran",
+          "name": "Jurgoran",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "vine_cat",
+          "name": "Vine Cat",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "yozusk",
+          "name": "Yozusk",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "sleen",
+          "name": "Sleen",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "gundark",
+          "name": "Gundark",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "monument_to_lord_ergast",
+          "name": "Monument to Lord Ergast",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -341,
+            176
+          ]
+        },
+        {
+          "id": "the_obliteration_of_kressh",
+          "name": "The Obliteration of Kressh",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1009,
+            1165
+          ]
+        },
+        {
+          "id": "sithspawn",
+          "name": "Sithspawn",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_spires_of_victory",
+          "name": "The Spires of Victory",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -178,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_imperial_sith_sanctum_visited_kaas_city",
+          "name": "Sith Sanctum Visited",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            -321,
+            -688
+          ]
+        },
+        {
+          "id": "classic_imperial_monument_found_dark_temple",
+          "name": "Monument Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "classic",
+          "coord": [
+            0,
+            0
+          ],
+          "interior": "map_int_cargo_port_b7"
+        },
+        {
+          "id": "expert_imperial_sharpclaw",
+          "name": "Sharpclaw",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -840,
+            1451
+          ]
+        },
+        {
+          "id": "expert_imperial_field_commander_tripton",
+          "name": "Field Commander Tripton",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1712,
+            334
+          ]
+        },
+        {
+          "id": "expert_imperial_rose_maanki",
+          "name": "Rose Maanki",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            176,
+            1114
+          ]
+        },
+        {
+          "id": "expert_imperial_lord_inath",
+          "name": "Lord Inath",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -512,
+            898
+          ]
+        },
+        {
+          "id": "expert_imperial_fallen_lord",
+          "name": "Fallen Lord",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1878,
+            -179
+          ]
+        },
+        {
+          "id": "expert_imperial_yozusk_platesmasher",
+          "name": "Yozusk Platesmasher",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -221,
+            1776
+          ]
+        },
+        {
+          "id": "expert_imperial_h_8",
+          "name": "H-8",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1013,
+            1174
+          ]
+        },
+        {
+          "id": "expert_imperial_inciter_martonn",
+          "name": "Inciter Martonn",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            631,
+            1226
+          ]
+        },
+        {
+          "id": "expert_imperial_valen_korik_s_chamber_found",
+          "name": "Valen Korik's Chamber Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2076,
+            -209
+          ]
+        }
+      ]
+    }
+  ]
+}

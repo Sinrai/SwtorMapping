@@ -4,855 +4,1094 @@
     "type": "maplink",
     "position": [90.6072998047, 34.2225990295],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [91.4272994995, 34.1870002747],
+    "display_name": "Dromund Kaas Spaceport"
   },
   {
     "name": "to_spaceport_main_level_1.mpn",
     "type": "maplink",
     "position": [97.1373977661, 31.3099994659],
     "angle": -90.016403,
-    "level": 0
+    "view": "map_spaceport_main_level_2",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [96.6900024414, 31.2789001465],
+    "display_name": "Dromund Kaas Spaceport"
   },
   {
     "name": "to_spaceport_main_level_1.mpn",
     "type": "maplink",
     "position": [97.1343994141, 37.1076011658],
     "angle": -89.536301,
-    "level": 0
+    "view": "map_spaceport_main_level_2",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [96.5319976807, 37.1020011902],
+    "display_name": "Dromund Kaas Spaceport"
   },
   {
     "name": "to_spaceport_main_level_2.mpn",
     "type": "maplink",
     "position": [96.5319976807, 37.1020011902],
     "angle": 89.583099,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_main_level_2",
+    "target_position": [97.1343994141, 37.1076011658],
+    "display_name": "Dromund Kaas Spaceport Observation"
   },
   {
     "name": "to_spaceport_main_level_2.mpn",
     "type": "maplink",
     "position": [96.6900024414, 31.2789001465],
     "angle": 90.783203,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_main_level_2",
+    "target_position": [97.1373977661, 31.3099994659],
+    "display_name": "Dromund Kaas Spaceport Observation"
   },
   {
     "name": "to_kaas_city_cantina_level_1.mpn",
     "type": "maplink",
     "position": [-27.5, 4.98820018768],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_kaas_interior03_fl01",
+    "target_position": [-27.5, 4.35599994659],
+    "display_name": "Nexus Room Cantina"
   },
   {
     "name": "to_kaas_city_cantina_level_2.mpn",
     "type": "maplink",
     "position": [-26.6597995758, -1.0217000246],
     "angle": 89.829597,
-    "level": 0
+    "view": "map_int_kaas_interior03_fl01",
+    "target_view": "map_int_kaas_interior03_fl02",
+    "target_position": [-26.5235004425, -0.994099974632],
+    "display_name": "Nexus Room Cantina Level 2"
   },
   {
     "name": "to_kaas_city_cantina_level_1.mpn",
     "type": "maplink",
     "position": [-26.5235004425, -0.994099974632],
     "angle": 90.416298,
-    "level": 0
+    "view": "map_int_kaas_interior03_fl02",
+    "target_view": "map_int_kaas_interior03_fl01",
+    "target_position": [-26.6597995758, -1.0217000246],
+    "display_name": "Nexus Room Cantina"
   },
   {
     "name": "to_jurgoran_maw.mpn",
     "type": "maplink",
     "position": [19.9577007294, 50.451499939],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_sith_consulate_level_3.mpn",
-    "type": "maplink",
-    "position": [-10.4650001526, -60.5546989441],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_jurgoranmaw_cave",
+    "target_position": [19.9598007202, 49.939201355],
+    "display_name": "Jurgoran Maw"
   },
   {
     "name": "to_kaas_city_construction_dispatch.mpn",
     "type": "maplink",
     "position": [-134.397705078, 4.90299987793],
     "angle": -89.636304,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_jungletomb",
+    "target_position": [-135.098999023, 4.91340017319],
+    "display_name": "Tomb of Darth Andru"
   },
   {
     "name": "to_dark_temple_tunnel.mpn",
     "type": "maplink",
     "position": [-117.320503235, 45.0400009155],
     "angle": 179.809998,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_jungletunnel",
+    "target_position": [-117.33480072, 45.4300003052],
+    "display_name": "Dark Temple Tunnel"
   },
   {
     "name": "to_dark_temple_tunnel.mpn",
     "type": "maplink",
     "position": [-112.424003601, 66.9984970093],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_jungletunnel",
+    "target_position": [-112.420700073, 66.5501022339],
+    "display_name": "Dark Temple Tunnel"
   },
   {
     "name": "to_dark_temple_level_1.mpn",
     "type": "maplink",
     "position": [-187.402297974, 19.123500824],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_darktemple_fl01",
+    "target_position": [-187.381896973, 18.3225002289],
+    "display_name": "Dark Temple"
   },
   {
     "name": "to_dark_temple_level_2.mpn",
     "type": "maplink",
     "position": [-189.376296997, -32.8828010559],
     "angle": -125.877998,
-    "level": 0
+    "view": "map_int_darktemple_fl01",
+    "target_view": "map_int_darktemple_fl02",
+    "target_position": [-189.597198486, -32.6669006348],
+    "display_name": "Dark Temple Mezzanine"
   },
   {
     "name": "to_dark_temple_level_1.mpn",
     "type": "maplink",
     "position": [-189.597198486, -32.6669006348],
     "angle": 47.126499,
-    "level": 0
+    "view": "map_int_darktemple_fl02",
+    "target_view": "map_int_darktemple_fl01",
+    "target_position": [-189.376296997, -32.8828010559],
+    "display_name": "Dark Temple"
   },
   {
     "name": "to_grathan_estate_level_1.mpn",
     "type": "maplink",
     "position": [-68.8615036011, 161.174499512],
     "angle": -90.0,
-    "level": 0
-  },
-  {
-    "name": "to_grathan_estate_level_2.mpn",
-    "type": "maplink",
-    "position": [-75.6186981201, 162.991699219],
-    "angle": -90.116203,
-    "level": 0
-  },
-  {
-    "name": "to_grathan_estate_level_1.mpn",
-    "type": "maplink",
-    "position": [-75.5437011719, 163.009597778],
-    "angle": -90.704498,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_grathan_estate_level_1",
+    "target_position": [-69.2221984863, 161.200500488],
+    "display_name": "Lord Grathan's Estate Central Compound"
   },
   {
     "name": "to_the_emperors_gate.mpn",
     "type": "maplink",
     "position": [18.5291996002, 175.188796997],
     "angle": 179.737,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_the_emperors_gate",
+    "target_position": [18.5384998322, 176.248596191],
+    "display_name": "Lair of the Ghost"
   },
   {
     "name": "to_grathan_warehouse_level_1.mpn",
     "type": "maplink",
     "position": [-60.2139015198, 151.514694214],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_grathan_warehouse_level_1",
+    "target_position": [-60.2041015625, 151.235794067],
+    "display_name": "Lord Grathan's Estate Warehouse"
   },
   {
     "name": "to_grathan_warehouse_level_2.mpn",
     "type": "maplink",
     "position": [-63.0647010803, 147.296295166],
     "angle": 90.863998,
-    "level": 0
+    "view": "map_int_grathan_warehouse_level_1",
+    "target_view": "map_int_grathan_warehouse_level_2",
+    "target_position": [-62.8502998352, 147.286605835],
+    "display_name": "Lord Grathan's Estate Warehouse Offices"
   },
   {
     "name": "to_grathan_warehouse_level_1.mpn",
     "type": "maplink",
     "position": [-62.8502998352, 147.286605835],
     "angle": -89.157501,
-    "level": 0
+    "view": "map_int_grathan_warehouse_level_2",
+    "target_view": "map_int_grathan_warehouse_level_1",
+    "target_position": [-63.0647010803, 147.296295166],
+    "display_name": "Lord Grathan's Estate Warehouse"
   },
   {
     "name": "to_cybernetic_lab.mpn",
     "type": "maplink",
     "position": [-56.8342018127, 159.081497192],
     "angle": 90.618202,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_cybernetic_lab",
+    "target_position": [-56.4880981445, 159.045501709],
+    "display_name": "Lord Grathan's Estate Cybernetics Lab"
   },
   {
     "name": "to_weapons_research_facility.mpn",
     "type": "maplink",
     "position": [-35.3362998962, 157.186401367],
     "angle": 89.240402,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_weapons_research_facility",
+    "target_position": [-34.5848007202, 157.171295166],
+    "display_name": "Lord Grathan's Estate Weapons Research Facility"
   },
   {
     "name": "to_manufacturing_plant_level_1.mpn",
     "type": "maplink",
     "position": [-41.9412994385, 162.957992554],
     "angle": -178.570999,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_manufacturing_plant_level_1",
+    "target_position": [-41.9128990173, 163.200500488],
+    "display_name": "Lord Grathan's Estate Manufacturing Plant"
   },
   {
     "name": "to_manufacturing_plant_level_1.mpn",
     "type": "maplink",
     "position": [-38.1722984314, 166.80380249],
     "angle": -89.582802,
-    "level": 0
+    "view": "map_int_manufacturing_plant_level_2",
+    "target_view": "map_int_manufacturing_plant_level_1",
+    "target_position": [-38.5862998962, 166.774093628],
+    "display_name": "Lord Grathan's Estate Manufacturing Plant"
   },
   {
     "name": "to_manufacturing_plant_level_2.mpn",
     "type": "maplink",
     "position": [-38.5862998962, 166.774093628],
     "angle": 89.836098,
-    "level": 0
+    "view": "map_int_manufacturing_plant_level_1",
+    "target_view": "map_int_manufacturing_plant_level_2",
+    "target_position": [-38.1722984314, 166.80380249],
+    "display_name": "Lord Grathan's Estate Manufacturing Plant Level 2"
   },
   {
     "name": "to_slave_leader_bunker.mpn",
     "type": "maplink",
     "position": [78.8802032471, 106.546798706],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_slave_leader_bunker",
+    "target_position": [78.8770980835, 106.017700195],
+    "display_name": "Slave Leader Bunker"
   },
   {
     "name": "to_mandalorian_enclave_level_1.mpn",
     "type": "maplink",
     "position": [-36.2034988403, -69.6178970337],
     "angle": -89.851997,
-    "level": 0
+    "view": "map_int_citadel_west_fl02",
+    "target_view": "map_int_citadel_west_fl01",
+    "target_position": [-36.2121009827, -69.6309967041],
+    "display_name": "Mandalorian Enclave"
   },
   {
     "name": "to_mandalorian_enclave_level_2.mpn",
     "type": "maplink",
     "position": [-36.2121009827, -69.6309967041],
     "angle": -89.969704,
-    "level": 0
+    "view": "map_int_citadel_west_fl01",
+    "target_view": "map_int_citadel_west_fl02",
+    "target_position": [-36.2034988403, -69.6178970337],
+    "display_name": "Mandalorian Enclave Level 2"
   },
   {
     "name": "to_colossus_tunnel.mpn",
     "type": "maplink",
     "position": [59.8097991943, 119.647499084],
     "angle": 179.542007,
-    "level": 0
-  },
-  {
-    "name": "to_colossus_reliquary.mpn",
-    "type": "maplink",
-    "position": [64.6091003418, 137.34979248],
-    "angle": -179.382903,
-    "level": 0
-  },
-  {
-    "name": "to_colossus_tunnel.mpn",
-    "type": "maplink",
-    "position": [64.5971984863, 137.833099365],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_colossus_tunnel",
+    "target_position": [59.9149017334, 120.143203735],
+    "display_name": "Colossus Construction Access Tunnel"
   },
   {
     "name": "to_revanite_shrine.mpn",
     "type": "maplink",
     "position": [-95.605796814, 143.848693848],
     "angle": -92.608597,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_revanite_shrine",
+    "target_position": [-95.9759979248, 143.853103638],
+    "display_name": "Revanite Shrine"
   },
   {
     "name": "to_field_base.mpn",
     "type": "maplink",
     "position": [-85.9759979248, 29.3178005219],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_darth_thanaton_meditation.mpn",
-    "type": "maplink",
-    "position": [-5.30060005188, -86.4383010864],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_field_base",
+    "target_position": [-85.9880981445, 29.7770996094],
+    "display_name": "Field Base"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-56.4880981445, 159.045501709],
     "angle": -89.536201,
-    "level": 0
+    "view": "map_int_cybernetic_lab",
+    "target_view": "outdoor",
+    "target_position": [-56.8342018127, 159.081497192],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-69.2221984863, 161.200500488],
     "angle": 90.492104,
-    "level": 0
+    "view": "map_int_grathan_estate_level_1",
+    "target_view": "outdoor",
+    "target_position": [-68.8615036011, 161.174499512],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-54.6374015808, 147.315505981],
     "angle": 90.280899,
-    "level": 0
+    "view": "map_int_grathan_warehouse_level_1",
+    "target_view": "outdoor",
+    "target_position": [-60.2139015198, 151.514694214],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-60.2041015625, 151.235794067],
     "angle": -178.957001,
-    "level": 0
+    "view": "map_int_grathan_warehouse_level_1",
+    "target_view": "outdoor",
+    "target_position": [-60.2139015198, 151.514694214],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [19.9598007202, 49.939201355],
     "angle": 179.854996,
-    "level": 0
+    "view": "map_int_jurgoranmaw_cave",
+    "target_view": "outdoor",
+    "target_position": [19.9577007294, 50.451499939],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [18.5384998322, 176.248596191],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_the_emperors_gate",
+    "target_view": "outdoor",
+    "target_position": [18.5291996002, 175.188796997],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-34.5848007202, 157.171295166],
     "angle": -90.559402,
-    "level": 0
+    "view": "map_int_weapons_research_facility",
+    "target_view": "outdoor",
+    "target_position": [-35.3362998962, 157.186401367],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-41.9128990173, 163.200500488],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_manufacturing_plant_level_1",
+    "target_view": "outdoor",
+    "target_position": [-41.9412994385, 162.957992554],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [-95.9759979248, 143.853103638],
     "angle": 91.752602,
-    "level": 0
+    "view": "map_int_revanite_shrine",
+    "target_view": "outdoor",
+    "target_position": [-95.605796814, 143.848693848],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [91.4272994995, 34.1870002747],
     "angle": -90.439301,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_command_level_2.mpn",
-    "type": "maplink",
-    "position": [12.3276996613, -60.8264007568],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_sith_consulate_level_3.mpn",
-    "type": "maplink",
-    "position": [-5.29829978943, -86.7425003052],
-    "angle": -179.945007,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "outdoor",
+    "target_position": [90.6072998047, 34.2225990295],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "to_kaas_city.mpn",
     "type": "maplink",
     "position": [-27.5, 4.35599994659],
     "angle": -180.0,
-    "level": 0
+    "view": "map_int_kaas_interior03_fl01",
+    "target_view": "outdoor",
+    "target_position": [-27.5, 4.98820018768],
+    "display_name": "Kaas City"
   },
   {
     "name": "to_kaas_city.mpn",
     "type": "maplink",
     "position": [-35.5, 4.35599994659],
     "angle": 180.0,
-    "level": 0
-  },
-  {
-    "name": "to_the_citadel_exterior.mpn",
-    "type": "maplink",
-    "position": [-10.4940004349, -61.2537994385],
-    "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_the_citadel_exterior.mpn",
-    "type": "maplink",
-    "position": [12.2937002182, -61.2430992126],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_int_kaas_interior03_fl01",
+    "target_view": "outdoor",
+    "target_position": [-35.5018997192, 4.98820018768],
+    "display_name": "Kaas City"
   },
   {
     "name": "to_dark_temple_approach.mpn",
     "type": "maplink",
     "position": [-85.9880981445, 29.7770996094],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_field_base",
+    "target_view": "outdoor",
+    "target_position": [-85.9759979248, 29.3178005219],
+    "display_name": "Dark Temple Approach"
   },
   {
     "name": "to_dark_temple_approach.mpn",
     "type": "maplink",
     "position": [-135.098999023, 4.91340017319],
     "angle": 90.093399,
-    "level": 0
+    "view": "map_int_jungletomb",
+    "target_view": "outdoor",
+    "target_position": [-134.397705078, 4.90299987793],
+    "display_name": "Dark Temple Approach"
   },
   {
     "name": "to_dark_temple_approach.mpn",
     "type": "maplink",
     "position": [-117.33480072, 45.4300003052],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_kaas_city_hidden.mpn",
-    "type": "maplink",
-    "position": [-19.4291992188, 29.5303993225],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_int_jungletunnel",
+    "target_view": "outdoor",
+    "target_position": [-117.320503235, 45.0400009155],
+    "display_name": "Dark Temple Approach"
   },
   {
     "name": "to_the_unfinished_colossus.mpn",
     "type": "maplink",
     "position": [78.8770980835, 106.017700195],
     "angle": -179.880005,
-    "level": 0
+    "view": "map_int_slave_leader_bunker",
+    "target_view": "outdoor",
+    "target_position": [78.8802032471, 106.546798706],
+    "display_name": "The Unfinished Colossus"
   },
   {
     "name": "to_the_unfinished_colossus.mpn",
     "type": "maplink",
     "position": [59.9149017334, 120.143203735],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_colossus_tunnel",
+    "target_view": "outdoor",
+    "target_position": [59.8097991943, 119.647499084],
+    "display_name": "The Unfinished Colossus"
   },
   {
     "name": "to_kaas_city_cantina_level_1.mpn",
     "type": "maplink",
     "position": [-35.5018997192, 4.98820018768],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_mandalorian_enclave_level_1.mpn",
-    "type": "maplink",
-    "position": [-33.2673988342, -60.7443008423],
-    "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_kaas_interior03_fl01",
+    "target_position": [-35.5, 4.35599994659],
+    "display_name": "Nexus Room Cantina"
   },
   {
     "name": "to_admiral_fraabaals_office.mpn",
     "type": "maplink",
     "position": [-40.228099823, 19.5],
     "angle": -90.085602,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_kaas_interior01",
+    "target_position": [-40.7229003906, 19.4713993073],
+    "display_name": "Admiral Fraabaal's Office"
   },
   {
     "name": "to_kaas_city.mpn",
     "type": "maplink",
     "position": [-40.7229003906, 19.4713993073],
     "angle": 90.295502,
-    "level": 0
+    "view": "map_int_kaas_interior01",
+    "target_view": "outdoor",
+    "target_position": [-40.228099823, 19.5],
+    "display_name": "Kaas City"
   },
   {
     "name": "to_kaas_city.mpn",
     "type": "maplink",
     "position": [-42.0153007507, 14.2711000443],
     "angle": 90.241997,
-    "level": 0
+    "view": "map_int_kaas_interior02",
+    "target_view": "outdoor",
+    "target_position": [-40.228099823, 14.281999588],
+    "display_name": "Kaas City"
   },
   {
     "name": "to_sith_consulate_level_1.mpn",
     "type": "maplink",
     "position": [-7.35379981995, -82.407699585],
     "angle": 90.318802,
-    "level": 0
-  },
-  {
-    "name": "to_the_unfinished_colossus_hidden.mpn",
-    "type": "maplink",
-    "position": [8.79039955139, 84.0011978149],
-    "angle": -180.0,
-    "level": 0
+    "view": "map_int_citadel_center_fl03",
+    "target_view": "map_int_citadel_center_fl01",
+    "target_position": [-7.4404001236, -82.3514022827],
+    "display_name": "Sith Sanctum Darth Vengean's Compound"
   },
   {
     "name": "to_administration_office.mpn",
     "type": "maplink",
     "position": [-40.228099823, 14.281999588],
     "angle": -88.273697,
-    "level": 0
+    "view": "outdoor",
+    "display_name": "Administration Office",
+    "target_view": "map_int_kaas_interior02",
+    "target_position": [-42.0153007507, 14.2711000443]
   },
   {
     "name": "to_sith_consulate_level_3.mpn",
     "type": "maplink",
     "position": [-13.6267004013, -82.3940963745],
     "angle": -89.656601,
-    "level": 0
+    "view": "map_int_citadel_center_fl02",
+    "target_view": "map_int_citadel_center_fl03",
+    "target_position": [-13.8337001801, -82.3886032104],
+    "display_name": "Sith Sanctum"
   },
   {
     "name": "to_sith_consulate_level_2.mpn",
     "type": "maplink",
     "position": [-13.8337001801, -82.3886032104],
     "angle": -90.522102,
-    "level": 0
+    "view": "map_int_citadel_center_fl03",
+    "target_view": "map_int_citadel_center_fl02",
+    "target_position": [-13.6267004013, -82.3940963745],
+    "display_name": "Sith Sanctum Darth Thanaton's Private Library"
   },
   {
     "name": "to_imperial_command_level_2.mpn",
     "type": "maplink",
     "position": [12.2927999496, -76.6322021484],
     "angle": 179.201004,
-    "level": 0
+    "view": "map_int_citadel_east_fl01",
+    "target_view": "map_int_citadel_east_fl02",
+    "target_position": [12.2966995239, -76.8815994263],
+    "display_name": "Imperial Intelligence Headquarters"
   },
   {
     "name": "to_imperial_command_level_1.mpn",
     "type": "maplink",
     "position": [12.2966995239, -76.8815994263],
     "angle": 179.888,
-    "level": 0
+    "view": "map_int_citadel_east_fl02",
+    "target_view": "map_int_citadel_east_fl01",
+    "target_position": [12.2927999496, -76.6322021484],
+    "display_name": "Imperial Intelligence Headquarters Intelligence Archives"
   },
   {
     "name": "to_dark_temple_level_2.mpn",
     "type": "maplink",
     "position": [-187.350997925, -34.4743995667],
     "angle": -179.807999,
-    "level": 0
+    "view": "map_int_darktemple_chamber_inquisitor",
+    "target_view": "map_int_darktemple_fl02",
+    "target_position": [-187.354293823, -33.8992004395],
+    "display_name": "Dark Temple Mezzanine"
   },
   {
     "name": "to_dark_temple_level_1.mpn",
     "type": "maplink",
     "position": [-173.152206421, -12.3086996078],
     "angle": 135.0,
-    "level": 0
+    "view": "map_int_darktemple_fl02",
+    "target_view": "map_int_darktemple_fl01",
+    "target_position": [-172.621200562, -11.8107995987],
+    "display_name": "Dark Temple"
   },
   {
     "name": "to_dark_temple_level_2.mpn",
     "type": "maplink",
     "position": [-172.621200562, -11.8107995987],
     "angle": -45.0,
-    "level": 0
+    "view": "map_int_darktemple_fl01",
+    "target_view": "map_int_darktemple_fl02",
+    "target_position": [-173.152206421, -12.3086996078],
+    "display_name": "Dark Temple Mezzanine"
   },
   {
     "name": "to_dark_temple_level_1.mpn",
     "type": "maplink",
     "position": [-196.790496826, -22.7324008942],
     "angle": 89.786797,
-    "level": 0
+    "view": "map_int_darktemple_basement",
+    "target_view": "map_int_darktemple_fl01",
+    "target_position": [-196.386199951, -22.6513004303],
+    "display_name": "Dark Temple"
   },
   {
     "name": "to_dark_temple_basement.mpn",
     "type": "maplink",
     "position": [-196.386199951, -22.6513004303],
     "angle": -89.957199,
-    "level": 0
+    "view": "map_int_darktemple_fl01",
+    "target_view": "map_int_darktemple_basement",
+    "target_position": [-196.790496826, -22.7324008942],
+    "display_name": "Dark Temple Access Tunnels"
   },
   {
     "name": "to_dark_temple_level_1.mpn",
     "type": "maplink",
     "position": [-196.722793579, -16.7796993256],
     "angle": 89.219299,
-    "level": 0
+    "view": "map_int_darktemple_reliquary_heroic",
+    "target_view": "map_int_darktemple_fl01",
+    "target_position": [-196.117706299, -16.817199707],
+    "display_name": "Dark Temple"
   },
   {
     "name": "to_dark_temple_reliquary_heroic.mpn",
     "type": "maplink",
     "position": [-196.117706299, -16.817199707],
     "angle": -89.889,
-    "level": 0
+    "view": "map_int_darktemple_fl01",
+    "target_view": "map_int_darktemple_reliquary_heroic",
+    "target_position": [-196.722793579, -16.7796993256],
+    "display_name": "Dark Temple Reliquary"
   },
   {
     "name": "to_dark_temple_chamber_inquisitor.mpn",
     "type": "maplink",
     "position": [-187.354293823, -33.8992004395],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_darktemple_fl02",
+    "target_view": "map_int_darktemple_chamber_inquisitor",
+    "target_position": [-187.350997925, -34.4743995667],
+    "display_name": "Dark Temple Inner Chamber"
   },
   {
     "name": "to_dark_temple_matrix_room.mpn",
     "type": "maplink",
     "position": [-178.682296753, 55.5374984741],
     "angle": -90.897903,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_dark_temple_matrix_room",
+    "target_position": [-178.977905273, 55.5951004028],
+    "display_name": "Ancient Assembly Chamber"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [18.4095993042, 142.508102417],
     "angle": -177.856003,
-    "level": 0
+    "view": "map_int_shadow_cave",
+    "target_view": "outdoor",
+    "target_position": [18.3456001282, 143.129196167],
+    "display_name": "The Unfinished Colossus"
   },
   {
     "name": "to_shadow_cave.mpn",
     "type": "maplink",
     "position": [18.3456001282, 143.129196167],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_shadow_cave",
+    "target_position": [18.4095993042, 142.508102417],
+    "display_name": "Cave of Shadows"
   },
   {
     "name": "to_sith_consulate_level_3.mpn",
     "type": "maplink",
     "position": [-7.4404001236, -82.3514022827],
     "angle": 92.236397,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_command_level_2.mpn",
-    "type": "maplink",
-    "position": [16.3596000671, -78.4012985229],
-    "angle": -90.007202,
-    "level": 0
-  },
-  {
-    "name": "to_the_citadel_exterior_submap.mpn",
-    "type": "maplink",
-    "position": [-33.2849006653, -61.1911010742],
-    "angle": 178.949005,
-    "level": 0
-  },
-  {
-    "name": "to_the_citadel_exterior_submap_hidden.mpn",
-    "type": "maplink",
-    "position": [-29.5340003967, -57.9081001282],
-    "angle": -89.296898,
-    "level": 0
-  },
-  {
-    "name": "to_the_citadel_exterior_hidden.mpn",
-    "type": "maplink",
-    "position": [-29.9717998505, -57.895401001],
-    "angle": 89.567596,
-    "level": 0
-  },
-  {
-    "name": "to_imperial_command_secure_holo.mpn",
-    "type": "maplink",
-    "position": [15.8731002808, -78.3926010132],
-    "angle": 89.228302,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_arrival_hangar.mpn",
-    "type": "elevator",
-    "position": [101.584396362, 22.0541992188],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_arrival.mpn",
-    "type": "elevator",
-    "position": [101.612602234, 22.1387004852],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_int_citadel_center_fl01",
+    "target_view": "map_int_citadel_center_fl03",
+    "target_position": [-7.35379981995, -82.407699585],
+    "display_name": "Sith Sanctum"
   },
   {
     "name": "wnkdest_spaceport_inquisitor.mpn",
     "type": "elevator",
     "position": [96.6912002563, 25.398399353],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_sith_inquisitor_hangar",
+    "target_position": [96.699798584, 25.4064998627],
+    "display_name": "Dromund Kaas Spaceport Sith Inquisitor Hangar"
   },
   {
     "name": "wnkdest_spaceport_inquisitor_hangar.mpn",
     "type": "elevator",
     "position": [96.699798584, 25.4064998627],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_warrior.mpn",
-    "type": "elevator",
-    "position": [96.7154006958, 26.9923000336],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_warrior_hangar.mpn",
-    "type": "elevator",
-    "position": [96.6732025146, 27.0055999756],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_sith_inquisitor_hangar",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [96.6912002563, 25.398399353],
+    "display_name": "Dromund Kaas Spaceport"
   },
   {
     "name": "wnkdest_spaceport_bounty.mpn",
     "type": "elevator",
     "position": [96.7294006348, 41.3883018494],
     "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_bounty_hunter_hangar",
+    "target_position": [96.6780014038, 41.388999939],
+    "display_name": "Dromund Kaas Spaceport Bounty Hunter Hangar"
   },
   {
     "name": "wnkdest_spaceport_bounty_hangar.mpn",
     "type": "elevator",
     "position": [96.6780014038, 41.388999939],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_spy.mpn",
-    "type": "elevator",
-    "position": [96.7154998779, 43.010799408],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_spy_hangar.mpn",
-    "type": "elevator",
-    "position": [96.6924972534, 42.9856987],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_bounty_hunter_hangar",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [96.7294006348, 41.3883018494],
+    "display_name": "Dromund Kaas Spaceport"
   },
   {
     "name": "wnkdest_spaceport_private_hangar.mpn",
     "type": "elevator",
     "position": [99.9990005493, 46.3409004211],
     "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_quest_bounty.mpn",
-    "type": "elevator",
-    "position": [101.608703613, 46.2755012512],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "wnkdest_spaceport_quest_bounty_hangar.mpn",
-    "type": "elevator",
-    "position": [101.610900879, 46.3571014404],
-    "angle": 0.0,
-    "level": 0
+    "view": "map_spaceport_hangar_01_level_2",
+    "display_name": "Dromund Kaas Spaceport",
+    "target_view": "map_spaceport_main_level_1",
+    "target_position": [101.610900879, 46.3571014404]
   },
   {
     "name": "wnkdest_warrior_cargo_port_b7_kaas.mpn",
     "type": "elevator",
     "position": [-32.0038986206, 27.1844997406],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_cargo_port_b7",
+    "target_position": [9.46909999847, 2.77950000763],
+    "display_name": "Cargo Port B7"
   },
   {
     "name": "wnkdest_warrior_cargo_port_b7.mpn",
     "type": "elevator",
     "position": [9.46909999847, 2.77950000763],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_cargo_port_b7",
+    "target_view": "outdoor",
+    "target_position": [-32.0038986206, 27.1844997406],
+    "display_name": "Kaas City"
   },
   {
     "name": "wnkdest_agent_cargo_port_a3_kaas.mpn",
     "type": "elevator",
     "position": [-36.3670005798, 27.1844997406],
     "angle": 0.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_cargo_port_a3",
+    "target_position": [9.47029972076, 8.19470024109],
+    "display_name": "Cargo Port A3"
   },
   {
     "name": "wnkdest_agent_cargo_port_a3.mpn",
     "type": "elevator",
     "position": [9.47029972076, 8.19470024109],
     "angle": 0.0,
-    "level": 0
+    "view": "map_int_cargo_port_a3",
+    "target_view": "outdoor",
+    "target_position": [-36.3670005798, 27.1844997406],
+    "display_name": "Kaas City"
   },
   {
     "name": "to_dark_temple_approach_submap_approach.mpn",
     "type": "maplink",
     "position": [-178.977905273, 55.5951004028],
     "angle": 89.747704,
-    "level": 0
+    "view": "map_int_dark_temple_matrix_room",
+    "target_view": "outdoor",
+    "target_position": [-178.682296753, 55.5374984741],
+    "display_name": "Dark Temple Approach"
   },
   {
     "name": "to_dark_temple_approach_submap_approach.mpn",
     "type": "maplink",
     "position": [-187.381896973, 18.3225002289],
     "angle": -179.774994,
-    "level": 0
+    "view": "map_int_darktemple_fl01",
+    "target_view": "outdoor",
+    "target_position": [-187.402297974, 19.123500824],
+    "display_name": "Dark Temple Approach"
   },
   {
     "name": "to_dark_temple_approach_submap_approach.mpn",
     "type": "maplink",
     "position": [-112.420700073, 66.5501022339],
     "angle": -180.0,
-    "level": 0
-  },
-  {
-    "name": "to_dromund_kaas_no_minimap.mpn",
-    "type": "maplink",
-    "position": [8.63729953766, 85.269203186],
-    "angle": 0.0,
-    "level": 0
-  },
-  {
-    "name": "to_dromund_kaas_no_minimap.mpn",
-    "type": "maplink",
-    "position": [-19.4629001617, 28.5564994812],
-    "angle": 178.796005,
-    "level": 0
-  },
-  {
-    "name": "to_dark_temple_approach_no_minimap.mpn",
-    "type": "maplink",
-    "position": [-59.2658996582, 23.3997001648],
-    "angle": -89.763802,
-    "level": 0
-  },
-  {
-    "name": "to_kaas_city_no_minimap.mpn",
-    "type": "maplink",
-    "position": [-59.7005004883, 23.3911991119],
-    "angle": 89.881699,
-    "level": 0
+    "view": "map_int_jungletunnel",
+    "target_view": "outdoor",
+    "target_position": [-112.424003601, 66.9984970093],
+    "display_name": "Dark Temple Approach"
   },
   {
     "name": "to_dark_temple_chamber_world.mpn",
     "type": "maplink",
     "position": [-178.317504883, -16.8694000244],
     "angle": 90.297699,
-    "level": 0
+    "view": "map_int_darktemple_fl02",
+    "target_view": "map_int_darktemple_chamber_world",
+    "target_position": [-178.065307617, -16.8691005707],
+    "display_name": "Dark Temple The Unquiet Chamber"
   },
   {
     "name": "to_dark_temple_level_2.mpn",
     "type": "maplink",
     "position": [-178.065307617, -16.8691005707],
     "angle": -90.180702,
-    "level": 0
+    "view": "map_int_darktemple_chamber_world",
+    "target_view": "map_int_darktemple_fl02",
+    "target_position": [-178.317504883, -16.8694000244],
+    "display_name": "Dark Temple Mezzanine"
   },
   {
     "name": "to_shroud_lieutenant_hideout.mpn",
     "type": "maplink",
     "position": [33.9416007996, 156.842697144],
     "angle": 90.0,
-    "level": 0
+    "view": "outdoor",
+    "target_view": "map_int_shroud_lieutenant_hideout",
+    "target_position": [34.3979988098, 156.835403442],
+    "display_name": "Forgotten Temple"
   },
   {
     "name": "to_dromund_kaas.mpn",
     "type": "maplink",
     "position": [34.3979988098, 156.835403442],
     "angle": -90.0,
-    "level": 0
+    "view": "map_int_shroud_lieutenant_hideout",
+    "target_view": "outdoor",
+    "target_position": [33.9416007996, 156.842697144],
+    "display_name": "Dromund Kaas"
   },
   {
     "name": "dark_temple.mpn",
     "type": "quicktravel",
     "position": [-186.532897949, 15.5839996338],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.dark_temple",
     "display_name": "Dark Temple",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "map_int_darktemple_fl01"
   },
   {
     "name": "unfinished_colossus.mpn",
     "type": "quicktravel",
     "position": [35.938999176, 103.804000854],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.unfinished_colossus",
     "display_name": "Unfinished Colossus",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "initiates_path.mpn",
     "type": "quicktravel",
     "position": [-48.7313995361, 69.0171966553],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.initiates_path",
     "display_name": "Initiate's Path",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
   },
   {
     "name": "grathans_estate.mpn",
     "type": "quicktravel",
     "position": [-40.2615013123, 152.0440979],
     "angle": 0.0,
-    "level": 0,
     "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.grathans_estate",
     "display_name": "Lord Grathan's Estate",
     "faction": "imperial",
-    "venture": true
+    "venture": true,
+    "view": "outdoor"
+  },
+  {
+    "name": "taxi_poi02_kaas_city_central_emp.mpn",
+    "type": "quicktravel",
+    "position": [-19.5011005402, -1.12689995766],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_central_emp",
+    "venture": false,
+    "display_name": "Kaas City Central Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi02_kaas_city_citadel_emp.mpn",
+    "type": "quicktravel",
+    "position": [-10.5, -50.9000015259],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_citadel_emp",
+    "venture": false,
+    "display_name": "Sith Sanctum Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi02_kaas_city_imperial_emp.mpn",
+    "type": "quicktravel",
+    "position": [12.3095998764, -56.0200996399],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_imperial_emp",
+    "venture": false,
+    "display_name": "Intelligence Headquarters Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi01_spaceport_emp.mpn",
+    "type": "quicktravel",
+    "position": [88.3042984009, 36.2071990967],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi01_spaceport_emp",
+    "venture": false,
+    "display_name": "Spaceport Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi27_outpost_tempest_emp.mpn",
+    "type": "quicktravel",
+    "position": [28.5576000214, 80.0291976929],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi27_outpost_tempest_emp",
+    "venture": false,
+    "display_name": "Outpost Tempest Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi11_the_wall_emp.mpn",
+    "type": "quicktravel",
+    "position": [-32.2985992432, 113.156898499],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi11_the_wall_emp",
+    "venture": false,
+    "display_name": "The Wall Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi02_kaas_city_mandalorian_enclave_emp.mpn",
+    "type": "quicktravel",
+    "position": [-33.2999992371, -50.9000015259],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_mandalorian_enclave_emp",
+    "venture": false,
+    "display_name": "Mandalorian Enclave Taxi",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi02_kaas_city_entrance_emp.mpn",
+    "type": "quicktravel",
+    "position": [-9.26529979706, 31.0363998413],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_entrance_emp",
+    "venture": false,
+    "display_name": "Kaas City Entrance Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi02_kaas_city_expansion_emp.mpn",
+    "type": "quicktravel",
+    "position": [-64.0028991699, 20.0195999146],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_expansion_emp",
+    "venture": false,
+    "display_name": "Kaas City Expansion Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi06_outpost_warden_emp.mpn",
+    "type": "quicktravel",
+    "position": [-124.119300842, 69.7627029419],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi06_outpost_warden_emp",
+    "venture": false,
+    "display_name": "Outpost Warden Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "taxi_poi12_revanite_compound_emp.mpn",
+    "type": "quicktravel",
+    "position": [-79.9897994995, 115.381401062],
+    "angle": 0.0,
+    "view": "outdoor",
+    "template": "mpn.location.dromund_kaas.taxi.taxi_poi12_revanite_compound_emp",
+    "venture": false,
+    "display_name": "Revanite Compound Speeder",
+    "faction": "imperial"
+  },
+  {
+    "name": "to_sith_consulate_level_3.mpn",
+    "type": "maplink",
+    "position": [-10.4650001526, -60.5546989441],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_int_citadel_center_fl03",
+    "target_position": [-10.4940004349, -61.2537994385],
+    "display_name": "Sith Sanctum"
+  },
+  {
+    "name": "to_imperial_command_level_2.mpn",
+    "type": "maplink",
+    "position": [12.3276996613, -60.8264007568],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_int_citadel_east_fl02",
+    "target_position": [12.2937002182, -61.2430992126],
+    "display_name": "Imperial Intelligence Headquarters"
+  },
+  {
+    "name": "to_the_citadel_exterior.mpn",
+    "type": "maplink",
+    "position": [-10.4940004349, -61.2537994385],
+    "angle": -180.0,
+    "view": "map_int_citadel_center_fl03",
+    "target_view": "outdoor",
+    "target_position": [-10.4650001526, -60.5546989441],
+    "display_name": "The Imperial Citadel"
+  },
+  {
+    "name": "to_the_citadel_exterior.mpn",
+    "type": "maplink",
+    "position": [12.2937002182, -61.2430992126],
+    "angle": -180.0,
+    "view": "map_int_citadel_east_fl02",
+    "target_view": "outdoor",
+    "target_position": [12.3276996613, -60.8264007568],
+    "display_name": "The Imperial Citadel"
+  },
+  {
+    "name": "to_mandalorian_enclave_level_1.mpn",
+    "type": "maplink",
+    "position": [-33.2673988342, -60.7443008423],
+    "angle": 0.0,
+    "view": "outdoor",
+    "target_view": "map_int_citadel_west_fl01",
+    "target_position": [-33.2849006653, -61.1911010742],
+    "display_name": "Mandalorian Enclave"
+  },
+  {
+    "name": "to_the_citadel_exterior_submap.mpn",
+    "type": "maplink",
+    "position": [-33.2849006653, -61.1911010742],
+    "angle": 178.949005,
+    "view": "map_int_citadel_west_fl01",
+    "target_view": "outdoor",
+    "target_position": [-33.2673988342, -60.7443008423],
+    "display_name": "The Imperial Citadel"
+  },
+  {
+    "name": "return_wnkdest_spaceport_private_hangar.mpn",
+    "type": "elevator",
+    "position": [101.610900879, 46.3571014404],
+    "angle": 180.0,
+    "view": "map_spaceport_main_level_1",
+    "target_view": "map_spaceport_hangar_01_level_2",
+    "target_position": [99.9990005493, 46.3409004211],
+    "display_name": "Dromund Kaas Spaceport Docking Bay D-61"
   }
 ]

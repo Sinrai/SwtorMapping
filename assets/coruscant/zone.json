@@ -2,976 +2,750 @@
   "zone_name": "Coruscant",
   "zone_slug": "coruscant",
   "region_zoom_threshold": 0,
+  "link_zoom_threshold": 1,
   "world_map": "map_coruscant_main",
   "maps": [
     {
       "name": "map_blacksun_hydro",
       "image": "maps/map_blacksun_hydro.png",
       "bounds": [
-        [
-          -392.24053955078125,
-          -18.15084457397461
-        ],
-        [
-          -366.583740234375,
-          7.505977630615234
-        ]
+        [-392.24053955078125, -18.15084457397461],
+        [-366.583740234375, 7.505977630615234]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_blacksun_hydro",
+      "display_name": "Hydrosupply Station"
     },
     {
       "name": "map_blacksun_jaxo_apartment",
       "image": "maps/map_blacksun_jaxo_apartment.png",
       "bounds": [
-        [
-          -364.8914489746094,
-          -1.7978806495666504
-        ],
-        [
-          -361.3088684082031,
-          1.7846860885620117
-        ]
+        [-364.8914489746094, -1.7978806495666504],
+        [-361.3088684082031, 1.7846860885620117]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_blacksun_jaxo_apartment",
+      "display_name": "Jaxo's Apartment"
     },
     {
       "name": "map_blacksun_main",
       "image": "maps/map_blacksun_main.png",
       "bounds": [
-        [
-          -413.0510559082031,
-          -54.21918487548828
-        ],
-        [
-          -300.6196594238281,
-          58.212196350097656
-        ]
+        [-413.0510559082031, -54.21918487548828],
+        [-300.6196594238281, 58.212196350097656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Black Sun Territory"
     },
     {
       "name": "map_coruscant_main",
       "image": "maps/map_coruscant_main.png",
       "bounds": [
-        [
-          -657.5580444335938,
-          -633.0103149414062
-        ],
-        [
-          518.6420288085938,
-          543.1897583007812
-        ]
+        [-657.5580444335938, -633.0103149414062],
+        [518.6420288085938, 543.1897583007812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Coruscant"
     },
     {
       "name": "map_galactic_market_taxi_level_01",
       "image": "maps/map_galactic_market_taxi_level_01.png",
       "bounds": [
-        [
-          239.91445922851562,
-          -66.66741943359375
-        ],
-        [
-          249.8291015625,
-          -56.752777099609375
-        ]
+        [239.91445922851562, -66.66741943359375],
+        [249.8291015625, -56.752777099609375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_galactic_market_taxi_level_01",
+      "display_name": "Old Galactic Market Speeder Pad"
     },
     {
       "name": "map_galactic_market_taxi_level_02",
       "image": "maps/map_galactic_market_taxi_level_02.png",
       "bounds": [
-        [
-          236.93734741210938,
-          -65.68560791015625
-        ],
-        [
-          244.72256469726562,
-          -57.900390625
-        ]
+        [236.93734741210938, -65.68560791015625],
+        [244.72256469726562, -57.900390625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Old Galactic Market Taxi Station"
     },
     {
       "name": "map_galactic_market_transition_01",
       "image": "maps/map_galactic_market_transition_01.png",
       "bounds": [
-        [
-          211.36399841308594,
-          -85.69375610351562
-        ],
-        [
-          249.7531280517578,
-          -47.304622650146484
-        ]
+        [211.36399841308594, -85.69375610351562],
+        [249.7531280517578, -47.304622650146484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Old Galactic Market Concourse"
     },
     {
       "name": "map_hub_jedi_temple_level_01",
       "image": "maps/map_hub_jedi_temple_level_01.png",
       "bounds": [
-        [
-          -322.149169921875,
-          -320.0625
-        ],
-        [
-          -277.993896484375,
-          -275.9072265625
-        ]
+        [-322.149169921875, -320.0625],
+        [-277.993896484375, -275.9072265625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Jedi Temple"
     },
     {
       "name": "map_hub_jedi_temple_level_02",
       "image": "maps/map_hub_jedi_temple_level_02.png",
       "bounds": [
-        [
-          -316.9902648925781,
-          -312.5270690917969
-        ],
-        [
-          -283.0985412597656,
-          -278.6353454589844
-        ]
+        [-316.9902648925781, -312.5270690917969],
+        [-283.0985412597656, -278.6353454589844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub_jedi_temple_level_02",
+      "display_name": "Jedi Temple Mezzanine"
     },
     {
       "name": "map_hub_the_works",
       "image": "maps/map_hub_the_works.png",
       "bounds": [
-        [
-          64.63691711425781,
-          -495.18572998046875
-        ],
-        [
-          136.52122497558594,
-          -423.30145263671875
-        ]
+        [64.63691711425781, -495.18572998046875],
+        [136.52122497558594, -423.30145263671875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "The Works"
     },
     {
       "name": "map_int_blacksun_cantina_level_01",
       "image": "maps/map_int_blacksun_cantina_level_01.png",
       "bounds": [
-        [
-          -375.02679443359375,
-          -42.08650207519531
-        ],
-        [
-          -351.69622802734375,
-          -18.75592803955078
-        ]
+        [-375.02679443359375, -42.08650207519531],
+        [-351.69622802734375, -18.75592803955078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_blacksun_cantina_level_01",
+      "display_name": "Silent Sun Cantina"
     },
     {
       "name": "map_int_blacksun_cantina_level_02",
       "image": "maps/map_int_blacksun_cantina_level_02.png",
       "bounds": [
-        [
-          -371.9852600097656,
-          -39.68721389770508
-        ],
-        [
-          -354.8150939941406,
-          -22.517047882080078
-        ]
+        [-371.9852600097656, -39.68721389770508],
+        [-354.8150939941406, -22.517047882080078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_blacksun_cantina_level_02",
+      "display_name": "Silent Sun Cantina Level 2"
     },
     {
       "name": "map_int_blacksun_hk_area3_level_01",
       "image": "maps/map_int_blacksun_hk_area3_level_01.png",
       "bounds": [
-        [
-          -318.67816162109375,
-          46.127655029296875
-        ],
-        [
-          -309.91827392578125,
-          54.8875732421875
-        ]
+        [-318.67816162109375, 46.127655029296875],
+        [-309.91827392578125, 54.8875732421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Black Sun's Clinic"
     },
     {
       "name": "map_int_blacksun_hk_area3_level_02",
       "image": "maps/map_int_blacksun_hk_area3_level_02.png",
       "bounds": [
-        [
-          -325.0869445800781,
-          43.013633728027344
-        ],
-        [
-          -305.5177917480469,
-          62.58275604248047
-        ]
+        [-325.0869445800781, 43.013633728027344],
+        [-305.5177917480469, 62.58275604248047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_blacksun_hk_area3_level_02",
+      "display_name": "Black Sun's Clinic Level 2"
     },
     {
       "name": "map_int_blacksun_hq",
       "image": "maps/map_int_blacksun_hq.png",
       "bounds": [
-        [
-          -376.83428955078125,
-          -53.38397216796875
-        ],
-        [
-          -356.44866943359375,
-          -32.998321533203125
-        ]
+        [-376.83428955078125, -53.38397216796875],
+        [-356.44866943359375, -32.998321533203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Black Sun Headquarters"
     },
     {
       "name": "map_int_blacksun_knight_hall",
       "image": "maps/map_int_blacksun_knight_hall.png",
       "bounds": [
-        [
-          -380.7967529296875,
-          -34.988502502441406
-        ],
-        [
-          -368.018798828125,
-          -22.21055030822754
-        ]
+        [-380.7967529296875, -34.988502502441406],
+        [-368.018798828125, -22.21055030822754]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Republic Barricade"
     },
     {
       "name": "map_int_blacksun_smuggler_holovault",
       "image": "maps/map_int_blacksun_smuggler_holovault.png",
       "bounds": [
-        [
-          -389.4480285644531,
-          -21.899412155151367
-        ],
-        [
-          -375.3649597167969,
-          -7.816364288330078
-        ]
+        [-389.4480285644531, -21.899412155151367],
+        [-375.3649597167969, -7.816364288330078]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Secure Holovault"
     },
     {
       "name": "map_int_galactic_market_cantina_backroom_level_01",
       "image": "maps/map_int_galactic_market_cantina_backroom_level_01.png",
       "bounds": [
-        [
-          211.54489135742188,
-          -70.38075256347656
-        ],
-        [
-          225.09613037109375,
-          -56.82951354980469
-        ]
+        [211.54489135742188, -70.38075256347656],
+        [225.09613037109375, -56.82951354980469]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_galactic_market_cantina_backroom_level_01",
+      "display_name": "Dealer's Den Cantina Back Room"
     },
     {
       "name": "map_int_galactic_market_cantina_level_01",
       "image": "maps/map_int_galactic_market_cantina_level_01.png",
       "bounds": [
-        [
-          216.58511352539062,
-          -75.59217834472656
-        ],
-        [
-          232.40957641601562,
-          -59.7677001953125
-        ]
+        [216.58511352539062, -75.59217834472656],
+        [232.40957641601562, -59.7677001953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Dealer's Den Cantina"
     },
     {
       "name": "map_int_galactic_market_coalition_01",
       "image": "maps/map_int_galactic_market_coalition_01.png",
       "bounds": [
-        [
-          257.90704345703125,
-          -120.69005584716797
-        ],
-        [
-          267.08685302734375,
-          -111.5102767944336
-        ]
+        [257.90704345703125, -120.69005584716797],
+        [267.08685302734375, -111.5102767944336]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Neimoidian Coalition"
     },
     {
       "name": "map_int_galactic_market_dancers_quarters",
       "image": "maps/map_int_galactic_market_dancers_quarters.png",
       "bounds": [
-        [
-          261.10638427734375,
-          -133.498046875
-        ],
-        [
-          267.48992919921875,
-          -127.11447143554688
-        ]
+        [261.10638427734375, -133.498046875],
+        [267.48992919921875, -127.11447143554688]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Dancers' Quarters"
     },
     {
       "name": "map_int_galactic_market_smuggler_01",
       "image": "maps/map_int_galactic_market_smuggler_01.png",
       "bounds": [
-        [
-          256.69708251953125,
-          -132.57168579101562
-        ],
-        [
-          265.8841552734375,
-          -123.38460540771484
-        ]
+        [256.69708251953125, -132.57168579101562],
+        [265.8841552734375, -123.38460540771484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_galactic_market_smuggler_01",
+      "display_name": "Migrant Merchants' Guild Computer Lab"
     },
     {
       "name": "map_int_jedi_temple_matrix_room",
       "image": "maps/map_int_jedi_temple_matrix_room.png",
       "bounds": [
-        [
-          -314.76611328125,
-          -287.176025390625
-        ],
-        [
-          -304.2088623046875,
-          -276.6187744140625
-        ]
+        [-314.76611328125, -287.176025390625],
+        [-304.2088623046875, -276.6187744140625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Jedi Temple Lost Assembly Vault"
     },
     {
       "name": "map_int_jedi_temple_wing_01",
       "image": "maps/map_int_jedi_temple_wing_01.png",
       "bounds": [
-        [
-          -331.1802978515625,
-          -298.3487548828125
-        ],
-        [
-          -315.016357421875,
-          -282.18475341796875
-        ]
+        [-331.1802978515625, -298.3487548828125],
+        [-315.016357421875, -282.18475341796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Jedi Temple Jedi Archives"
     },
     {
       "name": "map_int_jedi_temple_wing_02",
       "image": "maps/map_int_jedi_temple_wing_02.png",
       "bounds": [
-        [
-          -297.5029602050781,
-          -285.8955993652344
-        ],
-        [
-          -281.3589782714844,
-          -269.7516174316406
-        ]
+        [-297.5029602050781, -285.8955993652344],
+        [-281.3589782714844, -269.7516174316406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Jedi Temple The High Corridor"
     },
     {
       "name": "map_int_jedi_temple_wing_03",
       "image": "maps/map_int_jedi_temple_wing_03.png",
       "bounds": [
-        [
-          -284.98016357421875,
-          -322.83697509765625
-        ],
-        [
-          -268.82330322265625,
-          -306.68011474609375
-        ]
+        [-284.98016357421875, -322.83697509765625],
+        [-268.82330322265625, -306.68011474609375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_jedi_temple_wing_03",
+      "display_name": "Jedi Temple Council Chamber"
     },
     {
       "name": "map_int_justicar_computer_lab",
       "image": "maps/map_int_justicar_computer_lab.png",
       "bounds": [
-        [
-          48.958778381347656,
-          -472.68780517578125
-        ],
-        [
-          66.29810333251953,
-          -455.34844970703125
-        ]
+        [48.958778381347656, -472.68780517578125],
+        [66.29810333251953, -455.34844970703125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Justicars' Computer Lab"
     },
     {
       "name": "map_int_justicar_heroic",
       "image": "maps/map_int_justicar_heroic.png",
       "bounds": [
-        [
-          95.56564331054688,
-          -431.78582763671875
-        ],
-        [
-          114.15383911132812,
-          -413.1976318359375
-        ]
+        [95.56564331054688, -431.78582763671875],
+        [114.15383911132812, -413.1976318359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Luran Gonthor's Shop"
     },
     {
       "name": "map_int_justicar_heroic_upper",
       "image": "maps/map_int_justicar_heroic_upper.png",
       "bounds": [
-        [
-          96.66844177246094,
-          -433.1585693359375
-        ],
-        [
-          105.74435424804688,
-          -424.0826416015625
-        ]
+        [96.66844177246094, -433.1585693359375],
+        [105.74435424804688, -424.0826416015625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_justicar_heroic_upper",
+      "display_name": "Luran Gonthor's Shop Catwalk"
     },
     {
       "name": "map_int_justicar_prison_01",
       "image": "maps/map_int_justicar_prison_01.png",
       "bounds": [
-        [
-          87.90843200683594,
-          -460.6275634765625
-        ],
-        [
-          114.78016662597656,
-          -433.755859375
-        ]
+        [87.90843200683594, -460.6275634765625],
+        [114.78016662597656, -433.755859375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_justicar_prison_01",
+      "display_name": "Justicar Detention Center"
     },
     {
       "name": "map_int_justicar_science_lab_level_01",
       "image": "maps/map_int_justicar_science_lab_level_01.png",
       "bounds": [
-        [
-          51.4613037109375,
-          -449.90667724609375
-        ],
-        [
-          59.25306701660156,
-          -442.11492919921875
-        ]
+        [51.4613037109375, -449.90667724609375],
+        [59.25306701660156, -442.11492919921875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Justicar Security Office"
     },
     {
       "name": "map_int_justicar_science_lab_level_02",
       "image": "maps/map_int_justicar_science_lab_level_02.png",
       "bounds": [
-        [
-          47.947914123535156,
-          -448.8202209472656
-        ],
-        [
-          56.69330596923828,
-          -440.0747985839844
-        ]
+        [47.947914123535156, -448.8202209472656],
+        [56.69330596923828, -440.0747985839844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_justicar_science_lab_level_02",
+      "display_name": "Justicar Security Office Level 2"
     },
     {
       "name": "map_int_justicar_security_checkpoint",
       "image": "maps/map_int_justicar_security_checkpoint.png",
       "bounds": [
-        [
-          113.79374694824219,
-          -430.9040222167969
-        ],
-        [
-          120.98838806152344,
-          -423.7093811035156
-        ]
+        [113.79374694824219, -430.9040222167969],
+        [120.98838806152344, -423.7093811035156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_justicar_security_checkpoint",
+      "display_name": "Justicar Territory Security Checkpoint"
     },
     {
       "name": "map_int_justicar_smuggler_maintenance_level_02",
       "image": "maps/map_int_justicar_smuggler_maintenance_level_02.png",
       "bounds": [
-        [
-          92.75804138183594,
-          -429.763671875
-        ],
-        [
-          99.95930480957031,
-          -422.5623779296875
-        ]
+        [92.75804138183594, -429.763671875],
+        [99.95930480957031, -422.5623779296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_justicar_smuggler_maintenance_level_02",
+      "display_name": "Justicar Maintenance"
     },
     {
       "name": "map_int_merchant_guild_alleys",
       "image": "maps/map_int_merchant_guild_alleys.png",
       "bounds": [
-        [
-          236.7375030517578,
-          -165.23916625976562
-        ],
-        [
-          261.8763427734375,
-          -140.100341796875
-        ]
+        [236.7375030517578, -165.23916625976562],
+        [261.8763427734375, -140.100341796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Old Galactic Market Back Alleys"
     },
     {
       "name": "map_int_merchant_guild_alleys_balcony",
       "image": "maps/map_int_merchant_guild_alleys_balcony.png",
       "bounds": [
-        [
-          255.66549682617188,
-          -157.56558227539062
-        ],
-        [
-          260.1700744628906,
-          -153.06100463867188
-        ]
+        [255.66549682617188, -157.56558227539062],
+        [260.1700744628906, -153.06100463867188]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_merchant_guild_alleys_balcony",
+      "display_name": "Old Galactic Market Back Alleys Balcony"
     },
     {
       "name": "map_int_merchant_guild_cyborg",
       "image": "maps/map_int_merchant_guild_cyborg.png",
       "bounds": [
-        [
-          214.67604064941406,
-          -149.49075317382812
-        ],
-        [
-          233.4727020263672,
-          -130.694091796875
-        ]
+        [214.67604064941406, -149.49075317382812],
+        [233.4727020263672, -130.694091796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Krel's Cybernetics Laboratory"
     },
     {
       "name": "map_int_merchant_guild_shop",
       "image": "maps/map_int_merchant_guild_shop.png",
       "bounds": [
-        [
-          259.4547119140625,
-          -150.2646484375
-        ],
-        [
-          273.41339111328125,
-          -136.30596923828125
-        ]
+        [259.4547119140625, -150.2646484375],
+        [273.41339111328125, -136.30596923828125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Fartrader Lounge"
     },
     {
       "name": "map_int_merchant_guild_ugnaught_01",
       "image": "maps/map_int_merchant_guild_ugnaught_01.png",
       "bounds": [
-        [
-          244.1175537109375,
-          -131.0758514404297
-        ],
-        [
-          251.289794921875,
-          -123.90359497070312
-        ]
+        [244.1175537109375, -131.0758514404297],
+        [251.289794921875, -123.90359497070312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Ugnaught Workshop"
     },
     {
       "name": "map_int_merchant_guild_warehouse",
       "image": "maps/map_int_merchant_guild_warehouse.png",
       "bounds": [
-        [
-          218.03323364257812,
-          -130.502197265625
-        ],
-        [
-          228.22332763671875,
-          -120.31211853027344
-        ]
+        [218.03323364257812, -130.502197265625],
+        [228.22332763671875, -120.31211853027344]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Migrant Merchants' Guild Warehouse"
     },
     {
       "name": "map_int_senate_tower_level_01",
       "image": "maps/map_int_senate_tower_level_01.png",
       "bounds": [
-        [
-          -138.4999237060547,
-          453.59686279296875
-        ],
-        [
-          -99.21690368652344,
-          492.8798828125
-        ]
+        [-138.4999237060547, 453.59686279296875],
+        [-99.21690368652344, 492.8798828125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Senate Tower"
     },
     {
       "name": "map_int_senate_tower_level_02",
       "image": "maps/map_int_senate_tower_level_02.png",
       "bounds": [
-        [
-          -132.42591857910156,
-          465.3477783203125
-        ],
-        [
-          -100.13758850097656,
-          497.6361083984375
-        ]
+        [-132.42591857910156, 465.3477783203125],
+        [-100.13758850097656, 497.6361083984375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_senate_tower_level_02",
+      "display_name": "Senate Tower Level 2"
     },
     {
       "name": "map_int_spaceport_arrival_hangar",
       "image": "maps/map_int_spaceport_arrival_hangar.png",
       "bounds": [
-        [
-          -102.92863464355469,
-          379.1962585449219
-        ],
-        [
-          -78.21141052246094,
-          403.9134826660156
-        ]
+        [-102.92863464355469, 379.1962585449219],
+        [-78.21141052246094, 403.9134826660156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_arrival_hangar",
+      "display_name": "Coruscant Spaceport Shuttle Docking Bay"
     },
     {
       "name": "map_int_spaceport_docking_bay_62",
       "image": "maps/map_int_spaceport_docking_bay_62.png",
       "bounds": [
-        [
-          -103.43118286132812,
-          354.4857177734375
-        ],
-        [
-          -78.23721313476562,
-          379.6796875
-        ]
+        [-103.43118286132812, 354.4857177734375],
+        [-78.23721313476562, 379.6796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coruscant Spaceport Jedi Consular Hangar"
     },
     {
       "name": "map_int_spaceport_docking_bay_67",
       "image": "maps/map_int_spaceport_docking_bay_67.png",
       "bounds": [
-        [
-          -151.4733428955078,
-          353.9232177734375
-        ],
-        [
-          -125.78742980957031,
-          379.609130859375
-        ]
+        [-151.4733428955078, 353.9232177734375],
+        [-125.78742980957031, 379.609130859375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coruscant Spaceport Smuggler Hangar"
     },
     {
       "name": "map_int_spaceport_docking_bay_74",
       "image": "maps/map_int_spaceport_docking_bay_74.png",
       "bounds": [
-        [
-          -151.10769653320312,
-          379.0326843261719
-        ],
-        [
-          -125.80853271484375,
-          404.3318176269531
-        ]
+        [-151.10769653320312, 379.0326843261719],
+        [-125.80853271484375, 404.3318176269531]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coruscant Spaceport Jedi Knight Hangar"
     },
     {
       "name": "map_int_spaceport_docking_bay_79",
       "image": "maps/map_int_spaceport_docking_bay_79.png",
       "bounds": [
-        [
-          -103.42293548583984,
-          378.9490966796875
-        ],
-        [
-          -78.2114028930664,
-          404.16064453125
-        ]
+        [-103.42293548583984, 378.9490966796875],
+        [-78.2114028930664, 404.16064453125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coruscant Spaceport Trooper Hangar"
     },
     {
       "name": "map_int_spaceport_level_01",
       "image": "maps/map_int_spaceport_level_01.png",
       "bounds": [
-        [
-          -131.3783721923828,
-          374.17852783203125
-        ],
-        [
-          -97.85466003417969,
-          407.70220947265625
-        ]
+        [-131.3783721923828, 374.17852783203125],
+        [-97.85466003417969, 407.70220947265625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coruscant Spaceport"
     },
     {
       "name": "map_int_spaceport_level_02",
       "image": "maps/map_int_spaceport_level_02.png",
       "bounds": [
-        [
-          -131.38095092773438,
-          374.17596435546875
-        ],
-        [
-          -97.8382568359375,
-          407.71868896484375
-        ]
+        [-131.38095092773438, 374.17596435546875],
+        [-97.8382568359375, 407.71868896484375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_level_02",
+      "display_name": "Coruscant Spaceport Level 2"
     },
     {
       "name": "map_int_spaceport_level_02_hangar_01",
       "image": "maps/map_int_spaceport_level_02_hangar_01.png",
       "bounds": [
-        [
-          -151.10769653320312,
-          379.0315856933594
-        ],
-        [
-          -125.80636596679688,
-          404.3329162597656
-        ]
+        [-151.10769653320312, 379.0315856933594],
+        [-125.80636596679688, 404.3329162597656]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_level_02",
+      "display_name": "Coruscant Spaceport Docking Bay 84"
     },
     {
       "name": "map_int_spaceport_level_02_hangar_02",
       "image": "maps/map_int_spaceport_level_02_hangar_02.png",
       "bounds": [
-        [
-          -151.4733428955078,
-          354.2861328125
-        ],
-        [
-          -125.78742980957031,
-          379.9720458984375
-        ]
+        [-151.4733428955078, 354.2861328125],
+        [-125.78742980957031, 379.9720458984375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_level_02",
+      "display_name": "Coruscant Spaceport Docking Bay 82"
     },
     {
       "name": "map_int_spaceport_level_02_hangar_04",
       "image": "maps/map_int_spaceport_level_02_hangar_04.png",
       "bounds": [
-        [
-          -103.43118286132812,
-          354.4857177734375
-        ],
-        [
-          -78.23721313476562,
-          379.6796875
-        ]
+        [-103.43118286132812, 354.4857177734375],
+        [-78.23721313476562, 379.6796875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_int_spaceport_arrival_hangar",
+      "display_name": "Coruscant Spaceport Docking Bay 87"
     },
     {
       "name": "map_justicar_main",
       "image": "maps/map_justicar_main.png",
       "bounds": [
-        [
-          52.00994873046875,
-          -494.085205078125
-        ],
-        [
-          161.75448608398438,
-          -384.3406982421875
-        ]
+        [52.00994873046875, -494.085205078125],
+        [161.75448608398438, -384.3406982421875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Justicar Territory"
     },
     {
       "name": "map_merchant_guild_main",
       "image": "maps/map_merchant_guild_main.png",
       "bounds": [
-        [
-          213.2613983154297,
-          -144.52554321289062
-        ],
-        [
-          272.10333251953125,
-          -85.68359375
-        ]
+        [213.2613983154297, -144.52554321289062],
+        [272.10333251953125, -85.68359375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Old Galactic Market"
     },
     {
       "name": "map_senate_commerical_district",
       "image": "maps/map_senate_commerical_district.png",
       "bounds": [
-        [
-          -130.53753662109375,
-          434.81573486328125
-        ],
-        [
-          -98.65713500976562,
-          466.69610595703125
-        ]
+        [-130.53753662109375, 434.81573486328125],
+        [-98.65713500976562, 466.69610595703125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_senate_commerical_district",
+      "display_name": "Senate Commercial District"
     },
     {
       "name": "map_senate_taxi",
       "image": "maps/map_senate_taxi.png",
       "bounds": [
-        [
-          -143.0478973388672,
-          406.3634033203125
-        ],
-        [
-          -87.86982727050781,
-          461.54144287109375
-        ]
+        [-143.0478973388672, 406.3634033203125],
+        [-87.86982727050781, 461.54144287109375]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Senate Plaza"
     },
     {
       "name": "map_temple_taxi",
       "image": "maps/map_temple_taxi.png",
       "bounds": [
-        [
-          -286.5247497558594,
-          -337.07598876953125
-        ],
-        [
-          -263.9518737792969,
-          -314.50311279296875
-        ]
+        [-286.5247497558594, -337.07598876953125],
+        [-263.9518737792969, -314.50311279296875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Jedi Temple Speeder Pad"
     }
-  ]
+  ],
+  "default_zoom": -1
 }

@@ -1,0 +1,292 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "lord_rhexa",
+          "name": "Lord Rhexa",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            357,
+            2005
+          ]
+        },
+        {
+          "id": "ds_224_colossus",
+          "name": "DS-224 Colossus",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            146,
+            685
+          ]
+        },
+        {
+          "id": "foreman_telleon",
+          "name": "Foreman Telleon",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -262,
+            221
+          ]
+        },
+        {
+          "id": "master_saryta",
+          "name": "Master Saryta",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            903,
+            -838
+          ]
+        },
+        {
+          "id": "yanu_selke",
+          "name": "Yanu Selke",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            920,
+            -530
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "harvorisk",
+          "name": "Harvorisk",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "trinthan_prowler",
+          "name": "Trinthan Prowler",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "lobel",
+          "name": "Lobel",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "harvap",
+          "name": "Harvap",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "quesh_venom",
+          "name": "Quesh Venom",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            994,
+            1280
+          ]
+        },
+        {
+          "id": "hutt_neutrality",
+          "name": "Hutt Neutrality",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            798,
+            -329
+          ]
+        },
+        {
+          "id": "military_adrenals",
+          "name": "Military Adrenals",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_three_families",
+          "name": "The Three Families",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "discovering_quesh_venom",
+          "name": "Discovering Quesh Venom",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            994,
+            1280
+          ]
+        },
+        {
+          "id": "atmosphere_of_quesh",
+          "name": "Atmosphere of Quesh",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "the_quake",
+          "name": "The Quake",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            146,
+            776
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_shared_three_families_war_camp_datacron_found",
+          "name": "Three Families War Camp Datacron Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            954,
+            -394
+          ],
+          "interior": "map_que_int_palace_three_families_bottom"
+        },
+        {
+          "id": "classic_shared_republic_mining_camp_datacron_found",
+          "name": "Republic Mining Camp Datacron Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            431,
+            602
+          ],
+          "interior": "map_que_int_republic_mine"
+        }
+      ]
+    }
+  ]
+}

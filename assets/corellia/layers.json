@@ -1,0 +1,505 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "krallys_the_wild",
+          "name": "Krallys The Wild",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            62,
+            -2958
+          ]
+        },
+        {
+          "id": "prototype_rk_4_sentinel",
+          "name": "Prototype Rk-4 Sentinel",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3850,
+            -1605
+          ]
+        },
+        {
+          "id": "jimme_weasle",
+          "name": "Jimme Weasle",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2811,
+            -1459
+          ]
+        },
+        {
+          "id": "admiral_kalmic",
+          "name": "Admiral Kalmic",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            707,
+            1258
+          ]
+        },
+        {
+          "id": "sam_ryus",
+          "name": "Sam Ryus",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1595,
+            -3149
+          ]
+        },
+        {
+          "id": "lord_rashal",
+          "name": "Lord Rashal",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -2593,
+            -3141
+          ]
+        },
+        {
+          "id": "skrall",
+          "name": "Skrall",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1170,
+            -1782
+          ]
+        },
+        {
+          "id": "eric_ericsen",
+          "name": "Eric Ericsen",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            3169,
+            -1859
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "coronet_city",
+          "name": "Coronet City",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2462,
+            -3079
+          ]
+        },
+        {
+          "id": "first_class_corellian_bloodstripes",
+          "name": "First-Class Corellian Bloodstripes",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "a_culture_of_freedom",
+          "name": "A Culture of Freedom",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            168,
+            -2870
+          ]
+        },
+        {
+          "id": "history_of_corellia",
+          "name": "History of Corellia",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1430,
+            -2801
+          ]
+        },
+        {
+          "id": "corellian_government",
+          "name": "Corellian Government",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2929,
+            -1935
+          ]
+        },
+        {
+          "id": "the_rocket_tram_system",
+          "name": "The Rocket Tram System",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1670,
+            2169
+          ]
+        },
+        {
+          "id": "medal_of_imperial_glory",
+          "name": "Medal of Imperial Glory",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "invasion_of_corellia",
+          "name": "Invasion of Corellia",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -3172,
+            -3222
+          ]
+        },
+        {
+          "id": "the_legislature",
+          "name": "The Legislature",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2377,
+            -1904
+          ]
+        },
+        {
+          "id": "starship_manufacturing",
+          "name": "Starship Manufacturing",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1787,
+            3279
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_shared_datacron_found_port_pevaria",
+          "name": "Datacron Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            3364,
+            -3138
+          ]
+        },
+        {
+          "id": "classic_shared_skrall_located_containment_hills",
+          "name": "Skrall Located",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            1170,
+            -1782
+          ]
+        },
+        {
+          "id": "expert_imperial_sam_ryus",
+          "name": "Sam Ryus",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1595,
+            -3149
+          ]
+        },
+        {
+          "id": "expert_republic_sam_ryus",
+          "name": "Sam Ryus",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1595,
+            -3149
+          ]
+        },
+        {
+          "id": "expert_imperial_krallys_the_wild",
+          "name": "Krallys The Wild",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            62,
+            -2958
+          ]
+        },
+        {
+          "id": "expert_republic_krallys_the_wild",
+          "name": "Krallys The Wild",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            62,
+            -2958
+          ]
+        },
+        {
+          "id": "expert_imperial_skrall",
+          "name": "Skrall",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1170,
+            -1782
+          ]
+        },
+        {
+          "id": "expert_republic_skrall",
+          "name": "Skrall",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1170,
+            -1782
+          ]
+        },
+        {
+          "id": "expert_imperial_prototype_rk_4_sentinel",
+          "name": "Prototype Rk-4 Sentinel",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -3850,
+            -1605
+          ]
+        },
+        {
+          "id": "expert_imperial_jimme_weasle",
+          "name": "Jimme Weasle",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2811,
+            -1459
+          ]
+        },
+        {
+          "id": "expert_imperial_eric_ericsen",
+          "name": "Eric Ericsen",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            3169,
+            -1859
+          ]
+        },
+        {
+          "id": "expert_republic_eric_ericsen",
+          "name": "Eric Ericsen",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            3169,
+            -1859
+          ]
+        },
+        {
+          "id": "expert_imperial_corsec_security_console_reached",
+          "name": "CorSec Security Console Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            149,
+            814
+          ],
+          "interior": "map_hub1_republic_rusty_freighter_cantina"
+        },
+        {
+          "id": "expert_imperial_magnogravitics_plant_explored",
+          "name": "Magnogravitics Plant Explored",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2436,
+            -1790
+          ]
+        },
+        {
+          "id": "expert_republic_admiral_kalmic",
+          "name": "Admiral Kalmic",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            707,
+            1258
+          ]
+        },
+        {
+          "id": "expert_republic_lord_rashal",
+          "name": "Lord Rashal",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2593,
+            -3141
+          ]
+        },
+        {
+          "id": "expert_republic_smokescreen_toxin_found",
+          "name": "Smokescreen Toxin Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -3850,
+            -2256
+          ]
+        },
+        {
+          "id": "expert_republic_commander_rigby_reached",
+          "name": "Commander Rigby Reached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -73,
+            -2805
+          ],
+          "interior": "map_hub3_doaba_house"
+        }
+      ]
+    }
+  ]
+}

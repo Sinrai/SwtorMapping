@@ -1,0 +1,739 @@
+{
+  "candidates": [
+    {
+      "zone": "balmorraimp",
+      "map": "map_sobrik",
+      "note": "Fills the center hole on Imperial Balmorra."
+    },
+    {
+      "zone": "balmorraimp",
+      "map": "map_arms_factory",
+      "note": "Fills the eastern Arms Factory hole."
+    },
+    {
+      "zone": "belsavis",
+      "map": "map_hub3_maxsec_caves",
+      "note": "Fills the western cavern between the north and south sections."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_imperial_skar_outpost",
+      "note": "Islands west of Incorporation Islands."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_imperial_cec_island",
+      "note": "CEC Island grounds."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_imperial_czerka_island",
+      "note": "Czerka Island courtyard."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_imperial_aegis_base_courtyard",
+      "note": "Aegis Base courtyard."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_imperial_corellia_corp_courtyard",
+      "note": "Corporate Council Tower courtyard."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_imperial_vowrawn_penthouse_courtyard",
+      "note": "Occupied Corporate Tower courtyard."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub2_fuel_refinery",
+      "note": "Fuel refinery in Labor Valley."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub1_republic_coronet_shipping",
+      "note": "Coronet Shipping Docks."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub4_citadel_tank",
+      "note": "Bastion armored approach north of Government District."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub4_citadel_infantry",
+      "note": "Bastion infantry approach."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub4_citadel_automated",
+      "note": "Bastion automated approach."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub4_port_pervaria",
+      "note": "Port Pevaria."
+    },
+    {
+      "zone": "corellia",
+      "map": "map_hub4_gardens_council_courtyard",
+      "note": "Green Jedi Enclave."
+    },
+    {
+      "zone": "ord_mantell",
+      "map": "map_fort_garnik",
+      "note": "Main Republic fort, currently missing from the outdoor surface."
+    },
+    {
+      "zone": "ord_mantell",
+      "map": "map_drelliad_village",
+      "note": "Drelliad Village."
+    },
+    {
+      "zone": "ord_mantell",
+      "map": "map_savrip_island_heroic",
+      "note": "Savrip Island."
+    },
+    {
+      "zone": "ord_mantell",
+      "map": "map_oradam_village",
+      "note": "Oradam Village."
+    },
+    {
+      "zone": "ord_mantell",
+      "map": "map_talloran_village",
+      "note": "Talloran Village."
+    },
+    {
+      "zone": "crash_site_outpost",
+      "map": "waterfall_caves",
+      "note": "Eastern half of the crash site."
+    },
+    {
+      "zone": "crash_site_outpost",
+      "map": "base_camp_perimeter",
+      "note": "Base camp perimeter connecting the biomes."
+    },
+    {
+      "zone": "crash_site_outpost",
+      "map": "base_camp",
+      "note": "Base camp."
+    },
+    {
+      "zone": "crash_site_outpost",
+      "map": "snow_cave",
+      "note": "Snow cave region."
+    },
+    {
+      "zone": "yavin4",
+      "map": "map_joint_landing_area",
+      "note": "Coalition Staging, visible on the world map east of the current patchwork."
+    },
+    {
+      "zone": "yavin4",
+      "map": "map_command_post",
+      "note": "Coalition Command Post."
+    },
+    {
+      "zone": "rishi",
+      "map": "map_hub01_raiders_cove_east_beach",
+      "note": "East Beach in Raider's Cove."
+    },
+    {
+      "zone": "rishi",
+      "map": "map_hub01_raiders_cove_private_dock",
+      "note": "Private Dock in Raider's Cove."
+    },
+    {
+      "zone": "ilum",
+      "map": "map_cross_shelf_corridor",
+      "note": "Corridor between the two ice shelves."
+    },
+    {
+      "zone": "ilum",
+      "map": "map_crystal_mine",
+      "note": "Relacite Crystal Mines."
+    },
+    {
+      "zone": "ilum",
+      "map": "map_mine",
+      "note": "Mephite Crystal Mines."
+    },
+    {
+      "zone": "ilum",
+      "map": "map_prison_camp",
+      "note": "Imperial Prison Camp."
+    },
+    {
+      "zone": "voss",
+      "map": "map_hub2_shrine_healing",
+      "note": "Shrine of Healing."
+    },
+    {
+      "zone": "voss",
+      "map": "map_corrupted_field",
+      "note": "Desolation Pass."
+    },
+    {
+      "zone": "makeb",
+      "map": "map_solida_hesks_estate",
+      "note": "Missing mesa on Makeb."
+    },
+    {
+      "zone": "ryloth",
+      "map": "mines",
+      "note": "Mines north of the current patchwork."
+    },
+    {
+      "zone": "ryloth",
+      "map": "sacred_area",
+      "note": "Sacred Site."
+    },
+    {
+      "zone": "ryloth",
+      "map": "sky_platform_1",
+      "note": "Sky-Platform 1."
+    },
+    {
+      "zone": "ryloth",
+      "map": "sky_platform_2",
+      "note": "Sky-Platform 2."
+    },
+    {
+      "zone": "dromund_kaas",
+      "map": "map_kaas_city_citadel_exterior",
+      "note": "Imperial Citadel grounds on Kaas City."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_rep_green_warehouse",
+      "note": "Labor District next to Lower Industrial Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_imp_duros_slums",
+      "note": "Duros Sector Slums."
+    },
+    {
+      "zone": "tarisimp",
+      "map": "map_hub2_gadon_highway",
+      "note": "Gadon's Superhighway."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_senate_commerical_district",
+      "note": "Senate Commercial District."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_galactic_market_transition_01",
+      "note": "Old Galactic Market Concourse."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_hub_jedi_temple_level_02",
+      "note": "Jedi Temple Mezzanine."
+    },
+    {
+      "zone": "tython",
+      "map": "map_forge_knight",
+      "note": "Other half of the Ancient Forge."
+    },
+    {
+      "zone": "tython",
+      "map": "map_ancient_shrine",
+      "note": "Ancient Shrine. Tython currently has almost no outdoor region maps."
+    },
+    {
+      "zone": "tython",
+      "map": "map_int_forge_approach_acropolis",
+      "note": "Ruined Acropolis."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_senate_tower_level_01",
+      "note": "Senate Tower sits north of Senate Plaza and fills the empty space above the current outdoor map."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_spaceport_level_01",
+      "note": "Coruscant Spaceport sits south of Senate Plaza."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_spaceport_docking_bay_67",
+      "note": "Spaceport Smuggler Hangar beside the spaceport."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_spaceport_docking_bay_74",
+      "note": "Spaceport Jedi Knight Hangar beside the spaceport."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_spaceport_docking_bay_79",
+      "note": "Spaceport Trooper Hangar beside the spaceport."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_spaceport_docking_bay_62",
+      "note": "Spaceport Jedi Consular Hangar beside the spaceport."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_spaceport_arrival_hangar",
+      "note": "Spaceport Shuttle Docking Bay beside the spaceport."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_temple_taxi",
+      "note": "Jedi Temple Speeder Pad southeast of the temple."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_jedi_temple_wing_01",
+      "note": "Jedi Archives wing west of the temple."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_jedi_temple_wing_02",
+      "note": "High Corridor wing northeast of the temple."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_jedi_temple_wing_03",
+      "note": "Council Chamber wing southeast of the temple."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_jedi_temple_matrix_room",
+      "note": "Lost Assembly Vault beside the temple."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_merchant_guild_alleys",
+      "note": "Old Galactic Market Back Alleys fill the hole south of the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_galactic_market_taxi_level_02",
+      "note": "Old Galactic Market Taxi Station beside the concourse."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_galactic_market_cantina_level_01",
+      "note": "Dealer's Den Cantina beside the concourse."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_merchant_guild_warehouse",
+      "note": "Migrant Merchants' Guild Warehouse on the west side of the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_merchant_guild_cyborg",
+      "note": "Krel's Cybernetics Laboratory on the west side of the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_merchant_guild_shop",
+      "note": "Fartrader Lounge on the east side of the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_merchant_guild_ugnaught_01",
+      "note": "Ugnaught Workshop beside the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_galactic_market_coalition_01",
+      "note": "Neimoidian Coalition beside the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_galactic_market_smuggler_01",
+      "note": "Migrant Merchants' Guild Computer Lab beside the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_galactic_market_dancers_quarters",
+      "note": "Dancers' Quarters beside the market."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_blacksun_hydro",
+      "note": "Hydrosupply Station fills a gap in Black Sun Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_blacksun_hq",
+      "note": "Black Sun Headquarters fills a hole south of the territory corridors."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_blacksun_cantina_level_01",
+      "note": "Silent Sun Cantina fills a hole in Black Sun Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_blacksun_knight_hall",
+      "note": "Republic Barricade fills a gap in Black Sun Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_blacksun_smuggler_holovault",
+      "note": "Secure Holovault fills a gap in Black Sun Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_blacksun_hk_area3_level_01",
+      "note": "Black Sun's Clinic east of the territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_justicar_prison_01",
+      "note": "Justicar Detention Center fills the central hole in Justicar Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_justicar_heroic",
+      "note": "Luran Gonthor's Shop fills a hole in Justicar Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_justicar_computer_lab",
+      "note": "Justicars' Computer Lab on the west side of Justicar Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_justicar_science_lab_level_01",
+      "note": "Justicar Security Office on the west side of Justicar Territory."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_justicar_security_checkpoint",
+      "note": "Justicar Territory Security Checkpoint beside the outdoor corridors."
+    },
+    {
+      "zone": "coruscant",
+      "map": "map_int_justicar_smuggler_maintenance_level_02",
+      "note": "Justicar Maintenance beside the outdoor corridors."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_shared_red_shroud_lieutenant_hideout_level_3",
+      "note": "Nar Shaddaa Thoroughfare sits above the city and is currently missing from the outdoor patchwork."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_spaceport_rep_level_01",
+      "note": "Deucalon Spaceport Plaza sits west of the landing pad, with no outdoor map covering the spaceport."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_spaceport_rep_level_02",
+      "note": "Deucalon Spaceport Overlook sits above the plaza."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_spaceport_rep_landingpad",
+      "note": "Deucalon Spaceport landing pad. The Imperial landing pad occupies nearly the same space."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_spaceport_imp_level_01",
+      "note": "Mezenti Spaceport Plaza sits west of the landing pad, with no outdoor map covering the spaceport."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_spaceport_imp_level_02",
+      "note": "Mezenti Spaceport Overlook sits above the plaza."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_spaceport_imp_landingpad",
+      "note": "Mezenti Spaceport landing pad. The Republic landing pad occupies nearly the same space."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_rep_green_spy_instance",
+      "note": "High Profile Ward extends south of Network Security District."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub5_shared_02_prison_databank_heroic",
+      "note": "Prison Prep Center extends south of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_rep_green_pow_camp",
+      "note": "Camp 27 Lockdown sits south of Shadow Town."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_shared_red_shroud_hideout_level_2",
+      "note": "Shroud's Production Facility Factory Floor sits west of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_shared_red_shroud_hideout_level_3",
+      "note": "Shroud's Production Facility Maintenance Level sits south of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_imp_green_hutt_datacenter",
+      "note": "Hutt Data Center sits west of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_rep_green_pleasurebarge",
+      "note": "Pleasure Barge Docks sit east of Shadow Town."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_imp_green_terror_cells_communications",
+      "note": "Terror Cell's Communications Hub sits north of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_imp_green_ratharis_secret_headquarters",
+      "note": "Lord Rathari's Satellite Platform sits north of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_imp_green_eidolon_safehouse",
+      "note": "The Eidolon's Safe House sits between Network Access and Shadow Town."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_shared_red_holowan_showroom",
+      "note": "Holowan Showroom sits west of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_shared_red_section_02_room_01",
+      "note": "Morgukai Temple sits south of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_event_1x3_abandoned_taxi_pad",
+      "note": "Abandoned Taxi Pad sits southeast of Network Access."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_rep_prison_control_heroic",
+      "note": "Shadow Town Prison Control is a separate platform on the world map."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_imp_green_power_station_heroic",
+      "note": "Network Access Power Station is a separate area on the world map."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_rep_green_power_trooper",
+      "note": "Droid Charging Facility fills a gap between Shadow Town and Network Security District."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_rep_green_combat_smuggler",
+      "note": "Lazhae's Laboratory fills a gap between Shadow Town and Network Security District."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_event_1x3_forgotten_taxi_pad",
+      "note": "Forgotten Taxi Pad sits on the world map away from the current outdoor districts."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_shared_red_imp_droid_factory",
+      "note": "Imperial Droid Factory sits east of Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_shared_red_chemflex",
+      "note": "ChemFlex Labs sit north of Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_shared_red_level_02_a",
+      "note": "Lower Office Atrium sits under Upper Office Atrium and fills the gap beside Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_imp_green_revans_secret_facility_public",
+      "note": "Abandoned Factory sits west of Exchange Gang Shipyard."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_shared_red_imp_torture",
+      "note": "Imperial Re-education Center sits south of Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_imp_green_meridian_hall",
+      "note": "Meridian Hall sits south of the industrial districts."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_imp_green_bounty_nebula_sec",
+      "note": "Nebula Communications sits southeast of Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_imp_green_agent_varvegan",
+      "note": "VerveGen Corporation sits south of the industrial districts."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_rep_green_pleasurebarge_smuggler",
+      "note": "Pleasure Barge Docks sit south of the industrial districts."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_imp_green_bounty_shipyard",
+      "note": "Ganelon Shipyards Dock sits north of Exchange Gang Shipyard."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_shared_red_shuttle_pad",
+      "note": "Secret Republic Shuttle Pad sits south of Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_shared_red_yanols_hideout",
+      "note": "Yanol's Hideout sits east of Republic Research Division."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_rep_green_extermination",
+      "note": "Pharmalux Waste Processing Facility sits north of the industrial districts."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_rep_green_network_trooper",
+      "note": "Club Vertica Security Station sits north of the industrial districts."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_imp_green_industrial_lab",
+      "note": "Charnax Industries sits beside Exchange Gang Shipyard."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_int_imp_hutt_cartel",
+      "note": "Eidolon Armaments sits south of Corellian Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_imperial_green_inquisitor",
+      "note": "Krayt Den sits north of Corellian Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_int_imp_techsector_lower_section",
+      "note": "Ukabi's Headquarters sits northeast of Corellian Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_imp_green_setsyn",
+      "note": "Setsyn Commodities fills a hole on the west side of Corellian Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_rep_green_pleasurebarge_smuggler",
+      "note": "Pleasure Barge Docks sit north of Nikto Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_rep_green_damaged_casino",
+      "note": "Fate's Hand Casino sits south of Nikto Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_rep_green_mountains_hideout_upper",
+      "note": "The Kintan Arena sits south of Nikto Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_rep_green_sawtooth_salvage",
+      "note": "Sawtooth Salvage fills a hole in Nikto Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_promenade_office_rep_hall",
+      "note": "Republic Embassy fills a hole in the Promenade."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_promenade_casino_imperial_bounty",
+      "note": "Star Cluster Casino Penthouse extends east of Star Cluster Casino."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_imp_duros_bounty_ugnaughts",
+      "note": "Ugnaught Clan Warehouse sits west of Duros Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_imp_duros_rebel_slave",
+      "note": "Rebel Slave Stronghold sits north of Duros Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_imp_duros_catwalks",
+      "note": "Duros Sector Catwalks fill a gap in Duros Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_rep_green_quarantine_lab",
+      "note": "Quarantine Zone sits northeast of Duros Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_imp_duros_refugee_heroic",
+      "note": "Rebel Refugee Zone is a separate area on the world map."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_imp_duros_refugee_catwalks",
+      "note": "Residential Catwalks sit beside Rebel Refugee Zone."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_rep_green_knight_tenements",
+      "note": "Power Guard Cybernetics Lab sits north of Red Light Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub4_shared_red_shroud_lieutenant_hideout_level_2",
+      "note": "Private Landing Site Docking Area sits west of Red Light Sector."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub3_rep_green_sharratt_heroic",
+      "note": "Clan Sharratt Enclave sits near Imperial Mercenary Camp."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_rep_green_gauntlet_gang_heroic",
+      "note": "Gauntlet Gang Area sits west of Imperial Mercenary Camp."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub2_rep_green_gauntlet_gang_catwalks",
+      "note": "Plaza Catwalks sit beside Gauntlet Gang Area."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_hub1_rep_green_hutt_vault_heroic",
+      "note": "Warehouse District Arena sits east of Imperial Mercenary Camp."
+    },
+    {
+      "zone": "nar_shaddaa",
+      "map": "map_alliance_rusk_and_skadge_blacksun_hq",
+      "note": "Black Sun Headquarters sits on the world map away from the current outdoor districts."
+    }
+  ]
+}

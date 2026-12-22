@@ -1,0 +1,673 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "lance_squadron_unit_3",
+          "name": "Lance Squadron Unit 3",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "revanite_overseer",
+          "name": "Revanite Overseer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "massassi_crusher",
+          "name": "Massassi Crusher",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1634,
+            485
+          ]
+        },
+        {
+          "id": "massassi_roamer",
+          "name": "Massassi Roamer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2681,
+            542
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "revanite_commander",
+          "name": "Revanite Commander",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2237,
+            998
+          ]
+        },
+        {
+          "id": "elder_lurker",
+          "name": "Elder Lurker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2702,
+            578
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "lance_squadron_unit_6",
+          "name": "Lance Squadron Unit 6",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "massassi_blood_battler",
+          "name": "Massassi Blood Battler",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1837,
+            559
+          ]
+        },
+        {
+          "id": "lance_squadron_unit_1",
+          "name": "Lance Squadron Unit 1",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "massassi_blood_warrior",
+          "name": "Massassi Blood Warrior",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1837,
+            559
+          ]
+        },
+        {
+          "id": "lance_squadron_unit_4",
+          "name": "Lance Squadron Unit 4",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "rnthmyr",
+          "name": "Rnthmyr",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1720,
+            1003
+          ],
+          "interior": "map_temple_cave"
+        },
+        {
+          "id": "stoneray_matriarch",
+          "name": "Stoneray Matriarch",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1797,
+            676
+          ]
+        },
+        {
+          "id": "lord_darkspanner",
+          "name": "Lord Darkspanner",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2227,
+            841
+          ]
+        },
+        {
+          "id": "lurker_alpha",
+          "name": "Lurker Alpha",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2681,
+            542
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "lance_squadron_unit_5",
+          "name": "Lance Squadron Unit 5",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "swamp_lurker_alpha",
+          "name": "Swamp Lurker Alpha",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2720,
+            934
+          ]
+        },
+        {
+          "id": "rogue_massassi_brute",
+          "name": "Rogue Massassi Brute",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2773,
+            227
+          ]
+        },
+        {
+          "id": "lance_squadron_unit_2",
+          "name": "Lance Squadron Unit 2",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            2347,
+            553
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "expert_imperial_lance_squadron_unit_4",
+          "name": "Lance Squadron Unit 4",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_lance_squadron_unit_4",
+          "name": "Lance Squadron Unit 4",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_lance_squadron_unit_3",
+          "name": "Lance Squadron Unit 3",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_lance_squadron_unit_3",
+          "name": "Lance Squadron Unit 3",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_lance_squadron_unit_6",
+          "name": "Lance Squadron Unit 6",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_lance_squadron_unit_6",
+          "name": "Lance Squadron Unit 6",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_lance_squadron_unit_1",
+          "name": "Lance Squadron Unit 1",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_lance_squadron_unit_1",
+          "name": "Lance Squadron Unit 1",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_lance_squadron_unit_2",
+          "name": "Lance Squadron Unit 2",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_lance_squadron_unit_2",
+          "name": "Lance Squadron Unit 2",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_lance_squadron_unit_5",
+          "name": "Lance Squadron Unit 5",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_lance_squadron_unit_5",
+          "name": "Lance Squadron Unit 5",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_swamp_lurker_alpha",
+          "name": "Swamp Lurker Alpha",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2720,
+            934
+          ]
+        },
+        {
+          "id": "expert_republic_swamp_lurker_alpha",
+          "name": "Swamp Lurker Alpha",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2720,
+            934
+          ]
+        },
+        {
+          "id": "expert_imperial_massassi_roamer",
+          "name": "Massassi Roamer",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2681,
+            542
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "expert_republic_massassi_roamer",
+          "name": "Massassi Roamer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2681,
+            542
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "expert_imperial_rogue_massassi_brute",
+          "name": "Rogue Massassi Brute",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2773,
+            227
+          ]
+        },
+        {
+          "id": "expert_republic_rogue_massassi_brute",
+          "name": "Rogue Massassi Brute",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2773,
+            227
+          ]
+        },
+        {
+          "id": "expert_imperial_revanite_overseer",
+          "name": "Revanite Overseer",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_republic_revanite_overseer",
+          "name": "Revanite Overseer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2347,
+            553
+          ]
+        },
+        {
+          "id": "expert_imperial_massassi_crusher",
+          "name": "Massassi Crusher",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1634,
+            485
+          ]
+        },
+        {
+          "id": "expert_republic_massassi_crusher",
+          "name": "Massassi Crusher",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1634,
+            485
+          ]
+        },
+        {
+          "id": "expert_imperial_lurker_alpha",
+          "name": "Lurker Alpha",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            2681,
+            542
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "expert_republic_lurker_alpha",
+          "name": "Lurker Alpha",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2681,
+            542
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "expert_shared_matriarch_s_nest_found",
+          "name": "Matriarch's Nest Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert"
+        },
+        {
+          "id": "expert_shared_revan_located",
+          "name": "Revan Located",
+          "level": 0,
+          "faction": "shared",
+          "mode": "expert",
+          "coord": [
+            1565,
+            -117
+          ]
+        },
+        {
+          "id": "expert_republic_rnthmyr",
+          "name": "Rnthmyr",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1720,
+            1003
+          ],
+          "interior": "map_temple_cave"
+        },
+        {
+          "id": "expert_republic_stoneray_matriarch",
+          "name": "Stoneray Matriarch",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1797,
+            676
+          ]
+        },
+        {
+          "id": "expert_republic_revanite_commander",
+          "name": "Revanite Commander",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2237,
+            998
+          ]
+        },
+        {
+          "id": "expert_republic_lord_darkspanner",
+          "name": "Lord Darkspanner",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2227,
+            841
+          ]
+        },
+        {
+          "id": "expert_republic_elder_lurker",
+          "name": "Elder Lurker",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            2702,
+            578
+          ],
+          "interior": "map_cave_01"
+        },
+        {
+          "id": "expert_republic_massassi_blood_battler",
+          "name": "Massassi Blood Battler",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1837,
+            559
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "enduring_tauntaun",
+          "name": "Enduring Tauntaun",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            850,
+            -1085
+          ]
+        },
+        {
+          "id": "the_crystal_eater",
+          "name": "The Crystal Eater",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            282,
+            -1327
+          ]
+        },
+        {
+          "id": "graymane",
+          "name": "Graymane",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            635,
+            1091
+          ]
+        },
+        {
+          "id": "sith_defender",
+          "name": "Sith Defender",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            498,
+            1289
+          ],
+          "interior": "map_prison_camp"
+        },
+        {
+          "id": "imperial_major",
+          "name": "Imperial Major",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            996,
+            -78
+          ]
+        },
+        {
+          "id": "sith_monitor",
+          "name": "Sith Monitor",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -292,
+            -279
+          ]
+        },
+        {
+          "id": "sith_master",
+          "name": "Sith Master",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            842,
+            732
+          ]
+        },
+        {
+          "id": "imperial_artillery_droid",
+          "name": "Imperial Artillery Droid",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            473,
+            -406
+          ],
+          "interior": "map_outpost_lower"
+        },
+        {
+          "id": "imperial_reclamation_droid",
+          "name": "Imperial Reclamation Droid",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            259,
+            -54
+          ]
+        },
+        {
+          "id": "imperial_officer",
+          "name": "Imperial Officer",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            516,
+            -485
+          ],
+          "interior": "map_outpost_lower"
+        },
+        {
+          "id": "imperial_mine_captain",
+          "name": "Imperial Mine Captain",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            191,
+            1031
+          ],
+          "interior": "map_mine"
+        },
+        {
+          "id": "infantry_commander_ardot",
+          "name": "Infantry Commander Ardot",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            842,
+            -159
+          ]
+        },
+        {
+          "id": "imperial_assault_droid",
+          "name": "Imperial Assault Droid",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -328,
+            -201
+          ]
+        },
+        {
+          "id": "imperial_armsmaster",
+          "name": "Imperial Armsmaster",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -406,
+            589
+          ],
+          "interior": "map_lord_loyat"
+        },
+        {
+          "id": "imperial_artillery_droid_2",
+          "name": "Imperial Artillery Droid",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            516,
+            -485
+          ],
+          "interior": "map_outpost_lower"
+        },
+        {
+          "id": "sith_duelist",
+          "name": "Sith Duelist",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            842,
+            732
+          ]
+        },
+        {
+          "id": "imperial_infantry_captain",
+          "name": "Imperial Infantry Captain",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            791,
+            -197
+          ]
+        },
+        {
+          "id": "jedi_armsmaster",
+          "name": "Jedi Armsmaster",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            636,
+            76
+          ]
+        },
+        {
+          "id": "republic_defense_droid",
+          "name": "Republic Defense Droid",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            539,
+            562
+          ],
+          "interior": "map_republic_outpost_lower"
+        },
+        {
+          "id": "jedi_blademaster",
+          "name": "Jedi Blademaster",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1052,
+            -77
+          ],
+          "interior": "map_garage_imperial_lobby"
+        },
+        {
+          "id": "republic_major",
+          "name": "Republic Major",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            726,
+            -954
+          ]
+        },
+        {
+          "id": "republic_tactician",
+          "name": "Republic Tactician",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            22,
+            75
+          ],
+          "interior": "map_republic_waystation"
+        },
+        {
+          "id": "republic_patroller",
+          "name": "Republic Patroller",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            726,
+            -954
+          ]
+        },
+        {
+          "id": "republic_strategist",
+          "name": "Republic Strategist",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            22,
+            75
+          ],
+          "interior": "map_republic_waystation"
+        },
+        {
+          "id": "duros_veteran",
+          "name": "Duros Veteran",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            483,
+            -792
+          ]
+        },
+        {
+          "id": "republic_salvage_officer",
+          "name": "Republic Salvage Officer",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            341,
+            -997
+          ]
+        },
+        {
+          "id": "salvage_foreman_tha_ross",
+          "name": "Salvage Foreman Tha'ross",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            129,
+            -1048
+          ]
+        },
+        {
+          "id": "republic_officer",
+          "name": "Republic Officer",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            539,
+            555
+          ],
+          "interior": "map_republic_outpost_lower"
+        },
+        {
+          "id": "republic_sergeant",
+          "name": "Republic Sergeant",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -217,
+            45
+          ],
+          "interior": "map_republic_research"
+        },
+        {
+          "id": "republic_lieutenant",
+          "name": "Republic Lieutenant",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            221,
+            -187
+          ]
+        },
+        {
+          "id": "jedi_sentinel",
+          "name": "Jedi Sentinel",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1645,
+            578
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "asharl_panther",
+          "name": "Asharl Panther",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "bogwing",
+          "name": "Bogwing",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "kath_hound",
+          "name": "Kath Hound",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "the_battle_for_ilum",
+          "name": "The Battle for Ilum",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "stealth_technology_and_warfare",
+          "name": "Stealth Technology and Warfare",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            268,
+            -27
+          ]
+        },
+        {
+          "id": "the_republic_s_alien_allies",
+          "name": "The Republic's Alien Allies",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -447,
+            -696
+          ]
+        },
+        {
+          "id": "ilum_crystals",
+          "name": "Ilum Crystals",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "pilgrimages_to_ilum",
+          "name": "Pilgrimages to Ilum",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_shared_gree_sphere_visited_the_circle",
+          "name": "Gree Sphere Visited",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            -2006,
+            -5
+          ]
+        },
+        {
+          "id": "classic_shared_white_adegan_crystal_seen_western_jedi_ruins",
+          "name": "White Adegan Crystal Seen",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            -706,
+            -27
+          ]
+        }
+      ]
+    }
+  ]
+}

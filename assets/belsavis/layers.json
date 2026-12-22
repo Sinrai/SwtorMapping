@@ -1,0 +1,525 @@
+{
+  "layers": [
+    {
+      "id": "elite",
+      "name": "Elite Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#f1c40f"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "ogun_the_destroyer",
+          "name": "Ogun the Destroyer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1113,
+            941
+          ]
+        },
+        {
+          "id": "acklay_matriarch",
+          "name": "Acklay Matriarch",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1573,
+            56
+          ]
+        },
+        {
+          "id": "long_claw",
+          "name": "Long Claw",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -1001,
+            -445
+          ],
+          "interior": "map_hub2_datacron_endurance"
+        }
+      ]
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#2ecc71"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "kintan_crusher",
+          "name": "Kintan Crusher",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "rancor",
+          "name": "Rancor",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "lurker",
+          "name": "Lurker",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "acklay",
+          "name": "Acklay",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "baspoor_glider",
+          "name": "Baspoor Glider",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "varactyl",
+          "name": "Varactyl",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loremaster",
+      "name": "Loremaster",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#9b59b6"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "belsavis_vaults",
+          "name": "Belsavis Vaults",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1019,
+            1535
+          ],
+          "interior": "map_hub1_int_rak_open_vault1"
+        },
+        {
+          "id": "belsavis_automated_security",
+          "name": "Belsavis Automated Security",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            779,
+            616
+          ]
+        },
+        {
+          "id": "primeval_beasts",
+          "name": "Primeval Beasts",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -532,
+            -2270
+          ]
+        },
+        {
+          "id": "belsavis_prison_break",
+          "name": "Belsavis Prison Break",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1036,
+            1562
+          ]
+        },
+        {
+          "id": "esh_kha_culture",
+          "name": "Esh-Kha Culture",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -704,
+            -1508
+          ],
+          "interior": "map_hub4_int_rak_poi3"
+        },
+        {
+          "id": "rakata_technology",
+          "name": "Rakata Technology",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            188,
+            -3279
+          ],
+          "interior": "map_hub4_red2_int_poi3"
+        },
+        {
+          "id": "the_domination_experiments",
+          "name": "The Domination Experiments",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            18,
+            583
+          ]
+        },
+        {
+          "id": "the_infinite_empire",
+          "name": "The Infinite Empire",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "history_of_belsavis_prison",
+          "name": "History of Belsavis Prison",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            -465,
+            -2618
+          ],
+          "interior": "map_hub4_republic_prisoner"
+        },
+        {
+          "id": "the_world_razer",
+          "name": "The World Razer",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
+        },
+        {
+          "id": "mind_trap",
+          "name": "Mind Trap",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            199,
+            -2831
+          ],
+          "interior": "map_hub4_red2_int_naturalcave_poi2"
+        },
+        {
+          "id": "belsavis_prison_personnel",
+          "name": "Belsavis Prison Personnel",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [
+            1134,
+            1365
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "Venture Targets",
+      "enabled": false,
+      "marker": {
+        "type": "circle",
+        "size": 5,
+        "color": "#e67e22"
+      },
+      "show_labels": true,
+      "markers": [
+        {
+          "id": "classic_shared_lavaflow_traverse_found_the_tomb",
+          "name": "Lavaflow Traverse Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic"
+        },
+        {
+          "id": "classic_shared_lost_cavern_discovered_high_security_section",
+          "name": "Lost Cavern Discovered",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            -861,
+            944
+          ],
+          "interior": "map_hub2_int_overwhelmingforce"
+        },
+        {
+          "id": "expert_imperial_sleeping_doom",
+          "name": "Sleeping Doom",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1680,
+            -1245
+          ],
+          "interior": "map_hub3_int_rak_prison_05"
+        },
+        {
+          "id": "expert_republic_sleeping_doom",
+          "name": "Sleeping Doom",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1680,
+            -1245
+          ],
+          "interior": "map_hub3_int_rak_prison_05"
+        },
+        {
+          "id": "expert_imperial_long_claw",
+          "name": "Long Claw",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1001,
+            -445
+          ],
+          "interior": "map_hub2_datacron_endurance"
+        },
+        {
+          "id": "expert_republic_long_claw",
+          "name": "Long Claw",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1001,
+            -445
+          ],
+          "interior": "map_hub2_datacron_endurance"
+        },
+        {
+          "id": "expert_imperial_ogun_the_destroyer",
+          "name": "Ogun the Destroyer",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1113,
+            941
+          ]
+        },
+        {
+          "id": "expert_republic_ogun_the_destroyer",
+          "name": "Ogun the Destroyer",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            1113,
+            941
+          ]
+        },
+        {
+          "id": "expert_imperial_reassembled_warden_droid",
+          "name": "Reassembled Warden Droid",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -2443,
+            174
+          ]
+        },
+        {
+          "id": "expert_republic_reassembled_warden_droid",
+          "name": "Reassembled Warden Droid",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -2443,
+            174
+          ]
+        },
+        {
+          "id": "expert_imperial_acklay_matriarch",
+          "name": "Acklay Matriarch",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1573,
+            56
+          ]
+        },
+        {
+          "id": "expert_republic_acklay_matriarch",
+          "name": "Acklay Matriarch",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1573,
+            56
+          ]
+        },
+        {
+          "id": "expert_imperial_striking_staff_reached",
+          "name": "Striking Staff Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -1303,
+            -1967
+          ],
+          "interior": "map_hub4_int_rak_prison_01b"
+        },
+        {
+          "id": "expert_imperial_field_commander_anhur_found",
+          "name": "Field Commander Anhur Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -436,
+            2688
+          ]
+        },
+        {
+          "id": "expert_republic_stasis_generator_reached",
+          "name": "Stasis Generator Reached",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -1309,
+            -1968
+          ],
+          "interior": "map_hub4_int_rak_prison_01b"
+        },
+        {
+          "id": "expert_republic_tyrant_s_chamber_found",
+          "name": "Tyrant's Chamber Found",
+          "level": 0,
+          "faction": "republic",
+          "mode": "expert",
+          "coord": [
+            -861,
+            944
+          ],
+          "interior": "map_hub2_int_overwhelmingforce"
+        }
+      ]
+    }
+  ]
+}

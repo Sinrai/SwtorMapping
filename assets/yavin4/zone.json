@@ -1,314 +1,244 @@
 {
   "zone_name": "Yavin4",
   "zone_slug": "yavin4",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 2,
+  "link_zoom_threshold": 3,
   "world_map": "world_map",
   "maps": [
     {
       "name": "map_cave_01",
       "image": "maps/map_cave_01.png",
       "bounds": [
-        [
-          253.2462158203125,
-          -80.25538635253906
-        ],
-        [
-          286.0814208984375,
-          -47.420196533203125
-        ]
+        [253.2462158203125, -80.25538635253906],
+        [286.0814208984375, -47.420196533203125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_cave_01",
+      "display_name": "The Breaking"
     },
     {
       "name": "map_cave_02",
       "image": "maps/map_cave_02.png",
       "bounds": [
-        [
-          261.80859375,
-          -49.29859924316406
-        ],
-        [
-          266.9429931640625,
-          -44.16419982910156
-        ]
+        [261.80859375, -49.29859924316406],
+        [266.9429931640625, -44.16419982910156]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_cave_02",
+      "display_name": "South Jungle Cave"
     },
     {
       "name": "map_cave_03",
       "image": "maps/map_cave_03.png",
       "bounds": [
-        [
-          261.04400634765625,
-          -41.19839859008789
-        ],
-        [
-          266.33160400390625,
-          -35.91080093383789
-        ]
+        [261.04400634765625, -41.19839859008789],
+        [266.33160400390625, -35.91080093383789]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_cave_03",
+      "display_name": "North Jungle Cave"
     },
     {
       "name": "map_cave_04",
       "image": "maps/map_cave_04.png",
       "bounds": [
-        [
-          259.05902099609375,
-          -97.48406982421875
-        ],
-        [
-          263.7669677734375,
-          -92.776123046875
-        ]
+        [259.05902099609375, -97.48406982421875],
+        [263.7669677734375, -92.776123046875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_cave_04",
+      "display_name": "North Swamp Cave"
     },
     {
       "name": "map_cave_05",
       "image": "maps/map_cave_05.png",
       "bounds": [
-        [
-          257.89178466796875,
-          -103.82112884521484
-        ],
-        [
-          263.28424072265625,
-          -98.42867279052734
-        ]
+        [257.89178466796875, -103.82112884521484],
+        [263.28424072265625, -98.42867279052734]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_cave_05",
+      "display_name": "South Swamp Cave"
     },
     {
       "name": "map_command_post",
       "image": "maps/map_command_post.png",
       "bounds": [
-        [
-          350.23919677734375,
-          -33.48870086669922
-        ],
-        [
-          375.89044189453125,
-          -7.8374481201171875
-        ]
+        [350.23919677734375, -33.48870086669922],
+        [375.89044189453125, -7.8374481201171875]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coalition Command Post"
     },
     {
       "name": "map_imp_jungle",
       "image": "maps/map_imp_jungle.png",
       "bounds": [
-        [
-          257.5614929199219,
-          -55.89580154418945
-        ],
-        [
-          301.4615173339844,
-          -11.995800018310547
-        ]
+        [257.5614929199219, -55.89580154418945],
+        [301.4615173339844, -11.995800018310547]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Prowler's Trail"
     },
     {
       "name": "map_joint_landing_area",
       "image": "maps/map_joint_landing_area.png",
       "bounds": [
-        [
-          322.8628234863281,
-          -33.09035110473633
-        ],
-        [
-          358.9981384277344,
-          3.0449514389038086
-        ]
+        [322.8628234863281, -33.09035110473633],
+        [358.9981384277344, 3.0449514389038086]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Coalition Staging"
     },
     {
       "name": "map_rep_jungle",
       "image": "maps/map_rep_jungle.png",
       "bounds": [
-        [
-          254.39999389648438,
-          -118.9000015258789
-        ],
-        [
-          298.1000061035156,
-          -75.20000457763672
-        ]
+        [254.39999389648438, -118.9000015258789],
+        [298.1000061035156, -75.20000457763672]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Verdant Swamp"
     },
     {
       "name": "map_revan_final_area_2",
       "image": "maps/map_revan_final_area_2.png",
       "bounds": [
-        [
-          126.9448471069336,
-          -11.403499603271484
-        ],
-        [
-          167.24844360351562,
-          28.900100708007812
-        ]
+        [126.9448471069336, -11.403499603271484],
+        [167.24844360351562, 28.900100708007812]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Forgotten Terrace"
     },
     {
       "name": "map_temple_cave",
       "image": "maps/map_temple_cave.png",
       "bounds": [
-        [
-          148.82980346679688,
-          -103.65260314941406
-        ],
-        [
-          179.4298095703125,
-          -73.05259704589844
-        ]
+        [148.82980346679688, -103.65260314941406],
+        [179.4298095703125, -73.05259704589844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_temple_cave",
+      "display_name": "Architect's Hollow"
     },
     {
       "name": "map_temple_cave_hidden",
       "image": "maps/map_temple_cave_hidden.png",
       "bounds": [
-        [
-          421.6911926269531,
-          -718.4598388671875
-        ],
-        [
-          444.3912048339844,
-          -695.7598876953125
-        ]
+        [421.6911926269531, -718.4598388671875],
+        [444.3912048339844, -695.7598876953125]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_temple_cave_hidden",
+      "display_name": "Hidden Hollow"
     },
     {
       "name": "map_temple_interior_01",
       "image": "maps/map_temple_interior_01.png",
       "bounds": [
-        [
-          222.0248565673828,
-          -72.65320587158203
-        ],
-        [
-          231.83287048339844,
-          -62.845191955566406
-        ]
+        [222.0248565673828, -72.65320587158203],
+        [231.83287048339844, -62.845191955566406]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_temple_interior_01",
+      "display_name": "Imperial Guard Academy"
     },
     {
       "name": "map_temple_ruins",
       "image": "maps/map_temple_ruins.png",
       "bounds": [
-        [
-          130.9325408935547,
-          -105.59150695800781
-        ],
-        [
-          213.38575744628906,
-          -23.138290405273438
-        ]
+        [130.9325408935547, -105.59150695800781],
+        [213.38575744628906, -23.138290405273438]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Temple Ruins"
     },
     {
       "name": "map_temple_ruins_entrance",
       "image": "maps/map_temple_ruins_entrance.png",
       "bounds": [
-        [
-          157.083984375,
-          -61.703426361083984
-        ],
-        [
-          166.78985595703125,
-          -51.9975700378418
-        ]
+        [157.083984375, -61.703426361083984],
+        [166.78985595703125, -51.9975700378418]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_temple_ruins_entrance",
+      "display_name": "Temple Access Entrance"
     },
     {
       "name": "map_temple_ruins_interior",
       "image": "maps/map_temple_ruins_interior.png",
       "bounds": [
-        [
-          151.13003540039062,
-          -63.22974395751953
-        ],
-        [
-          163.88980102539062,
-          -50.46996307373047
-        ]
+        [151.13003540039062, -63.22974395751953],
+        [163.88980102539062, -50.46996307373047]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_temple_ruins_interior",
+      "display_name": "Temple Access"
     },
     {
       "name": "map_training_grounds",
       "image": "maps/map_training_grounds.png",
       "bounds": [
-        [
-          184.3406982421875,
-          -105.591796875
-        ],
-        [
-          274.7812805175781,
-          -15.151199340820312
-        ]
+        [184.3406982421875, -105.591796875],
+        [274.7812805175781, -15.151199340820312]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Training Grounds"
     },
     {
       "name": "world_map",
       "image": "maps/world_map.png",
       "bounds": [
-        [
-          125.7913818359375,
-          -182.765380859375
-        ],
-        [
-          383.82037353515625,
-          75.26361846923828
-        ]
+        [125.7913818359375, -182.765380859375],
+        [383.82037353515625, 75.26361846923828]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Yavin 4"
     }
-  ]
+  ],
+  "default_zoom": 1
 }

@@ -1,314 +1,244 @@
 {
   "zone_name": "Ziost",
   "zone_slug": "ziost",
-  "region_zoom_threshold": 0,
+  "region_zoom_threshold": 1,
+  "link_zoom_threshold": 2,
   "world_map": "map_ziost_world",
   "maps": [
     {
       "name": "map_admin",
       "image": "maps/map_admin.png",
       "bounds": [
-        [
-          206.19891357421875,
-          46.94611358642578
-        ],
-        [
-          211.94989013671875,
-          52.69709014892578
-        ]
+        [206.19891357421875, 46.94611358642578],
+        [211.94989013671875, 52.69709014892578]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_admin",
+      "display_name": "Administration Office"
     },
     {
       "name": "map_area1",
       "image": "maps/map_area1.png",
       "bounds": [
-        [
-          166.60324096679688,
-          36.76445007324219
-        ],
-        [
-          220.95535278320312,
-          91.11654663085938
-        ]
+        [166.60324096679688, 36.76445007324219],
+        [220.95535278320312, 91.11654663085938]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Military Outpost"
     },
     {
       "name": "map_area1_landing",
       "image": "maps/map_area1_landing.png",
       "bounds": [
-        [
-          53.76170349121094,
-          -115.73539733886719
-        ],
-        [
-          128.64549255371094,
-          -40.85160827636719
-        ]
+        [53.76170349121094, -115.73539733886719],
+        [128.64549255371094, -40.85160827636719]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Landing Zone"
     },
     {
       "name": "map_area2",
       "image": "maps/map_area2.png",
       "bounds": [
-        [
-          -65.95719909667969,
-          -134.3625946044922
-        ],
-        [
-          35.618797302246094,
-          -32.78660202026367
-        ]
+        [-65.95719909667969, -134.3625946044922],
+        [35.618797302246094, -32.78660202026367]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Central District"
     },
     {
       "name": "map_area3",
       "image": "maps/map_area3.png",
       "bounds": [
-        [
-          -255.2928466796875,
-          -37.21379852294922
-        ],
-        [
-          -162.98284912109375,
-          55.09619903564453
-        ]
+        [-255.2928466796875, -37.21379852294922],
+        [-162.98284912109375, 55.09619903564453]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "People's Tower Plaza"
     },
     {
       "name": "map_area4",
       "image": "maps/map_area4.png",
       "bounds": [
-        [
-          36.42970275878906,
-          -67.13310241699219
-        ],
-        [
-          149.8737030029297,
-          46.31089782714844
-        ]
+        [36.42970275878906, -67.13310241699219],
+        [149.8737030029297, 46.31089782714844]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Ziost"
     },
     {
       "name": "map_armory",
       "image": "maps/map_armory.png",
       "bounds": [
-        [
-          196.5071258544922,
-          72.04792785644531
-        ],
-        [
-          202.2894744873047,
-          77.83027648925781
-        ]
+        [196.5071258544922, 72.04792785644531],
+        [202.2894744873047, 77.83027648925781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_armory",
+      "display_name": "Armory"
     },
     {
       "name": "map_cantina",
       "image": "maps/map_cantina.png",
       "bounds": [
-        [
-          17.10993194580078,
-          -90.50849914550781
-        ],
-        [
-          25.36066436767578,
-          -82.25776672363281
-        ]
+        [17.10993194580078, -90.50849914550781],
+        [25.36066436767578, -82.25776672363281]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_cantina",
+      "display_name": "Cantina"
     },
     {
       "name": "map_courtyard",
       "image": "maps/map_courtyard.png",
       "bounds": [
-        [
-          167.67794799804688,
-          40.51990509033203
-        ],
-        [
-          212.10958862304688,
-          84.95154571533203
-        ]
+        [167.67794799804688, 40.51990509033203],
+        [212.10958862304688, 84.95154571533203]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Military Outpost"
     },
     {
       "name": "map_medbay",
       "image": "maps/map_medbay.png",
       "bounds": [
-        [
-          5.097080230712891,
-          -82.21922302246094
-        ],
-        [
-          7.286319732666016,
-          -80.02998352050781
-        ]
+        [5.097080230712891, -82.21922302246094],
+        [7.286319732666016, -80.02998352050781]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_medbay",
+      "display_name": "Medical Bay"
     },
     {
       "name": "map_security_center",
       "image": "maps/map_security_center.png",
       "bounds": [
-        [
-          8.274675369262695,
-          -71.4074478149414
-        ],
-        [
-          14.813108444213867,
-          -64.86901092529297
-        ]
+        [8.274675369262695, -71.4074478149414],
+        [14.813108444213867, -64.86901092529297]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_security_center",
+      "display_name": "Security Center"
     },
     {
       "name": "map_skyscraper_lvl_1",
       "image": "maps/map_skyscraper_lvl_1.png",
       "bounds": [
-        [
-          -229.0452423095703,
-          -3.33327054977417
-        ],
-        [
-          -211.2876434326172,
-          14.424320220947266
-        ]
+        [-229.0452423095703, -3.33327054977417],
+        [-211.2876434326172, 14.424320220947266]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_skyscraper_lvl_1",
+      "display_name": "People's Tower: Level 1"
     },
     {
       "name": "map_skyscraper_lvl_2",
       "image": "maps/map_skyscraper_lvl_2.png",
       "bounds": [
-        [
-          -241.46701049804688,
-          -9.046955108642578
-        ],
-        [
-          -212.22500610351562,
-          20.19503402709961
-        ]
+        [-241.46701049804688, -9.046955108642578],
+        [-212.22500610351562, 20.19503402709961]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_skyscraper_lvl_2",
+      "display_name": "People's Tower: Level 2"
     },
     {
       "name": "map_skyscraper_lvl_3",
       "image": "maps/map_skyscraper_lvl_3.png",
       "bounds": [
-        [
-          -224.74755859375,
-          -1.5053558349609375
-        ],
-        [
-          -202.3282470703125,
-          20.913955688476562
-        ]
+        [-224.74755859375, -1.5053558349609375],
+        [-202.3282470703125, 20.913955688476562]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_skyscraper_lvl_3",
+      "display_name": "People's Tower: Top Level"
     },
     {
       "name": "map_space_garage",
       "image": "maps/map_space_garage.png",
       "bounds": [
-        [
-          201.2388458251953,
-          -27.965356826782227
-        ],
-        [
-          215.62596130371094,
-          -13.578241348266602
-        ]
+        [201.2388458251953, -27.965356826782227],
+        [215.62596130371094, -13.578241348266602]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_space_garage",
+      "display_name": "GSI Orbital Station"
     },
     {
       "name": "map_vehicle_bay_01",
       "image": "maps/map_vehicle_bay_01.png",
       "bounds": [
-        [
-          178.14329528808594,
-          61.87999725341797
-        ],
-        [
-          185.1688995361328,
-          68.90560150146484
-        ]
+        [178.14329528808594, 61.87999725341797],
+        [185.1688995361328, 68.90560150146484]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_vehicle_bay_01",
+      "display_name": "Vehicle Bay: Level 1"
     },
     {
       "name": "map_vehicle_bay_02",
       "image": "maps/map_vehicle_bay_02.png",
       "bounds": [
-        [
-          179.01461791992188,
-          60.50682067871094
-        ],
-        [
-          184.29757690429688,
-          65.78977966308594
-        ]
+        [179.01461791992188, 60.50682067871094],
+        [184.29757690429688, 65.78977966308594]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_vehicle_bay_02",
+      "display_name": "Vehicle Bay: Level 2"
     },
     {
       "name": "map_ziost_world",
       "image": "maps/map_ziost_world.png",
       "bounds": [
-        [
-          -370.1286315917969,
-          -316.95343017578125
-        ],
-        [
-          233.42642211914062,
-          286.60162353515625
-        ]
+        [-370.1286315917969, -316.95343017578125],
+        [233.42642211914062, 286.60162353515625]
       ],
-      "level": 0,
       "draw_priority": 0,
-      "hidden": false
+      "hidden": false,
+      "role": "world",
+      "interior": null,
+      "display_name": "Ziost"
     }
-  ]
+  ],
+  "default_zoom": 0
 }
