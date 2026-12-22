@@ -397,7 +397,7 @@ async function loadMapnotes(zoneAssetBase) {
       const targetLevel = Number.isFinite(Number(entry.target_level))
         ? Number(entry.target_level)
         : null;
-      const name = String(entry.name || "");
+      const name = String(entry.display_name || entry.name || "");
 
       const latLng = mapnotePositionToLatLng(pos);
       const icon = createMapnoteIcon(type, angle);
@@ -412,6 +412,18 @@ async function loadMapnotes(zoneAssetBase) {
       const coordSubtitle = `x: ${x.toFixed(5)}, y: ${z.toFixed(5)}`;
 
       let popupHtml = `<div class="popup-content"><div class="popup-title">${escapeHtml(label)}</div>`;
+      if (type === "quicktravel") {
+        const details = [];
+        if (entry.faction) {
+          details.push(String(entry.faction));
+        }
+        if (entry.venture === true) {
+          details.push("venture");
+        }
+        if (details.length > 0) {
+          popupHtml += `<div class="popup-coords">${escapeHtml(details.join(" · "))}</div>`;
+        }
+      }
       if (targetLevel !== null) {
         popupHtml += `<div class="popup-coords">to layer ${escapeHtml(String(targetLevel))}</div>`;
       }

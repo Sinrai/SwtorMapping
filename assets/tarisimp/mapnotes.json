@@ -1180,27 +1180,43 @@
     "type": "quicktravel",
     "position": [54.7051010132, -34.038898468],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_1",
+    "display_name": "Imperial Intelligence Outpost",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-4.06150007248, -18.9556999207],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_2",
+    "display_name": "Endar Spire Crash Site",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-168.620498657, 1.60790002346],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_3",
+    "display_name": "Lower City Ruins",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_4.mpn",
     "type": "quicktravel",
     "position": [-178.695404053, 83.7440032959],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_imp.bind_points.bind_point_4",
+    "display_name": "Olaris Reclamation Base",
+    "faction": "imperial",
+    "venture": true
   }
 ]

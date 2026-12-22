@@ -956,28 +956,44 @@
     "type": "quicktravel",
     "position": [75.3505020142, -26.4398994446],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.quesh.imp.bind_points.bind_point_1",
+    "display_name": "Palace Grounds",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [91.0416030884, -95.3666000366],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.quesh.imp.bind_points.bind_point_2",
+    "display_name": "Quesh Venom Refinery",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [14.3486003876, 84.5585021973],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.quesh.rep.bind_points.bind_point_1",
+    "display_name": "Adrenal Valley",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [78.271697998, 154.87890625],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.quesh.rep.bind_points.bind_point_2",
+    "display_name": "Malignant Meadow",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "to_quesh.mpn",

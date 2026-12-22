@@ -73,7 +73,7 @@
     "name": "to_north_island_tech_cave_ground_floor.mpn",
     "type": "maplink",
     "position": [-18.3239994049, -94.3164978027],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -129,14 +129,14 @@
     "name": "to_almas_home_level_2.mpn",
     "type": "maplink",
     "position": [52.2224006653, -19.0403995514],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_almas_home_level_1.mpn",
     "type": "maplink",
     "position": [51.6446990967, -16.1529998779],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -178,7 +178,7 @@
     "name": "to_gizmels_home_level_1.mpn",
     "type": "maplink",
     "position": [-31.9762001038, -44.4998016357],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -206,7 +206,7 @@
     "name": "to_oradam_hangar.mpn",
     "type": "maplink",
     "position": [-25.6893997192, -50.7249984741],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -234,7 +234,7 @@
     "name": "to_mannett_point_vehicle_hangar.mpn",
     "type": "maplink",
     "position": [74.5847015381, 34.4608001709],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -269,7 +269,7 @@
     "name": "to_separatists_hideout_level_1.mpn",
     "type": "maplink",
     "position": [64.4179000854, 55.0924072266],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -297,7 +297,7 @@
     "name": "to_separatists_hideout_level_1.mpn",
     "type": "maplink",
     "position": [76.400100708, 51.3261032104],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -318,14 +318,14 @@
     "name": "to_separatists_hideout_level_2.mpn",
     "type": "maplink",
     "position": [72.4352035522, 53.1101989746],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_separatists_stronghold.mpn",
     "type": "maplink",
     "position": [-74.9389038086, 1.7213973999],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -339,14 +339,14 @@
     "name": "to_separatists_stronghold_level_1.mpn",
     "type": "maplink",
     "position": [-45.7717018127, 22.2759017944],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_separatists_stronghold_level_2.mpn",
     "type": "maplink",
     "position": [-79.0871963501, 21.8171005249],
-    "angle": 180,
+    "angle": 180.0,
     "level": 0
   },
   {
@@ -367,21 +367,28 @@
     "name": "to_separatists_base_level_2.mpn",
     "type": "maplink",
     "position": [69.8920974731, 33.8770980835],
-    "angle": 0,
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_separatist_relay_hub.mpn",
+    "type": "maplink",
+    "position": [62.3395004272, -53.9020004272],
+    "angle": -45.0,
     "level": 0
   },
   {
     "name": "to_separatists_base_level_2b.mpn",
     "type": "maplink",
     "position": [74.1221008301, 37.9087982178],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
     "name": "to_separatists_stronghold_landing_pad.mpn",
     "type": "maplink",
     "position": [-79.0840988159, 22.4265995026],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -444,7 +451,7 @@
     "name": "to_talloran_village_hidden.mpn",
     "type": "maplink",
     "position": [45.7429008484, -7.39960002899],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -452,6 +459,27 @@
     "type": "maplink",
     "position": [47.3704986572, -23.448299408],
     "angle": -179.600998,
+    "level": 0
+  },
+  {
+    "name": "to_drelliad_village_hidden.mpn",
+    "type": "maplink",
+    "position": [14.0227003098, -32.8417015076],
+    "angle": -6.52181,
+    "level": 0
+  },
+  {
+    "name": "to_oradam_village_hidden.mpn",
+    "type": "maplink",
+    "position": [-21.3131999969, -40.1848983765],
+    "angle": -35.9604,
+    "level": 0
+  },
+  {
+    "name": "to_oradam_village_hidden.mpn",
+    "type": "maplink",
+    "position": [-46.0304985046, -51.4837989807],
+    "angle": 114.453003,
     "level": 0
   },
   {
@@ -479,7 +507,7 @@
     "name": "to_fort_garnik.mpn",
     "type": "maplink",
     "position": [16.9983005524, -1.20669996738],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -493,14 +521,14 @@
     "name": "to_fort_garnik.mpn",
     "type": "maplink",
     "position": [22.1075992584, 16.5317993164],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_mannett_point.mpn",
     "type": "maplink",
     "position": [65.5540008545, 43.226398468],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -521,14 +549,14 @@
     "name": "to_mannett_point.mpn",
     "type": "maplink",
     "position": [74.098197937, 42.4411010742],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_oradam_village.mpn",
     "type": "maplink",
     "position": [-32.6057014465, -46.3344993591],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -567,10 +595,24 @@
     "level": 0
   },
   {
+    "name": "to_savrip_island_hidden.mpn",
+    "type": "maplink",
+    "position": [-60.7984008789, -41.7532997131],
+    "angle": -23.6905,
+    "level": 0
+  },
+  {
     "name": "to_ord_mantell_submap_garnik_northwest.mpn",
     "type": "maplink",
     "position": [-74.9317016602, 1.30739998817],
     "angle": 179.520996,
+    "level": 0
+  },
+  {
+    "name": "to_ord_mantell_submap_talloran_north.mpn",
+    "type": "maplink",
+    "position": [62.1357002258, -54.0997009277],
+    "angle": 139.222,
     "level": 0
   },
   {
@@ -612,21 +654,84 @@
     "name": "wnkdest_separatists_base.mpn",
     "type": "elevator",
     "position": [87.0328979492, 40.806098938],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_separatists_base_level_2.mpn",
     "type": "elevator",
     "position": [86.9654006958, 40.7934989929],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_shuttle_garage_surface.mpn",
     "type": "elevator",
     "position": [26.858499527, 38.2384986877],
-    "angle": 0,
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_garage_lobby.mpn",
+    "type": "elevator",
+    "position": [-99.7292022705, -10.9972000122],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_trooper_lobby.mpn",
+    "type": "elevator",
+    "position": [-94.3106002808, 1.38629996777],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_smuggler_lobby.mpn",
+    "type": "elevator",
+    "position": [-105.707702637, 1.39760005474],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_consular_lobby.mpn",
+    "type": "elevator",
+    "position": [-98.3053970337, 7.17030000687],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_knight_lobby.mpn",
+    "type": "elevator",
+    "position": [-101.701599121, 7.19140005112],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_knight.mpn",
+    "type": "elevator",
+    "position": [-104.988296509, 9.32509994507],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_consular.mpn",
+    "type": "elevator",
+    "position": [-94.9895019531, 9.32579994202],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_trooper.mpn",
+    "type": "elevator",
+    "position": [-90.6728973389, 1.40600001812],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_republic_garage_smuggler.mpn",
+    "type": "elevator",
+    "position": [-109.32800293, 1.4142999649],
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -654,7 +759,7 @@
     "name": "to_ord_mantell_submap_talloran_north_no_minimaps.mpn",
     "type": "maplink",
     "position": [47.4184989929, -22.8913002014],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -662,6 +767,13 @@
     "type": "maplink",
     "position": [45.7887992859, -8.32400035858],
     "angle": -179.373993,
+    "level": 0
+  },
+  {
+    "name": "to_ord_mantell_submap_garnik_north_no_minimaps.mpn",
+    "type": "maplink",
+    "position": [13.9765996933, -33.6161994934],
+    "angle": 179.610992,
     "level": 0
   },
   {
@@ -696,7 +808,7 @@
     "name": "to_ord_mantell_submap_garnik_north_no_minimaps.mpn",
     "type": "maplink",
     "position": [17.5937004089, -16.5252990723],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -707,31 +819,50 @@
     "level": 0
   },
   {
+    "name": "rep_kessan_to_station.mpn",
+    "type": "elevator",
+    "position": [-100.019203186, -10.3564996719],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
     "name": "rep_kessan_to_garnik.mpn",
     "type": "elevator",
     "position": [26.6063995361, 37.4967002869],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "talloran_village.mpn",
     "type": "quicktravel",
     "position": [44.34400177, -24.5277004242],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.ord_mantell.bind_points.talloran_village",
+    "display_name": "Talloran Village",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "mannett_point.mpn",
     "type": "quicktravel",
     "position": [83.2738037109, 38.5904998779],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.ord_mantell.bind_points.mannett_point",
+    "display_name": "Mannett Point",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "separatist_stronghold.mpn",
     "type": "quicktravel",
     "position": [-63.2552986145, 18.0716991425],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.ord_mantell.bind_points.separatist_stronghold",
+    "display_name": "Separatist Stronghold",
+    "faction": "republic",
+    "venture": true
   }
 ]

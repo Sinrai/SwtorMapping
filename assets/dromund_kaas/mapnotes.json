@@ -816,27 +816,43 @@
     "type": "quicktravel",
     "position": [-186.532897949, 15.5839996338],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.dark_temple",
+    "display_name": "Dark Temple",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "unfinished_colossus.mpn",
     "type": "quicktravel",
     "position": [35.938999176, 103.804000854],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.unfinished_colossus",
+    "display_name": "Unfinished Colossus",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "initiates_path.mpn",
     "type": "quicktravel",
     "position": [-48.7313995361, 69.0171966553],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.initiates_path",
+    "display_name": "Initiate's Path",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "grathans_estate.mpn",
     "type": "quicktravel",
     "position": [-40.2615013123, 152.0440979],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.dromund_kaas.bind_points.grathans_estate",
+    "display_name": "Lord Grathan's Estate",
+    "faction": "imperial",
+    "venture": true
   }
 ]

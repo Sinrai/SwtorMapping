@@ -928,27 +928,43 @@
     "type": "quicktravel",
     "position": [40.3399009705, 8.53789997101],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_rep.bind_points.bind_point_station_5",
+    "display_name": "Transport Station 5",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_tarisian_dawn.mpn",
     "type": "quicktravel",
     "position": [-26.7954998016, -59.9948005676],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_rep.bind_points.bind_point_tarisian_dawn",
+    "display_name": "Tarisian Dawn",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_utility_district.mpn",
     "type": "quicktravel",
     "position": [-141.590896606, 1.84889996052],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_rep.bind_points.bind_point_utility_district",
+    "display_name": "Municipal Utility District",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_wilderness.mpn",
     "type": "quicktravel",
     "position": [-131.069396973, 63.8356018066],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.taris_rep.bind_points.bind_point_wilderness",
+    "display_name": "Olaris Wilderness",
+    "faction": "republic",
+    "venture": true
   }
 ]

@@ -3,7 +3,7 @@
     "name": "to_spaceport_level_1.mpn",
     "type": "maplink",
     "position": [-125.937797546, -381.699493408],
-    "angle": 90,
+    "angle": 90.0,
     "level": 0
   },
   {
@@ -24,21 +24,21 @@
     "name": "to_spaceport_level_1.mpn",
     "type": "maplink",
     "position": [-114.587997437, -407.883605957],
-    "angle": 180,
+    "angle": 180.0,
     "level": 0
   },
   {
     "name": "to_senate_tower_level_2.mpn",
     "type": "maplink",
     "position": [-117.530097961, -491.709686279],
-    "angle": 90,
+    "angle": 90.0,
     "level": 0
   },
   {
     "name": "to_senate_tower_level_1.mpn",
     "type": "maplink",
     "position": [-117.136001587, -491.742004395],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
@@ -59,7 +59,7 @@
     "name": "to_senate_tower_level_1.mpn",
     "type": "maplink",
     "position": [-114.604598999, -453.516296387],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -73,7 +73,7 @@
     "name": "to_black_sun_territory.mpn",
     "type": "maplink",
     "position": [-366.596008301, 19.0956993103],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -87,7 +87,7 @@
     "name": "to_silent_sun_cantina_level_1.mpn",
     "type": "maplink",
     "position": [-362.886993408, 34.835899353],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -101,14 +101,14 @@
     "name": "to_silent_sun_cantina_level_1.mpn",
     "type": "maplink",
     "position": [-365.404296875, 34.835899353],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_secured_holovault.mpn",
     "type": "maplink",
     "position": [-386.611602783, 22.0776996613],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -122,7 +122,7 @@
     "name": "to_black_sun_territory.mpn",
     "type": "maplink",
     "position": [-380.73260498, 29.1970996857],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
@@ -185,14 +185,14 @@
     "name": "to_merchants_guild_warehouse.mpn",
     "type": "maplink",
     "position": [226.296096802, 122.108802795],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
     "name": "to_merchants_guild_main.mpn",
     "type": "maplink",
     "position": [225.992996216, 122.100898743],
-    "angle": 90,
+    "angle": 90.0,
     "level": 0
   },
   {
@@ -206,14 +206,14 @@
     "name": "to_merchants_guild_main.mpn",
     "type": "maplink",
     "position": [244.108703613, 140.204605103],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_ugnaught_workshop.mpn",
     "type": "maplink",
     "position": [249.499893188, 130.354400635],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -318,14 +318,14 @@
     "name": "to_merchants_guild_main.mpn",
     "type": "maplink",
     "position": [262.497314453, 127.194099426],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_merchants_guild_main.mpn",
     "type": "maplink",
     "position": [258.498596191, 124.005203247],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -339,7 +339,7 @@
     "name": "to_justicar_main.mpn",
     "type": "maplink",
     "position": [119.981903076, 424.702087402],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -353,7 +353,7 @@
     "name": "to_justicar_prison.mpn",
     "type": "maplink",
     "position": [90.1061019897, 449.336212158],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -381,7 +381,7 @@
     "name": "to_spaceport_level_2.mpn",
     "type": "maplink",
     "position": [-125.890098572, -381.694793701],
-    "angle": 90,
+    "angle": 90.0,
     "level": 0
   },
   {
@@ -395,14 +395,14 @@
     "name": "to_galactic_market_concourse.mpn",
     "type": "maplink",
     "position": [223.388000488, 86.0953979492],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_galactic_market_concourse.mpn",
     "type": "maplink",
     "position": [226.60899353, 86.0953979492],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -458,7 +458,7 @@
     "name": "to_docking_bay_84.mpn",
     "type": "maplink",
     "position": [-125.519996643, -381.70111084],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
@@ -500,7 +500,7 @@
     "name": "to_black_sun_territory.mpn",
     "type": "maplink",
     "position": [-375.387298584, -7.12419986725],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -549,7 +549,7 @@
     "name": "to_senate_taxi.mpn",
     "type": "maplink",
     "position": [-114.610702515, -407.567901611],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -577,7 +577,7 @@
     "name": "to_black_sun_clinic.mpn",
     "type": "maplink",
     "position": [-315.202911377, -48.686000824],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
@@ -598,7 +598,7 @@
     "name": "to_justicar_main.mpn",
     "type": "maplink",
     "position": [109.606697083, 413.278289795],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -654,126 +654,126 @@
     "name": "wnkdest_spaceport_level_1_left.mpn",
     "type": "elevator",
     "position": [-112.918197632, -404.900512695],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_level_1_right.mpn",
     "type": "elevator",
     "position": [-116.288803101, -404.900512695],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_shuttle_left.mpn",
     "type": "elevator",
     "position": [-113.801498413, -400.934814453],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_shuttle_right.mpn",
     "type": "elevator",
     "position": [-115.400299072, -400.934814453],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_level_2_right.mpn",
     "type": "elevator",
     "position": [-116.287696838, -404.959991455],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_level_2_left.mpn",
     "type": "elevator",
     "position": [-112.914199829, -404.897094727],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_shuttle_hangar_right.mpn",
     "type": "elevator",
     "position": [-101.696800232, -390.312591553],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_spaceport_shuttle_hangar_left.mpn",
     "type": "elevator",
     "position": [-101.718002319, -388.696685791],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_jedi_temple_taxi.mpn",
     "type": "elevator",
     "position": [-272.290496826, 317.769500732],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_jedi_temple_level_1.mpn",
     "type": "elevator",
     "position": [-299.999511719, 279.395904541],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_works_right.mpn",
     "type": "elevator",
     "position": [122.397796631, 431.1171875],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_works_justicar_right.mpn",
     "type": "elevator",
     "position": [125.086700439, 430.853088379],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_back_alleys_balcony.mpn",
     "type": "elevator",
     "position": [259.815490723, 154.504104614],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_back_alleys.mpn",
     "type": "elevator",
     "position": [260.114898682, 154.497695923],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_justicar_detention_level_2.mpn",
     "type": "elevator",
     "position": [54.0980987549, 447.130187988],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_justicar_detention.mpn",
     "type": "elevator",
     "position": [54.1052017212, 447.112304688],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_justicar_maintenence_level_1.mpn",
     "type": "elevator",
     "position": [94.7265014648, 424.782989502],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "wnkdest_justicar_maintenence.mpn",
     "type": "elevator",
     "position": [94.4699020386, 424.810211182],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -787,7 +787,7 @@
     "name": "to_black_sun_jaxos_apartment.mpn",
     "type": "maplink",
     "position": [-363.798797607, 2.00629997253],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
@@ -801,63 +801,87 @@
     "name": "to_justicar_heroic.mpn",
     "type": "maplink",
     "position": [100.380699158, 430.824707031],
-    "angle": 0,
+    "angle": 0.0,
     "level": 0
   },
   {
     "name": "to_dealers_den_cantina_backroom_level_1.mpn",
     "type": "maplink",
     "position": [222.750305176, 65.8057022095],
-    "angle": -90,
+    "angle": -90.0,
     "level": 0
   },
   {
     "name": "to_dealers_den_cantina_level_1.mpn",
     "type": "maplink",
     "position": [222.281005859, 65.8100967407],
-    "angle": 90,
+    "angle": 90.0,
     "level": 0
   },
   {
     "name": "security_access.mpn",
     "type": "quicktravel",
     "position": [69.0664978027, 463.930786133],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.coruscant.bind_points.security_access",
+    "display_name": "Security Access",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "works_taxi.mpn",
     "type": "quicktravel",
     "position": [84.8583984375, 482.291503906],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.coruscant.bind_points.works_taxi",
+    "display_name": "Works Taxi Pad",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "skyline_lower.mpn",
     "type": "quicktravel",
     "position": [228.403701782, 132.158996582],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.coruscant.bind_points.skyline_lower",
+    "display_name": "Lower Skyline Mall",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "skyline_upper.mpn",
     "type": "quicktravel",
     "position": [245.732299805, 130.798599243],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.coruscant.bind_points.skyline_upper",
+    "display_name": "Upper Skyline Mall",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "gangland.mpn",
     "type": "quicktravel",
     "position": [-387.43951416, 27.2402000427],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.coruscant.bind_points.gangland",
+    "display_name": "Gangland",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "graffiti_square.mpn",
     "type": "quicktravel",
     "position": [-372.000396729, 7.08690023422],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.coruscant.bind_points.graffiti_square",
+    "display_name": "Graffiti Square",
+    "faction": "republic",
+    "venture": true
   }
 ]

@@ -466,14 +466,22 @@
     "type": "quicktravel",
     "position": [15.0152997971, -90.1364974976],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.ilum.rep.bind_points.bind_point_1",
+    "display_name": "Northern Jedi Ruins",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [43.2677001953, 37.4051017761],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.ilum.imp.bind_points.bind_point_1",
+    "display_name": "Chillwater Crag",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "wnkdest_excavation_dreadguard_hideout_level_2.mpn",

@@ -2321,84 +2321,132 @@
     "type": "quicktravel",
     "position": [-334.190490723, -341.455108643],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.swoop_drag",
+    "display_name": "Swoop Bike Drag",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "arms_bazaar.mpn",
     "type": "quicktravel",
     "position": [-357.010498047, -340.777709961],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.arms_bazaar",
+    "display_name": "Alien Arms Bazaar",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "transit_corridor.mpn",
     "type": "quicktravel",
     "position": [344.430999756, -353.228302002],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.transit_corridor",
+    "display_name": "Transit Hub Corridor",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "imperial_warehouse.mpn",
     "type": "quicktravel",
     "position": [-225.98210144, 315.936187744],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.imperial_warehouse",
+    "display_name": "Imperial Warehouse",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "prisoners_ward.mpn",
     "type": "quicktravel",
     "position": [254.939300537, 317.484893799],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.prisoners_ward",
+    "display_name": "Violent Prisoners Ward",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "mercenary_training.mpn",
     "type": "quicktravel",
     "position": [-164.338394165, 293.979492188],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.rep.mercenary_training",
+    "display_name": "Mercenary Training Facility",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "coronet.mpn",
     "type": "quicktravel",
     "position": [-357.989990234, -142.868301392],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.coronet",
+    "display_name": "Coronet Boulevard",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "rana_inrull.mpn",
     "type": "quicktravel",
     "position": [151.974395752, -283.130096436],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.rana_inrull",
+    "display_name": "Rana'Inrull District",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "power_generation.mpn",
     "type": "quicktravel",
     "position": [-212.739700317, 316.475402832],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.power_generation",
+    "display_name": "Republic Power Generation",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "production_facilities.mpn",
     "type": "quicktravel",
     "position": [-252.195602417, 313.063110352],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.production_facilities",
+    "display_name": "Production Facilities",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "secured_systems.mpn",
     "type": "quicktravel",
     "position": [133.031494141, 263.978302002],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.secured_systems",
+    "display_name": "Secured Systems",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "venture_plaza.mpn",
     "type": "quicktravel",
     "position": [-169.76600647, 299.890014648],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.nar_shaddaa.bind_points.imp.venture_plaza",
+    "display_name": "New Venture Plaza",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "to_network_security_district.mpn",

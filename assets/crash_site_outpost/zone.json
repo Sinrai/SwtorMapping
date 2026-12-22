@@ -1,7 +1,7 @@
 {
   "zone_name": "Crash Site Outpost",
   "zone_slug": "crash_site_outpost",
-  "region_zoom_threshold": 2,
+  "region_zoom_threshold": 0,
   "world_map": "world_map",
   "maps": [
     {
@@ -19,7 +19,7 @@
       ],
       "level": 0,
       "draw_priority": 0,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "base_camp",
@@ -52,7 +52,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -70,7 +70,7 @@
       ],
       "level": 0,
       "draw_priority": 0,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "forest_biome",
@@ -120,7 +120,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -136,7 +136,7 @@
           55.9666748
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -171,7 +171,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -187,7 +187,7 @@
           72.9281006
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -206,7 +206,7 @@
       ],
       "level": 0,
       "draw_priority": 0,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "waterfall_caves",
@@ -239,7 +239,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -255,7 +255,7 @@
           45.7872429
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -272,7 +272,7 @@
           71.5781631
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },

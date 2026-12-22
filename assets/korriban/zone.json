@@ -1,9 +1,94 @@
 {
   "zone_name": "Korriban",
   "zone_slug": "korriban",
-  "region_zoom_threshold": 4,
-  "world_map": null,
+  "region_zoom_threshold": 0,
+  "world_map": "map_korriban_main",
   "maps": [
+    {
+      "name": "map_garage_imperial_agent",
+      "image": "maps/map_garage_imperial_agent.png",
+      "bounds": [
+        [
+          79.48538208007812,
+          -7.4368062019348145
+        ],
+        [
+          91.56500244140625,
+          4.642806529998779
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_bounty",
+      "image": "maps/map_garage_imperial_bounty.png",
+      "bounds": [
+        [
+          108.43169403076172,
+          -7.411884784698486
+        ],
+        [
+          120.46146392822266,
+          4.617885112762451
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_inquisitor",
+      "image": "maps/map_garage_imperial_inquisitor.png",
+      "bounds": [
+        [
+          98.92984008789062,
+          -20.496030807495117
+        ],
+        [
+          111.07955932617188,
+          -8.346315383911133
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_lobby",
+      "image": "maps/map_garage_imperial_lobby.png",
+      "bounds": [
+        [
+          86.70380401611328,
+          -8.089029312133789
+        ],
+        [
+          113.31172943115234,
+          18.51889991760254
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_warrior",
+      "image": "maps/map_garage_imperial_warrior.png",
+      "bounds": [
+        [
+          88.92316436767578,
+          -20.4495792388916
+        ],
+        [
+          101.02643585205078,
+          -8.346315383911133
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
     {
       "name": "map_int_academy_council_inquisitor",
       "image": "maps/map_int_academy_council_inquisitor.png",
@@ -17,7 +102,7 @@
           -2.0112485885620117
         ]
       ],
-      "level": 2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -34,7 +119,24 @@
           10.08399486541748
         ]
       ],
-      "level": 2,
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_lord_khresius_compound",
+      "image": "maps/map_int_lord_khresius_compound.png",
+      "bounds": [
+        [
+          50.94809341430664,
+          11.382369995117188
+        ],
+        [
+          66.47227478027344,
+          26.90655517578125
+        ]
+      ],
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -68,7 +170,7 @@
           8.830564498901367
         ]
       ],
-      "level": 1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -85,7 +187,7 @@
           10.932297706604004
         ]
       ],
-      "level": 2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -103,7 +205,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -120,7 +222,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -136,7 +238,7 @@
           16.747493743896484
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -153,8 +255,8 @@
           8.00900650024414
         ]
       ],
-      "level": -1,
-      "draw_priority": 1,
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -170,7 +272,7 @@
           -12.073810577392578
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -187,7 +289,7 @@
           -20.805068969726562
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -204,7 +306,7 @@
           25.585702896118164
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -222,7 +324,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -239,7 +341,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -256,7 +358,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -290,7 +392,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -306,7 +408,7 @@
           61.12871551513672
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -375,9 +477,8 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     }
-  ],
-  "default_zoom": 3
+  ]
 }

@@ -1523,42 +1523,66 @@
     "type": "quicktravel",
     "position": [-196.81149292, -162.845199585],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.voss.imp.bind_points.bind_point_1",
+    "display_name": "Shrine of Healing",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [-196.772598267, -163.090194702],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.voss.rep.bind_points.bind_point_1",
+    "display_name": "Shrine of Healing",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [-42.9269981384, 208.452392578],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.voss.imp.bind_points.bind_point_2",
+    "display_name": "Gorma-Koss",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [207.184799194, -10.5670003891],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.voss.imp.bind_points.bind_point_3",
+    "display_name": "Dark Heart Approach",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [41.5368995667, 211.393997192],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.voss.rep.bind_points.bind_point_2",
+    "display_name": "Gorma-Koss",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [199.580505371, 0.762600004673],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.voss.rep.bind_points.bind_point_3",
+    "display_name": "Dark Heart Approach",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "to_corrupted_field_tunnel_southern.mpn",

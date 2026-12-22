@@ -1,9 +1,179 @@
 {
   "zone_name": "Hoth",
   "zone_slug": "hoth",
-  "region_zoom_threshold": 2,
+  "region_zoom_threshold": 0,
   "world_map": "map_hoth",
   "maps": [
+    {
+      "name": "map_garage_imperial_airlock_agent",
+      "image": "maps/map_garage_imperial_airlock_agent.png",
+      "bounds": [
+        [
+          79.5670166015625,
+          -7.424604892730713
+        ],
+        [
+          91.56863403320312,
+          4.577004909515381
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_bounty",
+      "image": "maps/map_garage_imperial_airlock_bounty.png",
+      "bounds": [
+        [
+          108.45889282226562,
+          -7.404775142669678
+        ],
+        [
+          120.4322509765625,
+          4.568575382232666
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_inquisitor",
+      "image": "maps/map_garage_imperial_airlock_inquisitor.png",
+      "bounds": [
+        [
+          98.98843383789062,
+          -20.427446365356445
+        ],
+        [
+          110.96136474609375,
+          -8.454519271850586
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_airlock_warrior",
+      "image": "maps/map_garage_imperial_airlock_warrior.png",
+      "bounds": [
+        [
+          88.97904205322266,
+          -20.441944122314453
+        ],
+        [
+          100.9727554321289,
+          -8.448230743408203
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_imperial_lobby",
+      "image": "maps/map_garage_imperial_lobby.png",
+      "bounds": [
+        [
+          86.70671081542969,
+          -8.089990615844727
+        ],
+        [
+          113.28439331054688,
+          18.487699508666992
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_consular",
+      "image": "maps/map_garage_republic_airlock_consular.png",
+      "bounds": [
+        [
+          -101.03628540039062,
+          -20.43988037109375
+        ],
+        [
+          -89.04071044921875,
+          -8.44430923461914
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_knight",
+      "image": "maps/map_garage_republic_airlock_knight.png",
+      "bounds": [
+        [
+          -111.03091430664062,
+          -20.439048767089844
+        ],
+        [
+          -99.04408264160156,
+          -8.45220947265625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_smuggler",
+      "image": "maps/map_garage_republic_airlock_smuggler.png",
+      "bounds": [
+        [
+          -120.43875122070312,
+          -7.401590347290039
+        ],
+        [
+          -108.44476318359375,
+          4.592390060424805
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_trooper",
+      "image": "maps/map_garage_republic_airlock_trooper.png",
+      "bounds": [
+        [
+          -91.55441284179688,
+          -7.416909217834473
+        ],
+        [
+          -79.51840209960938,
+          4.619109153747559
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_lobby",
+      "image": "maps/map_garage_republic_lobby.png",
+      "bounds": [
+        [
+          -113.30670166015625,
+          -8.070789337158203
+        ],
+        [
+          -86.72900390625,
+          18.506900787353516
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
     {
       "name": "map_hoth",
       "image": "maps/map_hoth.png",
@@ -158,6 +328,23 @@
       "hidden": false
     },
     {
+      "name": "map_hub1_green_int_rep_rm_10",
+      "image": "maps/map_hub1_green_int_rep_rm_10.png",
+      "bounds": [
+        [
+          -287.9325866699219,
+          55.400455474853516
+        ],
+        [
+          -271.1109924316406,
+          72.2220458984375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub1_green_int_rep_rm_10_upper",
       "image": "maps/map_hub1_green_int_rep_rm_10_upper.png",
       "bounds": [
@@ -221,7 +408,7 @@
           -65.52804565429688
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -273,7 +460,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -289,7 +476,7 @@
           99.31031799316406
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -357,7 +544,7 @@
           -80.79566955566406
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -374,7 +561,7 @@
           -30.47248077392578
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -391,7 +578,7 @@
           -14.658882141113281
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -426,7 +613,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -442,7 +629,7 @@
           122.87378692626953
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -464,6 +651,23 @@
       "hidden": false
     },
     {
+      "name": "map_hub1_techcave_3_lower_lab",
+      "image": "maps/map_hub1_techcave_3_lower_lab.png",
+      "bounds": [
+        [
+          -214.44598388671875,
+          97.67430877685547
+        ],
+        [
+          -183.0963134765625,
+          129.02398681640625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub2",
       "image": "maps/map_hub2.png",
       "bounds": [
@@ -477,7 +681,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -511,7 +715,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -527,7 +731,7 @@
           98.60936737060547
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -561,7 +765,7 @@
           107.31095123291016
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -578,7 +782,7 @@
           -59.84279251098633
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -595,7 +799,7 @@
           -60.637149810791016
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -612,7 +816,7 @@
           -33.75389099121094
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -629,7 +833,7 @@
           -34.71637725830078
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -646,7 +850,7 @@
           30.998764038085938
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -697,7 +901,7 @@
           40.61747741699219
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -748,7 +952,7 @@
           46.17422103881836
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -765,7 +969,7 @@
           68.11710357666016
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -783,7 +987,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -816,7 +1020,7 @@
           20.076623916625977
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -833,7 +1037,7 @@
           22.439861297607422
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -850,7 +1054,7 @@
           29.877391815185547
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -901,7 +1105,7 @@
           -87.7193603515625
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -918,7 +1122,7 @@
           -76.24593353271484
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -952,7 +1156,7 @@
           -42.38822937011719
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -969,7 +1173,7 @@
           7.797956466674805
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -986,7 +1190,7 @@
           19.222436904907227
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -1003,7 +1207,7 @@
           -36.390777587890625
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -1020,7 +1224,7 @@
           -47.365928649902344
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -1035,6 +1239,23 @@
         [
           51.67058181762695,
           21.34015655517578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_ice_palace_crypt",
+      "image": "maps/map_hub3_ice_palace_crypt.png",
+      "bounds": [
+        [
+          37.89884948730469,
+          -11.230382919311523
+        ],
+        [
+          53.456695556640625,
+          4.327462673187256
         ]
       ],
       "level": 0,
@@ -1156,7 +1377,7 @@
           125.21646118164062
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -1208,7 +1429,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1239,6 +1460,40 @@
         [
           215.5807647705078,
           -26.943653106689453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_green_coldstone_canyon",
+      "image": "maps/map_hub4_green_coldstone_canyon.png",
+      "bounds": [
+        [
+          324.30126953125,
+          -212.16595458984375
+        ],
+        [
+          361.09014892578125,
+          -175.37704467773438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_green_coldstone_canyon_south",
+      "image": "maps/map_hub4_green_coldstone_canyon_south.png",
+      "bounds": [
+        [
+          327.43096923828125,
+          -242.6195526123047
+        ],
+        [
+          357.96044921875,
+          -212.0900421142578
         ]
       ],
       "level": 0,
@@ -1433,6 +1688,23 @@
       "hidden": false
     },
     {
+      "name": "map_hub4_green_shared_poi21_int",
+      "image": "maps/map_hub4_green_shared_poi21_int.png",
+      "bounds": [
+        [
+          345.56787109375,
+          -223.9054718017578
+        ],
+        [
+          377.8934326171875,
+          -191.5798797607422
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub4_red1_null_cannon_cave",
       "image": "maps/map_hub4_red1_null_cannon_cave.png",
       "bounds": [
@@ -1479,7 +1751,7 @@
           63.471290588378906
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -1514,7 +1786,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1567,7 +1839,57 @@
       "level": 0,
       "draw_priority": 0,
       "hidden": false
+    },
+    {
+      "name": "map_shield_bunker",
+      "image": "maps/map_shield_bunker.png",
+      "bounds": [
+        [
+          -436.1220397949219,
+          -30.578868865966797
+        ],
+        [
+          -407.4193420410156,
+          -1.8761568069458008
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "uprising_firefrost",
+      "image": "maps/uprising_firefrost.png",
+      "bounds": [
+        [
+          -2.043543577194214,
+          -55.23164749145508
+        ],
+        [
+          6.637143135070801,
+          -46.550960540771484
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "uprising_firefrost_lower",
+      "image": "maps/uprising_firefrost_lower.png",
+      "bounds": [
+        [
+          -11.246918678283691,
+          -95.57914733886719
+        ],
+        [
+          30.76630401611328,
+          -53.5659294128418
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
     }
-  ],
-  "default_zoom": 1
+  ]
 }

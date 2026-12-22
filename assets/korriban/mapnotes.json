@@ -1,126 +1,452 @@
 [
   {
+    "name": "to_shuttle_bay.mpn",
+    "type": "maplink",
+    "position": [7.58050012589, -4.50430011749],
+    "angle": 89.707397,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_1_level_2.mpn",
+    "type": "maplink",
+    "position": [-3.51220011711, 18.6886997223],
+    "angle": -90.478897,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_1_level_1.mpn",
+    "type": "maplink",
+    "position": [-3.96819996834, 18.8332004547],
+    "angle": 89.968399,
+    "level": 0
+  },
+  {
     "name": "to_tomb_1_level_2.mpn",
     "type": "maplink",
     "position": [-11.3878002167, -0.225600004196],
     "angle": 90.308601,
-    "level": 0,
-    "target_level": -1
+    "level": 0
   },
   {
     "name": "to_sith_academy_floor_2.mpn",
     "type": "maplink",
     "position": [-35.7066993713, 1.93939995766],
     "angle": -179.944,
-    "level": 0,
-    "target_level": 1
+    "level": 0
   },
   {
     "name": "to_sith_academy_floor_2.mpn",
     "type": "maplink",
     "position": [-35.7240982056, -2.19269990921],
-    "angle": 0,
-    "level": 0,
-    "target_level": 1
+    "angle": 0.0,
+    "level": 0
   },
   {
     "name": "to_sith_academy_floor_1.mpn",
     "type": "maplink",
     "position": [-35.8209991455, 2.51279997826],
     "angle": 89.692802,
-    "level": 1,
-    "target_level": 0
+    "level": 0
   },
   {
     "name": "to_sith_academy_floor_1.mpn",
     "type": "maplink",
     "position": [-35.8209991455, -2.70889997482],
     "angle": 89.874001,
-    "level": 1,
-    "target_level": 0
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_tomb.mpn",
+    "type": "maplink",
+    "position": [-32.3768997192, 9.94709968567],
+    "angle": 179.75,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_floor_1.mpn",
+    "type": "maplink",
+    "position": [-32.3774986267, 10.3625001907],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_4_entry.mpn",
+    "type": "maplink",
+    "position": [-2.00979995728, -7.3625998497],
+    "angle": 0.0,
+    "level": 0
   },
   {
     "name": "to_tomb_4_north_lower_floor.mpn",
     "type": "maplink",
     "position": [-7.70329999924, -54.1725006104],
     "angle": -179.813004,
-    "level": 0,
-    "target_level": -1
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_entry.mpn",
+    "type": "maplink",
+    "position": [-2.07069993019, 7.24370002747],
+    "angle": -179.802994,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_ruins.mpn",
+    "type": "maplink",
+    "position": [3.54660010338, 26.6494007111],
+    "angle": -179.479004,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_entry.mpn",
+    "type": "maplink",
+    "position": [3.56960010529, 27.1546993256],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_ruins.mpn",
+    "type": "maplink",
+    "position": [10.1885004044, 40.5348014832],
+    "angle": -67.245697,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_vault.mpn",
+    "type": "maplink",
+    "position": [9.71119976044, 40.295501709],
+    "angle": 120.664001,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_archives.mpn",
+    "type": "maplink",
+    "position": [-2.52329993248, 44.8302001953],
+    "angle": 179.819,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_3_ruins.mpn",
+    "type": "maplink",
+    "position": [-2.5436000824, 45.3040008545],
+    "angle": 0.0,
+    "level": 0
   },
   {
     "name": "to_tomb_2_chamber.mpn",
     "type": "maplink",
     "position": [43.5993995667, -8.19410037994],
-    "angle": 0,
-    "level": 0,
-    "target_level": -1
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_2_reliquary.mpn",
+    "type": "maplink",
+    "position": [36.6108016968, -21.5846004486],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_floor_1.mpn",
+    "type": "maplink",
+    "position": [-23.3600997925, -0.0348999984562],
+    "angle": -89.5951,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_floor_3.mpn",
+    "type": "maplink",
+    "position": [-40.0144004822, -0.0921000018716],
+    "angle": -90.186798,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_floor_2.mpn",
+    "type": "maplink",
+    "position": [-40.2697982788, -0.0861999988556],
+    "angle": 89.954498,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_4_entry.mpn",
+    "type": "maplink",
+    "position": [4.54239988327, -47.9121017456],
+    "angle": -89.9991,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_4_cavern_warrior.mpn",
+    "type": "maplink",
+    "position": [4.00829982758, -47.9160003662],
+    "angle": 90.545403,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_4_dashade_inquisitor.mpn",
+    "type": "maplink",
+    "position": [2.29870009422, -49.5073013306],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_4_entry.mpn",
+    "type": "maplink",
+    "position": [2.30940008163, -49.9874000549],
+    "angle": -178.395004,
+    "level": 0
   },
   {
     "name": "to_tomb_4_dashade_inquisitor.mpn",
     "type": "maplink",
     "position": [-7.71640014648, -53.6999015808],
-    "angle": 0,
-    "level": -1,
-    "target_level": 0
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_korriban_submap_lower_valley.mpn",
+    "type": "maplink",
+    "position": [8.09160041809, -4.50129985809],
+    "angle": -90.57,
+    "level": 0
   },
   {
     "name": "to_korriban_submap_lower_valley.mpn",
     "type": "maplink",
     "position": [-1.03750002384, -0.225099995732],
     "angle": 89.237701,
-    "level": -1,
-    "target_level": 0
+    "level": 0
+  },
+  {
+    "name": "to_korriban_submap_upper_valley.mpn",
+    "type": "maplink",
+    "position": [-25.0270996094, -0.0335999988019],
+    "angle": 90.828697,
+    "level": 0
   },
   {
     "name": "to_korriban_submap_upper_valley.mpn",
     "type": "maplink",
     "position": [-10.8207998276, -0.207200005651],
     "angle": -90.389999,
-    "level": -1,
-    "target_level": 0
+    "level": 0
+  },
+  {
+    "name": "to_korriban_submap_upper_valley.mpn",
+    "type": "maplink",
+    "position": [-1.99969995022, -7.92420005798],
+    "angle": -179.447998,
+    "level": 0
+  },
+  {
+    "name": "to_korriban_submap_upper_valley.mpn",
+    "type": "maplink",
+    "position": [-2.07680010796, 7.81720018387],
+    "angle": 0.0,
+    "level": 0
   },
   {
     "name": "to_korriban_submap_lower_wilds.mpn",
     "type": "maplink",
     "position": [43.5651016235, -9.20860004425],
     "angle": -179.863007,
-    "level": -1,
-    "target_level": 0
+    "level": 0
+  },
+  {
+    "name": "to_korriban_submap_lower_wilds.mpn",
+    "type": "maplink",
+    "position": [36.5992012024, -22.3703994751],
+    "angle": -179.998993,
+    "level": 0
   },
   {
     "name": "to_tomb_1_level_1.mpn",
     "type": "maplink",
     "position": [0.0873999968171, -0.22120000422],
     "angle": -91.217201,
-    "level": 0,
-    "target_level": -1
+    "level": 0
+  },
+  {
+    "name": "to_tomb_1_level_1.mpn",
+    "type": "maplink",
+    "position": [1.96889996529, 18.8152999878],
+    "angle": -89.822502,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_1_inquisitor.mpn",
+    "type": "maplink",
+    "position": [1.60000002384, 18.8384990692],
+    "angle": 89.649902,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_1_level_1.mpn",
+    "type": "maplink",
+    "position": [-0.20000000298, 21.0153007507],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_tomb_1_warrior.mpn",
+    "type": "maplink",
+    "position": [-0.204400002956, 20.5083999634],
+    "angle": -179.544006,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_dark_council_inquisitor.mpn",
+    "type": "maplink",
+    "position": [-46.4944992065, 3.39750003815],
+    "angle": -179.641006,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_floor_3.mpn",
+    "type": "maplink",
+    "position": [-46.492401123, 3.71959996223],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_dark_council_warrior.mpn",
+    "type": "maplink",
+    "position": [-43.1362991333, -2.4851000309],
+    "angle": -90.474197,
+    "level": 0
+  },
+  {
+    "name": "to_sith_academy_floor_3.mpn",
+    "type": "maplink",
+    "position": [-43.5581016541, -2.48589992523],
+    "angle": 89.926102,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_spy_lobby.mpn",
+    "type": "elevator",
+    "position": [94.3220977783, 1.40910005569],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_spy.mpn",
+    "type": "elevator",
+    "position": [90.7276000977, 1.40540003777],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
+    "type": "elevator",
+    "position": [105.68460083, 1.41740000248],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_bounty.mpn",
+    "type": "elevator",
+    "position": [109.316001892, 1.40509998798],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_inquisitor_lobby.mpn",
+    "type": "elevator",
+    "position": [101.698402405, 7.19859981537],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_inquisitor.mpn",
+    "type": "elevator",
+    "position": [104.993103027, 9.30360031128],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_warrior_lobby.mpn",
+    "type": "elevator",
+    "position": [98.2916030884, 7.18319988251],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_imperial_garage_warrior.mpn",
+    "type": "elevator",
+    "position": [95.0024032593, 9.37250041962],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_garage_lobby.mpn",
+    "type": "elevator",
+    "position": [100.110603333, -11.7700996399],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_shuttle_surface.mpn",
+    "type": "elevator",
+    "position": [14.3165998459, 12.7009000778],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_inquisitor_khreusis_stronghold.mpn",
+    "type": "elevator",
+    "position": [54.271900177, -12.3603000641],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "wnkdest_inquisitor_khreusis_stronghold_academy.mpn",
+    "type": "elevator",
+    "position": [-54.6221008301, -1.7906999588],
+    "angle": 0.0,
+    "level": 0
   },
   {
     "name": "ajunta_pall.mpn",
     "type": "quicktravel",
     "position": [0.736100018024, 19.611700058],
-    "angle": 0,
-    "level": -1
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.korriban.bind_points.ajunta_pall",
+    "display_name": "Tomb of Ajunta Pall",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "academy_cantina.mpn",
     "type": "quicktravel",
     "position": [-33.17029953, 0.478199988604],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.korriban.bind_points.academy_cantina",
+    "display_name": "Sith Academy Atrium",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "tulak_hord.mpn",
     "type": "quicktravel",
     "position": [1.48389995098, 28.3400001526],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.korriban.bind_points.tulak_hord",
+    "display_name": "The Ruined Atrium",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "marka_ragnos.mpn",
     "type": "quicktravel",
     "position": [38.8600006104, -22.4531993866],
-    "angle": 0,
-    "level": 0
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.korriban.bind_points.marka_ragnos",
+    "display_name": "Tomb of Marka Ragnos",
+    "faction": "imperial",
+    "venture": true
   }
 ]

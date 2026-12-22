@@ -445,77 +445,121 @@
     "type": "quicktravel",
     "position": [-324.963409424, -14.6569004059],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi026_emp",
+    "display_name": "Gravity Hook Seven",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi037_emp.mpn",
     "type": "quicktravel",
     "position": [-385.205505371, 283.837097168],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi037_emp",
+    "display_name": "Gravity Hook Four",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi039_emp.mpn",
     "type": "quicktravel",
     "position": [-245.609298706, 168.141204834],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi039_emp",
+    "display_name": "Drill Observation Ring",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi003_rep.mpn",
     "type": "quicktravel",
     "position": [259.532012939, 113.322601318],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi003_rep",
+    "display_name": "Avesta's Plantation",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi020_rep.mpn",
     "type": "quicktravel",
     "position": [-8.44470024109, -14.2070999146],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi020_rep",
+    "display_name": "The Giant's Spear Command Post",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi043_rep.mpn",
     "type": "quicktravel",
     "position": [-165.665603638, -123.354598999],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi043_rep",
+    "display_name": "Telemur Mesa",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi043_emp.mpn",
     "type": "quicktravel",
     "position": [-105.653800964, -197.427398682],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi043_emp",
+    "display_name": "Telemur Mesa",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi037_rep.mpn",
     "type": "quicktravel",
     "position": [-375.936187744, 271.909484863],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi037_rep",
+    "display_name": "Gravity Hook Four",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi005_emp.mpn",
     "type": "quicktravel",
     "position": [122.307296753, 242.211898804],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi005_emp",
+    "display_name": "Frinn : Sunken Pool",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi004_rep.mpn",
     "type": "quicktravel",
     "position": [97.9521026611, 242.433303833],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi004_rep",
+    "display_name": "Frinn Mesa",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi010_emp.mpn",
     "type": "quicktravel",
     "position": [398.237213135, -51.2761001587],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi010_emp",
+    "display_name": "Talaos City",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "to_supply_storage_annex.mpn",
@@ -536,7 +580,11 @@
     "type": "quicktravel",
     "position": [-331.675415039, 33.3861999512],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi023_emp",
+    "display_name": "Gravity Hook Seven Crash Site",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "wnkdest_gh7_imp_space_garage_gh7.mpn",
@@ -550,21 +598,33 @@
     "type": "quicktravel",
     "position": [135.973403931, 190.846206665],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi005a_emp",
+    "display_name": "Frinn : Shuttle Outpost",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi014_emp.mpn",
     "type": "quicktravel",
     "position": [378.791809082, 168.209793091],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi014_emp",
+    "display_name": "Aboro Mesa",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi021_emp.mpn",
     "type": "quicktravel",
     "position": [125.149398804, 465.051208496],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi021_emp",
+    "display_name": "The Sanctuary",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "to_gravity_hook_7_hidden.mpn",
@@ -1103,21 +1163,33 @@
     "type": "quicktravel",
     "position": [403.75869751, 6.78520011902],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi009_rep",
+    "display_name": "Talaos City",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi017_rep.mpn",
     "type": "quicktravel",
     "position": [207.738006592, -158.883499146],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi017_rep",
+    "display_name": "Tarlam Settlements",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi019_emp.mpn",
     "type": "quicktravel",
     "position": [176.999206543, -158.957397461],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi019_emp",
+    "display_name": "Tarlam Settlements",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "wnkdest_rep_to_toborros_palace.mpn",
@@ -1229,118 +1301,186 @@
     "type": "quicktravel",
     "position": [-259.094299316, 154.027297974],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi038_emp",
+    "display_name": "Abandoned Mining Mesa",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi048_emp.mpn",
     "type": "quicktravel",
     "position": [-25.0643997192, -397.239990234],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi048_emp",
+    "display_name": "Hutt Strongholds",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi044_emp.mpn",
     "type": "quicktravel",
     "position": [-84.9483032227, 216.238800049],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi044_emp",
+    "display_name": "Cartel Mining Mesa",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi040_emp.mpn",
     "type": "quicktravel",
     "position": [-163.903106689, 421.504302979],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi040_emp",
+    "display_name": "Perekta Mesa",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi028_emp.mpn",
     "type": "quicktravel",
     "position": [-316.866912842, -242.453796387],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi028_emp",
+    "display_name": "Solida Hesk's Estate",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi034_emp.mpn",
     "type": "quicktravel",
     "position": [-269.906707764, 292.7421875],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi034_emp",
+    "display_name": "Volcanic Mesa",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi031_emp.mpn",
     "type": "quicktravel",
     "position": [-378.157897949, -166.970092773],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi031_emp",
+    "display_name": "Westwater Settlements",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi038_rep.mpn",
     "type": "quicktravel",
     "position": [-230.152206421, 151.564300537],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi038_rep",
+    "display_name": "Abandoned Mining Mesa",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi011_rep.mpn",
     "type": "quicktravel",
     "position": [64.4479980469, -9.1220998764],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi011_rep",
+    "display_name": "The Giant's Spear",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi025_rep.mpn",
     "type": "quicktravel",
     "position": [-315.055114746, 5.40010023117],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi025_rep",
+    "display_name": "Gravity Hook Seven",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi045_rep.mpn",
     "type": "quicktravel",
     "position": [29.8689002991, -475.07989502],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi045_rep",
+    "display_name": "Hutt Strongholds",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi044_rep.mpn",
     "type": "quicktravel",
     "position": [-32.4650001526, 291.179992676],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi044_rep",
+    "display_name": "Cartel Mining Mesa",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi040_rep.mpn",
     "type": "quicktravel",
     "position": [-193.049697876, 381.531188965],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi040_rep",
+    "display_name": "Perekta Mesa",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi021_rep.mpn",
     "type": "quicktravel",
     "position": [117.570602417, 475.07699585],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi021_rep",
+    "display_name": "The Sanctuary",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi028_rep.mpn",
     "type": "quicktravel",
     "position": [-322.171203613, -256.732910156],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi028_rep",
+    "display_name": "Solida Hesk's Estate",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub2_poi035_rep.mpn",
     "type": "quicktravel",
     "position": [-213.534500122, 241.689697266],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub2_poi035_rep",
+    "display_name": "Volcanic Mesa",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_hub1_poi031_rep.mpn",
     "type": "quicktravel",
     "position": [-362.769714355, -205.880203247],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.01.makeb.bind_point.bind_point_hub1_poi031_rep",
+    "display_name": "Westwater Settlements",
+    "faction": "republic",
+    "venture": false
   }
 ]

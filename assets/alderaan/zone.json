@@ -1,7 +1,7 @@
 {
   "zone_name": "Alderaan",
   "zone_slug": "alderaan",
-  "region_zoom_threshold": 2,
+  "region_zoom_threshold": 0,
   "world_map": "map_alderaan_main",
   "maps": [
     {
@@ -69,7 +69,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -90,6 +90,40 @@
       "hidden": false
     },
     {
+      "name": "map_h1_organa_palace_lower_east_mid",
+      "image": "maps/map_h1_organa_palace_lower_east_mid.png",
+      "bounds": [
+        [
+          -78.50725555419922,
+          -123.86323547363281
+        ],
+        [
+          -72.67935943603516,
+          -118.03533935546875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1_organa_palace_lower_west_mid",
+      "image": "maps/map_h1_organa_palace_lower_west_mid.png",
+      "bounds": [
+        [
+          -75.00674438476562,
+          -108.21534729003906
+        ],
+        [
+          -69.44000244140625,
+          -102.64860534667969
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_h1_organa_palace_stairway",
       "image": "maps/map_h1_organa_palace_stairway.png",
       "bounds": [
@@ -103,7 +137,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -120,7 +154,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -137,7 +171,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -151,6 +185,23 @@
         [
           -77.43558502197266,
           -117.23268127441406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1_organa_palace_upper_west_front_mid",
+      "image": "maps/map_h1_organa_palace_upper_west_front_mid.png",
+      "bounds": [
+        [
+          -82.69697570800781,
+          -109.31716918945312
+        ],
+        [
+          -77.39561462402344,
+          -104.01580810546875
         ]
       ],
       "level": 0,
@@ -188,7 +239,41 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1_rep_cantina_lv2",
+      "image": "maps/map_h1_rep_cantina_lv2.png",
+      "bounds": [
+        [
+          -80.71727752685547,
+          -89.2061538696289
+        ],
+        [
+          -71.0295181274414,
+          -79.51839447021484
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h1_rep_cantina_lv3",
+      "image": "maps/map_h1_rep_cantina_lv3.png",
+      "bounds": [
+        [
+          -82.76707458496094,
+          -85.7297592163086
+        ],
+        [
+          -75.5423583984375,
+          -78.50504302978516
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -243,6 +328,23 @@
       "hidden": false
     },
     {
+      "name": "map_h3_house_rist_ent",
+      "image": "maps/map_h3_house_rist_ent.png",
+      "bounds": [
+        [
+          65.42931365966797,
+          -110.71080017089844
+        ],
+        [
+          98.49060821533203,
+          -77.64950561523438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_h3_house_rist_ent_hall",
       "image": "maps/map_h3_house_rist_ent_hall.png",
       "bounds": [
@@ -253,6 +355,57 @@
         [
           77.39915466308594,
           -65.37489318847656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3_house_rist_lower",
+      "image": "maps/map_h3_house_rist_lower.png",
+      "bounds": [
+        [
+          65.82379913330078,
+          -93.43099212646484
+        ],
+        [
+          91.0077133178711,
+          -68.24707794189453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3_house_rist_lv_02",
+      "image": "maps/map_h3_house_rist_lv_02.png",
+      "bounds": [
+        [
+          74.34738159179688,
+          -106.22885131835938
+        ],
+        [
+          98.86953735351562,
+          -81.70669555664062
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3_house_rist_rehanna",
+      "image": "maps/map_h3_house_rist_rehanna.png",
+      "bounds": [
+        [
+          94.12833404541016,
+          -109.74732208251953
+        ],
+        [
+          112.9665756225586,
+          -90.9090805053711
         ]
       ],
       "level": 0,
@@ -287,6 +440,57 @@
         [
           60.77850341796875,
           -51.43986511230469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3_int_house_rist_tunnel",
+      "image": "maps/map_h3_int_house_rist_tunnel.png",
+      "bounds": [
+        [
+          86.47872924804688,
+          53.39844512939453
+        ],
+        [
+          115.75881958007812,
+          82.67853546142578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h3_int_house_rist_tunnel_lower",
+      "image": "maps/map_h3_int_house_rist_tunnel_lower.png",
+      "bounds": [
+        [
+          93.0306167602539,
+          70.0572738647461
+        ],
+        [
+          117.2066421508789,
+          94.2332992553711
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_h4_gearbox_bunker",
+      "image": "maps/map_h4_gearbox_bunker.png",
+      "bounds": [
+        [
+          -41.42020034790039,
+          69.43712615966797
+        ],
+        [
+          -20.285343170166016,
+          90.57198333740234
         ]
       ],
       "level": 0,
@@ -460,7 +664,58 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -3,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_cortess",
+      "image": "maps/map_hub1_int_cortess.png",
+      "bounds": [
+        [
+          -26.165016174316406,
+          70.83308410644531
+        ],
+        [
+          -14.134071350097656,
+          82.86402893066406
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_cortess_lower",
+      "image": "maps/map_hub1_int_cortess_lower.png",
+      "bounds": [
+        [
+          -25.17900848388672,
+          70.66831970214844
+        ],
+        [
+          -12.693801879882812,
+          83.15351867675781
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_cortess_upper",
+      "image": "maps/map_hub1_int_cortess_upper.png",
+      "bounds": [
+        [
+          -19.872520446777344,
+          79.51290893554688
+        ],
+        [
+          -14.725479125976562,
+          84.65994262695312
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -474,6 +729,74 @@
         [
           24.471969604492188,
           264.5953063964844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_hangar_agent",
+      "image": "maps/map_hub1_int_hangar_agent.png",
+      "bounds": [
+        [
+          -9.672704696655273,
+          127.60514831542969
+        ],
+        [
+          19.024812698364258,
+          156.3026580810547
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_hangar_bounty",
+      "image": "maps/map_hub1_int_hangar_bounty.png",
+      "bounds": [
+        [
+          -9.60268497467041,
+          127.67166137695312
+        ],
+        [
+          18.973236083984375,
+          156.24758911132812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_hangar_inquisitor",
+      "image": "maps/map_hub1_int_hangar_inquisitor.png",
+      "bounds": [
+        [
+          20.783554077148438,
+          127.61665344238281
+        ],
+        [
+          49.43360137939453,
+          156.26670837402344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_hangar_warrior",
+      "image": "maps/map_hub1_int_hangar_warrior.png",
+      "bounds": [
+        [
+          20.86248779296875,
+          127.6318359375
+        ],
+        [
+          49.461151123046875,
+          156.23049926757812
         ]
       ],
       "level": 0,
@@ -566,6 +889,23 @@
       "hidden": false
     },
     {
+      "name": "map_hub1_int_spaceport_imp_smuggler",
+      "image": "maps/map_hub1_int_spaceport_imp_smuggler.png",
+      "bounds": [
+        [
+          31.44051742553711,
+          86.75430297851562
+        ],
+        [
+          59.915950775146484,
+          115.229736328125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub1_int_thul_palace",
       "image": "maps/map_hub1_int_thul_palace.png",
       "bounds": [
@@ -579,7 +919,41 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_thul_palace_basement",
+      "image": "maps/map_hub1_int_thul_palace_basement.png",
+      "bounds": [
+        [
+          76.15138244628906,
+          121.86976623535156
+        ],
+        [
+          113.93412780761719,
+          159.6525115966797
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_int_thul_palace_elana_suite",
+      "image": "maps/map_hub1_int_thul_palace_elana_suite.png",
+      "bounds": [
+        [
+          85.69022369384766,
+          137.18954467773438
+        ],
+        [
+          91.56957244873047,
+          143.06887817382812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -596,7 +970,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -651,6 +1025,108 @@
       "hidden": false
     },
     {
+      "name": "map_hub1_rep_hangar_c",
+      "image": "maps/map_hub1_rep_hangar_c.png",
+      "bounds": [
+        [
+          -164.853759765625,
+          -163.61672973632812
+        ],
+        [
+          -116.55585479736328,
+          -115.3188247680664
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_rep_hangar_consular",
+      "image": "maps/map_hub1_rep_hangar_consular.png",
+      "bounds": [
+        [
+          -164.4368896484375,
+          -179.65499877929688
+        ],
+        [
+          -135.73641967773438,
+          -150.95449829101562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_rep_hangar_knight",
+      "image": "maps/map_hub1_rep_hangar_knight.png",
+      "bounds": [
+        [
+          -164.37713623046875,
+          -128.03726196289062
+        ],
+        [
+          -135.68670654296875,
+          -99.34684753417969
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_rep_hangar_skavaks",
+      "image": "maps/map_hub1_rep_hangar_skavaks.png",
+      "bounds": [
+        [
+          -153.83468627929688,
+          -169.2133331298828
+        ],
+        [
+          -124.76025390625,
+          -140.13890075683594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_rep_hangar_smuggler",
+      "image": "maps/map_hub1_rep_hangar_smuggler.png",
+      "bounds": [
+        [
+          -164.38134765625,
+          -128.0359649658203
+        ],
+        [
+          -135.69219970703125,
+          -99.3468017578125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_rep_hangar_trooper",
+      "image": "maps/map_hub1_rep_hangar_trooper.png",
+      "bounds": [
+        [
+          -164.44049072265625,
+          -179.63975524902344
+        ],
+        [
+          -135.7537841796875,
+          -150.9530487060547
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub1_republic",
       "image": "maps/map_hub1_republic.png",
       "bounds": [
@@ -664,7 +1140,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -681,7 +1157,24 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1_spaceport_imp_entrance_top",
+      "image": "maps/map_hub1_spaceport_imp_entrance_top.png",
+      "bounds": [
+        [
+          16.462505340576172,
+          121.79573822021484
+        ],
+        [
+          23.28844451904297,
+          128.62167358398438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -715,7 +1208,24 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub1rg_spaceport_upper",
+      "image": "maps/map_hub1rg_spaceport_upper.png",
+      "bounds": [
+        [
+          -159.66629028320312,
+          -142.87274169921875
+        ],
+        [
+          -152.90509033203125,
+          -136.111572265625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -787,6 +1297,23 @@
       "hidden": false
     },
     {
+      "name": "map_hub2_int_alde_museum_lower",
+      "image": "maps/map_hub2_int_alde_museum_lower.png",
+      "bounds": [
+        [
+          168.7063751220703,
+          -4.209192276000977
+        ],
+        [
+          182.1646270751953,
+          9.249059677124023
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub2_int_alde_overrun_mine_01",
       "image": "maps/map_hub2_int_alde_overrun_mine_01.png",
       "bounds": [
@@ -814,6 +1341,23 @@
         [
           193.32325744628906,
           13.30516529083252
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub2_int_alde_warrior_02_level_02",
+      "image": "maps/map_hub2_int_alde_warrior_02_level_02.png",
+      "bounds": [
+        [
+          192.40103149414062,
+          -5.886875152587891
+        ],
+        [
+          202.82577514648438,
+          4.537860870361328
         ]
       ],
       "level": 0,
@@ -936,7 +1480,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -970,7 +1514,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1076,6 +1620,23 @@
       "hidden": false
     },
     {
+      "name": "map_hub3_int_gengessell_base_lower",
+      "image": "maps/map_hub3_int_gengessell_base_lower.png",
+      "bounds": [
+        [
+          45.02436065673828,
+          -37.69014358520508
+        ],
+        [
+          51.38233947753906,
+          -31.332164764404297
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_hub3_int_hidden_rist_cave",
       "image": "maps/map_hub3_int_hidden_rist_cave.png",
       "bounds": [
@@ -1120,6 +1681,40 @@
         [
           163.19007873535156,
           -125.65567016601562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_int_thul_meeting_room",
+      "image": "maps/map_hub3_int_thul_meeting_room.png",
+      "bounds": [
+        [
+          106.2519760131836,
+          132.92337036132812
+        ],
+        [
+          118.70902252197266,
+          145.38040161132812
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub3_int_thul_meeting_room_02",
+      "image": "maps/map_hub3_int_thul_meeting_room_02.png",
+      "bounds": [
+        [
+          103.19792175292969,
+          122.26651000976562
+        ],
+        [
+          126.30982971191406,
+          145.37841796875
         ]
       ],
       "level": 0,
@@ -1225,7 +1820,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -3,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1344,7 +1939,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1395,7 +1990,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1409,6 +2004,23 @@
         [
           -238.83375549316406,
           42.01477813720703
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_hub4_int_panteer_upper",
+      "image": "maps/map_hub4_int_panteer_upper.png",
+      "bounds": [
+        [
+          -255.57693481445312,
+          39.55364227294922
+        ],
+        [
+          -235.32785034179688,
+          59.80271911621094
         ]
       ],
       "level": 0,
@@ -1514,7 +2126,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -1567,7 +2179,23 @@
       "level": 0,
       "draw_priority": 0,
       "hidden": false
+    },
+    {
+      "name": "map_shield_bunker",
+      "image": "maps/map_shield_bunker.png",
+      "bounds": [
+        [
+          144.83285522460938,
+          -91.74847412109375
+        ],
+        [
+          173.53555297851562,
+          -63.04576110839844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
     }
-  ],
-  "default_zoom": 0
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "zone_name": "Coruscant",
   "zone_slug": "coruscant",
-  "region_zoom_threshold": 2,
+  "region_zoom_threshold": 0,
   "world_map": "map_coruscant_main",
   "maps": [
     {
@@ -973,6 +973,5 @@
       "draw_priority": 0,
       "hidden": false
     }
-  ],
-  "default_zoom": 0
+  ]
 }

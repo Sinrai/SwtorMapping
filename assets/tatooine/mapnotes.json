@@ -2307,42 +2307,66 @@
     "type": "quicktravel",
     "position": [144.362106323, 58.4056015015],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tatooine.imp.bind_points.bind_point_1",
+    "display_name": "Severin Mesa Windfarms",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [182.309494019, 9.34510040283],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tatooine.imp.bind_points.bind_point_2",
+    "display_name": "Eastern Wound",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-187.409301758, -6.7376999855],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tatooine.imp.bind_points.bind_point_3",
+    "display_name": "Desert of the Real",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "bind_point_1.mpn",
     "type": "quicktravel",
     "position": [36.2197990417, -272.067199707],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tatooine.rep.bind_points.bind_point_1",
+    "display_name": "The Deathly Heat",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_2.mpn",
     "type": "quicktravel",
     "position": [195.975494385, -74.9863967896],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tatooine.rep.bind_points.bind_point_2",
+    "display_name": "Eastern Wound",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_3.mpn",
     "type": "quicktravel",
     "position": [-193.526306152, -88.5626983643],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tatooine.rep.bind_points.bind_point_3",
+    "display_name": "Stillsand Waves",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "to_hub2_imperial_cave_01.mpn",

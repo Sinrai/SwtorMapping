@@ -1,121 +1,356 @@
 [
   {
-    "name": "Ship Interior",
+    "name": "maplink_to_lava_cave.mpn",
+    "type": "maplink",
+    "position": [57.0886001587, 19.7975006104],
+    "angle": 120.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves.mpn",
+    "type": "maplink",
+    "position": [58.4029998779, 20.6895008087],
+    "angle": -60.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_cave.mpn",
+    "type": "maplink",
+    "position": [-25.3115997314, 0.404599994421],
+    "angle": 165.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_biome.mpn",
+    "type": "maplink",
+    "position": [-24.0636997223, 1.74380004406],
+    "angle": -30.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_biome.mpn",
+    "type": "maplink",
+    "position": [13.8697004318, -17.6777992249],
+    "angle": -120.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp.mpn",
+    "type": "maplink",
+    "position": [39.8945007324, -66.3881988525],
+    "angle": 70.438301,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_cave.mpn",
+    "type": "maplink",
+    "position": [11.7812004089, 13.2390003204],
+    "angle": -30.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves.mpn",
+    "type": "maplink",
+    "position": [10.9308004379, 12.053899765],
+    "angle": 150.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves_interior.mpn",
     "type": "maplink",
     "position": [43.9365005493, -28.1208992004],
     "angle": -30.0,
     "level": 0
   },
   {
-    "name": "Ship Interior",
+    "name": "maplink_to_wisteria_biome.mpn",
     "type": "maplink",
-    "position": [16.530500412, -0.608699977398],
+    "position": [2.97090005875, -58.9981002808],
+    "angle": -60.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp_perimeter.mpn",
+    "type": "maplink",
+    "position": [2.07419991493, -59.2316017151],
     "angle": 120.0,
     "level": 0
   },
   {
-    "name": "Ship Interior",
+    "name": "maplink_to_base_camp_perimeter.mpn",
+    "type": "maplink",
+    "position": [40.3917007446, -66.5848007202],
+    "angle": -105.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp.mpn",
+    "type": "maplink",
+    "position": [50.6427993774, -53.7065010071],
+    "angle": 30.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp_perimeter.mpn",
+    "type": "maplink",
+    "position": [51.2458992004, -54.4213981628],
+    "angle": -135.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp_perimeter.mpn",
+    "type": "maplink",
+    "position": [43.8628005981, -19.0827007294],
+    "angle": -75.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp_perimeter.mpn",
+    "type": "maplink",
+    "position": [12.0520000458, -16.0156993866],
+    "angle": 45.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_base_camp_perimeter.mpn",
+    "type": "maplink",
+    "position": [2.01839995384, -27.8537006378],
+    "angle": 60.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_biome.mpn",
+    "type": "maplink",
+    "position": [3.22979998589, -29.1245002747],
+    "angle": -135.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves.mpn",
+    "type": "maplink",
+    "position": [41.4244995117, -20.1791000366],
+    "angle": 120.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_wisteria_interior.mpn",
     "type": "maplink",
     "position": [11.2220001221, -77.8214035034],
     "angle": -180.0,
     "level": 0
   },
   {
-    "name": "Sporefall",
+    "name": "maplink_to_snow_interior.mpn",
     "type": "maplink",
-    "position": [19.6200008392, -58.7417984009],
-    "angle": -90.0,
-    "level": -1
+    "position": [16.530500412, -0.608699977398],
+    "angle": 120.0,
+    "level": 0
   },
   {
-    "name": "Glacial Trespass",
+    "name": "maplink_to_wisteria_biome.mpn",
     "type": "maplink",
-    "position": [17.8899002075, -37.1921005249],
+    "position": [-20.2194004059, -37.1388015747],
+    "angle": -60.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_biome.mpn",
+    "type": "maplink",
+    "position": [-21.8320999146, -38.3395004272],
+    "angle": 135.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves.mpn",
+    "type": "maplink",
+    "position": [61.4351005554, -3.68269991875],
+    "angle": -120.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves_cave_large.mpn",
+    "type": "maplink",
+    "position": [60.5397987366, -3.11529994011],
+    "angle": 60.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_makrin_hollow.mpn",
+    "type": "maplink",
+    "position": [-21.6732997894, -54.0275993347],
+    "angle": -75.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_wisteria_biome.mpn",
+    "type": "maplink",
+    "position": [-28.2000007629, -58.2818984985],
+    "angle": 45.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves_interior.mpn",
+    "type": "maplink",
+    "position": [27.0146999359, -45.826499939],
     "angle": -180.0,
-    "level": -1
+    "level": 0
   },
   {
-    "name": "Geothermal Disruption",
+    "name": "maplink_to_snow_interior.mpn",
     "type": "maplink",
-    "position": [28.601600647, -35.1916999817],
-    "angle": 90.0,
-    "level": -1
+    "position": [22.688999176, -50.2331008911],
+    "angle": -90.0,
+    "level": 0
   },
   {
-    "name": "Crashed Ship Perimeter",
-    "type": "quicktravel",
-    "position": [20.5657997131, -24.1933994293],
+    "name": "maplink_to_wisteria_interior.mpn",
+    "type": "maplink",
+    "position": [27.0228996277, -54.6459999084],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "GSI Speeder",
+    "name": "maplink_to_wisteria_biome.mpn",
+    "type": "maplink",
+    "position": [19.6200008392, -58.7417984009],
+    "angle": -90.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_central_ship_interior.mpn",
+    "type": "maplink",
+    "position": [27.0035991669, -55.4207000732],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_central_ship_interior.mpn",
+    "type": "maplink",
+    "position": [22.2178993225, -50.4324989319],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_snow_biome.mpn",
+    "type": "maplink",
+    "position": [17.8899002075, -37.1921005249],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_central_ship_interior.mpn",
+    "type": "maplink",
+    "position": [26.9356002808, -45.1426010132],
+    "angle": 0.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves.mpn",
+    "type": "maplink",
+    "position": [28.601600647, -35.1916999817],
+    "angle": 90.0,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves.mpn",
+    "type": "maplink",
+    "position": [82.9607009888, -30.6511001587],
+    "angle": -77.484571,
+    "level": 0
+  },
+  {
+    "name": "maplink_to_waterfall_caves_cave_large.mpn",
+    "type": "maplink",
+    "position": [82.5027008057, -30.7077999115],
+    "angle": 105.0,
+    "level": 0
+  },
+  {
+    "name": "city_shared.mpn",
+    "type": "quicktravel",
+    "position": [20.5657997131, -24.1933994293],
+    "angle": 0.0,
+    "level": 0,
+    "template": "mpn.dynamic_events.dantooine.bind_point.city_shared",
+    "display_name": "Crashed Ship Perimeter",
+    "faction": "shared",
+    "venture": false
+  },
+  {
+    "name": "maplink_to_wisteria_interior.mpn",
+    "type": "maplink",
+    "position": [28.9930992126, -73.2788009644],
+    "angle": -180.0,
+    "level": 0
+  },
+  {
+    "name": "wonka_speeder_to_geothermal.mpn",
     "type": "elevator",
     "position": [44.8117980957, -7.75360012054],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "GSI Speeder",
+    "name": "wonka_speeder_to_glacial.mpn",
     "type": "elevator",
     "position": [-3.12479996681, -13.4531002045],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "GSI Speeder",
+    "name": "wonka_speeder_to_sporefall.mpn",
     "type": "elevator",
     "position": [-11.594499588, -60.5550003052],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "GSI Speeder",
+    "name": "wonka_speeder_to_base_camp.mpn",
     "type": "elevator",
     "position": [50.6871986389, -66.0046005249],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "Maintenance Access",
+    "name": "wonka_maintenance_to_sporefall.mpn",
     "type": "elevator",
     "position": [-13.1120996475, -82.6728973389],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "Maintenance Access",
+    "name": "wonka_maintenance_to_between_snow_spore.mpn",
     "type": "elevator",
     "position": [-25.1895999908, -43.8044013977],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "Maintenance Access",
+    "name": "wonka_maintenance_to_snow.mpn",
     "type": "elevator",
     "position": [-21.1557006836, -3.12010002136],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "Maintenance Access",
+    "name": "wonka_maintenance_to_between_snow_cave.mpn",
     "type": "elevator",
     "position": [23.0494003296, 21.3332996368],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "Maintenance Access",
+    "name": "wonka_maintenance_to_caves.mpn",
     "type": "elevator",
     "position": [81.4289016724, -37.8829994202],
     "angle": 0.0,
     "level": 0
   },
   {
-    "name": "Maintenance Access",
+    "name": "wonka_maintenance_to_central.mpn",
     "type": "elevator",
     "position": [23.7612991333, -46.9930992126],
     "angle": 0.0,
-    "level": -1
+    "level": 0
   }
 ]

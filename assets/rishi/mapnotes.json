@@ -4,28 +4,44 @@
     "type": "quicktravel",
     "position": [31.8379993439, -184.152801514],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi05_rishi_village_rep",
+    "display_name": "Rishii Village",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "bind_point_poi05_rishi_village_emp.mpn",
     "type": "quicktravel",
     "position": [31.8409996033, -184.147903442],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi05_rishi_village_emp",
+    "display_name": "Rishii Village",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_poi01_raiders_cove_emp.mpn",
     "type": "quicktravel",
     "position": [100.88079834, 49.7974014282],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_raiders_cove_emp",
+    "display_name": "Raider's Cove",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_poi01_raiders_cove_rep.mpn",
     "type": "quicktravel",
     "position": [100.873100281, 49.8025016785],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_raiders_cove_rep",
+    "display_name": "Raider's Cove",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "to_raiders_cove_upper.mpn",
@@ -669,14 +685,22 @@
     "type": "quicktravel",
     "position": [-18.2889995575, -31.4375],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi02_nova_blade_trade_depot_emp",
+    "display_name": "Nova Blade Trade Depot",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_poi02_nova_blade_trade_depot_rep.mpn",
     "type": "quicktravel",
     "position": [-18.2903003693, -31.4342002869],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi02_nova_blade_trade_depot_rep",
+    "display_name": "Nova Blade Trade Depot",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "to_blood_hunt.mpn",
@@ -704,69 +728,109 @@
     "type": "quicktravel",
     "position": [64.4522018433, -0.165099993348],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_blasters_path_emp",
+    "display_name": "Blaster's Path Cantina",
+    "faction": "imperial",
+    "venture": false
   },
   {
     "name": "bind_point_poi01_blasters_path_rep.mpn",
     "type": "quicktravel",
     "position": [64.4531021118, -0.164499998093],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.exp.02.rishi.bind_point.bind_point_poi01_blasters_path_rep",
+    "display_name": "Blaster's Path Cantina",
+    "faction": "republic",
+    "venture": false
   },
   {
     "name": "imp_bind_gorge.mpn",
     "type": "quicktravel",
     "position": [30.1658000946, 20.0939006805],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_gorge",
+    "display_name": "Gorge Hollow River Pass",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "rep_bind_gorge.mpn",
     "type": "quicktravel",
     "position": [17.5408992767, 18.8052005768],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_gorge",
+    "display_name": "Gorge Hollow River Pass",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "imp_bind_jungle.mpn",
     "type": "quicktravel",
     "position": [-73.1317977905, -1.9021999836],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_jungle",
+    "display_name": "Western Jungle Expanse",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "rep_bind_jungle.mpn",
     "type": "quicktravel",
     "position": [-67.8985977173, 1.77100002766],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_jungle",
+    "display_name": "Western Jungle Expanse",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "imp_bind_campnorth.mpn",
     "type": "quicktravel",
     "position": [-53.4347000122, -187.076705933],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_campnorth",
+    "display_name": "Revanite Camps - North",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "rep_bind_campnorth.mpn",
     "type": "quicktravel",
     "position": [-47.8723983765, -193.501296997],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_campnorth",
+    "display_name": "Revanite Camps - North",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "imp_bind_stronghold.mpn",
     "type": "quicktravel",
     "position": [-21.1352996826, -276.918212891],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.imp_bind_stronghold",
+    "display_name": "Revanite Valley Stronghold",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "rep_bind_stronghold.mpn",
     "type": "quicktravel",
     "position": [-12.7054004669, -272.189697266],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.rishi.bind_points.rep_bind_stronghold",
+    "display_name": "Revanite Valley Stronghold",
+    "faction": "republic",
+    "venture": true
   }
 ]

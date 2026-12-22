@@ -375,20 +375,32 @@
     "type": "quicktravel",
     "position": [-44.7913017273, -4.47149991989],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tython.bind_points.bind_point_ruins_of_kaleth",
+    "display_name": "Ruins of Kaleth",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_raider_cave.mpn",
     "type": "quicktravel",
     "position": [32.6767997742, 25.2803993225],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tython.bind_points.bind_point_raider_cave",
+    "display_name": "Flesh Raider Cave",
+    "faction": "republic",
+    "venture": true
   },
   {
     "name": "bind_point_forge_remnants.mpn",
     "type": "quicktravel",
     "position": [-13.2624998093, 104.350196838],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.tython.bind_points.bind_point_forge_remnants",
+    "display_name": "Forge Remnants",
+    "faction": "republic",
+    "venture": true
   }
 ]

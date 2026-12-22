@@ -1,9 +1,94 @@
 {
   "zone_name": "BalmorraRep",
   "zone_slug": "balmorrarep",
-  "region_zoom_threshold": 3,
+  "region_zoom_threshold": 0,
   "world_map": "map_overworld",
   "maps": [
+    {
+      "name": "map_garage_republic_airlock_consular",
+      "image": "maps/map_garage_republic_airlock_consular.png",
+      "bounds": [
+        [
+          -100.9862060546875,
+          -20.45100975036621
+        ],
+        [
+          -88.98019409179688,
+          -8.444990158081055
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_knight",
+      "image": "maps/map_garage_republic_airlock_knight.png",
+      "bounds": [
+        [
+          -110.95809173583984,
+          -20.450870513916016
+        ],
+        [
+          -98.95221710205078,
+          -8.444990158081055
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_smuggler",
+      "image": "maps/map_garage_republic_airlock_smuggler.png",
+      "bounds": [
+        [
+          -120.44587707519531,
+          -7.392555236816406
+        ],
+        [
+          -108.45176696777344,
+          4.601554870605469
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_airlock_trooper",
+      "image": "maps/map_garage_republic_airlock_trooper.png",
+      "bounds": [
+        [
+          -91.56370544433594,
+          -7.422392845153809
+        ],
+        [
+          -79.55271911621094,
+          4.588593482971191
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_lobby",
+      "image": "maps/map_garage_republic_lobby.png",
+      "bounds": [
+        [
+          -113.29898834228516,
+          -8.060480117797852
+        ],
+        [
+          -86.70970916748047,
+          18.52880096435547
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
     {
       "name": "map_hub2",
       "image": "maps/map_hub2.png",
@@ -18,7 +103,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -35,7 +120,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -52,7 +137,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -86,7 +171,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -100,6 +185,91 @@
         [
           163.9348907470703,
           -23.210556030273438
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_arms_factory_barrager",
+      "image": "maps/map_int_arms_factory_barrager.png",
+      "bounds": [
+        [
+          111.43645477294922,
+          -72.7525634765625
+        ],
+        [
+          144.56881713867188,
+          -39.62019348144531
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_arms_factory_smuggler",
+      "image": "maps/map_int_arms_factory_smuggler.png",
+      "bounds": [
+        [
+          120.34962463378906,
+          -60.54811096191406
+        ],
+        [
+          138.4921112060547,
+          -42.40562438964844
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_arms_factory_trooper",
+      "image": "maps/map_int_arms_factory_trooper.png",
+      "bounds": [
+        [
+          152.11917114257812,
+          -79.05149841308594
+        ],
+        [
+          168.60324096679688,
+          -62.56744384765625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_arms_factory_trooper_lower",
+      "image": "maps/map_int_arms_factory_trooper_lower.png",
+      "bounds": [
+        [
+          142.60960388183594,
+          -53.169029235839844
+        ],
+        [
+          168.6145477294922,
+          -27.164085388183594
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_arms_factory_weapons_lab",
+      "image": "maps/map_int_arms_factory_weapons_lab.png",
+      "bounds": [
+        [
+          147.84442138671875,
+          -52.999427795410156
+        ],
+        [
+          173.381591796875,
+          -27.46227264404297
         ]
       ],
       "level": 0,
@@ -137,7 +307,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -170,7 +340,7 @@
           -185.09776306152344
         ]
       ],
-      "level": -3,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -204,7 +374,7 @@
           -179.482177734375
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -256,7 +426,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -272,8 +442,8 @@
           -82.40274047851562
         ]
       ],
-      "level": 1,
-      "draw_priority": 1,
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -287,6 +457,23 @@
         [
           -40.83349609375,
           -98.09434509277344
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_imperial_hq_trooper",
+      "image": "maps/map_int_imperial_hq_trooper.png",
+      "bounds": [
+        [
+          -56.09634017944336,
+          -100.74818420410156
+        ],
+        [
+          -33.77322769165039,
+          -78.42506408691406
         ]
       ],
       "level": 0,
@@ -392,7 +579,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -408,7 +595,7 @@
           -131.92544555664062
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -425,7 +612,7 @@
           -163.62591552734375
         ]
       ],
-      "level": 1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -442,7 +629,7 @@
           -139.1307830810547
         ]
       ],
-      "level": -3,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -459,7 +646,7 @@
           -143.52859497070312
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -476,7 +663,7 @@
           -183.70603942871094
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -525,6 +712,23 @@
         [
           -50.84867858886719,
           -119.01139831542969
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_satellite_control_tower_level_2",
+      "image": "maps/map_int_satellite_control_tower_level_2.png",
+      "bounds": [
+        [
+          -61.70252227783203,
+          -126.06954956054688
+        ],
+        [
+          -50.829383850097656,
+          -115.1964111328125
         ]
       ],
       "level": 0,
@@ -697,7 +901,7 @@
           55.486995697021484
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -715,7 +919,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -753,6 +957,40 @@
       "hidden": false
     },
     {
+      "name": "map_spaceport_hangar59",
+      "image": "maps/map_spaceport_hangar59.png",
+      "bounds": [
+        [
+          -5.609930038452148,
+          -101.01449584960938
+        ],
+        [
+          23.040550231933594,
+          -72.364013671875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_hangar_03_level_2",
+      "image": "maps/map_spaceport_hangar_03_level_2.png",
+      "bounds": [
+        [
+          -58.18787384033203,
+          -101.94132995605469
+        ],
+        [
+          -27.861175537109375,
+          -71.61463928222656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_spaceport_main_level_1",
       "image": "maps/map_spaceport_main_level_1.png",
       "bounds": [
@@ -768,7 +1006,23 @@
       "level": 0,
       "draw_priority": 0,
       "hidden": false
+    },
+    {
+      "name": "map_spaceport_main_level_2",
+      "image": "maps/map_spaceport_main_level_2.png",
+      "bounds": [
+        [
+          -20.564044952392578,
+          -83.99504852294922
+        ],
+        [
+          -13.34555435180664,
+          -76.77655792236328
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
     }
-  ],
-  "default_zoom": 1
+  ]
 }

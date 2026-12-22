@@ -441,16 +441,18 @@ function renderList() {
   } else {
     const rows = state.mapnotes
       .map((note, index) => ({ note, index }))
-      .filter(({ note }) => matchesFilter(`${note.name || ""} ${note.type || ""}`))
+      .filter(({ note }) => matchesFilter(`${note.display_name || ""} ${note.name || ""} ${note.type || ""} ${note.faction || ""}`))
       .map(({ note, index }) => {
         const selected = state.selected?.kind === "mapnote" && state.selected.index === index;
         const target = Number.isFinite(Number(note.target_level))
           ? ` · to ${Number(note.target_level)}`
           : "";
+        const faction = note.faction ? ` · ${note.faction}` : "";
+        const venture = note.venture === true ? " · venture" : "";
         return `
           <button type="button" class="item-row${selected ? " is-selected" : ""}" data-kind="mapnote" data-index="${index}">
-            <span class="item-name">${escapeHtml(note.name || "Mapnote")}</span>
-            <span class="item-meta">${escapeHtml(note.type || "maplink")} · layer ${Number(note.level || 0)}${target}</span>
+            <span class="item-name">${escapeHtml(note.display_name || note.name || "Mapnote")}</span>
+            <span class="item-meta">${escapeHtml(note.type || "maplink")} · layer ${Number(note.level || 0)}${target}${escapeHtml(faction)}${venture}</span>
           </button>
         `;
       })
@@ -558,8 +560,8 @@ function renderInspector() {
   const canLink = note.type === "maplink" || note.type === "elevator";
   inspector.innerHTML = `
     <h2>Mapnote</h2>
-    <div class="item-name">${escapeHtml(note.name || "Mapnote")}</div>
-    <div class="item-meta">${escapeHtml(note.type || "maplink")}</div>
+    <div class="item-name">${escapeHtml(note.display_name || note.name || "Mapnote")}</div>
+    <div class="item-meta">${escapeHtml(note.type || "maplink")}${note.faction ? ` · ${escapeHtml(note.faction)}` : ""}${note.venture === true ? " · venture" : ""}</div>
     <label class="field">
       <span>Layer</span>
       <input id="noteLevelInput" type="number" step="1" value="${Number(note.level || 0)}" />

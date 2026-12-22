@@ -522,21 +522,33 @@
     "type": "quicktravel",
     "position": [-14.2941999435, 88.6787033081],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.hutta.bind_points.the_bog",
+    "display_name": "The Bog",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "faathras_palace.mpn",
     "type": "quicktravel",
     "position": [42.2641983032, 69.7108001709],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.hutta.bind_points.faathras_palace",
+    "display_name": "Fa'athra's Palace",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "rust_yards.mpn",
     "type": "quicktravel",
     "position": [43.9459991455, 21.9666004181],
     "angle": 0.0,
-    "level": 0
+    "level": 0,
+    "template": "mpn.ventures.challenge_mode.hutta.bind_points.rust_yards",
+    "display_name": "The Rust Yards",
+    "faction": "imperial",
+    "venture": true
   },
   {
     "name": "imp_minboosa_to_hutta.mpn",

@@ -1,7 +1,7 @@
 {
   "zone_name": "BalmorraImp",
   "zone_slug": "balmorraimp",
-  "region_zoom_threshold": 3,
+  "region_zoom_threshold": 0,
   "world_map": "map_overworld",
   "maps": [
     {
@@ -18,7 +18,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -35,7 +35,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -69,7 +69,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -102,7 +102,7 @@
           30.37136459350586
         ]
       ],
-      "level": 1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -120,7 +120,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -187,7 +187,7 @@
           -123.9395751953125
         ]
       ],
-      "level": 1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -221,7 +221,7 @@
           -184.4111328125
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -238,7 +238,7 @@
           -179.6144561767578
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -290,7 +290,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -340,7 +340,7 @@
           -144.8801727294922
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -357,8 +357,8 @@
           -147.38658142089844
         ]
       ],
-      "level": -1,
-      "draw_priority": 1,
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -391,7 +391,41 @@
           -152.0634765625
         ]
       ],
-      "level": -1,
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_nebray_warehouse",
+      "image": "maps/map_int_nebray_warehouse.png",
+      "bounds": [
+        [
+          -57.316925048828125,
+          -207.63177490234375
+        ],
+        [
+          -43.35697937011719,
+          -193.67181396484375
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_int_nebray_warehouse_lower",
+      "image": "maps/map_int_nebray_warehouse_lower.png",
+      "bounds": [
+        [
+          -55.06189727783203,
+          -207.61708068847656
+        ],
+        [
+          -45.947731018066406,
+          -198.50291442871094
+        ]
+      ],
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -425,7 +459,7 @@
           -131.14219665527344
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -442,7 +476,7 @@
           -163.6195068359375
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -459,7 +493,7 @@
           -139.1324462890625
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -476,7 +510,7 @@
           -143.58364868164062
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -493,7 +527,7 @@
           -180.11631774902344
         ]
       ],
-      "level": -2,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -561,7 +595,7 @@
           -115.24207305908203
         ]
       ],
-      "level": 1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -612,7 +646,7 @@
           -161.24400329589844
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -668,6 +702,23 @@
       "hidden": false
     },
     {
+      "name": "map_int_trench_tech_cave",
+      "image": "maps/map_int_trench_tech_cave.png",
+      "bounds": [
+        [
+          -27.896484375,
+          -207.5075225830078
+        ],
+        [
+          -12.373047828674316,
+          -191.9840850830078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_int_troida_military_workshop_level_1",
       "image": "maps/map_int_troida_military_workshop_level_1.png",
       "bounds": [
@@ -681,7 +732,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -698,7 +749,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 2,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -714,7 +765,7 @@
           7.893745422363281
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -731,7 +782,7 @@
           55.40587615966797
         ]
       ],
-      "level": -1,
+      "level": 0,
       "draw_priority": 0,
       "hidden": false
     },
@@ -749,7 +800,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -783,7 +834,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -838,6 +889,74 @@
       "hidden": false
     },
     {
+      "name": "map_spaceport_bounty_hunter_hangar",
+      "image": "maps/map_spaceport_bounty_hunter_hangar.png",
+      "bounds": [
+        [
+          -16.07483673095703,
+          -111.54335021972656
+        ],
+        [
+          12.510818481445312,
+          -82.95768737792969
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_docking_bay_59",
+      "image": "maps/map_spaceport_docking_bay_59.png",
+      "bounds": [
+        [
+          -5.515674591064453,
+          -101.00328063964844
+        ],
+        [
+          23.09229850769043,
+          -72.39530944824219
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_hangar_03_level_2",
+      "image": "maps/map_spaceport_hangar_03_level_2.png",
+      "bounds": [
+        [
+          -57.083213806152344,
+          -101.03775024414062
+        ],
+        [
+          -28.44469451904297,
+          -72.39923095703125
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_imperial_agent_hangar",
+      "image": "maps/map_spaceport_imperial_agent_hangar.png",
+      "bounds": [
+        [
+          -15.886615753173828,
+          -111.50320434570312
+        ],
+        [
+          12.646869659423828,
+          -82.9697265625
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_spaceport_main_level_1",
       "image": "maps/map_spaceport_main_level_1.png",
       "bounds": [
@@ -848,6 +967,57 @@
         [
           -4.273794174194336,
           -70.39564514160156
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_main_level_2",
+      "image": "maps/map_spaceport_main_level_2.png",
+      "bounds": [
+        [
+          -20.87442398071289,
+          -84.29473114013672
+        ],
+        [
+          -13.056575775146484,
+          -76.47687530517578
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_sith_inquisitor_hangar",
+      "image": "maps/map_spaceport_sith_inquisitor_hangar.png",
+      "bounds": [
+        [
+          -46.719913482666016,
+          -111.60813903808594
+        ],
+        [
+          -18.057613372802734,
+          -82.94584655761719
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_spaceport_sith_warrior_hangar",
+      "image": "maps/map_spaceport_sith_warrior_hangar.png",
+      "bounds": [
+        [
+          -46.65837097167969,
+          -111.54330444335938
+        ],
+        [
+          -18.08704376220703,
+          -82.97198486328125
         ]
       ],
       "level": 0,
@@ -868,9 +1038,8 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     }
-  ],
-  "default_zoom": 1
+  ]
 }

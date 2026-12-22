@@ -1,7 +1,7 @@
 {
   "zone_name": "Ziost",
   "zone_slug": "ziost",
-  "region_zoom_threshold": 1,
+  "region_zoom_threshold": 0,
   "world_map": "map_ziost_world",
   "maps": [
     {
@@ -35,7 +35,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -52,7 +52,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -69,7 +69,24 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_area3",
+      "image": "maps/map_area3.png",
+      "bounds": [
+        [
+          -255.2928466796875,
+          -37.21379852294922
+        ],
+        [
+          -162.98284912109375,
+          55.09619903564453
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -86,7 +103,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": -1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -117,6 +134,23 @@
         [
           25.36066436767578,
           -82.25776672363281
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_courtyard",
+      "image": "maps/map_courtyard.png",
+      "bounds": [
+        [
+          167.67794799804688,
+          40.51990509033203
+        ],
+        [
+          212.10958862304688,
+          84.95154571533203
         ]
       ],
       "level": 0,
@@ -158,6 +192,74 @@
       "hidden": false
     },
     {
+      "name": "map_skyscraper_lvl_1",
+      "image": "maps/map_skyscraper_lvl_1.png",
+      "bounds": [
+        [
+          -229.0452423095703,
+          -3.33327054977417
+        ],
+        [
+          -211.2876434326172,
+          14.424320220947266
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_skyscraper_lvl_2",
+      "image": "maps/map_skyscraper_lvl_2.png",
+      "bounds": [
+        [
+          -241.46701049804688,
+          -9.046955108642578
+        ],
+        [
+          -212.22500610351562,
+          20.19503402709961
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_skyscraper_lvl_3",
+      "image": "maps/map_skyscraper_lvl_3.png",
+      "bounds": [
+        [
+          -224.74755859375,
+          -1.5053558349609375
+        ],
+        [
+          -202.3282470703125,
+          20.913955688476562
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_space_garage",
+      "image": "maps/map_space_garage.png",
+      "bounds": [
+        [
+          201.2388458251953,
+          -27.965356826782227
+        ],
+        [
+          215.62596130371094,
+          -13.578241348266602
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_vehicle_bay_01",
       "image": "maps/map_vehicle_bay_01.png",
       "bounds": [
@@ -188,7 +290,7 @@
         ]
       ],
       "level": 0,
-      "draw_priority": 1,
+      "draw_priority": 0,
       "hidden": false
     },
     {
@@ -208,6 +310,5 @@
       "draw_priority": 0,
       "hidden": false
     }
-  ],
-  "default_zoom": 1
+  ]
 }

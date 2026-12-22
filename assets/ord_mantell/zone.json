@@ -1,7 +1,7 @@
 {
   "zone_name": "Ord Mantell",
   "zone_slug": "ord_mantell",
-  "region_zoom_threshold": 2,
+  "region_zoom_threshold": 0,
   "world_map": "map_world_ord_mantell",
   "maps": [
     {
@@ -32,6 +32,91 @@
         [
           34.35447692871094,
           16.87165069580078
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_consular",
+      "image": "maps/map_garage_republic_consular.png",
+      "bounds": [
+        [
+          -101.00372314453125,
+          -20.43186378479004
+        ],
+        [
+          -88.99407958984375,
+          -8.422224044799805
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_knight",
+      "image": "maps/map_garage_republic_knight.png",
+      "bounds": [
+        [
+          -111.01805877685547,
+          -20.57703399658203
+        ],
+        [
+          -98.89794158935547,
+          -8.4569091796875
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_lobby",
+      "image": "maps/map_garage_republic_lobby.png",
+      "bounds": [
+        [
+          -113.35508728027344,
+          -8.047470092773438
+        ],
+        [
+          -86.64581298828125,
+          18.661800384521484
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_smuggler",
+      "image": "maps/map_garage_republic_smuggler.png",
+      "bounds": [
+        [
+          -120.42144775390625,
+          -7.371352672576904
+        ],
+        [
+          -108.44635009765625,
+          4.603752613067627
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
+      "name": "map_garage_republic_trooper",
+      "image": "maps/map_garage_republic_trooper.png",
+      "bounds": [
+        [
+          -91.57685852050781,
+          -7.427736759185791
+        ],
+        [
+          -79.56617736816406,
+          4.582936763763428
         ]
       ],
       "level": 0,
@@ -515,6 +600,23 @@
       "hidden": false
     },
     {
+      "name": "map_int_separatist_relay_hub",
+      "image": "maps/map_int_separatist_relay_hub.png",
+      "bounds": [
+        [
+          59.23853302001953,
+          52.97681427001953
+        ],
+        [
+          62.959510803222656,
+          56.697792053222656
+        ]
+      ],
+      "level": 0,
+      "draw_priority": 0,
+      "hidden": false
+    },
+    {
       "name": "map_int_talloran_building_02_floor_01",
       "image": "maps/map_int_talloran_building_02_floor_01.png",
       "bounds": [
@@ -769,6 +871,5 @@
       "draw_priority": 0,
       "hidden": false
     }
-  ],
-  "default_zoom": 2
+  ]
 }
