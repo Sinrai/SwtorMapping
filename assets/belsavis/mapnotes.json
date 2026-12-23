@@ -2246,8 +2246,18 @@
     "angle": 90.205597,
     "view": "map_hub2_datacron_endurance",
     "target_view": "outdoor",
-    "target_position": [119.408294678, 173.742706299],
-    "display_name": "Minimum Security Section"
+    "target_position": [-90.6072998047, -33.4654006958],
+    "display_name": "High Security Section"
+  },
+  {
+    "name": "to_hub2_datacron_endurance.mpn",
+    "type": "maplink",
+    "position": [-90.6072998047, -33.4654006958],
+    "angle": -89.794403,
+    "view": "outdoor",
+    "target_view": "map_hub2_datacron_endurance",
+    "target_position": [-90.6072998047, -33.4654006958],
+    "display_name": "Lost Cavern"
   },
   {
     "name": "to_hub4_submap_imperial_east.mpn",

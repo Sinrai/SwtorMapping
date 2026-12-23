@@ -120,6 +120,29 @@ function linksVisible() {
   return map.getZoom() > state.linkZoomThreshold;
 }
 
+function outdoorMinZoom() {
+  if (Number.isFinite(state.defaultZoom)) {
+    return state.defaultZoom;
+  }
+  return -1;
+}
+
+function mapLinkShowZoom() {
+  return Math.floor(Number(state.linkZoomThreshold) || 0) + 1;
+}
+
+function minZoomForView(viewId) {
+  return viewId !== "outdoor" ? mapLinkShowZoom() : outdoorMinZoom();
+}
+
+function applyMinZoomForView() {
+  const minZoom = minZoomForView(state.activeView);
+  map.setMinZoom(minZoom);
+  if (map.getZoom() < minZoom) {
+    map.setZoom(minZoom, { animate: false });
+  }
+}
+
 function setLayerVisible(layer, shouldShow) {
   if (shouldShow) {
     if (!map.hasLayer(layer)) {
@@ -400,13 +423,9 @@ function createPoiIcon(colors, size, overlay) {
   const fillCss = markerFillCss(Array.isArray(colors) ? colors : [colors]);
   if (overlay) {
     const box = MAPNOTE_ICON_MAX + 12;
-    const split = Array.isArray(colors) && colors.length > 1;
-    const ringStyle = split
-      ? fillCss
-      : `border-color:${escapeHtml(Array.isArray(colors) ? colors[0] : colors)};`;
     return L.divIcon({
       className: "poi-icon poi-icon-overlay",
-      html: `<div class="poi-marker poi-marker-overlay" style="width:${box}px;height:${box}px;"><span class="poi-ring${split ? " poi-ring-split" : ""}" style="${ringStyle}"></span></div>`,
+      html: `<div class="poi-marker poi-marker-overlay" style="width:${box}px;height:${box}px;"><span class="poi-ring"><span class="poi-ring-band" style="${fillCss}"></span></span></div>`,
       iconSize: [box, box],
       iconAnchor: [box / 2, box / 2]
     });
@@ -426,13 +445,13 @@ function createGlowIcon(faction, overlay) {
   if (!glowClass) {
     return null;
   }
-  const box = overlay ? MAPNOTE_ICON_MAX + 28 : 36;
-  const glowBgHtml = glowClass === "republic" || glowClass === "shared"
-    ? `<span class="poi-glow poi-glow-bg ${glowClass}"></span>`
-    : "";
+  // Large enough that the center-softening mask does not clip the outer blur.
+  const box = overlay ? 84 : 56;
+  const softClass = glowClass === "shared" ? "" : " poi-marker-soft";
+  const glowBgHtml = `<span class="poi-glow poi-glow-bg ${glowClass}"></span>`;
   return L.divIcon({
     className: "poi-icon poi-icon-glow",
-    html: `<div class="poi-marker${overlay ? " poi-marker-overlay" : ""}" style="width:${box}px;height:${box}px;">${glowBgHtml}<span class="poi-glow ${glowClass}"></span></div>`,
+    html: `<div class="poi-marker${overlay ? " poi-marker-overlay" : ""}${softClass}" style="width:${box}px;height:${box}px;">${glowBgHtml}<span class="poi-glow ${glowClass}"></span></div>`,
     iconSize: [box, box],
     iconAnchor: [box / 2, box / 2]
   });
@@ -890,6 +909,7 @@ function openView(targetView, targetPosition, options = {}) {
   const previousBounds = map.getBounds();
 
   state.activeView = nextView;
+  applyMinZoomForView();
   updateLayerVisibility();
 
   let maxBounds = maxBoundsForView(nextView);
@@ -900,14 +920,15 @@ function openView(targetView, targetPosition, options = {}) {
     map.setMaxBounds(maxBounds);
   }
 
+  const nextZoom = Math.max(map.getMinZoom(), previousZoom);
   if (preserveView) {
-    map.setView(previousCenter, previousZoom, { animate: false });
+    map.setView(previousCenter, nextZoom, { animate: false });
     return;
   }
 
   if (recenter) {
     const arrival = targetLatLng(targetPosition);
-    map.setView(arrival || previousCenter, previousZoom, { animate: false });
+    map.setView(arrival || previousCenter, nextZoom, { animate: false });
   }
 }
 
@@ -1030,6 +1051,7 @@ async function loadMapnotes(zoneAssetBase) {
 
 function applyDefaultWorldView() {
   state.activeView = "outdoor";
+  applyMinZoomForView();
   updateLayerVisibility();
 
   const fitBounds = initialFitBounds();
@@ -1045,6 +1067,7 @@ function applyDefaultWorldView() {
   } else if (hasWorldMap() && map.getZoom() > state.regionZoomThreshold) {
     map.setZoom(state.regionZoomThreshold, { animate: false });
   }
+  applyMinZoomForView();
 }
 
 function createHomeControl() {
@@ -1204,7 +1227,7 @@ async function loadZone() {
     state.defaultZoom = Number.isFinite(zoneDefaultZoom) ? zoneDefaultZoom : null;
     applyDefaultWorldView();
     if (state.requestedZoom !== null) {
-      map.setZoom(state.requestedZoom);
+      map.setZoom(Math.max(map.getMinZoom(), state.requestedZoom));
     }
 
     createCoordsControl();
