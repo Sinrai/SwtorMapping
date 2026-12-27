@@ -164,8 +164,8 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            1735,
-            -289
+            1110,
+            84
           ]
         },
         {
@@ -175,9 +175,10 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            -2333,
-            -508
-          ]
+            -2369,
+            -692
+          ],
+          "interior": "map_hub4_int_panteer"
         },
         {
           "id": "classic_republic_datacron_located_sunny_vale",
@@ -186,8 +187,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            2191,
-            -2019
+            1110,
+            84
           ]
         },
         {
@@ -196,10 +197,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1471,
-            -627
-          ]
+          "coord": [1053, -621]
         },
         {
           "id": "expert_republic_ferocious_bolraida",
@@ -207,10 +205,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1471,
-            -627
-          ]
+          "coord": [1053, -621]
         },
         {
           "id": "expert_imperial_commander_gorm_rons",
@@ -218,10 +213,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            1354
-          ]
+          "coord": [2350, 1354]
         },
         {
           "id": "expert_republic_commander_gorm_rons",
@@ -229,10 +221,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            1354
-          ]
+          "coord": [2350, 1354]
         },
         {
           "id": "expert_imperial_elder_lraida",
@@ -240,10 +229,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2465,
-            566
-          ]
+          "coord": [3016, 783]
         },
         {
           "id": "expert_republic_elder_lraida",
@@ -251,10 +237,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2465,
-            566
-          ]
+          "coord": [3016, 783]
         },
         {
           "id": "expert_imperial_kitinitik_night_herald",
@@ -262,10 +245,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1831,
-            -728
-          ]
+          "coord": [1829, -732]
         },
         {
           "id": "expert_republic_kitinitik_night_herald",
@@ -273,10 +253,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1831,
-            -728
-          ]
+          "coord": [1829, -732]
         },
         {
           "id": "expert_imperial_overseer_verandala",
@@ -284,10 +261,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2763,
-            904
-          ],
+          "coord": [2762, 904],
           "interior": "map_hub3_ulgo_shipping"
         },
         {
@@ -296,10 +270,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2763,
-            904
-          ],
+          "coord": [2762, 904],
           "interior": "map_hub3_ulgo_shipping"
         },
         {
@@ -309,9 +280,10 @@
           "faction": "shared",
           "mode": "expert",
           "coord": [
-            2417,
-            2455
-          ]
+            2395,
+            2450
+          ],
+          "interior": "map_hub2_int_killik_burrows"
         },
         {
           "id": "expert_imperial_droid_factory_reached",
@@ -320,8 +292,8 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            2346,
-            -2929
+            2373,
+            -2940
           ],
           "interior": "map_hub1_ulgo_droid_factory"
         },
@@ -331,10 +303,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1390,
-            1608
-          ]
+          "coord": [-1385, 1613]
         },
         {
           "id": "expert_republic_crashed_probe_droid_found",
@@ -344,7 +313,7 @@
           "mode": "expert",
           "coord": [
             -545,
-            1501
+            1504
           ]
         }
       ]

@@ -513,61 +513,6 @@
     "view": "outdoor"
   },
   {
-    "name": "jeditemple.mpn",
-    "type": "quicktravel",
-    "position": [-13.4722995758, -45.1366004944],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.tython.taxi.jeditemple",
-    "venture": false,
-    "display_name": "Jedi Temple Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "gnarlsoutpost_to_jeditemple.mpn",
-    "type": "quicktravel",
-    "position": [-17.4073009491, -100.905296326],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.tython.taxi.gnarlsoutpost_to_jeditemple",
-    "venture": false,
-    "display_name": "Gnarls Outpost Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "tythosvalley_forwardcamp.mpn",
-    "type": "quicktravel",
-    "position": [-25.1110992432, -6.1890001297],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.tython.taxi.tythosvalley_forwardcamp",
-    "venture": false,
-    "display_name": "Forward Camp Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "poi05_kalikori_village.mpn",
-    "type": "quicktravel",
-    "position": [17.5279998779, -29.4528999329],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.tython.taxi.poi05_kalikori_village",
-    "venture": false,
-    "display_name": "Kalikori Village Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "jediretreat_pad1.mpn",
-    "type": "quicktravel",
-    "position": [-53.5537986755, -125.900100708],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.tython.taxi.jediretreat_pad1",
-    "venture": false,
-    "display_name": "Master's Retreat Taxi",
-    "faction": "republic"
-  },
-  {
     "name": "to_meditation_tunnel.mpn",
     "type": "maplink",
     "position": [-61.2229995728, -17.6119995117],
@@ -606,5 +551,60 @@
     "target_view": "map_int_forge_approach_cave02",
     "target_position": [-17.2858009338, 130.701797485],
     "display_name": "Forge Entrance"
+  },
+  {
+    "name": "hearthstone_jedi_temple.mpn",
+    "type": "quicktravel",
+    "position": [-15.4744997025, -45.3712997437],
+    "angle": 0.0,
+    "template": "mpn.location.tython.hearth_stone.hearthstone_jedi_temple",
+    "display_name": "Jedi Temple",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_kalikori_village.mpn",
+    "type": "quicktravel",
+    "position": [16.337600708, -29.567199707],
+    "angle": 0.0,
+    "template": "mpn.location.tython.hearth_stone.hearthstone_kalikori_village",
+    "display_name": "Kalikori Village",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_the_gnarls.mpn",
+    "type": "quicktravel",
+    "position": [-16.1345996857, -100.257896423],
+    "angle": 0.0,
+    "template": "mpn.location.tython.hearth_stone.hearthstone_the_gnarls",
+    "display_name": "The Gnarls",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi08_elarian_trail.mpn",
+    "type": "quicktravel",
+    "position": [-24.6226005554, -5.80380010605],
+    "angle": 0.0,
+    "template": "mpn.location.tython.hearth_stone.hearth_poi08_elarian_trail",
+    "display_name": "Elarian Trail",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi04_jedi_temple_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-37.3969993591, -34.5681991577],
+    "angle": 0.0,
+    "template": "mpn.location.tython.hearth_stone.hearth_poi04_jedi_temple_cantina",
+    "display_name": "Jedi Temple Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_int_jedi_temple_floor01"
   }
 ]

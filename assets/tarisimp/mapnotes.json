@@ -1254,83 +1254,6 @@
     "view": "outdoor"
   },
   {
-    "name": "taxi_h3_g1_poi04_outpost_meris_emp.mpn",
-    "type": "quicktravel",
-    "position": [34.2000007629, -20.6641998291],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h3_g1_poi04_outpost_meris_emp",
-    "venture": false,
-    "display_name": "Forward Outpost Alpha Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_h5_g1_poi01_outpost_ferenz_emp.mpn",
-    "type": "quicktravel",
-    "position": [72.7995986938, 41.7225990295],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h5_g1_poi01_outpost_ferenz_emp",
-    "venture": false,
-    "display_name": "75th Legion Forward Camp Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_h2_g1_poi04_outpost_morne_emp.mpn",
-    "type": "quicktravel",
-    "position": [33.1814002991, 49.6612014771],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h2_g1_poi04_outpost_morne_emp",
-    "venture": false,
-    "display_name": "Border Assault Post Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_h1_g1_poi01_fellwater_garrison_emp.mpn",
-    "type": "quicktravel",
-    "position": [-7.89750003815, 59.4905014038],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h1_g1_poi01_fellwater_garrison_emp",
-    "venture": false,
-    "display_name": "Toxic Lake Garrison Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_h1_g1_poi06_outpost_draay_emp.mpn",
-    "type": "quicktravel",
-    "position": [-74.3694992065, 79.6601028442],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h1_g1_poi06_outpost_draay_emp",
-    "venture": false,
-    "display_name": "Bomber Command Post Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_h3_g1_poi03_outpost_auren_emp.mpn",
-    "type": "quicktravel",
-    "position": [-73.2951965332, 0.577199995518],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h3_g1_poi03_outpost_auren_emp",
-    "venture": false,
-    "display_name": "Tower Command Station Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_h4_g1_poi03_outpost_verdictus_emp.mpn",
-    "type": "quicktravel",
-    "position": [-116.943000793, 44.5643005371],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris_imperial.taxi.taxi_h4_g1_poi03_outpost_verdictus_emp",
-    "venture": false,
-    "display_name": "Crater Command Base Speeder",
-    "faction": "imperial"
-  },
-  {
     "name": "wnkdest_abandoned_power_plant.mpn",
     "type": "elevator",
     "position": [56.7607002258, 53.7635993958],
@@ -1349,5 +1272,115 @@
     "target_view": "map_int_hub2_power_plant",
     "target_position": [56.7607002258, 53.7635993958],
     "display_name": "Abandoned Power Plant"
+  },
+  {
+    "name": "hearth_hub3_poi14_new_tarisian_rise.mpn",
+    "type": "quicktravel",
+    "position": [-27.220500946, -60.4469985962],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub3_poi14_new_tarisian_rise",
+    "display_name": "New Tarisian Dawn",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub3_poi03_tower_command_station.mpn",
+    "type": "quicktravel",
+    "position": [-72.0880966187, 0.64200001955],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub3_poi03_tower_command_station",
+    "display_name": "Tower Command Station",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub3_poi04_forward_outpost_alpha.mpn",
+    "type": "quicktravel",
+    "position": [35.7254981995, -21.6721000671],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub3_poi04_forward_outpost_alpha",
+    "display_name": "Forward Outpost Alpha",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub2_poi04_border_assault_post.mpn",
+    "type": "quicktravel",
+    "position": [32.464099884, 50.948299408],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub2_poi04_border_assault_post",
+    "display_name": "Border Assault Post",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_poi06_bomber_command_post.mpn",
+    "type": "quicktravel",
+    "position": [-76.0113983154, 79.2457962036],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub1_poi06_bomber_command_post",
+    "display_name": "Bomber Command Post",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_poi01_toxic_lake_garrison.mpn",
+    "type": "quicktravel",
+    "position": [-7.09849977493, 61.1678009033],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub1_poi01_toxic_lake_garrison",
+    "display_name": "Toxic Lake Garrison",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub4_poi03_crater_command_base.mpn",
+    "type": "quicktravel",
+    "position": [-118.718200684, 44.1369018555],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub4_poi03_crater_command_base",
+    "display_name": "Crater Command Base",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_poi01_75th_legion_forward_camp.mpn",
+    "type": "quicktravel",
+    "position": [71.4196014404, 40.7924995422],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub5_poi01_75th_legion_forward_camp",
+    "display_name": "75th Legion Forward Camp",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_poi01_toxic_lake_garrison_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-7.16379976273, 49.7419013977],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_hub1_poi01_toxic_lake_garrison_cantina",
+    "display_name": "Command Center Cantina",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_int_hub1_fellwater_garrison"
+  },
+  {
+    "name": "hearth_cgr_hub1_lower_brell.mpn",
+    "type": "quicktravel",
+    "position": [-53.7705001831, 128.801895142],
+    "angle": 0.0,
+    "template": "mpn.location.taris_imperial.hearth_stone.hearth_cgr_hub1_lower_brell",
+    "display_name": "Lower Brell",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

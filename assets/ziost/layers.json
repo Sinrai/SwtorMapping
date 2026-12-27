@@ -96,10 +96,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            27,
-            847
-          ]
+          "coord": [30, 848]
         },
         {
           "id": "expert_republic_aegis_squadron_zx_5",
@@ -107,10 +104,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            27,
-            847
-          ]
+          "coord": [30, 848]
         },
         {
           "id": "expert_imperial_aegis_squadron_zx_2",
@@ -118,10 +112,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2082,
-            -602
-          ]
+          "coord": [2084, -601]
         },
         {
           "id": "expert_republic_aegis_squadron_zx_2",
@@ -129,10 +120,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2082,
-            -602
-          ]
+          "coord": [2084, -601]
         },
         {
           "id": "expert_imperial_aegis_squadron_zx_1",
@@ -163,8 +151,8 @@
           "faction": "shared",
           "mode": "expert",
           "coord": [
-            600,
-            -160
+            625,
+            -163
           ]
         },
         {
@@ -173,10 +161,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            886,
-            262
-          ]
+          "coord": [887, 259]
         },
         {
           "id": "expert_republic_x_r37t",
@@ -184,10 +169,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            886,
-            262
-          ]
+          "coord": [887, 259]
         },
         {
           "id": "expert_republic_x_662j",
@@ -195,10 +177,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            886,
-            262
-          ]
+          "coord": [887, 259]
         },
         {
           "id": "expert_republic_x_361d",
@@ -206,10 +185,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            886,
-            262
-          ]
+          "coord": [887, 259]
         },
         {
           "id": "expert_republic_grundorsen_maelo",
@@ -217,10 +193,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -2065,
-            -334
-          ]
+          "coord": [-2068, -333]
         }
       ]
     }

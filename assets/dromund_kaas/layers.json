@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -840,
-            1451
-          ]
+          "coord": [-852, 1453]
         },
         {
           "id": "field_commander_tripton",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1712,
-            334
-          ]
+          "coord": [-1713, 334]
         },
         {
           "id": "rose_maanki",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            176,
-            1114
-          ]
+          "coord": [171, 1117]
         },
         {
           "id": "lord_inath",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -512,
-            898
-          ]
+          "coord": [-508, 894]
         },
         {
           "id": "fallen_lord",
@@ -82,9 +70,10 @@
             "expert"
           ],
           "coord": [
-            -1878,
-            -179
-          ]
+            -1715,
+            -107
+          ],
+          "interior": "map_int_darktemple_fl02"
         },
         {
           "id": "yozusk_platesmasher",
@@ -96,10 +85,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -221,
-            1776
-          ]
+          "coord": [-214, 1774]
         },
         {
           "id": "h_8",
@@ -111,10 +97,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1013,
-            1174
-          ]
+          "coord": [-1008, 1171]
         },
         {
           "id": "inciter_martonn",
@@ -126,10 +109,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            631,
-            1226
-          ]
+          "coord": [629, 1222]
         },
         {
           "id": "karric_soik",
@@ -141,10 +121,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -312,
-            1653
-          ]
+          "coord": [-317, 1653]
         }
       ]
     },
@@ -168,7 +145,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [234, 376]
         },
         {
           "id": "vine_cat",
@@ -179,7 +157,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-628, 1025]
         },
         {
           "id": "yozusk",
@@ -190,7 +169,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-214, 1774]
         },
         {
           "id": "sleen",
@@ -201,7 +181,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-603, 1060]
         },
         {
           "id": "gundark",
@@ -212,7 +193,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [770, 707]
         }
       ]
     },
@@ -266,7 +248,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-350, 1116]
         },
         {
           "id": "the_spires_of_victory",
@@ -303,9 +286,10 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            -321,
-            -688
-          ]
+            -104,
+            -636
+          ],
+          "interior": "map_int_citadel_center_fl03"
         },
         {
           "id": "classic_imperial_monument_found_dark_temple",
@@ -314,10 +298,10 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            0,
-            0
+            -1875,
+            -185
           ],
-          "interior": "map_int_cargo_port_b7"
+          "interior": "map_int_darktemple_fl02"
         },
         {
           "id": "expert_imperial_sharpclaw",
@@ -325,10 +309,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -840,
-            1451
-          ]
+          "coord": [-852, 1453]
         },
         {
           "id": "expert_imperial_field_commander_tripton",
@@ -336,10 +317,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1712,
-            334
-          ]
+          "coord": [-1713, 334]
         },
         {
           "id": "expert_imperial_rose_maanki",
@@ -347,10 +325,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            176,
-            1114
-          ]
+          "coord": [171, 1117]
         },
         {
           "id": "expert_imperial_lord_inath",
@@ -358,10 +333,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -512,
-            898
-          ]
+          "coord": [-508, 894]
         },
         {
           "id": "expert_imperial_fallen_lord",
@@ -370,9 +342,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -1878,
-            -179
-          ]
+            -1715,
+            -107
+          ],
+          "interior": "map_int_darktemple_fl02"
         },
         {
           "id": "expert_imperial_yozusk_platesmasher",
@@ -380,10 +353,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -221,
-            1776
-          ]
+          "coord": [-214, 1774]
         },
         {
           "id": "expert_imperial_h_8",
@@ -391,10 +361,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1013,
-            1174
-          ]
+          "coord": [-1008, 1171]
         },
         {
           "id": "expert_imperial_inciter_martonn",
@@ -402,10 +369,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            631,
-            1226
-          ]
+          "coord": [629, 1222]
         },
         {
           "id": "expert_imperial_valen_korik_s_chamber_found",
@@ -414,9 +378,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -2076,
-            -209
-          ]
+            -2071,
+            -208
+          ],
+          "interior": "map_int_darktemple_reliquary_heroic"
         }
       ]
     }

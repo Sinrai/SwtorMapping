@@ -4,6 +4,7 @@
   "region_zoom_threshold": 2,
   "link_zoom_threshold": 3,
   "world_map": "map_world_ord_mantell",
+  "world_map_underlay": true,
   "maps": [
     {
       "name": "map_drelliad_village",

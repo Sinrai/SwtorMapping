@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1347,
-            -149
-          ]
+          "coord": [-1349, -149]
         },
         {
           "id": "jedi_master_berr_irichmin",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1956,
-            476
-          ]
+          "coord": [-1953, 481]
         },
         {
           "id": "reclamation_forerunner",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            329,
-            911
-          ]
+          "coord": [328, 901]
         }
       ]
     },
@@ -248,9 +239,10 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            -386,
-            -365
-          ]
+            -401,
+            -355
+          ],
+          "interior": "map_int_hub3_dynamet_general"
         },
         {
           "id": "classic_imperial_master_berr_found_republic_resettlement_zone",
@@ -259,10 +251,9 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            -1039,
-            957
-          ],
-          "interior": "map_int_hub1_second_colonial"
+            -1953,
+            495
+          ]
         },
         {
           "id": "expert_imperial_maltok",
@@ -270,10 +261,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1347,
-            -149
-          ]
+          "coord": [-1349, -149]
         },
         {
           "id": "expert_imperial_jedi_master_berr_irichmin",
@@ -281,10 +269,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1956,
-            476
-          ]
+          "coord": [-1953, 481]
         },
         {
           "id": "expert_imperial_dread_seeded_rakghoul_nightmare",
@@ -303,24 +288,30 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            329,
-            911
-          ]
+          "coord": [328, 901]
         },
         {
           "id": "expert_imperial_defeated_jedi_found",
           "name": "Defeated Jedi Found",
           "level": 0,
           "faction": "imperial",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            -744,
+            -702
+          ]
         },
         {
           "id": "expert_imperial_gadon_s_superhighway_reached",
           "name": "Gadon's Superhighway Reached",
           "level": 0,
           "faction": "imperial",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            1467,
+            471
+          ],
+          "interior": "map_hub2_gadon_highway"
         }
       ]
     }

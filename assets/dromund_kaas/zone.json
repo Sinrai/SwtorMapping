@@ -4,6 +4,7 @@
   "region_zoom_threshold": 2,
   "link_zoom_threshold": 3,
   "world_map": "map_dromund_kaas_main",
+  "world_map_underlay": true,
   "maps": [
     {
       "name": "map_colossus",

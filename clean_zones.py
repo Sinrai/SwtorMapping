@@ -2046,6 +2046,8 @@ def clean_zone_data(zone_data: dict, mapnotes: list[dict], zone_dir: Path) -> tu
         "world_map": world_map,
         "maps": maps,
     }
+    if zone_data.get("world_map_underlay") is True:
+        cleaned_zone["world_map_underlay"] = True
     if "default_zoom" in zone_data:
         cleaned_zone["default_zoom"] = zone_data["default_zoom"]
 

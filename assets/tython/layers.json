@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -44,
-            707
-          ]
+          "coord": [-44, 709]
         },
         {
           "id": "bloodskin",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            439,
-            -259
-          ]
+          "coord": [438, -255]
         },
         {
           "id": "mar_gavrok",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            341,
-            -491
-          ]
+          "coord": [341, -494]
         },
         {
           "id": "grand_chieftain_keshk",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -42,
-            901
-          ]
+          "coord": [-47, 900]
         }
       ]
     },
@@ -93,6 +81,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            230,
+            -52
           ]
         },
         {
@@ -104,6 +96,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            -351,
+            -31
           ]
         },
         {
@@ -115,6 +111,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            -91,
+            -943
           ]
         },
         {
@@ -126,6 +126,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            -57,
+            106
           ]
         },
         {
@@ -137,6 +141,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            264,
+            -96
           ]
         },
         {
@@ -148,6 +156,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            -417,
+            -152
           ]
         }
       ]
@@ -192,7 +204,7 @@
             -429,
             -508
           ],
-          "interior": "map_int_jedi_temple_floor02"
+          "interior": "map_int_jedi_temple_floor01"
         },
         {
           "id": "holocron",
@@ -236,8 +248,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            439,
-            -259
+            453,
+            -255
           ]
         },
         {
@@ -247,8 +259,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            -484,
-            72
+            -432,
+            16
           ]
         },
         {
@@ -257,10 +269,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -44,
-            707
-          ]
+          "coord": [-44, 709]
         },
         {
           "id": "expert_republic_bloodskin",
@@ -268,10 +277,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            439,
-            -259
-          ]
+          "coord": [438, -255]
         },
         {
           "id": "expert_republic_mar_gavrok",
@@ -279,10 +285,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            341,
-            -491
-          ]
+          "coord": [341, -494]
         },
         {
           "id": "expert_republic_grand_chieftain_keshk",
@@ -290,17 +293,19 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -42,
-            901
-          ]
+          "coord": [-47, 900]
         },
         {
           "id": "expert_republic_monument_reached",
           "name": "Monument Reached",
           "level": 0,
           "faction": "republic",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            -909,
+            147
+          ],
+          "interior": "map_int_kaleth_cave01"
         }
       ]
     }

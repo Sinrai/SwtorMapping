@@ -24,7 +24,8 @@
           "coord": [
             552,
             710
-          ]
+          ],
+          "interior": "map_int_faathras_palace_level_2"
         },
         {
           "id": "bounty_hunter_d_nar",
@@ -36,10 +37,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            737,
-            -6
-          ]
+          "coord": [737, -8]
         },
         {
           "id": "sludge_kintan",
@@ -51,10 +49,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            197,
-            540
-          ]
+          "coord": [198, 537]
         },
         {
           "id": "grahuur",
@@ -66,10 +61,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -72,
-            393
-          ]
+          "coord": [-70, 401]
         },
         {
           "id": "m_78_the_harvester",
@@ -81,10 +73,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -216,
-            959
-          ]
+          "coord": [-218, 959]
         }
       ]
     },
@@ -108,7 +97,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-210, 424]
         },
         {
           "id": "xuvva",
@@ -119,7 +109,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [239, 37]
         },
         {
           "id": "chemilizard",
@@ -130,7 +121,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [143, -22]
         }
       ]
     },
@@ -154,7 +146,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-144, 419]
         },
         {
           "id": "carbonite_freezing",
@@ -169,7 +162,8 @@
           "coord": [
             717,
             702
-          ]
+          ],
+          "interior": "map_int_faathras_palace_level_2"
         },
         {
           "id": "evocii_tribes",
@@ -180,7 +174,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [55, 674]
         },
         {
           "id": "evocii_exile",
@@ -191,7 +186,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-101, 911]
         },
         {
           "id": "evocar",
@@ -202,7 +198,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [78, 423]
         },
         {
           "id": "varl",
@@ -217,7 +214,8 @@
           "coord": [
             553,
             581
-          ]
+          ],
+          "interior": "map_int_faathras_palace_level_1"
         }
       ]
     },
@@ -239,16 +237,22 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            -442,
-            277
-          ]
+            -524,
+            685
+          ],
+          "interior": "map_int_nemros_palace_level_1"
         },
         {
           "id": "classic_imperial_fa_athra_s_palace_visited",
           "name": "Fa'athra's Palace Visited",
           "level": 0,
           "faction": "imperial",
-          "mode": "classic"
+          "mode": "classic",
+          "coord": [
+            450,
+            675
+          ],
+          "interior": "map_int_faathras_palace_level_1"
         },
         {
           "id": "expert_imperial_gajoru_the_vault_guardian",
@@ -259,7 +263,8 @@
           "coord": [
             552,
             710
-          ]
+          ],
+          "interior": "map_int_faathras_palace_level_2"
         },
         {
           "id": "expert_imperial_bounty_hunter_d_nar",
@@ -267,10 +272,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            737,
-            -6
-          ]
+          "coord": [737, -8]
         },
         {
           "id": "expert_imperial_sludge_kintan",
@@ -278,10 +280,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            197,
-            540
-          ]
+          "coord": [198, 537]
         },
         {
           "id": "expert_imperial_grahuur",
@@ -289,10 +288,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -72,
-            393
-          ]
+          "coord": [-70, 401]
         },
         {
           "id": "expert_imperial_m_78_the_harvester",
@@ -300,10 +296,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -216,
-            959
-          ]
+          "coord": [-218, 959]
         },
         {
           "id": "expert_imperial_muckworks_level_2_reached",
@@ -312,10 +305,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -427,
-            -44
+            -463,
+            -23
           ],
-          "interior": "map_int_runoff_factory_basement"
+          "interior": "map_int_runoff_factory_level_02"
         }
       ]
     }

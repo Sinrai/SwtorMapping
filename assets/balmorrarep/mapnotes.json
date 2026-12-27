@@ -1031,83 +1031,6 @@
     "view": "outdoor"
   },
   {
-    "name": "taxi_h0_r1_poi01_farnel_taxi_pad_rep.mpn",
-    "type": "quicktravel",
-    "position": [30.6826000214, -3.4037001133],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h0_r1_poi01_farnel_taxi_pad_rep",
-    "venture": false,
-    "display_name": "Farnel Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_h1_r1_poi01_lower_markaran_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [-57.0393981934, 144.679992676],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h1_r1_poi01_lower_markaran_outpost_rep",
-    "venture": false,
-    "display_name": "Lower Markaran Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_h1_r1_poi04_upper_markaran_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [-115.691001892, 96.145401001],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h1_r1_poi04_upper_markaran_outpost_rep",
-    "venture": false,
-    "display_name": "Upper Markaran Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_h3_r1_poi01_gorinth_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [-10.6422996521, 166.967697144],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h3_r1_poi01_gorinth_outpost_rep",
-    "venture": false,
-    "display_name": "Gorinth Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_h4_r1_poi01_lower_sundari_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [82.0456008911, 155.908004761],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h4_r1_poi01_lower_sundari_outpost_rep",
-    "venture": false,
-    "display_name": "Lower Sundari Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_h4_r1_poi10_upper_sundari_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [149.461395264, 122.067398071],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h4_r1_poi10_upper_sundari_outpost_rep",
-    "venture": false,
-    "display_name": "Upper Sundari Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_h5_r1_poi05_moraine_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [-55.8726005554, 181.459396362],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra_republic.taxi.taxi_h5_r1_poi05_moraine_outpost_rep",
-    "venture": false,
-    "display_name": "Moraine Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
     "name": "to_balmorran_arms_factory_level_2.mpn",
     "type": "maplink",
     "position": [142.339401245, 28.21159935],
@@ -1116,5 +1039,104 @@
     "display_name": "Balmorran Arms Factory Barrager Laboratory",
     "target_view": "map_int_arms_factory_barrager",
     "target_position": [134.852005005, 70.5911026001]
+  },
+  {
+    "name": "hearth_h1_poi01_lower_markaran_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-55.6795005798, 146.116104126],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h1_poi01_lower_markaran_outpost",
+    "display_name": "Lower Markaran Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_h0_poi01_farnel_taxi_pad.mpn",
+    "type": "quicktravel",
+    "position": [26.8908996582, -3.53309988976],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h0_poi01_farnel_taxi_pad",
+    "display_name": "Farnel Transport Pad",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_h1_poi04_upper_markaran_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-114.450996399, 97.8455963135],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h1_poi04_upper_markaran_outpost",
+    "display_name": "Upper Markaran Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_h3_poi01_gorinth_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-10.3359003067, 165.230697632],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h3_poi01_gorinth_outpost",
+    "display_name": "Gorinth Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_h4_poi01_lower_sundari_outpost.mpn",
+    "type": "quicktravel",
+    "position": [82.8112030029, 155.750396729],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h4_poi01_lower_sundari_outpost",
+    "display_name": "Lower Sundari Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_h4_poi10_upper_sundari_outpost.mpn",
+    "type": "quicktravel",
+    "position": [150.366500854, 123.649497986],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h4_poi10_upper_sundari_outpost",
+    "display_name": "Upper Sundari Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_h0_poi07_farnel_outpost_cantina.mpn",
+    "type": "quicktravel",
+    "position": [30.3621997833, -18.685300827],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h0_poi07_farnel_outpost_cantina",
+    "display_name": "Farnel Outpost Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_int_sciencelab"
+  },
+  {
+    "name": "hearth_h2_poi06_troida_military_workshop.mpn",
+    "type": "quicktravel",
+    "position": [-16.5729999542, 185.418106079],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_h2_poi06_troida_military_workshop",
+    "display_name": "Troida Military Workshop",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_cgr_hub1_balmorran_resistance_hospital.mpn",
+    "type": "quicktravel",
+    "position": [8.99820041656, -50.7761001587],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra_republic.hearth_stone.hearth_cgr_hub1_balmorran_resistance_hospital",
+    "display_name": "Balmorran Resistance Hospital",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

@@ -591,50 +591,6 @@
     "target_position": [109.302497864, 1.39979994297]
   },
   {
-    "name": "taxi_poi01_jiguuna_emp.mpn",
-    "type": "quicktravel",
-    "position": [-30.7919998169, 40.7401008606],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.hutta.taxi.taxi_poi01_jiguuna_emp",
-    "venture": false,
-    "display_name": "Jiguuna Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi07_rust_yards_emp.mpn",
-    "type": "quicktravel",
-    "position": [26.9435997009, 37.3790016174],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.hutta.taxi.taxi_poi07_rust_yards_emp",
-    "venture": false,
-    "display_name": "Rust Yards Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi01_jiguuna_cantina_emp.mpn",
-    "type": "quicktravel",
-    "position": [-44.1894989014, 27.7117004395],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.hutta.taxi.taxi_poi01_jiguuna_cantina_emp",
-    "venture": false,
-    "display_name": "Poison Pit Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi01_jiguuna_spaceport_emp.mpn",
-    "type": "quicktravel",
-    "position": [-53.3319015503, 48.7906990051],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.hutta.taxi.taxi_poi01_jiguuna_spaceport_emp",
-    "venture": false,
-    "display_name": "Nemro's Palace Speeder",
-    "faction": "imperial"
-  },
-  {
     "name": "wnkdest_imperial_garage_bounty_lobby.mpn",
     "type": "elevator",
     "position": [105.726699829, 1.40840005875],
@@ -801,5 +757,60 @@
     "target_view": "map_int_spaceport_spaceport",
     "target_position": [-72.648399353, 25.4302005768],
     "display_name": "Hutta: Jiguuna Spaceport"
+  },
+  {
+    "name": "hearthstone_chemical_marsh.mpn",
+    "type": "quicktravel",
+    "position": [25.6777992249, 35.6656951904],
+    "angle": 0.0,
+    "template": "mpn.location.hutta.hearth_stone.hearthstone_chemical_marsh",
+    "display_name": "Chemical Marsh",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_nemro_bazaar.mpn",
+    "type": "quicktravel",
+    "position": [-32.5707015991, 40.4053001404],
+    "angle": 0.0,
+    "template": "mpn.location.hutta.hearth_stone.hearthstone_nemro_bazaar",
+    "display_name": "Nemro's Bazaar",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_evocii_village.mpn",
+    "type": "quicktravel",
+    "position": [-2.7404999733, 49.1873016357],
+    "angle": 0.0,
+    "template": "mpn.location.hutta.hearth_stone.hearthstone_evocii_village",
+    "display_name": "Evocii Workcamp",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi01_poison_pit_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-43.177898407, 25.2005996704],
+    "angle": 0.0,
+    "template": "mpn.location.hutta.hearth_stone.hearth_poi01_poison_pit_cantina",
+    "display_name": "Poison Pit Cantina",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_int_jiguuna_cantina"
+  },
+  {
+    "name": "hearthstone_nemro_palace.mpn",
+    "type": "quicktravel",
+    "position": [-51.6983985901, 48.2680015564],
+    "angle": 0.0,
+    "template": "mpn.location.hutta.hearth_stone.hearthstone_nemro_palace",
+    "display_name": "Nemro's Palace",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

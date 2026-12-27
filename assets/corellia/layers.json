@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            62,
-            -2958
-          ]
+          "coord": [74, -2960]
         },
         {
           "id": "prototype_rk_4_sentinel",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -3850,
-            -1605
-          ]
+          "coord": [-3853, -1602]
         },
         {
           "id": "jimme_weasle",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2811,
-            -1459
-          ]
+          "coord": [2808, -1457]
         },
         {
           "id": "admiral_kalmic",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            707,
-            1258
-          ]
+          "coord": [709, 1254]
         },
         {
           "id": "sam_ryus",
@@ -81,10 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1595,
-            -3149
-          ]
+          "coord": [1591, -3154]
         },
         {
           "id": "lord_rashal",
@@ -96,10 +81,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -2593,
-            -3141
-          ]
+          "coord": [-2594, -3145]
         },
         {
           "id": "skrall",
@@ -111,10 +93,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1170,
-            -1782
-          ]
+          "coord": [1172, -1787]
         },
         {
           "id": "eric_ericsen",
@@ -126,10 +105,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            3169,
-            -1859
-          ]
+          "coord": [3171, -1855]
         }
       ]
     },
@@ -306,8 +282,8 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            3364,
-            -3138
+            3427,
+            -3211
           ]
         },
         {
@@ -317,8 +293,8 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            1170,
-            -1782
+            1175,
+            -1781
           ]
         },
         {
@@ -327,10 +303,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1595,
-            -3149
-          ]
+          "coord": [1591, -3154]
         },
         {
           "id": "expert_republic_sam_ryus",
@@ -338,10 +311,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1595,
-            -3149
-          ]
+          "coord": [1591, -3154]
         },
         {
           "id": "expert_imperial_krallys_the_wild",
@@ -349,10 +319,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            62,
-            -2958
-          ]
+          "coord": [74, -2960]
         },
         {
           "id": "expert_republic_krallys_the_wild",
@@ -360,10 +327,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            62,
-            -2958
-          ]
+          "coord": [74, -2960]
         },
         {
           "id": "expert_imperial_skrall",
@@ -371,10 +335,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1170,
-            -1782
-          ]
+          "coord": [1172, -1787]
         },
         {
           "id": "expert_republic_skrall",
@@ -382,10 +343,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1170,
-            -1782
-          ]
+          "coord": [1172, -1787]
         },
         {
           "id": "expert_imperial_prototype_rk_4_sentinel",
@@ -393,10 +351,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -3850,
-            -1605
-          ]
+          "coord": [-3853, -1602]
         },
         {
           "id": "expert_imperial_jimme_weasle",
@@ -404,10 +359,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2811,
-            -1459
-          ]
+          "coord": [2808, -1457]
         },
         {
           "id": "expert_imperial_eric_ericsen",
@@ -415,10 +367,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            3169,
-            -1859
-          ]
+          "coord": [3171, -1855]
         },
         {
           "id": "expert_republic_eric_ericsen",
@@ -426,10 +375,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            3169,
-            -1859
-          ]
+          "coord": [3171, -1855]
         },
         {
           "id": "expert_imperial_corsec_security_console_reached",
@@ -438,10 +384,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            149,
-            814
+            3406,
+            -895
           ],
-          "interior": "map_hub1_republic_rusty_freighter_cantina"
+          "interior": "map_hub4_cor_sec_prison"
         },
         {
           "id": "expert_imperial_magnogravitics_plant_explored",
@@ -450,9 +396,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -2436,
-            -1790
-          ]
+            -2363,
+            -1874
+          ],
+          "interior": "map_hub2_wookie_factory"
         },
         {
           "id": "expert_republic_admiral_kalmic",
@@ -460,10 +407,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            707,
-            1258
-          ]
+          "coord": [709, 1254]
         },
         {
           "id": "expert_republic_lord_rashal",
@@ -471,10 +415,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -2593,
-            -3141
-          ]
+          "coord": [-2594, -3145]
         },
         {
           "id": "expert_republic_smokescreen_toxin_found",
@@ -483,9 +424,10 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -3850,
-            -2256
-          ]
+            -3855,
+            -2248
+          ],
+          "interior": "map_hub2_ardas_industries"
         },
         {
           "id": "expert_republic_commander_rigby_reached",
@@ -494,8 +436,8 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -73,
-            -2805
+            55,
+            -2696
           ],
           "interior": "map_hub3_doaba_house"
         }

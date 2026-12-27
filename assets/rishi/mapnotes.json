@@ -650,17 +650,6 @@
     "view": "outdoor"
   },
   {
-    "name": "taxi_poi05_okuawa_beach.mpn",
-    "type": "quicktravel",
-    "position": [9.5655002594, -149.091903687],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.exp.02.rishi.taxi.taxi_poi05_okuawa_beach",
-    "venture": false,
-    "display_name": "South Ridge Beach",
-    "faction": "shared"
-  },
-  {
     "name": "to_battle_of_rishi.mpn",
     "type": "maplink",
     "position": [34.1426010132, -174.815505981],

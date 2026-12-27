@@ -743,9 +743,9 @@
     "position": [65.1023025513, 29.4881000519],
     "angle": 89.315598,
     "view": "map_int_mannett_point_enemy_base_basement_02",
-    "display_name": "Separatist Stronghold Level 2",
-    "target_view": "map_int_volcano_base_floor_01",
-    "target_position": [-62.3166007996, 17.4053993225]
+    "target_view": "map_int_mannett_point_enemy_base_ground_floor",
+    "target_position": [65.1023025513, 29.4881000519],
+    "display_name": "Separatist Base"
   },
   {
     "name": "to_mannett_point_submap_hideout.mpn",
@@ -839,50 +839,6 @@
     "faction": "republic",
     "venture": true,
     "view": "map_int_volcano_base_floor_01"
-  },
-  {
-    "name": "taxi_poi04_garnik_foregate_rep.mpn",
-    "type": "quicktravel",
-    "position": [16.946100235, -13.0934000015],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ord_mantell.taxi.taxi_poi04_garnik_foregate_rep",
-    "venture": false,
-    "display_name": "Fort Garnik Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi07_falks_reach_rep.mpn",
-    "type": "quicktravel",
-    "position": [47.926399231, 24.0835990906],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ord_mantell.taxi.taxi_poi07_falks_reach_rep",
-    "venture": false,
-    "display_name": "Falks Reach Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi15_oradam_village_rep.mpn",
-    "type": "quicktravel",
-    "position": [-29.1846008301, -60.832698822],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ord_mantell.taxi.taxi_poi15_oradam_village_rep",
-    "venture": false,
-    "display_name": "Oradam Village Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi18_volcano_camp_rep.mpn",
-    "type": "quicktravel",
-    "position": [-68.4507980347, -20.1506996155],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ord_mantell.taxi.taxi_poi18_volcano_camp_rep",
-    "venture": false,
-    "display_name": "Volcano Camp Speeder",
-    "faction": "republic"
   },
   {
     "name": "to_separatists_hideout_level_2.mpn",
@@ -1045,13 +1001,69 @@
     "display_name": "Separatist Stronghold Landing Pad"
   },
   {
-    "name": "return_to_separatists_base_level_1.mpn",
-    "type": "maplink",
-    "position": [-62.3166007996, 17.4053993225],
-    "angle": -90.68440199999998,
-    "view": "map_int_volcano_base_floor_01",
-    "target_view": "map_int_mannett_point_enemy_base_basement_02",
-    "target_position": [65.1023025513, 29.4881000519],
-    "display_name": "Separatist Base Training Rooms"
+    "name": "hearthstone_oradam_village.mpn",
+    "type": "quicktravel",
+    "position": [-28.8663005829, -57.9827003479],
+    "angle": 0.0,
+    "template": "mpn.location.ord_mantell.hearth_stone.hearthstone_oradam_village",
+    "display_name": "Oradam Village",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_fort_garnik.mpn",
+    "type": "quicktravel",
+    "position": [17.0373001099, -11.2638998032],
+    "angle": 0.0,
+    "template": "mpn.location.ord_mantell.hearth_stone.hearthstone_fort_garnik",
+    "display_name": "Fort Garnik",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi07_falks_reach.mpn",
+    "type": "quicktravel",
+    "position": [48.4197006226, 23.8355007172],
+    "angle": 0.0,
+    "template": "mpn.location.ord_mantell.hearth_stone.hearth_poi07_falks_reach",
+    "display_name": "Falks Reach",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi18_volcano_camp.mpn",
+    "type": "quicktravel",
+    "position": [-68.9710006714, -19.9771003723],
+    "angle": 0.0,
+    "template": "mpn.location.ord_mantell.hearth_stone.hearth_poi18_volcano_camp",
+    "display_name": "Volcano Camp",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi02_drelliad_village.mpn",
+    "type": "quicktravel",
+    "position": [2.12080001831, -46.010799408],
+    "angle": 0.0,
+    "template": "mpn.location.ord_mantell.hearth_stone.hearth_poi02_drelliad_village",
+    "display_name": "Drelliad Village",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi06_fort_garnik_cantina.mpn",
+    "type": "quicktravel",
+    "position": [9.97449970245, 5.21750020981],
+    "angle": 0.0,
+    "template": "mpn.location.ord_mantell.hearth_stone.hearth_poi06_fort_garnik_cantina",
+    "display_name": "Avilatan's Rest Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_int_garnik_building_02_floor_01"
   }
 ]

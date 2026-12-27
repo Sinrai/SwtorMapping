@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -895,
-            -1272
-          ]
+          "coord": [-893, -1276]
         },
         {
           "id": "qusak",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2011,
-            -635
-          ]
+          "coord": [2000, -638]
         },
         {
           "id": "vrakus",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1196,
-            -132
-          ]
+          "coord": [-1194, -127]
         },
         {
           "id": "zukkus",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            879,
-            467
-          ]
+          "coord": [881, 485]
         },
         {
           "id": "kalahk_the_hunter",
@@ -81,10 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            738,
-            1904
-          ]
+          "coord": [743, 1903]
         },
         {
           "id": "drumond",
@@ -96,10 +81,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1833,
-            -1066
-          ]
+          "coord": [1836, -1066]
         },
         {
           "id": "kleiv_the_wanderer",
@@ -111,10 +93,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1534,
-            1006
-          ]
+          "coord": [1538, 1006]
         },
         {
           "id": "kurik_the_defiler",
@@ -126,10 +105,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -687,
-            -2462
-          ]
+          "coord": [-666, -2467]
         },
         {
           "id": "zrak_the_twisted",
@@ -141,10 +117,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            815,
-            -447
-          ]
+          "coord": [808, -436]
         },
         {
           "id": "grikton_the_deciever",
@@ -156,10 +129,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1335,
-            -2727
-          ]
+          "coord": [1332, -2735]
         },
         {
           "id": "brakka_the_inquisitor",
@@ -171,10 +141,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            110,
-            2440
-          ]
+          "coord": [111, 2444]
         },
         {
           "id": "tittus_the_destroyer",
@@ -186,10 +153,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            581,
-            -653
-          ]
+          "coord": [583, -652]
         },
         {
           "id": "drakus_the_devourer",
@@ -201,10 +165,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -265,
-            -2217
-          ]
+          "coord": [-265, -2197]
         },
         {
           "id": "krakkus",
@@ -216,10 +177,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            879,
-            467
-          ]
+          "coord": [873, 463]
         },
         {
           "id": "krukal_gormak_seer",
@@ -231,10 +189,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1227,
-            -2569
-          ]
+          "coord": [-1228, -2566]
         },
         {
           "id": "boss_zraska",
@@ -246,10 +201,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2272,
-            -84
-          ],
+          "coord": [2292, -90],
           "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
         },
         {
@@ -262,10 +214,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2011,
-            -635
-          ]
+          "coord": [2003, -663]
         },
         {
           "id": "kanis",
@@ -277,10 +226,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1283,
-            -1117
-          ]
+          "coord": [-1288, -1124]
         },
         {
           "id": "ancient_sith_dreadnought",
@@ -292,10 +238,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2165,
-            -124
-          ],
+          "coord": [2169, -134],
           "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
         },
         {
@@ -308,10 +251,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2048,
-            259
-          ]
+          "coord": [2045, 261]
         },
         {
           "id": "gorakus_the_horrifying",
@@ -323,10 +263,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -127,
-            1449
-          ]
+          "coord": [-132, 1436]
         }
       ]
     },
@@ -493,8 +430,8 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            374,
-            -117
+            350,
+            -178
           ],
           "interior": "map_vosska_tower_of_prophecy_lobby"
         },
@@ -505,8 +442,8 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            263,
-            2271
+            929,
+            -2500
           ]
         },
         {
@@ -516,8 +453,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            263,
-            2271
+            929,
+            -2500
           ]
         },
         {
@@ -526,10 +463,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            110,
-            2440
-          ]
+          "coord": [111, 2444]
         },
         {
           "id": "expert_republic_brakka_the_inquisitor",
@@ -537,10 +471,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            110,
-            2440
-          ]
+          "coord": [111, 2444]
         },
         {
           "id": "expert_imperial_drumond",
@@ -548,10 +479,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1833,
-            -1066
-          ]
+          "coord": [1836, -1066]
         },
         {
           "id": "expert_republic_drumond",
@@ -559,10 +487,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1833,
-            -1066
-          ]
+          "coord": [1836, -1066]
         },
         {
           "id": "expert_imperial_kleiv_the_wanderer",
@@ -570,10 +495,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1534,
-            1006
-          ]
+          "coord": [1538, 1006]
         },
         {
           "id": "expert_republic_kleiv_the_wanderer",
@@ -581,10 +503,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1534,
-            1006
-          ]
+          "coord": [1538, 1006]
         },
         {
           "id": "expert_imperial_vrakus",
@@ -592,10 +511,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1196,
-            -132
-          ]
+          "coord": [-1194, -127]
         },
         {
           "id": "expert_republic_vrakus",
@@ -603,10 +519,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1196,
-            -132
-          ]
+          "coord": [-1194, -127]
         },
         {
           "id": "expert_imperial_vitrous_the_vile",
@@ -614,10 +527,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2048,
-            259
-          ]
+          "coord": [2045, 261]
         },
         {
           "id": "expert_republic_vitrous_the_vile",
@@ -625,10 +535,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2048,
-            259
-          ]
+          "coord": [2045, 261]
         },
         {
           "id": "expert_imperial_gorakus_the_horrifying",
@@ -636,10 +543,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -127,
-            1449
-          ]
+          "coord": [-132, 1436]
         },
         {
           "id": "expert_republic_gorakus_the_horrifying",
@@ -647,10 +551,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -127,
-            1449
-          ]
+          "coord": [-132, 1436]
         },
         {
           "id": "expert_imperial_kalahk_the_hunter",
@@ -658,10 +559,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            738,
-            1904
-          ]
+          "coord": [743, 1903]
         },
         {
           "id": "expert_republic_kalahk_the_hunter",
@@ -669,10 +567,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            738,
-            1904
-          ]
+          "coord": [743, 1903]
         },
         {
           "id": "expert_imperial_annals_of_dark_history_explored",
@@ -681,8 +576,8 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -1863,
-            730
+            -1846,
+            700
           ],
           "interior": "map_h1g_h1r_interior_pass_through"
         },
@@ -693,9 +588,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            1534,
-            -227
-          ]
+            1496,
+            -321
+          ],
+          "interior": "map_voss_creepycave_vile_main_01"
         },
         {
           "id": "expert_republic_tarkunis_the_watcher",
@@ -703,10 +599,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -895,
-            -1272
-          ]
+          "coord": [-893, -1276]
         },
         {
           "id": "expert_republic_drakus_the_devourer",
@@ -714,10 +607,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -265,
-            -2217
-          ]
+          "coord": [-265, -2197]
         },
         {
           "id": "expert_republic_kanis",
@@ -725,10 +615,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1283,
-            -1117
-          ]
+          "coord": [-1288, -1124]
         },
         {
           "id": "expert_republic_ancient_sith_dreadnought",
@@ -736,10 +623,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2165,
-            -124
-          ],
+          "coord": [2169, -134],
           "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
         },
         {
@@ -748,10 +632,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -687,
-            -2462
-          ]
+          "coord": [-666, -2467]
         },
         {
           "id": "expert_republic_krukal_gormak_seer",
@@ -759,10 +640,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1227,
-            -2569
-          ]
+          "coord": [-1228, -2566]
         },
         {
           "id": "expert_republic_grikton_the_deciever",
@@ -770,10 +648,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1335,
-            -2727
-          ]
+          "coord": [1332, -2735]
         },
         {
           "id": "expert_republic_sorak",
@@ -781,10 +656,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2011,
-            -635
-          ]
+          "coord": [2003, -663]
         },
         {
           "id": "expert_republic_qusak",
@@ -792,10 +664,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2011,
-            -635
-          ]
+          "coord": [2000, -638]
         },
         {
           "id": "expert_republic_tittus_the_destroyer",
@@ -803,10 +672,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            581,
-            -653
-          ]
+          "coord": [583, -652]
         },
         {
           "id": "expert_republic_zukkus",
@@ -814,10 +680,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            879,
-            467
-          ]
+          "coord": [881, 485]
         },
         {
           "id": "expert_republic_krakkus",
@@ -825,10 +688,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            879,
-            467
-          ]
+          "coord": [873, 463]
         },
         {
           "id": "expert_republic_zrak_the_twisted",
@@ -836,10 +696,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            815,
-            -447
-          ]
+          "coord": [808, -436]
         },
         {
           "id": "expert_republic_boss_zraska",
@@ -847,10 +704,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2272,
-            -84
-          ],
+          "coord": [2292, -90],
           "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
         },
         {
@@ -860,8 +714,8 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            409,
-            2795
+            542,
+            2897
           ],
           "interior": "map_h3g11_interior_02"
         },
@@ -872,8 +726,8 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            511,
-            -1884
+            516,
+            -1868
           ],
           "interior": "map_h2g_interior_trooper_smuggler_public_02"
         }

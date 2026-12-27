@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1040,
-            938
-          ]
+          "coord": [1046, 938]
         },
         {
           "id": "rakghoul_overlord",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1003,
-            1053
-          ],
+          "coord": [1006, 1053],
           "interior": "map_int_hub4_nekkoresh_warrens"
         },
         {
@@ -52,10 +46,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1886,
-            5
-          ]
+          "coord": [-1889, 4]
         }
       ]
     },
@@ -281,9 +272,10 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            -1017,
-            883
-          ]
+            -1021,
+            878
+          ],
+          "interior": "map_int_hub3_junction_subfloor1"
         },
         {
           "id": "classic_republic_rakghoul_overlord_s_lair_found_tularan_marsh",
@@ -292,8 +284,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            1003,
-            1053
+            1008,
+            1078
           ],
           "interior": "map_int_hub4_nekkoresh_warrens"
         },
@@ -303,10 +295,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1040,
-            938
-          ]
+          "coord": [1046, 938]
         },
         {
           "id": "expert_republic_ryssa_jadeonar",
@@ -314,10 +303,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1017,
-            883
-          ]
+          "coord": [-1022, 876]
         },
         {
           "id": "expert_republic_rakghoul_overlord",
@@ -325,10 +311,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1003,
-            1053
-          ],
+          "coord": [1006, 1053],
           "interior": "map_int_hub4_nekkoresh_warrens"
         },
         {
@@ -337,10 +320,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1017,
-            883
-          ]
+          "coord": [-1024, 879]
         },
         {
           "id": "expert_republic_jiinan_e_ron",
@@ -348,10 +328,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1886,
-            5
-          ]
+          "coord": [-1889, 4]
         },
         {
           "id": "expert_republic_duran_gorr_s_ship_discovered",
@@ -360,8 +337,8 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -792,
-            -693
+            -790,
+            -683
           ]
         },
         {
@@ -371,9 +348,10 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            514,
-            542
-          ]
+            511,
+            545
+          ],
+          "interior": "map_int_hub4_quell_heroic"
         }
       ]
     }

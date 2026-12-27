@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1683,
-            84
-          ]
+          "coord": [-1688, 85]
         },
         {
           "id": "sith_lord_towe",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1224,
-            35
-          ],
+          "coord": [1221, 35],
           "interior": "map_int_hub2imp_house_03"
         },
         {
@@ -52,10 +46,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -135,
-            -1758
-          ]
+          "coord": [-86, -1765]
         },
         {
           "id": "kortawa_the_hunt_master",
@@ -67,10 +58,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1972,
-            573
-          ]
+          "coord": [1973, 557]
         },
         {
           "id": "brenak_the_strategist",
@@ -82,10 +70,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1576,
-            -1958
-          ]
+          "coord": [-1572, -1963]
         },
         {
           "id": "frenzied_scyk",
@@ -112,10 +97,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            249,
-            -1851
-          ]
+          "coord": [247, -1850]
         },
         {
           "id": "chief_garrok",
@@ -127,10 +109,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1536,
-            -1552
-          ]
+          "coord": [1537, -1559]
         },
         {
           "id": "nekra_the_warlord",
@@ -142,10 +121,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1587,
-            -1527
-          ]
+          "coord": [-1585, -1531]
         },
         {
           "id": "jedi_master_seigford_grey",
@@ -157,10 +133,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            888,
-            -622
-          ]
+          "coord": [893, -625]
         },
         {
           "id": "polarin_the_war_marshal",
@@ -172,10 +145,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2030,
-            -1357
-          ],
+          "coord": [2029, -1350],
           "interior": "map_int_overrun_militia_warehouse_level_2"
         }
       ]
@@ -387,8 +357,8 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            -1338,
-            -1945
+            -1359,
+            -2039
           ]
         },
         {
@@ -398,8 +368,8 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            1126,
-            -555
+            1972,
+            571
           ]
         },
         {
@@ -409,8 +379,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            1126,
-            -555
+            1972,
+            571
           ]
         },
         {
@@ -419,10 +389,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1972,
-            573
-          ]
+          "coord": [1973, 557]
         },
         {
           "id": "expert_republic_kortawa_the_hunt_master",
@@ -430,10 +397,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1972,
-            573
-          ]
+          "coord": [1973, 557]
         },
         {
           "id": "expert_imperial_chief_roh_saren_the_red",
@@ -441,10 +405,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            249,
-            -1851
-          ]
+          "coord": [247, -1850]
         },
         {
           "id": "expert_republic_chief_roh_saren_the_red",
@@ -452,10 +413,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            249,
-            -1851
-          ]
+          "coord": [247, -1850]
         },
         {
           "id": "expert_imperial_chief_garrok",
@@ -463,10 +421,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1536,
-            -1552
-          ]
+          "coord": [1537, -1559]
         },
         {
           "id": "expert_republic_chief_garrok",
@@ -474,10 +429,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1536,
-            -1552
-          ]
+          "coord": [1537, -1559]
         },
         {
           "id": "expert_imperial_cybernecrotic_director_antayen",
@@ -485,10 +437,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -2034,
-            -234
-          ],
+          "coord": [-2032, -238],
           "interior": "map_int_hub4_techcave_02_level_02"
         },
         {
@@ -497,10 +446,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -2034,
-            -234
-          ],
+          "coord": [-2032, -238],
           "interior": "map_int_hub4_techcave_02_level_02"
         },
         {
@@ -509,10 +455,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1587,
-            -1527
-          ]
+          "coord": [-1585, -1531]
         },
         {
           "id": "expert_republic_nekra_the_warlord",
@@ -520,10 +463,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1587,
-            -1527
-          ]
+          "coord": [-1585, -1531]
         },
         {
           "id": "expert_imperial_deshor_the_tactician",
@@ -531,10 +471,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1683,
-            84
-          ]
+          "coord": [-1688, 85]
         },
         {
           "id": "expert_republic_deshor_the_tactician",
@@ -542,10 +479,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1683,
-            84
-          ]
+          "coord": [-1688, 85]
         },
         {
           "id": "expert_imperial_sand_people_zealot",
@@ -553,10 +487,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -135,
-            -1758
-          ]
+          "coord": [-86, -1765]
         },
         {
           "id": "expert_republic_sand_people_zealot",
@@ -564,10 +495,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -135,
-            -1758
-          ]
+          "coord": [-86, -1765]
         },
         {
           "id": "expert_imperial_brenak_the_strategist",
@@ -575,10 +503,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1576,
-            -1958
-          ]
+          "coord": [-1572, -1963]
         },
         {
           "id": "expert_republic_brenak_the_strategist",
@@ -586,10 +511,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1576,
-            -1958
-          ]
+          "coord": [-1572, -1963]
         },
         {
           "id": "expert_imperial_frenzied_scyk",
@@ -620,7 +542,7 @@
           "faction": "shared",
           "mode": "expert",
           "coord": [
-            2277,
+            2257,
             574
           ],
           "interior": "map_int_hub2imp_cave_03"
@@ -632,8 +554,8 @@
           "faction": "shared",
           "mode": "expert",
           "coord": [
-            -2387,
-            -741
+            -2362,
+            -749
           ]
         },
         {
@@ -642,10 +564,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1224,
-            35
-          ],
+          "coord": [1221, 35],
           "interior": "map_int_hub2imp_house_03"
         }
       ]

@@ -32,9 +32,29 @@ const STANDARD_LAYERS = [
   { id: "venture", name: "Venture Targets", color: "#e67e22" }
 ];
 const MODE_VALUES = new Set(["normal", "classic", "expert"]);
+const SINGLE_FACTION_ZONES = {
+  tython: "republic",
+  ord_mantell: "republic",
+  coruscant: "republic",
+  balmorrarep: "republic",
+  tarisrep: "republic",
+  korriban: "imperial",
+  hutta: "imperial",
+  dromund_kaas: "imperial",
+  balmorraimp: "imperial",
+  tarisimp: "imperial"
+};
+const GALAXY_SLUG = "galaxy";
+const GALAXY_ASSET_BASE = "assets/galaxy";
+const GALAXY_FIT_PADDING = 16;
+// Zoom levels available above the default zoom, which is also the minimum.
+const GALAXY_ZOOM_LEVELS = 2;
+// Planet image size in pixels at zoom 0, and how fast it grows compared with the map.
+const PLANET_BASE_SIZE = 40;
+const PLANET_ZOOM_GROWTH = 0.6;
 
 const state = {
-  zoneSlug: urlParams.get("zone") || "ryloth",
+  zoneSlug: urlParams.get("zone") || GALAXY_SLUG,
   zoneAssetBase: "",
   showZoomDebug: urlParams.get("debug") === "1",
   requestedZoom: Number.isFinite(requestedZoom) ? requestedZoom : null,
@@ -42,6 +62,7 @@ const state = {
   regionZoomThreshold: 0,
   linkZoomThreshold: 0,
   worldMapName: "",
+  worldMapUnderlay: false,
   activeView: "outdoor",
   worldLayers: [],
   outdoorLayers: [],
@@ -198,6 +219,21 @@ function markerModes(markerDef) {
   return modes.length > 0 ? modes : ["normal"];
 }
 
+function zoneFaction() {
+  return SINGLE_FACTION_ZONES[state.zoneSlug] || "";
+}
+
+function zoneShowsFactionFilter() {
+  return !zoneFaction();
+}
+
+function applyZoneFactionFilters() {
+  if (!zoneShowsFactionFilter()) {
+    state.filters.imperial = true;
+    state.filters.republic = true;
+  }
+}
+
 function factionVisible(faction) {
   if (faction === "imperial") {
     return state.filters.imperial;
@@ -241,9 +277,10 @@ function updateLayerVisibility() {
   const outdoorView = isOutdoorView();
   const interiorView = isInteriorView();
   const showOutdoorSurface = outdoorView && state.outdoorLayers.length === 0;
+  const showWorldUnderlay = outdoorView && state.worldMapUnderlay;
 
   for (const layerDef of state.worldLayers) {
-    setLayerVisible(layerDef.layer, worldView || showOutdoorSurface);
+    setLayerVisible(layerDef.layer, worldView || showOutdoorSurface || showWorldUnderlay);
   }
 
   for (const layerDef of state.outdoorLayers) {
@@ -384,6 +421,10 @@ function createMapnoteIcon(type, angleDeg) {
 }
 
 function visibleFactionGlow(faction) {
+  const onlyFaction = zoneFaction();
+  if (onlyFaction) {
+    return onlyFaction;
+  }
   if (faction === "shared") {
     if (state.filters.imperial && state.filters.republic) {
       return "shared";
@@ -572,13 +613,17 @@ function createLayerControl() {
         .filter((layer) => !STANDARD_LAYERS.some((standard) => standard.id === layer.id))
         .map((layer) => layerToggleHtml(layer))
         .join("");
-      container.innerHTML = `
-        <button type="button" class="layers-btn" aria-expanded="false">Layers</button>
-        <div class="layers-menu" hidden>
+      const factionSection = zoneShowsFactionFilter()
+        ? `
           <div class="layers-section">
             <label><input type="checkbox" class="filter-faction" data-faction="imperial" ${state.filters.imperial ? "checked" : ""} /> Imperial</label>
             <label><input type="checkbox" class="filter-faction" data-faction="republic" ${state.filters.republic ? "checked" : ""} /> Republic</label>
-          </div>
+          </div>`
+        : "";
+      container.innerHTML = `
+        <button type="button" class="layers-btn" aria-expanded="false">Layers</button>
+        <div class="layers-menu" hidden>
+          ${factionSection}
           <div class="layers-section">
             ${STANDARD_LAYERS.map((layer) => layerToggleHtml(catalog.find((entry) => entry.id === layer.id) || layer)).join("")}
             ${extraRows}
@@ -697,6 +742,66 @@ function interiorIdOf(markerDef) {
   return String(markerDef.interior || "").trim();
 }
 
+function resolveInteriorId(interiorId) {
+  const id = String(interiorId || "").trim();
+  if (!id || id === "outdoor") {
+    return id;
+  }
+  for (const layerDef of state.interiorLayers) {
+    if (layerDef.interior === id) {
+      return id;
+    }
+  }
+  for (const layerDef of state.interiorLayers) {
+    if (layerDef.name === id) {
+      return String(layerDef.interior || id);
+    }
+  }
+  return id;
+}
+
+function firstHopToward(fromView, targetView) {
+  const startView = resolveInteriorId(fromView);
+  const goalView = resolveInteriorId(targetView) || "outdoor";
+  if (!startView || !goalView || startView === goalView || startView === "outdoor") {
+    return null;
+  }
+
+  const links = state.mapnoteMarkers.filter((entry) => {
+    if (entry.type !== "maplink" && entry.type !== "elevator") {
+      return false;
+    }
+    const view = resolveInteriorId(entry.view || "outdoor") || "outdoor";
+    const nextView = entry.targetView ? (resolveInteriorId(entry.targetView) || "outdoor") : "";
+    return Boolean(view) && Boolean(nextView);
+  });
+
+  const previous = { [startView]: null };
+  const queue = [startView];
+  while (queue.length > 0) {
+    const current = queue.shift();
+    for (const link of links) {
+      if ((resolveInteriorId(link.view || "outdoor") || "outdoor") !== current) {
+        continue;
+      }
+      const nextView = resolveInteriorId(link.targetView) || "outdoor";
+      if (Object.prototype.hasOwnProperty.call(previous, nextView)) {
+        continue;
+      }
+      previous[nextView] = { from: current, link };
+      if (nextView === goalView) {
+        let hop = previous[nextView];
+        while (hop && hop.from !== startView) {
+          hop = previous[hop.from];
+        }
+        return hop ? hop.link : null;
+      }
+      queue.push(nextView);
+    }
+  }
+  return null;
+}
+
 function groupKeyForAnchor(anchor, interiorId) {
   if (anchor?.position) {
     return `${anchor.position[0].toFixed(4)},${anchor.position[1].toFixed(4)}`;
@@ -785,19 +890,25 @@ function renderContentMarkers() {
   const outdoorGroups = new Map();
   const interiorGroups = new Map();
   const entranceGroups = new Map();
+  const interiorHopGroups = new Map();
 
   for (const layerDef of layerCatalog()) {
     for (const markerDef of layerDef.markers) {
       if (!markerVisible(layerDef, markerDef)) {
         continue;
       }
-      const interiorId = interiorIdOf(markerDef);
+      const interiorId = resolveInteriorId(interiorIdOf(markerDef));
       const entry = { layerDef, markerDef };
       if (interiorView) {
-        if (interiorId !== state.activeView) {
+        if (interiorId === state.activeView) {
+          addGroupedEntries(interiorGroups, coordGroupKey(markerDef.coord), entry);
           continue;
         }
-        addGroupedEntries(interiorGroups, coordGroupKey(markerDef.coord), entry);
+        const hopTarget = interiorId || "outdoor";
+        const hop = firstHopToward(state.activeView, hopTarget);
+        if (hop?.position) {
+          addGroupedEntries(interiorHopGroups, groupKeyForAnchor(hop, hopTarget), entry, { hop, interiorId: hopTarget });
+        }
         continue;
       }
 
@@ -809,7 +920,7 @@ function renderContentMarkers() {
       if (!outdoorOrWorld) {
         continue;
       }
-      const anchor = state.interiorAnchorById[interiorId];
+      const anchor = state.interiorAnchorById[interiorId] || state.interiorAnchorById[interiorIdOf(markerDef)];
       addGroupedEntries(entranceGroups, groupKeyForAnchor(anchor, interiorId), entry, { anchor, interiorId });
     }
   }
@@ -828,6 +939,9 @@ function renderContentMarkers() {
       ? mapnotePositionToLatLng(group.anchor.position)
       : markerCoordsToLatLng(first.markerDef.coord);
     addEntriesMarker(latLng, group.entries, showLinkCircle);
+  }
+  for (const group of interiorHopGroups.values()) {
+    addEntriesMarker(mapnotePositionToLatLng(group.hop.position), group.entries, true);
   }
 
   if (state.contentGroup.getLayers().length > 0) {
@@ -1070,7 +1184,7 @@ function applyDefaultWorldView() {
   applyMinZoomForView();
 }
 
-function createHomeControl() {
+function createHomeControl(title, onHome) {
   const zoomContainer = document.querySelector(".leaflet-control-zoom");
   if (!zoomContainer || zoomContainer.querySelector(".home-btn")) {
     return;
@@ -1079,13 +1193,11 @@ function createHomeControl() {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "home-btn";
-  button.title = "World map";
-  button.setAttribute("aria-label", "World map");
+  button.title = title;
+  button.setAttribute("aria-label", title);
   button.textContent = "⌂";
   L.DomEvent.disableClickPropagation(button);
-  L.DomEvent.on(button, "click", () => {
-    applyDefaultWorldView();
-  });
+  L.DomEvent.on(button, "click", onHome);
   zoomContainer.appendChild(button);
 }
 
@@ -1156,8 +1268,173 @@ function showStatus(message) {
   return banner;
 }
 
+/** Link to a zone, or to the galaxy map without a slug. Filter defaults in the URL carry over. */
+function viewerUrl(zoneSlug) {
+  const params = new URLSearchParams(window.location.search);
+  params.delete("zone");
+  params.delete("zoom");
+  if (zoneSlug) {
+    params.set("zone", zoneSlug);
+  }
+  const query = params.toString();
+  return query ? `?${query}` : window.location.pathname;
+}
+
+function createGalaxyControl() {
+  const GalaxyControl = L.Control.extend({
+    options: { position: "bottomleft" },
+    onAdd() {
+      const link = L.DomUtil.create("a", "galaxy-btn");
+      link.href = viewerUrl("");
+      link.title = "Galaxy map";
+      link.setAttribute("aria-label", "Galaxy map");
+      link.innerHTML = `<img src="${GALAXY_ASSET_BASE}/ico_galaxymap.png" alt="" />`;
+      L.DomEvent.disableClickPropagation(link);
+      return link;
+    }
+  });
+  map.addControl(new GalaxyControl());
+}
+
+/** Galaxy coordinates are pixels of the in-game galaxy map: x to the right, y down. */
+function galaxyBounds(bounds) {
+  const [[minX, minY], [maxX, maxY]] = bounds;
+  return L.latLngBounds(L.latLng(-maxY, minX), L.latLng(-minY, maxX));
+}
+
+function createPlanetIcon(planet) {
+  const single = planet.zones.length === 1;
+  const tag = single ? "a" : "button";
+  const attributes = single
+    ? `href="${escapeHtml(viewerUrl(planet.zones[0].slug))}"`
+    : `type="button" aria-haspopup="true"`;
+  const image = resolveAssetUrl(GALAXY_ASSET_BASE, planet.icon);
+  return L.divIcon({
+    className: "planet-icon",
+    html: `<${tag} class="planet" ${attributes}><img class="planet-img" src="${escapeHtml(image)}" alt="" draggable="false" /><span class="planet-label planet-label-${escapeHtml(planet.label || "top")}">${escapeHtml(planet.name)}</span></${tag}>`,
+    iconSize: [0, 0]
+  });
+}
+
+function planetChooserHtml(planet) {
+  const links = planet.zones
+    .map((zone) => `<a class="planet-choice" href="${escapeHtml(viewerUrl(zone.slug))}">${escapeHtml(zone.name)}</a>`)
+    .join("");
+  return `<div class="popup-title">${escapeHtml(planet.name)}</div><div class="planet-choices">${links}</div>`;
+}
+
+function addPlanet(planet) {
+  const marker = L.marker(galaxyToLatLng(planet.position), {
+    icon: createPlanetIcon(planet),
+    pane: "contentPane",
+    keyboard: false,
+    riseOnHover: true
+  });
+  if (planet.zones.length > 1) {
+    marker.bindPopup(planetChooserHtml(planet), { className: "planet-popup", minWidth: 0 });
+  }
+  marker.addTo(map);
+  marker.getElement().addEventListener("click", (event) => {
+    if (!map.dragging.moved()) {
+      return;
+    }
+    // Leaflet keeps reporting the last drag until the next mouse press. Keyboard clicks
+    // (detail 0) still count; a click that ends a drag must not follow the link.
+    if (event.detail === 0) {
+      marker.openPopup();
+    } else {
+      event.preventDefault();
+    }
+  });
+}
+
+function galaxyToLatLng(position) {
+  return L.latLng(-Number(position[1]), Number(position[0]));
+}
+
+function updatePlanetSize() {
+  const size = PLANET_BASE_SIZE * 2 ** (map.getZoom() * PLANET_ZOOM_GROWTH);
+  map.getContainer().style.setProperty("--planet-size", `${size.toFixed(1)}px`);
+}
+
+async function loadGalaxy() {
+  const status = showStatus("Loading galaxy map");
+  try {
+    const response = await fetch(`${GALAXY_ASSET_BASE}/galaxy.json`, { cache: "no-store" });
+    if (!response.ok) {
+      throw new Error("Could not load galaxy.json");
+    }
+    const galaxy = await response.json();
+    const viewBounds = galaxyBounds(galaxy.view_bounds);
+    const padding = L.point(GALAXY_FIT_PADDING, GALAXY_FIT_PADDING);
+
+    // Fractional zoom lets the whole galaxy fill the window at any size.
+    map.options.zoomSnap = 0;
+
+    const galaxyFitZoom = () => {
+      const available = map.getSize().subtract(padding.multiplyBy(2));
+      const width = viewBounds.getEast() - viewBounds.getWest();
+      const height = viewBounds.getNorth() - viewBounds.getSouth();
+      const scale = Math.max(0.01, Math.min(available.x / width, available.y / height));
+      return Math.log2(scale);
+    };
+    const fitGalaxy = () => {
+      const fitZoom = galaxyFitZoom();
+      map.options.minZoom = fitZoom;
+      map.options.maxZoom = fitZoom + GALAXY_ZOOM_LEVELS;
+      map.setView(viewBounds.getCenter(), fitZoom, { animate: false });
+    };
+    fitGalaxy();
+    updatePlanetSize();
+    map.on("zoom", updatePlanetSize);
+    map.on("resize", () => {
+      // Keep the current view when zoomed in; otherwise keep the whole galaxy in the window.
+      const wasFitted = map.getZoom() <= map.getMinZoom() + 0.01;
+      const fitZoom = galaxyFitZoom();
+      if (wasFitted || map.getZoom() < fitZoom) {
+        fitGalaxy();
+      } else {
+        map.setMinZoom(fitZoom);
+        map.setMaxZoom(fitZoom + GALAXY_ZOOM_LEVELS);
+      }
+    });
+
+    galaxy.layers.forEach((layerDef, index) => {
+      const bounds = galaxyBounds(layerDef.bounds);
+      const overlay = L.imageOverlay(resolveAssetUrl(GALAXY_ASSET_BASE, layerDef.image), bounds, { zIndex: index + 1 });
+      overlay.addTo(map);
+      if (layerDef.blend) {
+        overlay.getElement().style.mixBlendMode = layerDef.blend;
+      }
+    });
+    map.setMaxBounds(galaxyBounds(galaxy.max_bounds));
+
+    for (const planet of galaxy.planets) {
+      if (planet.hidden !== true && planet.zones.length > 0) {
+        addPlanet(planet);
+      }
+    }
+
+    if (state.requestedZoom !== null) {
+      map.setZoom(Math.max(map.getMinZoom(), state.requestedZoom), { animate: false });
+    }
+
+    createZoomDebugControl();
+    createHomeControl("Whole galaxy", fitGalaxy);
+    createFullscreenControl();
+    map.on("zoomend", updateZoomDebugValue);
+    updateZoomDebugValue();
+    status.remove();
+  } catch (error) {
+    status.textContent = error.message;
+    console.error(error);
+  }
+}
+
 async function loadZone() {
   const status = showStatus(`Loading zone: ${state.zoneSlug}`);
+  applyZoneFactionFilters();
+  createGalaxyControl();
   try {
     const zoneAssetBase = `assets/${state.zoneSlug}`;
     state.zoneAssetBase = zoneAssetBase;
@@ -1176,6 +1453,7 @@ async function loadZone() {
     } else {
       state.worldMapName = "world_map";
     }
+    state.worldMapUnderlay = zoneData.world_map_underlay === true;
 
     const maps = Array.isArray(zoneData.maps) ? zoneData.maps : [];
     if (maps.length === 0) {
@@ -1195,9 +1473,12 @@ async function loadZone() {
       const overlay = L.imageOverlay(imageUrl, bounds, {
         opacity: 1
       });
-      overlay.setZIndex(1000 + Number(mapDef.draw_priority || 0));
-
       const role = String(mapDef.role || (mapDef.name === state.worldMapName ? "world" : "outdoor"));
+      overlay.setZIndex(
+        role === "world" || (state.worldMapName && mapDef.name === state.worldMapName)
+          ? 200
+          : 1000 + Number(mapDef.draw_priority || 0)
+      );
       const layerDef = {
         name: mapDef.name,
         layer: overlay,
@@ -1232,7 +1513,7 @@ async function loadZone() {
 
     createCoordsControl();
     createZoomDebugControl();
-    createHomeControl();
+    createHomeControl("World map", applyDefaultWorldView);
     createFullscreenControl();
     await loadMapnotes(zoneAssetBase);
     await loadContentLayers(zoneAssetBase);
@@ -1260,4 +1541,8 @@ async function loadZone() {
   }
 }
 
-loadZone();
+if (state.zoneSlug === GALAXY_SLUG) {
+  loadGalaxy();
+} else {
+  loadZone();
+}

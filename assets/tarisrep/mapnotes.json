@@ -1020,83 +1020,6 @@
     "view": "outdoor"
   },
   {
-    "name": "hub1_poi01_olarisreclamationbase.mpn",
-    "type": "quicktravel",
-    "position": [-183.339202881, 51.1549987793],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub1_poi01_olarisreclamationbase",
-    "venture": false,
-    "display_name": "Olaris Reclamation Base Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "hub2_poi03_waypointstationaurek.mpn",
-    "type": "quicktravel",
-    "position": [-73.2123031616, 0.523500025272],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub2_poi03_waypointstationaurek",
-    "venture": false,
-    "display_name": "Waypoint Station Aurek Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "hub4_poi04_waypointstationmorne.mpn",
-    "type": "quicktravel",
-    "position": [33.2867012024, 49.7792015076],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub4_poi04_waypointstationmorne",
-    "venture": false,
-    "display_name": "Waypoint Station Morne Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "hub3_poi06_waypointstationstationdraay.mpn",
-    "type": "quicktravel",
-    "position": [-74.5297012329, 79.3271026611],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub3_poi06_waypointstationstationdraay",
-    "venture": false,
-    "display_name": "Waypoint Station Draay Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "hub2_poi04_kanneroutpost.mpn",
-    "type": "quicktravel",
-    "position": [34.1980018616, -20.6308002472],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub2_poi04_kanneroutpost",
-    "venture": false,
-    "display_name": "Kanner Outpost Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "hub4_poi05_lytleresearchoutpost.mpn",
-    "type": "quicktravel",
-    "position": [72.8052978516, 41.6514015198],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub4_poi05_lytleresearchoutpost",
-    "venture": false,
-    "display_name": "Lytle Research Outpost Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "hub4_poi04_brejiksrunoutpost.mpn",
-    "type": "quicktravel",
-    "position": [121.421897888, 48.0648994446],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.taris.taxi.hub4_poi04_brejiksrunoutpost",
-    "venture": false,
-    "display_name": "Brejik's Run Outpost Speeder",
-    "faction": "republic"
-  },
-  {
     "name": "return_to_dynamet.mpn",
     "type": "maplink",
     "position": [-44.4831008911, -35.0434989929],
@@ -1115,5 +1038,93 @@
     "target_view": "outdoor",
     "target_position": [-37.6088981628, -40.4524993896],
     "display_name": "The Sinking City"
+  },
+  {
+    "name": "hearth_stone_aurek.mpn",
+    "type": "quicktravel",
+    "position": [-74.231300354, 1.08940005302],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_stone_aurek",
+    "display_name": "Aurek",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_stone_olaris.mpn",
+    "type": "quicktravel",
+    "position": [-198.273101807, 61.5894012451],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_stone_olaris",
+    "display_name": "Olaris",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_stone_draay.mpn",
+    "type": "quicktravel",
+    "position": [-76.0121994019, 79.0457992554],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_stone_draay",
+    "display_name": "Draay",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_stone_morne.mpn",
+    "type": "quicktravel",
+    "position": [31.7376003265, 50.5877990723],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_stone_morne",
+    "display_name": "Morne",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_brejiks_run.mpn",
+    "type": "quicktravel",
+    "position": [121.256797791, 47.4362983704],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_hub5_brejiks_run",
+    "display_name": "Brejik's Run",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_poi14_lytle.mpn",
+    "type": "quicktravel",
+    "position": [73.4044036865, 40.2571983337],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_hub5_poi14_lytle",
+    "display_name": "Lytle",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_poi15_kanner.mpn",
+    "type": "quicktravel",
+    "position": [34.9814987183, -22.2105007172],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_hub5_poi15_kanner",
+    "display_name": "Kanner",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_poi01_olaris_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-192.276092529, 42.4646987915],
+    "angle": 0.0,
+    "template": "mpn.location.taris.hearth_stone.hearth_hub1_poi01_olaris_cantina",
+    "display_name": "Olaris Mess Hall",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_int_hub1_republic_cantina_level_1"
   }
 ]

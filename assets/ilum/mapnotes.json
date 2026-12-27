@@ -470,72 +470,6 @@
     "display_name": "Western Ice Shelf"
   },
   {
-    "name": "taxi_poi28_imperial_waystation_emp.mpn",
-    "type": "quicktravel",
-    "position": [-29.7928009033, -20.7957992554],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ilum.taxi.taxi_poi28_imperial_waystation_emp",
-    "venture": false,
-    "display_name": "Imperial Waystation Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi01_republic_base_camp_rep.mpn",
-    "type": "quicktravel",
-    "position": [70.9346008301, 54.881401062],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ilum.taxi.taxi_poi01_republic_base_camp_rep",
-    "venture": false,
-    "display_name": "Republic Base Camp Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi13_imperial_base_camp_emp.mpn",
-    "type": "quicktravel",
-    "position": [37.4793014526, -45.7999992371],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ilum.taxi.taxi_poi13_imperial_base_camp_emp",
-    "venture": false,
-    "display_name": "Imperial Base Camp Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi05_republic_waystation_rep.mpn",
-    "type": "quicktravel",
-    "position": [0.733399987221, 21.9165000916],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ilum.taxi.taxi_poi05_republic_waystation_rep",
-    "venture": false,
-    "display_name": "Republic Waystation Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi00_republic_pvp_rep.mpn",
-    "type": "quicktravel",
-    "position": [-234.668197632, -54.0527992249],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ilum.taxi.taxi_poi00_republic_pvp_rep",
-    "venture": false,
-    "display_name": "Republic Recon Post Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi00_empire_pvp_emp.mpn",
-    "type": "quicktravel",
-    "position": [-170.856796265, -56.0997009277],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.ilum.taxi.taxi_poi00_empire_pvp_emp",
-    "venture": false,
-    "display_name": "Imperial Firebase 3 Speeder",
-    "faction": "imperial"
-  },
-  {
     "name": "wnkdest_excavation_dreadguard_hideout_level_2.mpn",
     "type": "elevator",
     "position": [-86.2974014282, 32.1244010925],
@@ -574,5 +508,137 @@
     "target_view": "outdoor",
     "target_position": [-106.764099121, -4.67980003357],
     "display_name": "Cross-Shelf Corridor"
+  },
+  {
+    "name": "hearth_poi01_republic_base_camp.mpn",
+    "type": "quicktravel",
+    "position": [71.6998977661, 55.4272003174],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi01_republic_base_camp",
+    "display_name": "Republic Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi28_imperial_waystation.mpn",
+    "type": "quicktravel",
+    "position": [-29.6529006958, -21.9452991486],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi28_imperial_waystation",
+    "display_name": "Imperial Waystation",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi05_republic_waystation.mpn",
+    "type": "quicktravel",
+    "position": [0.192000001669, 20.8920993805],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi05_republic_waystation",
+    "display_name": "Republic Waystation",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi13_imperial_base_camp.mpn",
+    "type": "quicktravel",
+    "position": [38.1427001953, -44.0121994019],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi13_imperial_base_camp",
+    "display_name": "Imperial Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi00_republic_space_garage.mpn",
+    "type": "quicktravel",
+    "position": [100.18409729, 2.73860001564],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi00_republic_space_garage",
+    "display_name": "Ilum: Imperial Orbital Station",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_garage_imperial_lobby"
+  },
+  {
+    "name": "hearth_poi00_republic_space_garage.mpn",
+    "type": "quicktravel",
+    "position": [-99.8170013428, 2.75839996338],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi00_republic_space_garage",
+    "display_name": "Ilum: Republic Orbital Station",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_garage_republic_lobby"
+  },
+  {
+    "name": "hearth_poi01_republic_base_camp_cantina.mpn",
+    "type": "quicktravel",
+    "position": [54.3992004395, 53.2993011475],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi01_republic_base_camp_cantina",
+    "display_name": "Republic Outpost Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_republic_outpost_lower"
+  },
+  {
+    "name": "hearth_poi13_imperial_base_camp_cantina.mpn",
+    "type": "quicktravel",
+    "position": [55.8944015503, -40.2309989929],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi13_imperial_base_camp_cantina",
+    "display_name": "Imperial Outpost Cantina",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_outpost_lower"
+  },
+  {
+    "name": "hearth_southwest_outpost_imp.mpn",
+    "type": "quicktravel",
+    "position": [-235.174606323, 54.7527008057],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_southwest_outpost_imp",
+    "display_name": "Imperial Station",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_southwest_outpost_rep.mpn",
+    "type": "quicktravel",
+    "position": [-164.431900024, 59.3871994019],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_southwest_outpost_rep",
+    "display_name": "Republic Station",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi00_republic_gree_camp.mpn",
+    "type": "quicktravel",
+    "position": [-236.335205078, -54.7288017273],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi00_republic_gree_camp",
+    "display_name": "Republic Recon Post",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi00_imperial_gree_camp.mpn",
+    "type": "quicktravel",
+    "position": [-169.072799683, -56.9892997742],
+    "angle": 0.0,
+    "template": "mpn.location.ilum.hearth_stone.hearth_poi00_imperial_gree_camp",
+    "display_name": "Imperial Firebase 3",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

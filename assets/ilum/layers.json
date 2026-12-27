@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            850,
-            -1085
-          ]
+          "coord": [849, -1088]
         },
         {
           "id": "the_crystal_eater",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            282,
-            -1327
-          ]
+          "coord": [305, -1500]
         },
         {
           "id": "graymane",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            635,
-            1091
-          ]
+          "coord": [638, 1094]
         },
         {
           "id": "sith_defender",
@@ -66,11 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            498,
-            1289
-          ],
-          "interior": "map_prison_camp"
+          "coord": [483, 999]
         },
         {
           "id": "imperial_major",
@@ -82,10 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            996,
-            -78
-          ]
+          "coord": [-334, -217]
         },
         {
           "id": "sith_monitor",
@@ -112,10 +96,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            842,
-            732
-          ]
+          "coord": [948, 686]
         },
         {
           "id": "imperial_artillery_droid",
@@ -127,11 +108,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            473,
-            -406
-          ],
-          "interior": "map_outpost_lower"
+          "coord": [407, -420]
         },
         {
           "id": "imperial_reclamation_droid",
@@ -143,10 +120,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            259,
-            -54
-          ]
+          "coord": [261, 82]
         },
         {
           "id": "imperial_officer",
@@ -158,10 +132,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            516,
-            -485
-          ],
+          "coord": [520, -487],
           "interior": "map_outpost_lower"
         },
         {
@@ -190,10 +161,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            842,
-            -159
-          ]
+          "coord": [858, -160]
         },
         {
           "id": "imperial_assault_droid",
@@ -205,10 +173,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -328,
-            -201
-          ]
+          "coord": [-262, -173]
         },
         {
           "id": "imperial_armsmaster",
@@ -236,11 +201,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            516,
-            -485
-          ],
-          "interior": "map_outpost_lower"
+          "coord": [382, -520]
         },
         {
           "id": "sith_duelist",
@@ -252,10 +213,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            842,
-            732
-          ]
+          "coord": [845, 726]
         },
         {
           "id": "imperial_infantry_captain",
@@ -282,10 +240,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            636,
-            76
-          ]
+          "coord": [604, 94]
         },
         {
           "id": "republic_defense_droid",
@@ -297,11 +252,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            539,
-            562
-          ],
-          "interior": "map_republic_outpost_lower"
+          "coord": [591, 569]
         },
         {
           "id": "jedi_blademaster",
@@ -329,10 +280,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            726,
-            -954
-          ]
+          "coord": [677, -1038]
         },
         {
           "id": "republic_tactician",
@@ -344,11 +292,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            22,
-            75
-          ],
-          "interior": "map_republic_waystation"
+          "coord": [-40, 220]
         },
         {
           "id": "republic_patroller",
@@ -360,10 +304,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            726,
-            -954
-          ]
+          "coord": [718, -959]
         },
         {
           "id": "republic_strategist",
@@ -375,10 +316,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            22,
-            75
-          ],
+          "coord": [25, 70],
           "interior": "map_republic_waystation"
         },
         {
@@ -391,10 +329,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            483,
-            -792
-          ]
+          "coord": [483, -790]
         },
         {
           "id": "republic_salvage_officer",
@@ -406,10 +341,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            341,
-            -997
-          ]
+          "coord": [120, -933]
         },
         {
           "id": "salvage_foreman_tha_ross",
@@ -421,10 +353,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            129,
-            -1048
-          ]
+          "coord": [120, -1054]
         },
         {
           "id": "republic_officer",
@@ -436,11 +365,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            539,
-            555
-          ],
-          "interior": "map_republic_outpost_lower"
+          "coord": [499, 564]
         },
         {
           "id": "republic_sergeant",
@@ -630,7 +555,7 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            -2006,
+            -2008,
             -5
           ]
         },
@@ -641,8 +566,8 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            -706,
-            -27
+            -554,
+            -7
           ]
         }
       ]

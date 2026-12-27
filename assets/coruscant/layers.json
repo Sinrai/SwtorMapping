@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2289,
-            1407
-          ]
+          "coord": [2291, 1419]
         },
         {
           "id": "ev_3d3",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1121,
-            4747
-          ]
+          "coord": [1115, 4746]
         },
         {
           "id": "teven_liss_ard",
@@ -52,8 +46,8 @@
             "expert"
           ],
           "coord": [
-            -3939,
-            109
+            -4002,
+            348
           ]
         },
         {
@@ -66,10 +60,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2329,
-            1044
-          ]
+          "coord": [2325, 1049]
         },
         {
           "id": "dark_sith_anev_xydes",
@@ -81,10 +72,8 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -3133,
-            3003
-          ]
+          "coord": [-3123, 3011],
+          "interior": "map_hub_jedi_temple_level_02"
         },
         {
           "id": "jessa_bo_den",
@@ -96,10 +85,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            516,
-            4666
-          ]
+          "coord": [509, 4664]
         }
       ]
     },
@@ -123,7 +109,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1318, 3968]
         },
         {
           "id": "cthon",
@@ -134,7 +121,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1072, 4520]
         }
       ]
     },
@@ -188,7 +176,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1138, -4066]
         },
         {
           "id": "republic_government",
@@ -225,8 +214,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            2548,
-            944
+            2545,
+            948
           ]
         },
         {
@@ -236,9 +225,10 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            -3056,
-            2897
-          ]
+            -3123,
+            3011
+          ],
+          "interior": "map_hub_jedi_temple_level_02"
         },
         {
           "id": "expert_republic_hagen_longmyre",
@@ -246,10 +236,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2289,
-            1407
-          ]
+          "coord": [2291, 1419]
         },
         {
           "id": "expert_republic_ev_3d3",
@@ -257,10 +244,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1121,
-            4747
-          ]
+          "coord": [1115, 4746]
         },
         {
           "id": "expert_republic_dark_sith_anev_xydes",
@@ -268,10 +252,8 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -3133,
-            3003
-          ]
+          "coord": [-3123, 3011],
+          "interior": "map_hub_jedi_temple_level_02"
         },
         {
           "id": "expert_republic_abiss_sol_oras",
@@ -279,10 +261,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2329,
-            1044
-          ]
+          "coord": [2325, 1049]
         },
         {
           "id": "expert_republic_final_chamber_reached",
@@ -291,8 +270,8 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -2806,
-            3141
+            -2870,
+            2780
           ]
         }
       ]

@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -2002,
-            1633
-          ]
+          "coord": [-1999, 1631]
         },
         {
           "id": "smuggler_phylo_daan",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            672,
-            1544
-          ]
+          "coord": [682, 1542]
         },
         {
           "id": "resistance_mercenary_commander",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            797,
-            1311
-          ]
+          "coord": [804, 1304]
         },
         {
           "id": "captain_devsh",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1365,
-            1516
-          ]
+          "coord": [1172, 1440]
         },
         {
           "id": "battle_droid_c_11",
@@ -81,10 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -684,
-            1425
-          ]
+          "coord": [-683, 1422]
         }
       ]
     },
@@ -248,10 +233,9 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            1286,
-            712
-          ],
-          "interior": "map_int_arms_factory"
+            758,
+            892
+          ]
         },
         {
           "id": "classic_imperial_balmorran_arms_factory_level_2_reached",
@@ -260,10 +244,33 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            1488,
-            350
+            1487,
+            318
           ],
           "interior": "map_int_arms_factory_fl02"
+        },
+        {
+          "id": "expert_imperial_klintok_s_chamber_reached",
+          "name": "Klintok's Chamber Reached",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            -95,
+            -400
+          ],
+          "interior": "map_int_vogel_lab"
+        },
+        {
+          "id": "expert_imperial_general_tao_found",
+          "name": "General Tao Found",
+          "level": 0,
+          "faction": "imperial",
+          "mode": "expert",
+          "coord": [
+            1910,
+            727
+          ]
         }
       ]
     }

@@ -904,127 +904,6 @@
     "view": "outdoor"
   },
   {
-    "name": "taxi_poi02_kaas_city_central_emp.mpn",
-    "type": "quicktravel",
-    "position": [-19.5011005402, -1.12689995766],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_central_emp",
-    "venture": false,
-    "display_name": "Kaas City Central Taxi",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi02_kaas_city_citadel_emp.mpn",
-    "type": "quicktravel",
-    "position": [-10.5, -50.9000015259],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_citadel_emp",
-    "venture": false,
-    "display_name": "Sith Sanctum Taxi",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi02_kaas_city_imperial_emp.mpn",
-    "type": "quicktravel",
-    "position": [12.3095998764, -56.0200996399],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_imperial_emp",
-    "venture": false,
-    "display_name": "Intelligence Headquarters Taxi",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi01_spaceport_emp.mpn",
-    "type": "quicktravel",
-    "position": [88.3042984009, 36.2071990967],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi01_spaceport_emp",
-    "venture": false,
-    "display_name": "Spaceport Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi27_outpost_tempest_emp.mpn",
-    "type": "quicktravel",
-    "position": [28.5576000214, 80.0291976929],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi27_outpost_tempest_emp",
-    "venture": false,
-    "display_name": "Outpost Tempest Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi11_the_wall_emp.mpn",
-    "type": "quicktravel",
-    "position": [-32.2985992432, 113.156898499],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi11_the_wall_emp",
-    "venture": false,
-    "display_name": "The Wall Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi02_kaas_city_mandalorian_enclave_emp.mpn",
-    "type": "quicktravel",
-    "position": [-33.2999992371, -50.9000015259],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_mandalorian_enclave_emp",
-    "venture": false,
-    "display_name": "Mandalorian Enclave Taxi",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi02_kaas_city_entrance_emp.mpn",
-    "type": "quicktravel",
-    "position": [-9.26529979706, 31.0363998413],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_entrance_emp",
-    "venture": false,
-    "display_name": "Kaas City Entrance Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi02_kaas_city_expansion_emp.mpn",
-    "type": "quicktravel",
-    "position": [-64.0028991699, 20.0195999146],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi02_kaas_city_expansion_emp",
-    "venture": false,
-    "display_name": "Kaas City Expansion Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi06_outpost_warden_emp.mpn",
-    "type": "quicktravel",
-    "position": [-124.119300842, 69.7627029419],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi06_outpost_warden_emp",
-    "venture": false,
-    "display_name": "Outpost Warden Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi12_revanite_compound_emp.mpn",
-    "type": "quicktravel",
-    "position": [-79.9897994995, 115.381401062],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.dromund_kaas.taxi.taxi_poi12_revanite_compound_emp",
-    "venture": false,
-    "display_name": "Revanite Compound Speeder",
-    "faction": "imperial"
-  },
-  {
     "name": "to_sith_consulate_level_3.mpn",
     "type": "maplink",
     "position": [-10.4650001526, -60.5546989441],
@@ -1093,5 +972,126 @@
     "target_view": "map_spaceport_hangar_01_level_2",
     "target_position": [99.9990005493, 46.3409004211],
     "display_name": "Dromund Kaas Spaceport Docking Bay D-61"
+  },
+  {
+    "name": "hearthstone_kaas_spaceport.mpn",
+    "type": "quicktravel",
+    "position": [89.8386001587, 35.3534011841],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearthstone_kaas_spaceport",
+    "display_name": "Dromund Kaas Spaceport",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_spaceport_main_level_1"
+  },
+  {
+    "name": "hearthstone_kaas_city.mpn",
+    "type": "quicktravel",
+    "position": [-9.97539997101, 32.6847000122],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearthstone_kaas_city",
+    "display_name": "Kaas City",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_kaas_city_expansion.mpn",
+    "type": "quicktravel",
+    "position": [-63.0192985535, 20.9680995941],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearthstone_kaas_city_expansion",
+    "display_name": "Kaas City Expansion",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_the_wall.mpn",
+    "type": "quicktravel",
+    "position": [-33.4765014648, 112.688201904],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearthstone_the_wall",
+    "display_name": "The Wall",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi27_outpost_tempest.mpn",
+    "type": "quicktravel",
+    "position": [30.0443992615, 78.9086990356],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_poi27_outpost_tempest",
+    "display_name": "Outpost Tempest",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi06_outpost_warden.mpn",
+    "type": "quicktravel",
+    "position": [-124.972801208, 69.5490036011],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_poi06_outpost_warden",
+    "display_name": "Outpost Warden",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_poi02_kaas_city_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-31.1644992828, 1.60780000687],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_poi02_kaas_city_cantina",
+    "display_name": "Nexus Room Cantina",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_int_kaas_interior03_fl01"
+  },
+  {
+    "name": "hearth_poi12_revanite_compound.mpn",
+    "type": "quicktravel",
+    "position": [-80.1316986084, 114.966697693],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_poi12_revanite_compound",
+    "display_name": "Revanite Compound",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_cgr_kaas_city_sith_sanctum.mpn",
+    "type": "quicktravel",
+    "position": [-10.5003995895, -56.3409996033],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_cgr_kaas_city_sith_sanctum",
+    "display_name": "Sith Sanctum Entrance",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_cgr_kaas_city_imperial_intelligence.mpn",
+    "type": "quicktravel",
+    "position": [11.2645998001, -57.8800010681],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_cgr_kaas_city_imperial_intelligence",
+    "display_name": "Imperial Intelligence Entrance",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_cgr_kaas_city_mandalorian_enclave.mpn",
+    "type": "quicktravel",
+    "position": [-33.2890014648, -56.8888015747],
+    "angle": 0.0,
+    "template": "mpn.location.dromund_kaas.hearth_stone.hearth_cgr_kaas_city_mandalorian_enclave",
+    "display_name": "Mandalorian Enclave Entrance",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

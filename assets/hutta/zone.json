@@ -1,8 +1,8 @@
 {
   "zone_name": "Hutta",
   "zone_slug": "hutta",
-  "region_zoom_threshold": 3,
-  "link_zoom_threshold": 4,
+  "region_zoom_threshold": 2,
+  "link_zoom_threshold": 2,
   "world_map": "area_hutta_main_hutta_main",
   "maps": [
     {

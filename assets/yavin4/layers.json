@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2311, 844]
         },
         {
           "id": "revanite_overseer",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2377, 603]
         },
         {
           "id": "massassi_crusher",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1634,
-            485
-          ]
+          "coord": [1637, 475]
         },
         {
           "id": "massassi_roamer",
@@ -66,11 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2681,
-            542
-          ],
-          "interior": "map_cave_01"
+          "coord": [2519, 507]
         },
         {
           "id": "revanite_commander",
@@ -82,10 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2237,
-            998
-          ]
+          "coord": [2242, 985]
         },
         {
           "id": "elder_lurker",
@@ -97,10 +81,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2702,
-            578
-          ],
+          "coord": [2716, 571],
           "interior": "map_cave_01"
         },
         {
@@ -113,10 +94,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2709, 162]
         },
         {
           "id": "massassi_blood_battler",
@@ -128,10 +106,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1837,
-            559
-          ]
+          "coord": [1836, 552]
         },
         {
           "id": "lance_squadron_unit_1",
@@ -143,10 +118,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2162, 644]
         },
         {
           "id": "massassi_blood_warrior",
@@ -158,10 +130,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1837,
-            559
-          ]
+          "coord": [1836, 552]
         },
         {
           "id": "lance_squadron_unit_4",
@@ -173,10 +142,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2259, 809]
         },
         {
           "id": "rnthmyr",
@@ -188,10 +154,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1720,
-            1003
-          ],
+          "coord": [1714, 998],
           "interior": "map_temple_cave"
         },
         {
@@ -204,10 +167,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1797,
-            676
-          ]
+          "coord": [1804, 681]
         },
         {
           "id": "lord_darkspanner",
@@ -219,10 +179,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2227,
-            841
-          ]
+          "coord": [2229, 841]
         },
         {
           "id": "lurker_alpha",
@@ -234,11 +191,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2681,
-            542
-          ],
-          "interior": "map_cave_01"
+          "coord": [2582, 441]
         },
         {
           "id": "lance_squadron_unit_5",
@@ -250,10 +203,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2826, 796]
         },
         {
           "id": "swamp_lurker_alpha",
@@ -265,10 +215,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2720,
-            934
-          ]
+          "coord": [2727, 858]
         },
         {
           "id": "rogue_massassi_brute",
@@ -280,10 +227,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2773,
-            227
-          ]
+          "coord": [2655, 220]
         },
         {
           "id": "lance_squadron_unit_2",
@@ -295,10 +239,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2280, 526]
         }
       ]
     },
@@ -319,10 +260,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2259, 809]
         },
         {
           "id": "expert_republic_lance_squadron_unit_4",
@@ -330,10 +268,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2259, 809]
         },
         {
           "id": "expert_imperial_lance_squadron_unit_3",
@@ -341,10 +276,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2311, 844]
         },
         {
           "id": "expert_republic_lance_squadron_unit_3",
@@ -352,10 +284,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2311, 844]
         },
         {
           "id": "expert_imperial_lance_squadron_unit_6",
@@ -363,10 +292,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2709, 162]
         },
         {
           "id": "expert_republic_lance_squadron_unit_6",
@@ -374,10 +300,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2709, 162]
         },
         {
           "id": "expert_imperial_lance_squadron_unit_1",
@@ -385,10 +308,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2162, 644]
         },
         {
           "id": "expert_republic_lance_squadron_unit_1",
@@ -396,10 +316,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2162, 644]
         },
         {
           "id": "expert_imperial_lance_squadron_unit_2",
@@ -407,10 +324,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2280, 526]
         },
         {
           "id": "expert_republic_lance_squadron_unit_2",
@@ -418,10 +332,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2280, 526]
         },
         {
           "id": "expert_imperial_lance_squadron_unit_5",
@@ -429,10 +340,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2826, 796]
         },
         {
           "id": "expert_republic_lance_squadron_unit_5",
@@ -440,10 +348,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2826, 796]
         },
         {
           "id": "expert_imperial_swamp_lurker_alpha",
@@ -451,10 +356,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2720,
-            934
-          ]
+          "coord": [2727, 858]
         },
         {
           "id": "expert_republic_swamp_lurker_alpha",
@@ -462,10 +364,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2720,
-            934
-          ]
+          "coord": [2727, 858]
         },
         {
           "id": "expert_imperial_massassi_roamer",
@@ -473,11 +372,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2681,
-            542
-          ],
-          "interior": "map_cave_01"
+          "coord": [2519, 507]
         },
         {
           "id": "expert_republic_massassi_roamer",
@@ -485,11 +380,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2681,
-            542
-          ],
-          "interior": "map_cave_01"
+          "coord": [2519, 507]
         },
         {
           "id": "expert_imperial_rogue_massassi_brute",
@@ -497,10 +388,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2773,
-            227
-          ]
+          "coord": [2655, 220]
         },
         {
           "id": "expert_republic_rogue_massassi_brute",
@@ -508,10 +396,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2773,
-            227
-          ]
+          "coord": [2655, 220]
         },
         {
           "id": "expert_imperial_revanite_overseer",
@@ -519,10 +404,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2377, 603]
         },
         {
           "id": "expert_republic_revanite_overseer",
@@ -530,10 +412,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2347,
-            553
-          ]
+          "coord": [2377, 603]
         },
         {
           "id": "expert_imperial_massassi_crusher",
@@ -541,10 +420,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            1634,
-            485
-          ]
+          "coord": [1637, 475]
         },
         {
           "id": "expert_republic_massassi_crusher",
@@ -552,10 +428,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1634,
-            485
-          ]
+          "coord": [1637, 475]
         },
         {
           "id": "expert_imperial_lurker_alpha",
@@ -563,11 +436,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            2681,
-            542
-          ],
-          "interior": "map_cave_01"
+          "coord": [2582, 441]
         },
         {
           "id": "expert_republic_lurker_alpha",
@@ -575,18 +444,18 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2681,
-            542
-          ],
-          "interior": "map_cave_01"
+          "coord": [2582, 441]
         },
         {
           "id": "expert_shared_matriarch_s_nest_found",
           "name": "Matriarch's Nest Found",
           "level": 0,
           "faction": "shared",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            1800,
+            670
+          ]
         },
         {
           "id": "expert_shared_revan_located",
@@ -595,8 +464,8 @@
           "faction": "shared",
           "mode": "expert",
           "coord": [
-            1565,
-            -117
+            1451,
+            -123
           ]
         },
         {
@@ -605,10 +474,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1720,
-            1003
-          ],
+          "coord": [1714, 998],
           "interior": "map_temple_cave"
         },
         {
@@ -617,10 +483,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1797,
-            676
-          ]
+          "coord": [1804, 681]
         },
         {
           "id": "expert_republic_revanite_commander",
@@ -628,10 +491,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2237,
-            998
-          ]
+          "coord": [2233, 989]
         },
         {
           "id": "expert_republic_lord_darkspanner",
@@ -639,10 +499,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2227,
-            841
-          ]
+          "coord": [2229, 841]
         },
         {
           "id": "expert_republic_elder_lurker",
@@ -650,10 +507,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            2702,
-            578
-          ],
+          "coord": [2716, 571],
           "interior": "map_cave_01"
         },
         {
@@ -662,10 +516,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            1837,
-            559
-          ]
+          "coord": [1836, 552]
         }
       ]
     }

@@ -1104,94 +1104,6 @@
     "view": "outdoor"
   },
   {
-    "name": "hub1_poi05_sobriktaxi.mpn",
-    "type": "quicktravel",
-    "position": [-21.7266998291, 96.415802002],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub1_poi05_sobriktaxi",
-    "venture": false,
-    "display_name": "Sobrik Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub2_poi01_markaranoutpost.mpn",
-    "type": "quicktravel",
-    "position": [-56.9627990723, 144.722702026],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub2_poi01_markaranoutpost",
-    "venture": false,
-    "display_name": "Markaran Imperial Outpost Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub2_poi04_remotemarkarantaxi.mpn",
-    "type": "quicktravel",
-    "position": [-115.515899658, 96.2878036499],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub2_poi04_remotemarkarantaxi",
-    "venture": false,
-    "display_name": "Remote Markaran Outpost Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub3_bugtown_poi01_vogeltaxipad.mpn",
-    "type": "quicktravel",
-    "position": [30.6422996521, -3.56270003319],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub3_bugtown_poi01_vogeltaxipad",
-    "venture": false,
-    "display_name": "Bugtown Outpost Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub3_poi01_gorinthoutposttaxi.mpn",
-    "type": "quicktravel",
-    "position": [-10.2642002106, 166.332702637],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub3_poi01_gorinthoutposttaxi",
-    "venture": false,
-    "display_name": "Gorinth Imperial Outpost Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub5_kononolantaxi.mpn",
-    "type": "quicktravel",
-    "position": [-155.30329895, 128.501098633],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub5_kononolantaxi",
-    "venture": false,
-    "display_name": "Vanguard Outpost Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub1_poi06_troidataxi.mpn",
-    "type": "quicktravel",
-    "position": [-15.0981998444, 185.279006958],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub1_poi06_troidataxi",
-    "venture": false,
-    "display_name": "Troida Taxi",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub4_poi01_imperialoutpost.mpn",
-    "type": "quicktravel",
-    "position": [85.7514038086, 156.367797852],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.balmorra.taxi.hub4_poi01_imperialoutpost",
-    "venture": false,
-    "display_name": "Sundari Imperial Outpost",
-    "faction": "imperial"
-  },
-  {
     "name": "to_administrative_complex_level_2.mpn",
     "type": "maplink",
     "position": [153.935592651, -8.51630020142],
@@ -1210,5 +1122,104 @@
     "target_view": "outdoor",
     "target_position": [123.721603394, 4.3779001236],
     "display_name": "Balmorran Arms Factory Power Center"
+  },
+  {
+    "name": "hearthstone_sobrik.mpn",
+    "type": "quicktravel",
+    "position": [-18.3600997925, 93.085899353],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthstone_sobrik",
+    "display_name": "Sobrik",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_markaran_imperial_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-55.6072006226, 146.475402832],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthstone_markaran_imperial_outpost",
+    "display_name": "Markaran Imperial Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_gorinth_imperial_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-10.4821996689, 165.324401855],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthstone_gorinth_imperial_outpost",
+    "display_name": "Gorinth Imperial Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_sundari_imperial_outpost.mpn",
+    "type": "quicktravel",
+    "position": [86.2263031006, 154.98890686],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthstone_sundari_imperial_outpost",
+    "display_name": "Sundari Imperial Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthston_vanguard_imperial_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-156.019699097, 130.062194824],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthston_vanguard_imperial_outpost",
+    "display_name": "Vanguard Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_vogel_taxi_pad.mpn",
+    "type": "quicktravel",
+    "position": [26.8768005371, -8.24569988251],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthstone_vogel_taxi_pad",
+    "display_name": "Bugtown Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_hub5_poi04_remote_markaran_taxi_pad.mpn",
+    "type": "quicktravel",
+    "position": [-114.668296814, 96.3804016113],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearthstone_hub5_poi04_remote_markaran_taxi_pad",
+    "display_name": "Remote Markaran Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_poi01_sobrik_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-22.0410995483, 125.981796265],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearth_hub1_poi01_sobrik_cantina",
+    "display_name": "Sunken Sarlacc Cantina",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_int_cantina_fl01"
+  },
+  {
+    "name": "hearth_h1_poi06_troida_taxi.mpn",
+    "type": "quicktravel",
+    "position": [-15.57310009, 184.566101074],
+    "angle": 0.0,
+    "template": "mpn.location.balmorra.hearth_stone.hearth_h1_poi06_troida_taxi",
+    "display_name": "Troida Military Workshop",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

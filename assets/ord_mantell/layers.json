@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -95,
-            -79
-          ]
+          "coord": [-94, -75]
         },
         {
           "id": "demolition_chief_vash_taggen",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -291,
-            -145
-          ]
+          "coord": [-287, -147]
         },
         {
           "id": "separatist_base_captain",
@@ -51,10 +45,8 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            645,
-            290
-          ]
+          "coord": [643, 294],
+          "interior": "map_int_mannett_point_enemy_base_ground_floor"
         },
         {
           "id": "captain_ethen_remak",
@@ -66,10 +58,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            692,
-            144
-          ]
+          "coord": [775, 140]
         }
       ]
     },
@@ -93,6 +82,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            602,
+            -516
           ]
         },
         {
@@ -104,6 +97,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            651,
+            185
           ]
         },
         {
@@ -115,7 +112,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-661, -524]
         }
       ]
     },
@@ -139,6 +137,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            -264,
+            -277
           ]
         },
         {
@@ -150,6 +152,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            228,
+            -60
           ]
         },
         {
@@ -161,6 +167,10 @@
             "normal",
             "classic",
             "expert"
+          ],
+          "coord": [
+            -321,
+            -467
           ]
         },
         {
@@ -176,8 +186,7 @@
           "coord": [
             238,
             -49
-          ],
-          "interior": "map_int_garnik_warehouse_01_floor_01"
+          ]
         }
       ]
     },
@@ -199,8 +208,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            -619,
-            174
+            -736,
+            7
           ],
           "interior": "map_int_volcano_base_floor_00"
         },
@@ -211,9 +220,10 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            895,
-            282
-          ]
+            856,
+            408
+          ],
+          "interior": "map_int_mannett_point_enemy_base_ground_floor"
         },
         {
           "id": "expert_republic_demolition_chief_vash_taggen",
@@ -221,10 +231,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -291,
-            -145
-          ]
+          "coord": [-287, -147]
         },
         {
           "id": "expert_republic_captain_ethen_remak",
@@ -232,10 +239,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            692,
-            144
-          ]
+          "coord": [775, 140]
         },
         {
           "id": "expert_republic_imperial_commander",
@@ -254,17 +258,18 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -655,
-            -519
-          ]
+          "coord": [-661, -524]
         },
         {
           "id": "expert_republic_savrip_isle_pinnacle_reached",
           "name": "Savrip Isle Pinnacle Reached",
           "level": 0,
           "faction": "republic",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            -655,
+            -590
+          ]
         },
         {
           "id": "expert_republic_security_checkpoint_found",
@@ -273,10 +278,10 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            221,
-            152
+            725,
+            408
           ],
-          "interior": "map_fort_garnik"
+          "interior": "map_int_mannett_point_enemy_base_basement_02b"
         }
       ]
     }

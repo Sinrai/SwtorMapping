@@ -14,92 +14,136 @@
         {
           "id": "kazianna_alvamma",
           "name": "Kazianna Alvamma",
-          "coord": [1172, -952],
+          "coord": [1165, -967],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "legendary_wampa",
           "name": "Legendary Wampa",
-          "coord": [-746, 65],
+          "coord": [-744, 78],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "trevor_kirieleison",
           "name": "Tre'vor Kirieleison",
-          "coord": [-1044, 485],
+          "coord": [-1052, 486],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"],
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
           "interior": "map_hub2_int_white_maw_geothermal_plant"
         },
         {
           "id": "x39_r32",
           "name": "X39-R32",
-          "coord": [-691, 9],
+          "coord": [-684, 10],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"],
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
           "interior": "map_hub2_int_white_maw_mining"
         },
         {
           "id": "zakxon_gewchi",
           "name": "Zakxon Gewchi",
-          "coord": [-1575, 789],
+          "coord": [-1582, 795],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "doota_mu_bacha",
           "name": "Doota Mu Bacha",
-          "coord": [-3056, 1351],
+          "coord": [-3062, 1348],
           "level": 0,
           "faction": "imperial",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "jon_brygies",
           "name": "Jon Brygies",
-          "coord": [2792, -561],
+          "coord": [2784, -562],
           "level": 0,
           "faction": "imperial",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "stev_brygies",
           "name": "Stev Brygies",
-          "coord": [2792, -561],
+          "coord": [2784, -564],
           "level": 0,
           "faction": "imperial",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "xesh_squad_commander",
           "name": "Xesh Squad Commander",
-          "coord": [-3884, -231],
+          "coord": [-3884, -235],
           "level": 0,
           "faction": "imperial",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "commander_gosular",
           "name": "Commander Gosular",
-          "coord": [-3090, -765],
+          "coord": [-3100, -767],
           "level": 0,
           "faction": "republic",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "sith_master_assassin",
           "name": "Sith Master Assassin",
-          "coord": [2374, 1217],
+          "coord": [2373, 1212],
           "level": 0,
           "faction": "republic",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         }
       ]
     },
@@ -119,35 +163,55 @@
           "name": "Icetromper",
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "pantran_whitefang",
           "name": "Pantran Whitefang",
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "skel",
           "name": "Skel",
           "level": 0,
           "faction": "republic",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "tauntaun",
           "name": "Tauntaun",
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "wampa",
           "name": "Wampa",
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         }
       ]
     },
@@ -168,7 +232,11 @@
           "coord": [-1216, -197],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "hoth_no_place_for_vehicles",
@@ -176,14 +244,22 @@
           "coord": [-1233, 861],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "imperial_war_strategy_quagmires",
           "name": "Imperial War Strategy: Quagmires",
           "level": 0,
           "faction": "imperial",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "keeping_warm",
@@ -191,7 +267,11 @@
           "coord": [-1863, 1337],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "salvaging_starships",
@@ -199,7 +279,11 @@
           "coord": [2350, -539],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         },
         {
           "id": "battle_of_hoth",
@@ -207,7 +291,11 @@
           "coord": [1906, -271],
           "level": 0,
           "faction": "shared",
-          "modes": ["normal", "classic", "expert"]
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ]
         }
       ]
     },
@@ -225,7 +313,7 @@
         {
           "id": "classic_zakxon_gewchi_camp",
           "name": "Zakxon Gewchi's Hidden Camp",
-          "coord": [-1575, 789],
+          "coord": [-1581, 795],
           "level": 0,
           "faction": "shared",
           "mode": "classic"
@@ -233,7 +321,7 @@
         {
           "id": "classic_nerf_datapad",
           "name": "Nerf Datapad",
-          "coord": [79, -1074],
+          "coord": [75, -1074],
           "level": 0,
           "faction": "shared",
           "mode": "classic"
@@ -241,7 +329,7 @@
         {
           "id": "expert_imperial_zakxon_gewchi",
           "name": "Zakxon Gewchi",
-          "coord": [-1575, 789],
+          "coord": [-1582, 795],
           "level": 0,
           "faction": "imperial",
           "mode": "expert"
@@ -249,7 +337,7 @@
         {
           "id": "expert_imperial_legendary_wampa",
           "name": "Legendary Wampa",
-          "coord": [-746, 65],
+          "coord": [-744, 78],
           "level": 0,
           "faction": "imperial",
           "mode": "expert"
@@ -257,7 +345,7 @@
         {
           "id": "expert_imperial_trevor_kirieleison",
           "name": "Tre'vor Kirieleison",
-          "coord": [-1044, 485],
+          "coord": [-1052, 486],
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
@@ -266,7 +354,7 @@
         {
           "id": "expert_imperial_x39_r32",
           "name": "X39-R32",
-          "coord": [-691, 9],
+          "coord": [-684, 10],
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
@@ -275,7 +363,7 @@
         {
           "id": "expert_imperial_kazianna_alvamma",
           "name": "Kazianna Alvamma",
-          "coord": [1172, -952],
+          "coord": [1165, -967],
           "level": 0,
           "faction": "imperial",
           "mode": "expert"
@@ -283,7 +371,7 @@
         {
           "id": "expert_imperial_talz_taskmaster",
           "name": "Talz Taskmaster",
-          "coord": [-2794, 1952],
+          "coord": [-2795, 1946],
           "level": 0,
           "faction": "imperial",
           "mode": "expert"
@@ -291,7 +379,7 @@
         {
           "id": "expert_imperial_xesh_squad_commander",
           "name": "Xesh Squad Commander",
-          "coord": [-3884, -231],
+          "coord": [-3884, -235],
           "level": 0,
           "faction": "imperial",
           "mode": "expert"
@@ -299,15 +387,16 @@
         {
           "id": "expert_imperial_brig_stomper_war_master",
           "name": "Brig Stomper War Master",
-          "coord": [535, 1012],
+          "coord": [538, 1018],
           "level": 0,
           "faction": "imperial",
-          "mode": "expert"
+          "mode": "expert",
+          "interior": "map_hub3_green_int_shared_room_10_access"
         },
         {
           "id": "expert_republic_zakxon_gewchi",
           "name": "Zakxon Gewchi",
-          "coord": [-1575, 789],
+          "coord": [-1582, 795],
           "level": 0,
           "faction": "republic",
           "mode": "expert"
@@ -315,7 +404,7 @@
         {
           "id": "expert_republic_legendary_wampa",
           "name": "Legendary Wampa",
-          "coord": [-746, 65],
+          "coord": [-744, 78],
           "level": 0,
           "faction": "republic",
           "mode": "expert"
@@ -323,7 +412,7 @@
         {
           "id": "expert_republic_trevor_kirieleison",
           "name": "Tre'vor Kirieleison",
-          "coord": [-1044, 485],
+          "coord": [-1052, 486],
           "level": 0,
           "faction": "republic",
           "mode": "expert",
@@ -332,7 +421,7 @@
         {
           "id": "expert_republic_x39_r32",
           "name": "X39-R32",
-          "coord": [-691, 9],
+          "coord": [-684, 10],
           "level": 0,
           "faction": "republic",
           "mode": "expert",
@@ -341,7 +430,7 @@
         {
           "id": "expert_republic_kazianna_alvamma",
           "name": "Kazianna Alvamma",
-          "coord": [1172, -952],
+          "coord": [1165, -967],
           "level": 0,
           "faction": "republic",
           "mode": "expert"
@@ -349,7 +438,7 @@
         {
           "id": "expert_republic_frostclaws_lair",
           "name": "Frostclaw's Lair",
-          "coord": [-3154, 11],
+          "coord": [-3370, -8],
           "level": 0,
           "faction": "republic",
           "mode": "expert",
@@ -360,7 +449,9 @@
           "name": "Ujooku's Lair",
           "level": 0,
           "faction": "republic",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [583, -994],
+          "interior": "map_hub3_red2_poi_a4"
         }
       ]
     }

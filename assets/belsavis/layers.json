@@ -36,10 +36,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1573,
-            56
-          ]
+          "coord": [-1588, 53]
         },
         {
           "id": "long_claw",
@@ -51,10 +48,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1001,
-            -445
-          ],
+          "coord": [-997, -446],
           "interior": "map_hub2_datacron_endurance"
         }
       ]
@@ -344,7 +338,11 @@
           "name": "Lavaflow Traverse Found",
           "level": 0,
           "faction": "shared",
-          "mode": "classic"
+          "mode": "classic",
+          "coord": [
+            -369,
+            -2989
+          ]
         },
         {
           "id": "classic_shared_lost_cavern_discovered_high_security_section",
@@ -353,10 +351,10 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            -861,
-            944
+            -923,
+            -332
           ],
-          "interior": "map_hub2_int_overwhelmingforce"
+          "interior": "map_hub2_datacron_endurance"
         },
         {
           "id": "expert_imperial_sleeping_doom",
@@ -364,10 +362,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1680,
-            -1245
-          ],
+          "coord": [-1680, -1253],
           "interior": "map_hub3_int_rak_prison_05"
         },
         {
@@ -376,10 +371,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1680,
-            -1245
-          ],
+          "coord": [-1680, -1253],
           "interior": "map_hub3_int_rak_prison_05"
         },
         {
@@ -388,10 +380,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1001,
-            -445
-          ],
+          "coord": [-997, -446],
           "interior": "map_hub2_datacron_endurance"
         },
         {
@@ -400,10 +389,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1001,
-            -445
-          ],
+          "coord": [-997, -446],
           "interior": "map_hub2_datacron_endurance"
         },
         {
@@ -434,10 +420,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -2443,
-            174
-          ]
+          "coord": [-2445, 179]
         },
         {
           "id": "expert_republic_reassembled_warden_droid",
@@ -445,10 +428,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -2443,
-            174
-          ]
+          "coord": [-2445, 179]
         },
         {
           "id": "expert_imperial_acklay_matriarch",
@@ -456,10 +436,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -1573,
-            56
-          ]
+          "coord": [-1588, 53]
         },
         {
           "id": "expert_republic_acklay_matriarch",
@@ -467,10 +444,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1573,
-            56
-          ]
+          "coord": [-1588, 53]
         },
         {
           "id": "expert_imperial_striking_staff_reached",
@@ -479,8 +453,8 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -1299,
-            -2096
+            -1300,
+            -2081
           ],
           "interior": "map_hub4_int_rak_prison_01b"
         },
@@ -491,8 +465,8 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -436,
-            2688
+            -456,
+            2804
           ]
         },
         {
@@ -502,10 +476,10 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -1309,
-            -1968
+            231,
+            -3424
           ],
-          "interior": "map_hub4_int_rak_prison_01b"
+          "interior": "map_hub4_red2_int_poi3"
         },
         {
           "id": "expert_republic_tyrant_s_chamber_found",
@@ -514,10 +488,21 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -861,
-            944
+            -342,
+            -1837
           ],
-          "interior": "map_hub2_int_overwhelmingforce"
+          "interior": "map_hub4_int_vault_tyrant"
+        },
+        {
+          "id": "classic_shared_lavaflow_traverse_found_the_tomb_vol2",
+          "name": "Lavaflow Traverse Found",
+          "level": 0,
+          "faction": "shared",
+          "mode": "classic",
+          "coord": [
+            -376,
+            -2758
+          ]
         }
       ]
     }

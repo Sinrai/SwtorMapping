@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1978,
-            1634
-          ]
+          "coord": [-1978, 1632]
         },
         {
           "id": "large_tusk_greatmaw",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            686,
-            1547
-          ]
+          "coord": [689, 1541]
         },
         {
           "id": "ot_17_eliminator_droid",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -704,
-            1350
-          ]
+          "coord": [-664, 1357]
         },
         {
           "id": "colicoid_queen",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -354,
-            -285
-          ],
+          "coord": [-355, -280],
           "interior": "map_int_queens_nest"
         },
         {
@@ -82,10 +70,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -244,
-            1889
-          ]
+          "coord": [-247, 1896]
         }
       ]
     },
@@ -260,8 +245,8 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            -1978,
-            1634
+            -1979,
+            1632
           ]
         },
         {
@@ -271,10 +256,9 @@
           "faction": "republic",
           "mode": "classic",
           "coord": [
-            1230,
-            893
-          ],
-          "interior": "map_int_command_bunker"
+            1239,
+            768
+          ]
         },
         {
           "id": "expert_republic_xoltyr_n_lson",
@@ -282,10 +266,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -1978,
-            1634
-          ]
+          "coord": [-1978, 1632]
         },
         {
           "id": "expert_republic_large_tusk_greatmaw",
@@ -293,10 +274,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            686,
-            1547
-          ]
+          "coord": [689, 1541]
         },
         {
           "id": "expert_republic_ot_17_eliminator_droid",
@@ -304,10 +282,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -704,
-            1350
-          ]
+          "coord": [-664, 1357]
         },
         {
           "id": "expert_republic_colicoid_queen",
@@ -315,10 +290,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -354,
-            -285
-          ],
+          "coord": [-355, -280],
           "interior": "map_int_queens_nest"
         },
         {
@@ -327,10 +299,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -244,
-            1889
-          ]
+          "coord": [-247, 1896]
         },
         {
           "id": "expert_republic_colicoid_queen_s_lair_reached",
@@ -339,17 +308,22 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [
-            -396,
-            -307
+            1558,
+            1911
           ],
-          "interior": "map_int_queens_nest"
+          "interior": "map_int_infested_complex"
         },
         {
           "id": "expert_republic_hangar_59_breached",
           "name": "Hangar 59 Breached",
           "level": 0,
           "faction": "republic",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            -10,
+            814
+          ],
+          "interior": "map_spaceport_main_level_1"
         }
       ]
     }

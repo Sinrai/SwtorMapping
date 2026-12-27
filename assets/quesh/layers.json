@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            357,
-            2005
-          ]
+          "coord": [357, 2003]
         },
         {
           "id": "ds_224_colossus",
@@ -36,10 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            146,
-            685
-          ]
+          "coord": [141, 685]
         },
         {
           "id": "foreman_telleon",
@@ -51,10 +45,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -262,
-            221
-          ]
+          "coord": [-261, 224]
         },
         {
           "id": "master_saryta",
@@ -66,10 +57,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            903,
-            -838
-          ]
+          "coord": [909, -837]
         },
         {
           "id": "yanu_selke",
@@ -81,10 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            920,
-            -530
-          ]
+          "coord": [925, -532]
         }
       ]
     },
@@ -269,10 +254,9 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            954,
-            -394
-          ],
-          "interior": "map_que_int_palace_three_families_bottom"
+            558,
+            1423
+          ]
         },
         {
           "id": "classic_shared_republic_mining_camp_datacron_found",
@@ -281,10 +265,9 @@
           "faction": "shared",
           "mode": "classic",
           "coord": [
-            431,
-            602
-          ],
-          "interior": "map_que_int_republic_mine"
+            426,
+            -133
+          ]
         }
       ]
     }

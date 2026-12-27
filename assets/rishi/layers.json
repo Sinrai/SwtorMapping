@@ -191,10 +191,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            3039,
-            -1766
-          ]
+          "coord": [3151, -1798]
         },
         {
           "id": "expert_republic_nova_blade_slave_master",
@@ -202,10 +199,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            3039,
-            -1766
-          ]
+          "coord": [3151, -1798]
         },
         {
           "id": "expert_imperial_revanite_elite",
@@ -213,10 +207,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -711,
-            -2026
-          ]
+          "coord": [-767, -1998]
         },
         {
           "id": "expert_republic_revanite_elite",
@@ -224,10 +215,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -711,
-            -2026
-          ]
+          "coord": [-767, -1998]
         },
         {
           "id": "expert_imperial_she_who_greedily_devours",
@@ -235,10 +223,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -118,
-            -2149
-          ],
+          "coord": [-134, -2141],
           "interior": "map_hub02_legendary_beast"
         },
         {
@@ -247,10 +232,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -118,
-            -2149
-          ],
+          "coord": [-134, -2141],
           "interior": "map_hub02_legendary_beast"
         },
         {
@@ -259,10 +241,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -229,
-            -502
-          ]
+          "coord": [-145, -482]
         },
         {
           "id": "expert_republic_nova_blade_captain",
@@ -270,10 +249,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -229,
-            -502
-          ]
+          "coord": [-145, -482]
         },
         {
           "id": "expert_imperial_nova_blade_boss",
@@ -281,10 +257,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            -627,
-            -14
-          ]
+          "coord": [-825, -19]
         },
         {
           "id": "expert_republic_nova_blade_boss",
@@ -292,10 +265,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            -627,
-            -14
-          ]
+          "coord": [-825, -19]
         },
         {
           "id": "expert_imperial_revanite_zealot",
@@ -303,10 +273,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            41,
-            -2357
-          ]
+          "coord": [-106, -2408]
         },
         {
           "id": "expert_republic_revanite_zealot",
@@ -314,10 +281,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [
-            41,
-            -2357
-          ]
+          "coord": [-106, -2408]
         },
         {
           "id": "expert_shared_lair_of_she_who_greedily_devours_found",
@@ -326,8 +290,8 @@
           "faction": "shared",
           "mode": "expert",
           "coord": [
-            -98,
-            -2130
+            -89,
+            -2173
           ],
           "interior": "map_hub02_legendary_beast"
         },
@@ -336,7 +300,11 @@
           "name": "Skar'kla Waterfall Discovered",
           "level": 0,
           "faction": "shared",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            -250,
+            -2026
+          ]
         }
       ]
     }

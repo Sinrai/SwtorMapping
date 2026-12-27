@@ -398,3 +398,128 @@ body {
   display: block;
   transform-origin: center center;
 }
+
+.galaxy-btn {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
+.galaxy-btn img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.9));
+  transition: filter 0.15s, transform 0.15s;
+}
+
+.galaxy-btn:hover img,
+.galaxy-btn:focus-visible img {
+  filter: drop-shadow(0 0 6px #5cc8ff) brightness(1.2);
+  transform: scale(1.08);
+}
+
+.planet-icon {
+  background: transparent;
+  border: none;
+}
+
+/* The marker is a zero-size point; the planet is centered on it. */
+.planet {
+  position: absolute;
+  width: var(--planet-size);
+  height: var(--planet-size);
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.planet-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: filter 0.15s, transform 0.15s;
+}
+
+.planet:hover .planet-img,
+.planet:focus-visible .planet-img {
+  filter: drop-shadow(0 0 6px #8fdcff) brightness(1.2);
+  transform: scale(1.15);
+}
+
+.planet:focus-visible {
+  outline: none;
+}
+
+.planet-label {
+  position: absolute;
+  color: #e6f6ff;
+  font-size: clamp(10px, calc(var(--planet-size) * 0.35), 15px);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 0 3px #001425, 0 0 3px #001425, 0 0 6px #001425;
+}
+
+.planet:hover .planet-label,
+.planet:focus-visible .planet-label {
+  color: #ffffff;
+}
+
+/* Planet images have a transparent margin, so labels sit slightly inside the box. */
+.planet-label-top {
+  bottom: 92%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.planet-label-bottom {
+  top: 92%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.planet-label-left {
+  right: 92%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.planet-label-right {
+  left: 92%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.planet-label-top-right {
+  left: 80%;
+  bottom: 72%;
+}
+
+.planet-popup .leaflet-popup-content-wrapper,
+.planet-popup .leaflet-popup-tip {
+  background: rgba(32, 32, 36, 0.96);
+  color: #f3f3f3;
+}
+
+.planet-choices {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.planet-popup .planet-choice {
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: #3c4043;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.planet-popup .planet-choice:hover,
+.planet-popup .planet-choice:focus-visible {
+  background: #1f6f9f;
+}

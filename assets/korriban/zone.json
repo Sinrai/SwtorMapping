@@ -1,8 +1,8 @@
 {
   "zone_name": "Korriban",
   "zone_slug": "korriban",
-  "region_zoom_threshold": 4,
-  "link_zoom_threshold": 5,
+  "region_zoom_threshold": 3,
+  "link_zoom_threshold": 3,
   "world_map": "map_korriban_main",
   "maps": [
     {

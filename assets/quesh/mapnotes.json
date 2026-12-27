@@ -1282,50 +1282,6 @@
     "display_name": "Sewer Entrance"
   },
   {
-    "name": "taxi_poi33_imp_waystation_emp.mpn",
-    "type": "quicktravel",
-    "position": [-8.75, 55.2228012085],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.war_world.quesh.taxi.taxi_poi33_imp_waystation_emp",
-    "venture": false,
-    "display_name": "Imperial Waystation Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi17_imp_base_emp.mpn",
-    "type": "quicktravel",
-    "position": [20.7462997437, 175.25],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.war_world.quesh.taxi.taxi_poi17_imp_base_emp",
-    "venture": false,
-    "display_name": "Imperial Base Speeder",
-    "faction": "imperial"
-  },
-  {
-    "name": "taxi_poi06_war_outpost_rep.mpn",
-    "type": "quicktravel",
-    "position": [51.5, 118.75],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.war_world.quesh.taxi.taxi_poi06_war_outpost_rep",
-    "venture": false,
-    "display_name": "War Outpost Speeder",
-    "faction": "republic"
-  },
-  {
-    "name": "taxi_poi01_rep_base_rep.mpn",
-    "type": "quicktravel",
-    "position": [77.2118988037, 6.65959978104],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.war_world.quesh.taxi.taxi_poi01_rep_base_rep",
-    "venture": false,
-    "display_name": "Republic Base Speeder",
-    "faction": "republic"
-  },
-  {
     "name": "wnkdest_imperial_shroud_lieutenant_hideout_sewer.mpn",
     "type": "elevator",
     "position": [131.676300049, 152.676193237],
@@ -1344,5 +1300,82 @@
     "target_view": "map_int_shroud_lieutenant_hideout_rep_entrance",
     "target_position": [75.7689971924, 70.9852981567],
     "display_name": "Sewer Entrance"
+  },
+  {
+    "name": "hearth_rep_poi06_war_outpost.mpn",
+    "type": "quicktravel",
+    "position": [52.4916000366, 119.42250061],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_rep_poi06_war_outpost",
+    "display_name": "War Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_rep_poi01_rep_base.mpn",
+    "type": "quicktravel",
+    "position": [77.9431991577, 6.09999990463],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_rep_poi01_rep_base",
+    "display_name": "Republic Base",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_emp_poi33_imp_waystation.mpn",
+    "type": "quicktravel",
+    "position": [-9.71840000153, 55.5848999023],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_emp_poi33_imp_waystation",
+    "display_name": "Imperial Waystation",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_emp_poi17_imp_base.mpn",
+    "type": "quicktravel",
+    "position": [19.676700592, 175.811203003],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_emp_poi17_imp_base",
+    "display_name": "Imperial Base",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_rep_poi01_rep_base_cantina.mpn",
+    "type": "quicktravel",
+    "position": [74.7902984619, -1.29229998589],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_rep_poi01_rep_base_cantina",
+    "display_name": "Headquarters Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_int_rep_base_warehouse_upper"
+  },
+  {
+    "name": "hearth_emp_poi17_imp_base_cantina.mpn",
+    "type": "quicktravel",
+    "position": [29.3955993652, 178.618301392],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_emp_poi17_imp_base_cantina",
+    "display_name": "Imperial Officer's Cantina",
+    "faction": "imperial",
+    "venture": false,
+    "view": "map_int_imp_base_cantina"
+  },
+  {
+    "name": "hearth_cgr_emp_poi23_northern_industrial_outpost.mpn",
+    "type": "quicktravel",
+    "position": [23.8603000641, -43.3413009644],
+    "angle": 0.0,
+    "template": "mpn.location.war_world.quesh.hearth_stone.hearth_cgr_emp_poi23_northern_industrial_outpost",
+    "display_name": "Northern Industrial Outpost",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

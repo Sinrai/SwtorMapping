@@ -21,10 +21,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            177,
-            -27
-          ]
+          "coord": [180, -23]
         },
         {
           "id": "terentatek_mauler",
@@ -37,8 +34,8 @@
             "expert"
           ],
           "coord": [
-            83,
-            -635
+            160,
+            -639
           ],
           "interior": "map_int_tomb04_entry"
         }
@@ -79,7 +76,12 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [
+            -125,
+            -121
+          ],
+          "interior": "map_int_tomb01_floor01"
         },
         {
           "id": "shyrack",
@@ -90,7 +92,12 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [
+            321,
+            -324
+          ],
+          "interior": "map_int_tomb02_reliquary"
         }
       ]
     },
@@ -125,7 +132,12 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [
+            -21,
+            103
+          ],
+          "interior": "map_int_tomb03_entry"
         },
         {
           "id": "admission_to_the_sith_academy",
@@ -141,7 +153,7 @@
             -457,
             -36
           ],
-          "interior": "map_int_academy_council_warrior"
+          "interior": "map_int_sith_academy_floor02"
         },
         {
           "id": "slavery_in_the_empire",
@@ -156,7 +168,8 @@
           "coord": [
             -414,
             12
-          ]
+          ],
+          "interior": "map_int_sith_academy_floor02"
         },
         {
           "id": "sith_titles",
@@ -172,7 +185,7 @@
             -432,
             65
           ],
-          "interior": "map_int_academy_council_inquisitor"
+          "interior": "map_int_sith_academy_floor02"
         },
         {
           "id": "legacy_of_tulak_hord",
@@ -183,7 +196,12 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [
+            45,
+            486
+          ],
+          "interior": "map_int_tomb03_archives"
         }
       ]
     },
@@ -205,10 +223,10 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            -417,
-            3
+            -271,
+            -1
           ],
-          "interior": "map_int_sith_academy_floor03"
+          "interior": "map_int_sith_academy_floor01"
         },
         {
           "id": "classic_imperial_tomb_of_naga_sadow_visited",
@@ -217,10 +235,10 @@
           "faction": "imperial",
           "mode": "classic",
           "coord": [
-            -76,
-            -595
+            -22,
+            -99
           ],
-          "interior": "map_int_tomb04_bottom_floor"
+          "interior": "map_int_tomb04_entry"
         },
         {
           "id": "expert_imperial_fallen_jedi_vald_inosp",
@@ -229,9 +247,10 @@
           "faction": "imperial",
           "mode": "expert",
           "coord": [
-            -40,
-            582
-          ]
+            -58,
+            375
+          ],
+          "interior": "map_int_tomb03_ruins"
         },
         {
           "id": "expert_imperial_maniacal_commander_tynes",
@@ -239,10 +258,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            177,
-            -27
-          ]
+          "coord": [180, -23]
         },
         {
           "id": "expert_imperial_slave_rebellion_leader",
@@ -250,10 +266,8 @@
           "level": 0,
           "faction": "imperial",
           "mode": "expert",
-          "coord": [
-            19,
-            539
-          ]
+          "coord": [26, 365],
+          "interior": "map_int_tomb03_ruins"
         },
         {
           "id": "expert_imperial_fecund_brood_mother",
@@ -264,7 +278,8 @@
           "coord": [
             519,
             -154
-          ]
+          ],
+          "interior": "map_int_tomb02_chamber"
         },
         {
           "id": "expert_imperial_legacy_of_tulak_hord_found",
@@ -274,15 +289,21 @@
           "mode": "expert",
           "coord": [
             45,
-            489
-          ]
+            486
+          ],
+          "interior": "map_int_tomb03_archives"
         },
         {
           "id": "expert_imperial_tomb_looter_hideout_reached",
           "name": "Tomb Looter Hideout Reached",
           "level": 0,
           "faction": "imperial",
-          "mode": "expert"
+          "mode": "expert",
+          "coord": [
+            -126,
+            233
+          ],
+          "interior": "map_int_tomb01_floor02"
         }
       ]
     }

@@ -444,36 +444,47 @@
     "view": "outdoor"
   },
   {
-    "name": "taxi_valley_poi08_sith_academy_emp.mpn",
+    "name": "hearth_valley_poi08_sith_academy.mpn",
     "type": "quicktravel",
-    "position": [-19.065700531, -4.78179979324],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.korriban.taxi.taxi_valley_poi08_sith_academy_emp",
+    "position": [-17.8778991699, -1.61419999599],
+    "angle": 0.0,
+    "template": "mpn.location.korriban.hearth_stone.hearth_valley_poi08_sith_academy",
+    "display_name": "Sith Academy",
+    "faction": "imperial",
     "venture": false,
-    "display_name": "Sith Academy Taxi",
-    "faction": "imperial"
+    "view": "outdoor"
   },
   {
-    "name": "taxi_wilds_poi01_wilds_taxi_pad_emp.mpn",
+    "name": "hearth_wilds_poi01_wilds_taxi_pad.mpn",
     "type": "quicktravel",
-    "position": [56.0903015137, -1.34010004997],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.korriban.taxi.taxi_wilds_poi01_wilds_taxi_pad_emp",
+    "position": [56.9213981628, -2.12050008774],
+    "angle": 0.0,
+    "template": "mpn.location.korriban.hearth_stone.hearth_wilds_poi01_wilds_taxi_pad",
+    "display_name": "Lower Wilds",
+    "faction": "imperial",
     "venture": false,
-    "display_name": "Lower Wilds Taxi",
-    "faction": "imperial"
+    "view": "outdoor"
   },
   {
-    "name": "taxi_wilds_poi02_field_research_emp.mpn",
+    "name": "hearth_wilds_poi02_field_research.mpn",
     "type": "quicktravel",
-    "position": [37.6988983154, 27.1249008179],
-    "angle": 0,
-    "view": "outdoor",
-    "template": "mpn.location.korriban.taxi.taxi_wilds_poi02_field_research_emp",
+    "position": [39.6189994812, 26.7492008209],
+    "angle": 0.0,
+    "template": "mpn.location.korriban.hearth_stone.hearth_wilds_poi02_field_research",
+    "display_name": "Field Research Area",
+    "faction": "imperial",
     "venture": false,
-    "display_name": "Field Research Area Taxi",
-    "faction": "imperial"
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_valley_poi06_offworld_orientation.mpn",
+    "type": "quicktravel",
+    "position": [6.52110004425, -4.39809989929],
+    "angle": 0.0,
+    "template": "mpn.location.korriban.hearth_stone.hearth_valley_poi06_offworld_orientation",
+    "display_name": "Offworld Orientation",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

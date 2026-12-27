@@ -176,8 +176,18 @@
     "angle": -118.513,
     "view": "map_hub_jedi_temple_level_02",
     "target_view": "outdoor",
-    "target_position": [-295.787109375, 281.921295166],
-    "display_name": "Jedi Temple The High Corridor"
+    "target_position": [-305.618591309, 289.680999756],
+    "display_name": "Jedi Temple"
+  },
+  {
+    "name": "to_jedi_temple_level_2.mpn",
+    "type": "maplink",
+    "position": [-305.618591309, 289.680999756],
+    "angle": 61.487,
+    "view": "outdoor",
+    "target_view": "map_hub_jedi_temple_level_02",
+    "target_position": [-305.618591309, 289.680999756],
+    "display_name": "Jedi Temple Mezzanine"
   },
   {
     "name": "to_merchants_guild_main.mpn",
@@ -546,72 +556,6 @@
     "view": "outdoor"
   },
   {
-    "name": "hub4_poi01_justicar.mpn",
-    "type": "quicktravel",
-    "position": [152.752502441, 398.611206055],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.coruscant.taxi.hub4_poi01_justicar",
-    "venture": false,
-    "display_name": "Justicar Territory Taxi",
-    "faction": "republic"
-  },
-  {
-    "name": "hub2_poi01_market.mpn",
-    "type": "quicktravel",
-    "position": [246.366592407, 61.6118011475],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.coruscant.taxi.hub2_poi01_market",
-    "venture": false,
-    "display_name": "Galactic Market Taxi",
-    "faction": "republic"
-  },
-  {
-    "name": "hub5_poi01_works.mpn",
-    "type": "quicktravel",
-    "position": [79.5324020386, 484.11630249],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.coruscant.taxi.hub5_poi01_works",
-    "venture": false,
-    "display_name": "The Works Taxi",
-    "faction": "republic"
-  },
-  {
-    "name": "hub5_poi02_jeditemple.mpn",
-    "type": "quicktravel",
-    "position": [-277.4112854, 335.23840332],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.coruscant.taxi.hub5_poi02_jeditemple",
-    "venture": false,
-    "display_name": "Jedi Temple Taxi",
-    "faction": "republic"
-  },
-  {
-    "name": "hub3_poi01_blacksun.mpn",
-    "type": "quicktravel",
-    "position": [-331.702087402, -30.0070991516],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.coruscant.taxi.hub3_poi01_blacksun",
-    "venture": false,
-    "display_name": "Black Sun Territory Taxi",
-    "faction": "republic"
-  },
-  {
-    "name": "hub1_poi02_senate.mpn",
-    "type": "quicktravel",
-    "position": [-114.599998474, -425.456390381],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.coruscant.taxi.hub1_poi02_senate",
-    "venture": false,
-    "display_name": "Senate Plaza Taxi",
-    "faction": "republic"
-  },
-  {
     "name": "wnkdest_spaceport_shuttle_left.mpn",
     "type": "elevator",
     "position": [-113.801498413, -400.934814453],
@@ -706,5 +650,104 @@
     "target_view": "outdoor",
     "target_position": [-113.801498413, -400.934814453],
     "display_name": "Coruscant Spaceport"
+  },
+  {
+    "name": "hearthstone_outer_spaceport.mpn",
+    "type": "quicktravel",
+    "position": [-114.590499878, -416.115509033],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearthstone_outer_spaceport",
+    "display_name": "Senate Plaza",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_blacksun.mpn",
+    "type": "quicktravel",
+    "position": [-333.563690186, -30.5368995667],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearthstone_blacksun",
+    "display_name": "Black Sun Sector",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_justicar.mpn",
+    "type": "quicktravel",
+    "position": [148.826599121, 397.512298584],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearthstone_justicar",
+    "display_name": "Justicar Sector",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_old_galactic_market.mpn",
+    "type": "quicktravel",
+    "position": [237.899993896, 62.5],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearthstone_old_galactic_market",
+    "display_name": "Old Galactic Market Sector",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearthstone_the_works.mpn",
+    "type": "quicktravel",
+    "position": [119.577903748, 430.81451416],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearthstone_the_works",
+    "display_name": "The Works Sector",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_old_galactic_market_poi03_cantina.mpn",
+    "type": "quicktravel",
+    "position": [229.135803223, 66.1148986816],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearth_old_galactic_market_poi03_cantina",
+    "display_name": "Dealer's Den Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_galactic_city_west_poi04_cantina.mpn",
+    "type": "quicktravel",
+    "position": [-122.426002502, -445.253295898],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearth_galactic_city_west_poi04_cantina",
+    "display_name": "Senate Commercial District Cantina",
+    "faction": "republic",
+    "venture": false,
+    "view": "map_senate_commerical_district"
+  },
+  {
+    "name": "hearth_cgr_hub1_senate.mpn",
+    "type": "quicktravel",
+    "position": [-115.400497437, -470.652099609],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearth_cgr_hub1_senate",
+    "display_name": "Senate Tower",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_jedi_temple_poi02.mpn",
+    "type": "quicktravel",
+    "position": [-278.074707031, 331.476287842],
+    "angle": 0.0,
+    "template": "mpn.location.coruscant.hearth_stone.hearth_jedi_temple_poi02",
+    "display_name": "Jedi Temple",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
   }
 ]

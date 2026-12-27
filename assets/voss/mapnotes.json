@@ -1856,138 +1856,6 @@
     "display_name": "The Old Paths"
   },
   {
-    "name": "hub0_green1_poi01_rep_voss_ka.mpn",
-    "type": "quicktravel",
-    "position": [-23.2427997589, 18.9326000214],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub0_green1_poi01_rep_voss_ka",
-    "venture": false,
-    "display_name": "Voss-Ka Republic District Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "hub1_green1_poi01_rep_voss_survey_outpost.mpn",
-    "type": "quicktravel",
-    "position": [-129.674194336, -64.2128982544],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub1_green1_poi01_rep_voss_survey_outpost",
-    "venture": false,
-    "display_name": "Ken-La Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "hub2_green1_poi14_rep_voss_security_station.mpn",
-    "type": "quicktravel",
-    "position": [67.087097168, -133.009094238],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub2_green1_poi14_rep_voss_security_station",
-    "venture": false,
-    "display_name": "Kri-Ta Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "hub3_green1_poi01_rep_voss_garrison.mpn",
-    "type": "quicktravel",
-    "position": [76.5970993042, 88.9725036621],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub3_green1_poi01_rep_voss_garrison",
-    "venture": false,
-    "display_name": "Camp Talanis Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "hub4_green1_poi01_rep_commando_checkpoint.mpn",
-    "type": "quicktravel",
-    "position": [113.322303772, 79.8571014404],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub4_green1_poi01_rep_commando_checkpoint",
-    "venture": false,
-    "display_name": "Shad-Ka Outpost Skyhopper",
-    "faction": "republic"
-  },
-  {
-    "name": "hub4_green1_poi10_emp_gehns_overlook.mpn",
-    "type": "quicktravel",
-    "position": [117.650001526, -77.1157989502],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub4_green1_poi10_emp_gehns_overlook",
-    "venture": false,
-    "display_name": "Gehn's Overlook Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub3_green1_poi02_emp_voss_war_center.mpn",
-    "type": "quicktravel",
-    "position": [-66.5347976685, 84.9535980225],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub3_green1_poi02_emp_voss_war_center",
-    "venture": false,
-    "display_name": "Outpost Skyline Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub2_red1_poi01_emp_blockade_post.mpn",
-    "type": "quicktravel",
-    "position": [-49.7419013977, -141.952194214],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub2_red1_poi01_emp_blockade_post",
-    "venture": false,
-    "display_name": "Outpost Overseer Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub1_green1_poi09_emp_fort_kodentha.mpn",
-    "type": "quicktravel",
-    "position": [-142.445602417, 48.2271003723],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub1_green1_poi09_emp_fort_kodentha",
-    "venture": false,
-    "display_name": "Fort Kodentha Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub0_green1_poi01_emp_voss_ka.mpn",
-    "type": "quicktravel",
-    "position": [-31.8138999939, -43.2649993896],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub0_green1_poi01_emp_voss_ka",
-    "venture": false,
-    "display_name": "Voss-Ka Imperial District Skyhopper",
-    "faction": "imperial"
-  },
-  {
-    "name": "hub2_green1_poi12_rep_pilgrim_retreat.mpn",
-    "type": "quicktravel",
-    "position": [-182.979095459, -87.84400177],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub2_green1_poi12_rep_pilgrim_retreat",
-    "venture": false,
-    "display_name": "Pilgrim Retreat Speeder",
-    "faction": "shared"
-  },
-  {
-    "name": "hub5_poi14_pir_tel_outpost.mpn",
-    "type": "quicktravel",
-    "position": [-38.4710006714, -204.410202026],
-    "angle": 0.0,
-    "view": "outdoor",
-    "template": "mpn.location.voss.taxi.hub5_poi14_pir_tel_outpost",
-    "venture": false,
-    "display_name": "Pelath Point Speeder",
-    "faction": "shared"
-  },
-  {
     "name": "to_gormak_cave_settlement.mpn",
     "type": "maplink",
     "position": [-156.414596558, -99.1884002686],
@@ -2056,5 +1924,148 @@
     "target_view": "outdoor",
     "target_position": [-19.9531993866, -61.9254989624],
     "display_name": "Voss-Ka"
+  },
+  {
+    "name": "hearth_hub0_rep_poi01_republic_district.mpn",
+    "type": "quicktravel",
+    "position": [-22.1963005066, 18.0697994232],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub0_rep_poi01_republic_district",
+    "display_name": "Republic District",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_rep_poi01_ken_la_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-129.704803467, -66.6996994019],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub1_rep_poi01_ken_la_outpost",
+    "display_name": "Ken-La Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub3_rep_poi01_camp_talanis.mpn",
+    "type": "quicktravel",
+    "position": [76.1666030884, 87.4487991333],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub3_rep_poi01_camp_talanis",
+    "display_name": "Camp Talanis",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub4_rep_poi01_shad_ka_outpost.mpn",
+    "type": "quicktravel",
+    "position": [115.39679718, 73.6271972656],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub4_rep_poi01_shad_ka_outpost",
+    "display_name": "Shad-Ka Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_rep_poi03_kri_ta_outpost.mpn",
+    "type": "quicktravel",
+    "position": [66.0037002563, -133.694702148],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub5_rep_poi03_kri_ta_outpost",
+    "display_name": "Kri-Ta Outpost",
+    "faction": "republic",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub0_emp_poi02_imperial_district.mpn",
+    "type": "quicktravel",
+    "position": [-30.8097000122, -45.3684005737],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub0_emp_poi02_imperial_district",
+    "display_name": "Imperial District",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub1_emp_poi09_fort_kodentha.mpn",
+    "type": "quicktravel",
+    "position": [-140.873596191, 48.1958007813],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub1_emp_poi09_fort_kodentha",
+    "display_name": "Fort Kodentha",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub3_emp_poi02_outpost_skyline.mpn",
+    "type": "quicktravel",
+    "position": [-64.9652023315, 84.3526000977],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub3_emp_poi02_outpost_skyline",
+    "display_name": "Outpost Skyline",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub4_emp_poi10_gehns_overlook.mpn",
+    "type": "quicktravel",
+    "position": [118.789398193, -76.7629013062],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub4_emp_poi10_gehns_overlook",
+    "display_name": "Ghen's Overlook",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_emp_poi01_outpost_overseer.mpn",
+    "type": "quicktravel",
+    "position": [-50.2302017212, -141.604400635],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub5_emp_poi01_outpost_overseer",
+    "display_name": "Outpost Overseer",
+    "faction": "imperial",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub5_neu_poi14_pir_tel_outpost.mpn",
+    "type": "quicktravel",
+    "position": [-38.1036987305, -201.548095703],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub5_neu_poi14_pir_tel_outpost",
+    "display_name": "Pelath Point",
+    "faction": "shared",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub2_neu_poi12_pilgrim_retreat.mpn",
+    "type": "quicktravel",
+    "position": [-182.288696289, -87.4914016724],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub2_neu_poi12_pilgrim_retreat",
+    "display_name": "Pilgrim Retreat",
+    "faction": "shared",
+    "venture": false,
+    "view": "outdoor"
+  },
+  {
+    "name": "hearth_hub0_neu_cantina.mpn",
+    "type": "quicktravel",
+    "position": [20.6935997009, -9.4969997406],
+    "angle": 0.0,
+    "template": "mpn.location.voss.hearth_stone.hearth_hub0_neu_cantina",
+    "display_name": "Voss-Ka Cantina",
+    "faction": "shared",
+    "venture": false,
+    "view": "outdoor"
   }
 ]
