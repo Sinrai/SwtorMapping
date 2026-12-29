@@ -1,4 +1,4 @@
-raw_jedipedia/
-process_zone.py
-requirements.txt
+# Local tools and raw data, not part of the site
+/docs/
+/tools/
 __pycache__/

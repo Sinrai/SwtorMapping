@@ -2,7 +2,7 @@
   "zone_name": "Crash Site Outpost",
   "zone_slug": "crash_site_outpost",
   "region_zoom_threshold": 3,
-  "link_zoom_threshold": 4,
+  "link_zoom_threshold": 3,
   "world_map": "world_map",
   "maps": [
     {
@@ -135,7 +135,7 @@
       "draw_priority": 0,
       "hidden": false,
       "role": "interior",
-      "interior": "snow_interior"
+      "interior": "wisteria_interior"
     },
     {
       "name": "staging_room",
@@ -183,7 +183,7 @@
       "draw_priority": 0,
       "hidden": false,
       "role": "interior",
-      "interior": "waterfall_caves_interior"
+      "interior": "wisteria_interior"
     },
     {
       "name": "wisteria_interior",

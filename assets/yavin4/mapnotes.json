@@ -2,7 +2,7 @@
   {
     "name": "bind_point_poi01_shared_landing_area_emp.mpn",
     "type": "quicktravel",
-    "position": [346.856414795, 17.1615009308],
+    "position": [3469, 172],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi01_shared_landing_area_emp",
     "display_name": "Coalition Staging",
@@ -13,7 +13,7 @@
   {
     "name": "bind_point_poi01_shared_landing_area_rep.mpn",
     "type": "quicktravel",
-    "position": [347.137512207, 12.7363996506],
+    "position": [3471, 127],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi01_shared_landing_area_rep",
     "display_name": "Coalition Staging",
@@ -24,7 +24,7 @@
   {
     "name": "bind_point_poi02_forward_base_emp.mpn",
     "type": "quicktravel",
-    "position": [283.288208008, 19.0338993073],
+    "position": [2833, 190],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi02_forward_base_emp",
     "display_name": "Imperial Forward Camp",
@@ -35,7 +35,7 @@
   {
     "name": "bind_point_poi03_forward_base_rep.mpn",
     "type": "quicktravel",
-    "position": [282.993713379, 97.145401001],
+    "position": [2830, 971],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi03_forward_base_rep",
     "display_name": "Republic Forward Camp",
@@ -46,7 +46,7 @@
   {
     "name": "bind_point_poi08_low_path_camp_rep.mpn",
     "type": "quicktravel",
-    "position": [205.133300781, 98.6446990967],
+    "position": [2051, 986],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi08_low_path_camp_rep",
     "display_name": "Republic Alcove Camp",
@@ -57,7 +57,7 @@
   {
     "name": "bind_point_poi07_high_path_camp_emp.mpn",
     "type": "quicktravel",
-    "position": [205.306900024, 36.3027992249],
+    "position": [2053, 363],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi07_high_path_camp_emp",
     "display_name": "Imperial Alcove Camp",
@@ -68,7 +68,7 @@
   {
     "name": "bind_point_poi12_temple_ruins_emp.mpn",
     "type": "quicktravel",
-    "position": [140.407394409, 49.0896987915],
+    "position": [1404, 491],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi12_temple_ruins_emp",
     "display_name": "Temple Ruins Outpost",
@@ -79,7 +79,7 @@
   {
     "name": "bind_point_poi12_temple_ruins_rep.mpn",
     "type": "quicktravel",
-    "position": [140.686798096, 63.0028991699],
+    "position": [1407, 630],
     "angle": 0.0,
     "template": "mpn.exp.02.yavin_4.bind_point.bind_point_poi12_temple_ruins_rep",
     "display_name": "Temple Ruins Outpost",
@@ -90,7 +90,7 @@
   {
     "name": "rep_bind_northern.mpn",
     "type": "quicktravel",
-    "position": [236.817001343, 43.4837989807],
+    "position": [2368, 435],
     "angle": 0.0,
     "template": "mpn.ventures.challenge_mode.yavin.bind_points.rep_bind_northern",
     "display_name": "Training Grounds",
@@ -101,7 +101,7 @@
   {
     "name": "imp_bind_southern.mpn",
     "type": "quicktravel",
-    "position": [226.404907227, 93.206703186],
+    "position": [2264, 932],
     "angle": 0.0,
     "template": "mpn.ventures.challenge_mode.yavin.bind_points.imp_bind_southern",
     "display_name": "Training Grounds",
@@ -112,27 +112,27 @@
   {
     "name": "wnkdest_coalition_staging_post.mpn",
     "type": "elevator",
-    "position": [367.832092285, 16.1056995392],
+    "position": [3678, 161],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Coalition Staging",
     "target_view": "outdoor",
-    "target_position": [340.93048095703125, 15.02269983291626]
+    "target_position": [3409, 150]
   },
   {
     "name": "wnkdest_coalition_staging_post_fake.mpn",
     "type": "elevator",
-    "position": [367.830993652, 16.0990009308],
+    "position": [3678, 161],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Coalition Staging",
     "target_view": "outdoor",
-    "target_position": [340.93048095703125, 15.02269983291626]
+    "target_position": [3409, 150]
   },
   {
     "name": "wnkdest_forgotten_terrace.mpn",
     "type": "elevator",
-    "position": [142.660903931, 1.24670004845],
+    "position": [1427, 12],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Forgotten Terrace"
@@ -140,7 +140,7 @@
   {
     "name": "wnkdest_forgotten_terrace_fake.mpn",
     "type": "elevator",
-    "position": [142.663497925, 1.24510002136],
+    "position": [1427, 12],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Forgotten Terrace"

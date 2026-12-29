@@ -70,7 +70,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1289, 209]
         },
         {
           "id": "rakghoul",
@@ -81,7 +82,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [504, -485]
         },
         {
           "id": "ferrazid_hound",
@@ -92,7 +94,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-615, 61]
         },
         {
           "id": "nekghoul",
@@ -103,7 +106,9 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1710, 268],
+          "interior": "map_int_hub4_infested_excavation_site"
         },
         {
           "id": "bogstalker",
@@ -114,7 +119,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-348, 1075]
         }
       ]
     },
@@ -143,7 +149,7 @@
             808,
             -148
           ],
-          "interior": "map_int_hub4_the_vault"
+          "interior": "map_int_hub4_transport_station5"
         },
         {
           "id": "taris_pre_bombardment",
@@ -220,7 +226,7 @@
             -338,
             -247
           ],
-          "interior": "map_int_hub2_dynamet_datacron"
+          "interior": "map_int_hub2_dynamet"
         },
         {
           "id": "taris_and_nonhumans",
@@ -303,7 +309,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [-1022, 876]
+          "coord": [-1023, 878]
         },
         {
           "id": "expert_republic_rakghoul_overlord",
@@ -320,7 +326,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [-1024, 879]
+          "coord": [-1023, 878]
         },
         {
           "id": "expert_republic_jiinan_e_ron",

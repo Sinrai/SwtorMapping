@@ -2,7 +2,7 @@
   "zone_name": "BalmorraRep",
   "zone_slug": "balmorrarep",
   "region_zoom_threshold": 2,
-  "link_zoom_threshold": 3,
+  "link_zoom_threshold": 2,
   "world_map": "map_overworld",
   "maps": [
     {

@@ -177,7 +177,9 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-927, 1527],
+          "interior": "map_int_okara_droid_factory_fl02"
         },
         {
           "id": "the_invasion_of_balmorra",
@@ -193,7 +195,7 @@
             1264,
             679
           ],
-          "interior": "map_int_arms_factory_barrager"
+          "interior": "map_int_arms_factory"
         },
         {
           "id": "republic_relations_with_balmorra",
@@ -244,10 +246,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "classic",
-          "coord": [
-            -1979,
-            1632
-          ]
+          "coord": [-1978, 1632]
         },
         {
           "id": "classic_republic_imperial_colonel_found_balmorran_arms_factory",

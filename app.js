@@ -1,6 +1,7 @@
 const map = L.map("map", {
   crs: L.CRS.Simple,
   zoomControl: false,
+  doubleClickZoom: false,
   minZoom: -1
 });
 map.attributionControl.setPrefix(
@@ -224,7 +225,11 @@ function zoneFaction() {
 }
 
 function zoneShowsFactionFilter() {
-  return !zoneFaction();
+  return !zoneFaction() && state.zoneSlug !== "crash_site_outpost";
+}
+
+function zoneShowsModeFilter() {
+  return state.zoneSlug !== "crash_site_outpost";
 }
 
 function applyZoneFactionFilters() {
@@ -296,12 +301,12 @@ function updateLayerVisibility() {
   let visibleMapnoteCount = 0;
   for (const mapnoteEntry of state.mapnoteMarkers) {
     let shouldShowMapnote = false;
-    if (worldView) {
-      shouldShowMapnote = mapnoteEntry.type === "quicktravel";
-    } else if (mapnoteEntry.view === state.activeView) {
-      if (mapnoteEntry.type === "quicktravel") {
-        shouldShowMapnote = true;
-      } else if (mapnoteEntry.type === "maplink" || mapnoteEntry.type === "elevator") {
+    if (mapnoteEntry.type === "quicktravel") {
+      shouldShowMapnote = interiorView
+        ? mapnoteEntry.view === state.activeView
+        : true;
+    } else if (!worldView && mapnoteEntry.view === state.activeView) {
+      if (mapnoteEntry.type === "maplink" || mapnoteEntry.type === "elevator") {
         shouldShowMapnote = linksVisible();
       } else {
         shouldShowMapnote = true;
@@ -401,11 +406,11 @@ function markerCoordsToLatLng(coord) {
   return L.latLng(-Number(y10) / 10, Number(x10) / 10);
 }
 
-/** Mapnotes use `position: [x, z]` in map units (same as zone bounds; no ×10). */
+/** Mapnotes use `position: [x, z]` in in-game coordinates (10× map units). */
 function mapnotePositionToLatLng(position) {
   const x = Number(position[0]);
   const z = Number(position[1]);
-  return L.latLng(-z, x);
+  return L.latLng(-z / 10, x / 10);
 }
 
 function createMapnoteIcon(type, angleDeg) {
@@ -625,14 +630,15 @@ function createLayerControl() {
         <div class="layers-menu" hidden>
           ${factionSection}
           <div class="layers-section">
-            ${STANDARD_LAYERS.map((layer) => layerToggleHtml(catalog.find((entry) => entry.id === layer.id) || layer)).join("")}
+            ${STANDARD_LAYERS.filter((layer) => state.contentLayers.some((loaded) => loaded.id === layer.id)).map((layer) => layerToggleHtml(catalog.find((entry) => entry.id === layer.id) || layer)).join("")}
             ${extraRows}
           </div>
+          ${zoneShowsModeFilter() ? `
           <div class="layers-section">
             <label><input type="radio" name="map-mode" class="filter-mode" value="normal" ${state.filters.mode === "normal" ? "checked" : ""} /> Normal</label>
             <label><input type="radio" name="map-mode" class="filter-mode" value="classic" ${state.filters.mode === "classic" ? "checked" : ""} /> Classic Venture</label>
             <label><input type="radio" name="map-mode" class="filter-mode" value="expert" ${state.filters.mode === "expert" ? "checked" : ""} /> Expert Venture</label>
-          </div>
+          </div>` : ""}
         </div>
       `;
       L.DomEvent.disableClickPropagation(container);
@@ -718,7 +724,7 @@ async function loadContentLayers(zoneAssetBase) {
       const markerColor = String(layerDef.marker?.color || standard?.color || "#ffffff");
       const markers = Array.isArray(layerDef.markers) ? layerDef.markers : [];
       if (!(layerId in state.filters.layers)) {
-        state.filters.layers[layerId] = parseBooleanParam(layerId, false);
+        state.filters.layers[layerId] = parseBooleanParam(layerId, layerDef.enabled === true);
       }
 
       state.contentLayers.push({
@@ -1030,19 +1036,28 @@ function openView(targetView, targetPosition, options = {}) {
   if (preserveView && maxBounds) {
     maxBounds = maxBounds.extend(previousBounds);
   }
-  if (maxBounds) {
-    map.setMaxBounds(maxBounds);
-  }
 
   const nextZoom = Math.max(map.getMinZoom(), previousZoom);
   if (preserveView) {
+    if (maxBounds) {
+      map.setMaxBounds(maxBounds);
+    }
     map.setView(previousCenter, nextZoom, { animate: false });
     return;
   }
 
   if (recenter) {
-    const arrival = targetLatLng(targetPosition);
-    map.setView(arrival || previousCenter, nextZoom, { animate: false });
+    const arrival = targetLatLng(targetPosition) || previousCenter;
+    map.setView(arrival, nextZoom, { animate: false });
+    if (maxBounds) {
+      map.setMaxBounds(maxBounds);
+    }
+    map.setView(arrival, nextZoom, { animate: false });
+    return;
+  }
+
+  if (maxBounds) {
+    map.setMaxBounds(maxBounds);
   }
 }
 
@@ -1111,7 +1126,7 @@ async function loadMapnotes(zoneAssetBase) {
 
       const label = name || "Mapnote";
       const debug = state.showZoomDebug;
-      const coordSubtitle = `x: ${x.toFixed(5)}, y: ${z.toFixed(5)}`;
+      const coordSubtitle = `x: ${Math.round(x)}, y: ${Math.round(z)}`;
 
       let popupHtml = `<div class="popup-content"><div class="popup-title">${escapeHtml(label)}</div>`;
       if (type === "quicktravel") {
@@ -1137,6 +1152,10 @@ async function loadMapnotes(zoneAssetBase) {
 
       if ((type === "maplink" || type === "elevator") && targetView) {
         marker.on("click", () => {
+          if (state.zoneSlug === "crash_site_outpost" && type === "maplink") {
+            openView(targetView, entry.target_position, { recenter: true });
+            return;
+          }
           if (type === "elevator" && elevatorArrivalOutsideView(entry.target_position)) {
             openView(targetView, entry.target_position, { recenter: true });
             return;

@@ -1,8 +1,8 @@
 {
   "zone_name": "Nar Shaddaa",
   "zone_slug": "nar_shaddaa",
-  "region_zoom_threshold": 0,
-  "link_zoom_threshold": 1,
+  "region_zoom_threshold": 1,
+  "link_zoom_threshold": 2,
   "world_map": "map_nar_world",
   "maps": [
     {
@@ -66,8 +66,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_imp_green_corellian_room_01",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Corellian Warehouse"
     },
     {
@@ -92,22 +92,9 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_imp_green_syndicate_safehouse",
-      "display_name": "Shadow Syndicate Safe House"
-    },
-    {
-      "name": "map_hub1_imp_shuttlepad",
-      "image": "maps/map_hub1_imp_shuttlepad.png",
-      "bounds": [
-        [-430.9217529296875, 203.04649353027344],
-        [-389.0634765625, 244.9047393798828]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
       "role": "outdoor",
       "interior": null,
-      "display_name": "Exchange Cargo Docks"
+      "display_name": "Shadow Syndicate Safe House"
     },
     {
       "name": "map_hub1_imp_techsector_shadydealings_room_01",
@@ -118,8 +105,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_imp_techsector_shadydealings_room_01",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Tydis Neutronics Warehouse"
     },
     {
@@ -131,8 +118,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_imperial_green_agent",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Augmentation Shop"
     },
     {
@@ -157,8 +144,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_imperial_green_exchange_holding",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Exchange Holding Area"
     },
     {
@@ -222,8 +209,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_int_imp_exchange_base_elevator",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Ukabi's Headquarters Entrance"
     },
     {
@@ -261,8 +248,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_int_imp_tydis_neutronics_warehouse",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Republic Listening Post"
     },
     {
@@ -287,8 +274,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_cantina_trooper",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "The Lowbrow Lounge"
     },
     {
@@ -313,8 +300,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_casino_imperial_agent",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Star Cluster Casino Jordel Tlan's Lounge"
     },
     {
@@ -326,8 +313,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_casino_imperial_agent_02",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Star Cluster Casino The Red Lounge"
     },
     {
@@ -378,8 +365,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_casino_republic_court",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Club Vertica Court"
     },
     {
@@ -404,8 +391,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_casino_republic_high_roller",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Club Vertica High Roller Lounge"
     },
     {
@@ -469,8 +456,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_office_droid_hall",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Tharan Cedrax's Office"
     },
     {
@@ -495,8 +482,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_sis_hall",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Gudnem's Gadget Emporium"
     },
     {
@@ -508,8 +495,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_promenade_sis_hall",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "SIS Safe House Control Room"
     },
     {
@@ -560,8 +547,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_rep_green_backalleys_trooper",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Axxon Storage and Reclamation"
     },
     {
@@ -677,8 +664,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub1_rep_green_urbanwarfare_room_01",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Power Guard Recruitment Center"
     },
     {
@@ -742,8 +729,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_imp_duros_agent_med_lab",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Mutotech Labs"
     },
     {
@@ -781,8 +768,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_imp_duros_inquisitor_office",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Gord Madel's Office"
     },
     {
@@ -859,8 +846,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_imp_duros_warrior_hutt_house",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Hutt Cartel Safe House"
     },
     {
@@ -872,8 +859,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_rep_green_a6_smuggler",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Eco-strike Hideout"
     },
     {
@@ -885,8 +872,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_rep_red_light_club_ufora",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Club Ufora Backroom"
     },
     {
@@ -950,8 +937,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_rep_green_lancerhq_inquisitor",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Red Light Lancer Safe House"
     },
     {
@@ -989,8 +976,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_rep_green_strip_hostile_trooper",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Balkar Interior Refurbishments"
     },
     {
@@ -1015,8 +1002,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub2_rep_red_light_club_ufora",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Club Ufora"
     },
     {
@@ -1132,8 +1119,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub3_imp_green_corpcenter_office",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Old Lenstrum Market"
     },
     {
@@ -1548,8 +1535,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_imp_green_eidolon_security_datacenter",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Eidolon Security Data Center"
     },
     {
@@ -1756,8 +1743,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_rep_green_prison_consular",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Security Checkpoint 14"
     },
     {
@@ -1834,8 +1821,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_shared_red_abandoned_storefront",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Abandoned Storefront"
     },
     {
@@ -1899,8 +1886,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_shared_red_hutt_data_haven",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Hutt Data Haven"
     },
     {
@@ -1977,8 +1964,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_shared_red_shroud_hideout",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Shroud's Production Facility Hidden Entrance"
     },
     {
@@ -2055,8 +2042,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_shared_red_shroud_lieutenant_hideout",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Private Landing Site Turbolift"
     },
     {
@@ -2107,8 +2094,8 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_shared_red_zeros_lair",
+      "role": "outdoor",
+      "interior": null,
       "display_name": "Zero's Lair"
     },
     {
@@ -2190,32 +2177,6 @@
       "display_name": "Nar Shaddaa: Mezenti Spaceport Docking Bay 27"
     },
     {
-      "name": "map_int_spaceport_imp_03",
-      "image": "maps/map_int_spaceport_imp_03.png",
-      "bounds": [
-        [-226.94564819335938, 138.87744140625],
-        [-202.11489868164062, 163.70816040039062]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_int_spaceport_imp_03",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport Sith Warrior Hangar"
-    },
-    {
-      "name": "map_int_spaceport_imp_04",
-      "image": "maps/map_int_spaceport_imp_04.png",
-      "bounds": [
-        [-226.9456329345703, 138.8505859375],
-        [-202.0989227294922, 163.69729614257812]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_int_spaceport_imp_04",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport Bounty Hunter Hangar"
-    },
-    {
       "name": "map_int_spaceport_imp_05",
       "image": "maps/map_int_spaceport_imp_05.png",
       "bounds": [
@@ -2242,32 +2203,6 @@
       "display_name": "Nar Shaddaa: Mezenti Spaceport Docking Bay 66"
     },
     {
-      "name": "map_int_spaceport_imp_07",
-      "image": "maps/map_int_spaceport_imp_07.png",
-      "bounds": [
-        [-226.9457550048828, 198.2860870361328],
-        [-202.11997985839844, 223.1118621826172]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_int_spaceport_imp_07",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport Sith Inquisitor Hangar"
-    },
-    {
-      "name": "map_int_spaceport_imp_08",
-      "image": "maps/map_int_spaceport_imp_08.png",
-      "bounds": [
-        [-226.9458465576172, 198.35963439941406],
-        [-202.2245635986328, 223.08091735839844]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_int_spaceport_imp_08",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport Imperial Agent Hangar"
-    },
-    {
       "name": "map_int_spaceport_rep_01",
       "image": "maps/map_int_spaceport_rep_01.png",
       "bounds": [
@@ -2278,7 +2213,7 @@
       "hidden": false,
       "role": "interior",
       "interior": "map_int_spaceport_rep_01",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport Trooper Hangar"
+      "display_name": "Nar Shaddaa: Spaceport Trooper / Bounty Hunter Hangar"
     },
     {
       "name": "map_int_spaceport_rep_02",
@@ -2291,7 +2226,7 @@
       "hidden": false,
       "role": "interior",
       "interior": "map_int_spaceport_rep_02",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport Jedi Knight Hangar"
+      "display_name": "Nar Shaddaa: Spaceport Jedi Knight / Sith Warrior Hangar"
     },
     {
       "name": "map_int_spaceport_rep_03",
@@ -2330,7 +2265,7 @@
       "hidden": false,
       "role": "interior",
       "interior": "map_int_spaceport_rep_05",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport Smuggler Hangar"
+      "display_name": "Nar Shaddaa: Spaceport Smuggler / Imperial Agent Hangar"
     },
     {
       "name": "map_int_spaceport_rep_06",
@@ -2343,7 +2278,7 @@
       "hidden": false,
       "role": "interior",
       "interior": "map_int_spaceport_rep_06",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport Jedi Consular Hangar"
+      "display_name": "Nar Shaddaa: Spaceport Jedi Consular / Sith Inquisitor Hangar"
     },
     {
       "name": "map_int_spaceport_rep_07",
@@ -2398,45 +2333,6 @@
       "display_name": "Shield Bunker"
     },
     {
-      "name": "map_spaceport_imp_landingpad",
-      "image": "maps/map_spaceport_imp_landingpad.png",
-      "bounds": [
-        [-223.31900024414062, 164.17095947265625],
-        [-189.70474243164062, 197.78518676757812]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_spaceport_imp_landingpad",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport"
-    },
-    {
-      "name": "map_spaceport_imp_level_01",
-      "image": "maps/map_spaceport_imp_level_01.png",
-      "bounds": [
-        [-248.64724731445312, 165.129638671875],
-        [-223.31491088867188, 190.46197509765625]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_spaceport_imp_level_01",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport Plaza"
-    },
-    {
-      "name": "map_spaceport_imp_level_02",
-      "image": "maps/map_spaceport_imp_level_02.png",
-      "bounds": [
-        [-256.83013916015625, 162.38131713867188],
-        [-225.99676513671875, 193.21469116210938]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_spaceport_imp_level_02",
-      "display_name": "Nar Shaddaa: Mezenti Spaceport Overlook"
-    },
-    {
       "name": "map_spaceport_rep_landingpad",
       "image": "maps/map_spaceport_rep_landingpad.png",
       "bounds": [
@@ -2445,9 +2341,9 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_spaceport_rep_landingpad",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport"
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Nar Shaddaa: Spaceport"
     },
     {
       "name": "map_spaceport_rep_level_01",
@@ -2458,9 +2354,9 @@
       ],
       "draw_priority": 0,
       "hidden": false,
-      "role": "interior",
-      "interior": "map_spaceport_rep_level_01",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport Plaza"
+      "role": "outdoor",
+      "interior": null,
+      "display_name": "Nar Shaddaa: Spaceport Plaza"
     },
     {
       "name": "map_spaceport_rep_level_02",
@@ -2473,7 +2369,7 @@
       "hidden": false,
       "role": "interior",
       "interior": "map_spaceport_rep_level_02",
-      "display_name": "Nar Shaddaa: Deucalon Spaceport Overlook"
+      "display_name": "Nar Shaddaa: Spaceport Overlook"
     }
   ],
   "default_zoom": -1

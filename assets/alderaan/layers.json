@@ -20,7 +20,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [569, -2240]
         },
         {
           "id": "iraida",
@@ -31,7 +32,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [242, 1526]
         },
         {
           "id": "bolraida",
@@ -42,7 +44,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1053, -621]
         },
         {
           "id": "thranta",
@@ -53,7 +56,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-414, -205]
         }
       ]
     },
@@ -72,7 +76,7 @@
           "id": "noble_houses",
           "name": "Noble Houses",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -82,13 +86,26 @@
             207,
             -1301
           ],
-          "interior": "map_hub1_spaceport_imp_entrance_top"
+          "interior": "map_hub1_spaceport_imp_entrance"
+        },
+        {
+          "id": "noble_houses_republic",
+          "name": "Noble Houses",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [-1482, 1384],
+          "interior": "map_hub1rg_spaceport"
         },
         {
           "id": "history_of_alderaan",
           "name": "History of Alderaan",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
@@ -98,6 +115,18 @@
             1342,
             1794
           ]
+        },
+        {
+          "id": "history_of_alderaan_imperial",
+          "name": "History of Alderaan",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [697, -2639]
         },
         {
           "id": "battle_of_alderaan",
@@ -127,7 +156,8 @@
           "coord": [
             -2413,
             -405
-          ]
+          ],
+          "interior": "map_hub4_int_panteer"
         },
         {
           "id": "joiners_and_the_killik_hive_mind",
@@ -139,10 +169,19 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            807,
-            -2105
-          ]
+          "coord": [1094, 1494]
+        },
+        {
+          "id": "joiners_and_the_killik_hive_mind_2",
+          "name": "Joiners and the Killik Hive Mind",
+          "level": 0,
+          "faction": "shared",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [807, -2105]
         }
       ]
     },
@@ -178,7 +217,7 @@
             -2369,
             -692
           ],
-          "interior": "map_hub4_int_panteer"
+          "interior": "map_hub4_int_panteer_holo"
         },
         {
           "id": "classic_republic_datacron_located_sunny_vale",

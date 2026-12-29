@@ -15,31 +15,31 @@
           "id": "kaeden_ta_kor",
           "name": "Kaeden Ta'kor",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
           ],
-          "coord": [3468, -3554]
+          "coord": [3466, -3539]
         },
         {
           "id": "kallik_kan",
           "name": "Kallik Kan",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
           ],
-          "coord": [-3744, -3276]
+          "coord": [-3701, -3294]
         },
         {
           "id": "exchange_tech_monster",
           "name": "Exchange Tech-Monster",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -51,7 +51,7 @@
           "id": "kaemon_zahor",
           "name": "Kaemon Zahor",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -63,7 +63,7 @@
           "id": "varus_logan",
           "name": "Varus Logan",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -87,7 +87,7 @@
           "id": "karo_dunder",
           "name": "Karo Dunder",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -99,13 +99,14 @@
           "id": "kallakar_the_savage",
           "name": "Kallakar the Savage",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
           ],
-          "coord": [-2431, -1642]
+          "coord": [-2431, -1642],
+          "interior": "map_spaceport_rep_level_02"
         }
       ]
     },
@@ -121,26 +122,17 @@
       "show_labels": true,
       "markers": [
         {
-          "id": "gundark",
-          "name": "Gundark",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
           "id": "vrblther",
           "name": "Vrblther",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [4319, 192],
+          "interior": "map_hub4_imp_green_power_station_heroic"
         }
       ]
     },
@@ -159,7 +151,7 @@
           "id": "the_spice_business",
           "name": "The Spice Business",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
@@ -171,10 +163,22 @@
           ]
         },
         {
+          "id": "the_spice_business_imperial",
+          "name": "The Spice Business",
+          "level": 0,
+          "faction": "imperial",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [1306, 2648]
+        },
+        {
           "id": "data_slicing",
           "name": "Data Slicing",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -186,10 +190,22 @@
           ]
         },
         {
+          "id": "data_slicing_republic",
+          "name": "Data Slicing",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [-3288, -3074]
+        },
+        {
           "id": "slave_trading_on_nar_shaddaa",
           "name": "Slave Trading on Nar Shaddaa",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -199,6 +215,18 @@
             1255,
             -2779
           ]
+        },
+        {
+          "id": "slave_trading_on_nar_shaddaa_republic",
+          "name": "Slave Trading on Nar Shaddaa",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [2458, 3156]
         }
       ]
     },
@@ -244,8 +272,7 @@
           "coord": [
             -489,
             -2394
-          ],
-          "interior": "map_hub1_promenade_casino_republic_high_roller"
+          ]
         },
         {
           "id": "classic_republic_bruan_located_imp_intelligence_gadget_warehouse",
@@ -329,7 +356,7 @@
             -2413,
             -1779
           ],
-          "interior": "map_spaceport_imp_level_02"
+          "interior": "map_spaceport_rep_level_02"
         },
         {
           "id": "expert_republic_kallik_kan",
@@ -337,7 +364,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [-3744, -3276]
+          "coord": [-3701, -3294]
         },
         {
           "id": "expert_republic_kaeden_ta_kor",
@@ -345,7 +372,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [3468, -3554]
+          "coord": [3466, -3539]
         },
         {
           "id": "expert_republic_kallakar_the_savage",
@@ -353,7 +380,8 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [-2431, -1642]
+          "coord": [-2431, -1642],
+          "interior": "map_spaceport_rep_level_02"
         },
         {
           "id": "expert_republic_security_room_breached",

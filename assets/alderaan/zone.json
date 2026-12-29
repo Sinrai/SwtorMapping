@@ -1488,19 +1488,6 @@
       "display_name": "Castle Panteer"
     },
     {
-      "name": "map_hub4_int_panteer_balcony",
-      "image": "maps/map_hub4_int_panteer_balcony.png",
-      "bounds": [
-        [-252.220703125, 33.77300262451172],
-        [-236.18310546875, 49.81060028076172]
-      ],
-      "draw_priority": 0,
-      "hidden": false,
-      "role": "interior",
-      "interior": "map_hub4_int_panteer_balcony",
-      "display_name": "Castle Panteer Mezzanine"
-    },
-    {
       "name": "map_hub4_int_panteer_holo",
       "image": "maps/map_hub4_int_panteer_holo.png",
       "bounds": [
@@ -1510,7 +1497,7 @@
       "draw_priority": 0,
       "hidden": false,
       "role": "interior",
-      "interior": "map_hub4_int_panteer",
+      "interior": "map_hub4_int_panteer_holo",
       "display_name": "Castle Panteer Holo Archives"
     },
     {
@@ -1523,8 +1510,21 @@
       "draw_priority": 0,
       "hidden": false,
       "role": "interior",
-      "interior": "map_hub4_int_panteer",
+      "interior": "map_hub4_int_panteer_lower",
       "display_name": "Castle Panteer Throne Room"
+    },
+    {
+      "name": "map_hub4_int_panteer_balcony",
+      "image": "maps/map_hub4_int_panteer_balcony.png",
+      "bounds": [
+        [-252.220703125, 33.77300262451172],
+        [-236.18310546875, 49.81060028076172]
+      ],
+      "draw_priority": 0,
+      "hidden": false,
+      "role": "interior",
+      "interior": "map_hub4_int_panteer_balcony",
+      "display_name": "Castle Panteer Mezzanine"
     },
     {
       "name": "map_hub4_int_panteer_stairway",

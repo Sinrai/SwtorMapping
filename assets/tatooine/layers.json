@@ -139,14 +139,13 @@
           "id": "polarin_the_war_marshal",
           "name": "Polarin the War Marshal",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
           ],
-          "coord": [2029, -1350],
-          "interior": "map_int_overrun_militia_warehouse_level_2"
+          "coord": [1702, -2158]
         }
       ]
     },
@@ -170,7 +169,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1434, -1638]
         },
         {
           "id": "bantha",
@@ -181,7 +181,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1304, -868]
         },
         {
           "id": "womp_rat",
@@ -192,7 +193,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-645, -1493]
         },
         {
           "id": "dewback",
@@ -203,7 +205,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [875, 676]
         },
         {
           "id": "wraid",
@@ -214,7 +217,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1467, -319]
         },
         {
           "id": "sandtusker",
@@ -225,7 +229,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1787, -1504]
         },
         {
           "id": "reek",
@@ -236,7 +241,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [984, -219]
         },
         {
           "id": "duneclaw",
@@ -247,7 +253,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1959, -625]
         },
         {
           "id": "rill",
@@ -258,18 +265,34 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1506, 551]
         },
         {
           "id": "sand_demon",
           "name": "Sand Demon",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1458, 998],
+          "interior": "map_int_hub2imp_krayt_cave_01"
+        },
+        {
+          "id": "sand_demon_republic",
+          "name": "Sand Demon",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [-937, -1100],
+          "interior": "map_int_hub4_cave_02"
         }
       ]
     },
@@ -303,7 +326,7 @@
           "id": "history_of_tatooine",
           "name": "History of Tatooine",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -316,15 +339,17 @@
           "interior": "map_mosisla_spaceport_main_level_1"
         },
         {
-          "id": "womp_rat_fever",
-          "name": "Womp Rat Fever",
+          "id": "history_of_tatooine_republic",
+          "name": "History of Tatooine",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1686, -3425],
+          "interior": "map_anchor_spaceport_main_level_1"
         },
         {
           "id": "the_sarlacc",
@@ -335,7 +360,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1357, -2034]
         }
       ]
     },
@@ -356,10 +382,7 @@
           "level": 0,
           "faction": "shared",
           "mode": "classic",
-          "coord": [
-            -1359,
-            -2039
-          ]
+          "coord": [-1357, -2034]
         },
         {
           "id": "classic_imperial_kortawa_located_severin_mesa_windfarms",
@@ -367,10 +390,7 @@
           "level": 0,
           "faction": "imperial",
           "mode": "classic",
-          "coord": [
-            1972,
-            571
-          ]
+          "coord": [1973, 557]
         },
         {
           "id": "classic_republic_kortawa_found_severin_mesa_windfarms",
@@ -378,10 +398,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "classic",
-          "coord": [
-            1972,
-            571
-          ]
+          "coord": [1973, 557]
         },
         {
           "id": "expert_imperial_kortawa_the_hunt_master",

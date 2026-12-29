@@ -69,7 +69,7 @@
             "classic",
             "expert"
           ],
-          "coord": [-683, 1422]
+          "coord": [-792, 1315]
         }
       ]
     },
@@ -93,7 +93,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-941, 450]
         },
         {
           "id": "bormu",
@@ -104,7 +105,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1261, 1271]
         },
         {
           "id": "mutated_colicoid",
@@ -115,7 +117,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1254, 124]
         },
         {
           "id": "wingmaw",
@@ -126,7 +129,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1038, 1403]
         }
       ]
     },
@@ -150,7 +154,9 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-927, 1527],
+          "interior": "map_int_okara_droid_factory_fl02"
         },
         {
           "id": "balmorran_pollution",

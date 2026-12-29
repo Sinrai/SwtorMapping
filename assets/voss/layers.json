@@ -24,8 +24,8 @@
           "coord": [-893, -1276]
         },
         {
-          "id": "qusak",
-          "name": "Qusak",
+          "id": "qusak_sorak",
+          "name": "Qusak & Sorak",
           "level": 0,
           "faction": "shared",
           "modes": [
@@ -33,7 +33,7 @@
             "classic",
             "expert"
           ],
-          "coord": [2000, -638]
+          "coord": [2002, -650]
         },
         {
           "id": "vrakus",
@@ -46,18 +46,6 @@
             "expert"
           ],
           "coord": [-1194, -127]
-        },
-        {
-          "id": "zukkus",
-          "name": "Zukkus",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ],
-          "coord": [881, 485]
         },
         {
           "id": "kalahk_the_hunter",
@@ -129,7 +117,8 @@
             "classic",
             "expert"
           ],
-          "coord": [1332, -2735]
+          "coord": [1332, -2735],
+          "interior": "map_h2r2_damn_entrance_01"
         },
         {
           "id": "brakka_the_inquisitor",
@@ -168,8 +157,8 @@
           "coord": [-265, -2197]
         },
         {
-          "id": "krakkus",
-          "name": "Krakkus",
+          "id": "krakkus_zukkus",
+          "name": "Krakkus & Zukkus",
           "level": 0,
           "faction": "shared",
           "modes": [
@@ -177,7 +166,7 @@
             "classic",
             "expert"
           ],
-          "coord": [873, 463]
+          "coord": [877, 474]
         },
         {
           "id": "krukal_gormak_seer",
@@ -201,20 +190,8 @@
             "classic",
             "expert"
           ],
-          "coord": [2292, -90],
+          "coord": [2253, -77],
           "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
-        },
-        {
-          "id": "sorak",
-          "name": "Sorak",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ],
-          "coord": [2003, -663]
         },
         {
           "id": "kanis",
@@ -239,7 +216,7 @@
             "expert"
           ],
           "coord": [2169, -134],
-          "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
+          "interior": "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2"
         },
         {
           "id": "vitrous_the_vile",
@@ -287,7 +264,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [296, -839]
         },
         {
           "id": "mawvorr",
@@ -298,7 +276,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [686, 375]
         },
         {
           "id": "cyberbeasts",
@@ -309,7 +288,9 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [827, 1509],
+          "interior": "map_voss_naturalcave_bestiary"
         },
         {
           "id": "shaclaw",
@@ -320,7 +301,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1147, -271]
         }
       ]
     },
@@ -624,7 +606,7 @@
           "faction": "republic",
           "mode": "expert",
           "coord": [2169, -134],
-          "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
+          "interior": "map_h4g_interior_poi5a_imp_dark_heart_spy_hall2"
         },
         {
           "id": "expert_republic_kurik_the_defiler",
@@ -648,23 +630,16 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [1332, -2735]
+          "coord": [1332, -2735],
+          "interior": "map_h2r2_damn_entrance_01"
         },
         {
-          "id": "expert_republic_sorak",
-          "name": "Sorak",
+          "id": "expert_republic_qusak_sorak",
+          "name": "Qusak & Sorak",
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [2003, -663]
-        },
-        {
-          "id": "expert_republic_qusak",
-          "name": "Qusak",
-          "level": 0,
-          "faction": "republic",
-          "mode": "expert",
-          "coord": [2000, -638]
+          "coord": [2002, -650]
         },
         {
           "id": "expert_republic_tittus_the_destroyer",
@@ -675,20 +650,12 @@
           "coord": [583, -652]
         },
         {
-          "id": "expert_republic_zukkus",
-          "name": "Zukkus",
+          "id": "expert_republic_krakkus_zukkus",
+          "name": "Krakkus & Zukkus",
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [881, 485]
-        },
-        {
-          "id": "expert_republic_krakkus",
-          "name": "Krakkus",
-          "level": 0,
-          "faction": "republic",
-          "mode": "expert",
-          "coord": [873, 463]
+          "coord": [877, 474]
         },
         {
           "id": "expert_republic_zrak_the_twisted",
@@ -704,7 +671,7 @@
           "level": 0,
           "faction": "republic",
           "mode": "expert",
-          "coord": [2292, -90],
+          "coord": [2253, -77],
           "interior": "map_h4g_interior_poi5b_rep_dark_heart_entrance_hall"
         },
         {

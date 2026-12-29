@@ -2,7 +2,7 @@
   {
     "name": "bind_point_poi01_imperial_outpost_emp.mpn",
     "type": "quicktravel",
-    "position": [208.940307617, 24.892999649],
+    "position": [2089, 249],
     "angle": 0.0,
     "template": "mpn.daily_area.ziost.bind_point.bind_point_poi01_imperial_outpost_emp",
     "display_name": "GSI Orbital Station",
@@ -13,7 +13,7 @@
   {
     "name": "bind_point_poi01_imperial_outpost_rep.mpn",
     "type": "quicktravel",
-    "position": [207.932998657, 24.914899826],
+    "position": [2079, 249],
     "angle": 0.0,
     "template": "mpn.daily_area.ziost.bind_point.bind_point_poi01_imperial_outpost_rep",
     "display_name": "GSI Orbital Station",
@@ -24,77 +24,77 @@
   {
     "name": "to_central_district.mpn",
     "type": "maplink",
-    "position": [21.0974006653, 82.4533004761],
+    "position": [211, 825],
     "angle": 0.0,
     "view": "map_cantina",
     "target_view": "outdoor",
-    "target_position": [21.1032009125, 82.0935974121],
+    "target_position": [211, 821],
     "display_name": "Central District"
   },
   {
     "name": "to_cantina.mpn",
     "type": "maplink",
-    "position": [21.1032009125, 82.0935974121],
+    "position": [211, 821],
     "angle": -180.0,
     "view": "outdoor",
     "target_view": "map_cantina",
-    "target_position": [21.0974006653, 82.4533004761],
+    "target_position": [211, 825],
     "display_name": "Cantina"
   },
   {
     "name": "wnkto_peoples_tower_level_3.mpn",
     "type": "maplink",
-    "position": [-231.880004883, -19.404800415],
+    "position": [-2319, -194],
     "angle": 0.0,
     "view": "map_skyscraper_lvl_2",
     "display_name": "People's Tower: Top Level",
     "target_view": "map_skyscraper_lvl_3",
-    "target_position": [-217.419692993, -10.029299736]
+    "target_position": [-2174, -100]
   },
   {
     "name": "wnkto_peoples_tower_level_2.mpn",
     "type": "maplink",
-    "position": [-217.419692993, -10.029299736],
+    "position": [-2174, -100],
     "angle": -90.0,
     "view": "map_skyscraper_lvl_3",
     "display_name": "People's Tower: Level 2",
     "target_view": "map_skyscraper_lvl_2",
-    "target_position": [-231.880004883, -19.404800415]
+    "target_position": [-2319, -194]
   },
   {
     "name": "to_orbital_station_zone_1.mpn",
     "type": "maplink",
-    "position": [103.537597656, 72.5761032104],
+    "position": [1035, 726],
     "angle": 105.0,
     "view": "outdoor",
     "display_name": "GSI Orbital Station",
     "target_view": "map_space_garage",
-    "target_position": [208.214996338, 19.7416992188]
+    "target_position": [2082, 197]
   },
   {
     "name": "to_landing_zone_1.mpn",
     "type": "maplink",
-    "position": [208.214996338, 19.7416992188],
+    "position": [2082, 197],
     "angle": -30.0,
     "view": "map_space_garage",
     "target_view": "outdoor",
-    "target_position": [175.406005859, -62.4551010132],
+    "target_position": [1754, -625],
     "display_name": "Military Outpost"
   },
   {
     "name": "to_landing_zone_4.mpn",
     "type": "maplink",
-    "position": [208.214996338, 19.7416992188],
+    "position": [2082, 197],
     "angle": -30.0,
     "view": "map_space_garage",
     "display_name": "Ziost",
     "target_view": "outdoor",
-    "target_position": [109.58769989, 38.7491989136]
+    "target_position": [1096, 387]
   },
   {
     "name": "poi_barren_outpost.mpn",
     "type": "maplink",
-    "position": [115.034896851, 33.0783004761],
+    "position": [1150, 331],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Ziost"
@@ -102,47 +102,47 @@
   {
     "name": "to_security_center.mpn",
     "type": "maplink",
-    "position": [15.2711000443, 69.5871963501],
+    "position": [153, 696],
     "angle": -90.0,
     "view": "outdoor",
     "target_view": "map_security_center",
-    "target_position": [14.7229003906, 69.5988998413],
+    "target_position": [147, 696],
     "display_name": "Security Center"
   },
   {
     "name": "to_central_district.mpn",
     "type": "maplink",
-    "position": [14.7229003906, 69.5988998413],
+    "position": [147, 696],
     "angle": 90.0,
     "view": "map_security_center",
     "target_view": "outdoor",
-    "target_position": [15.2711000443, 69.5871963501],
+    "target_position": [153, 696],
     "display_name": "Central District"
   },
   {
     "name": "to_medical_bay.mpn",
     "type": "maplink",
-    "position": [6.19789981842, 82.5949020386],
+    "position": [62, 826],
     "angle": 0.0,
     "view": "outdoor",
     "target_view": "map_medbay",
-    "target_position": [6.1982998848, 82.1598968506],
+    "target_position": [62, 822],
     "display_name": "Medical Bay"
   },
   {
     "name": "to_central_district.mpn",
     "type": "maplink",
-    "position": [6.1982998848, 82.1598968506],
+    "position": [62, 822],
     "angle": 180.0,
     "view": "map_medbay",
     "target_view": "outdoor",
-    "target_position": [6.19789981842, 82.5949020386],
+    "target_position": [62, 826],
     "display_name": "Central District"
   },
   {
     "name": "to_ship.mpn",
     "type": "maplink",
-    "position": [215.315994263, 20.9538002014],
+    "position": [2153, 210],
     "angle": 90.0,
     "view": "map_space_garage",
     "display_name": "Ziost"
@@ -150,7 +150,7 @@
   {
     "name": "to_ship.mpn",
     "type": "maplink",
-    "position": [201.599105835, 20.9487991333],
+    "position": [2016, 209],
     "angle": -90.0,
     "view": "map_space_garage",
     "display_name": "Ziost"
@@ -158,7 +158,7 @@
   {
     "name": "poi_military_outpost.mpn",
     "type": "maplink",
-    "position": [193.459197998, -64.4896011353],
+    "position": [1935, -645],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Military Outpost"
@@ -166,207 +166,207 @@
   {
     "name": "wnkdest_rep_space_garage_garage.mpn",
     "type": "elevator",
-    "position": [208.786193848, 19.7646808624],
+    "position": [2088, 198],
     "angle": 0.0,
     "view": "map_space_garage",
     "display_name": "Military Outpost",
     "target_view": "outdoor",
-    "target_position": [175.406005859, -62.4551010132]
+    "target_position": [1754, -625]
   },
   {
     "name": "to_vehicle_bay.mpn",
     "type": "maplink",
-    "position": [180.709106445, -63.9301986694],
+    "position": [1807, -639],
     "angle": -1.9e-05,
     "view": "map_vehicle_bay_02",
     "target_view": "map_vehicle_bay_01",
-    "target_position": [180.720504761, -63.8956985474],
+    "target_position": [1807, -639],
     "display_name": "Vehicle Bay: Level 1"
   },
   {
     "name": "to_vehicle_bay_floor_2.mpn",
     "type": "maplink",
-    "position": [180.720504761, -63.8956985474],
+    "position": [1807, -639],
     "angle": 180.0,
     "view": "map_vehicle_bay_01",
     "target_view": "map_vehicle_bay_02",
-    "target_position": [180.709106445, -63.9301986694],
+    "target_position": [1807, -639],
     "display_name": "Vehicle Bay: Level 2"
   },
   {
     "name": "to_military_outpost.mpn",
     "type": "maplink",
-    "position": [184.261398315, -65.6632003784],
+    "position": [1843, -657],
     "angle": 90.0,
     "view": "map_vehicle_bay_01",
     "target_view": "outdoor",
-    "target_position": [184.612701416, -65.6689987183],
+    "target_position": [1846, -657],
     "display_name": "Military Outpost"
   },
   {
     "name": "to_vehicle_bay.mpn",
     "type": "maplink",
-    "position": [184.612701416, -65.6689987183],
+    "position": [1846, -657],
     "angle": -90.0,
     "view": "outdoor",
     "target_view": "map_vehicle_bay_01",
-    "target_position": [184.261398315, -65.6632003784],
+    "target_position": [1843, -657],
     "display_name": "Vehicle Bay: Level 1"
   },
   {
     "name": "to_military_outpost.mpn",
     "type": "maplink",
-    "position": [200.180496216, -72.2247009277],
+    "position": [2002, -722],
     "angle": -180.0,
     "view": "map_armory",
     "target_view": "outdoor",
-    "target_position": [200.196792603, -71.8061981201],
+    "target_position": [2002, -718],
     "display_name": "Military Outpost"
   },
   {
     "name": "to_armory.mpn",
     "type": "maplink",
-    "position": [200.196792603, -71.8061981201],
+    "position": [2002, -718],
     "angle": 0.0,
     "view": "outdoor",
     "target_view": "map_armory",
-    "target_position": [200.180496216, -72.2247009277],
+    "target_position": [2002, -722],
     "display_name": "Armory"
   },
   {
     "name": "to_admin_office.mpn",
     "type": "maplink",
-    "position": [209.405899048, -51.9411010742],
+    "position": [2094, -519],
     "angle": 135.0,
     "view": "outdoor",
     "target_view": "map_admin",
-    "target_position": [209.686706543, -51.6627006531],
+    "target_position": [2097, -517],
     "display_name": "Administration Office"
   },
   {
     "name": "to_military_outpost.mpn",
     "type": "maplink",
-    "position": [209.686706543, -51.6627006531],
+    "position": [2097, -517],
     "angle": -45.0,
     "view": "map_admin",
     "target_view": "outdoor",
-    "target_position": [209.405899048, -51.9411010742],
+    "target_position": [2094, -519],
     "display_name": "Military Outpost"
   },
   {
     "name": "to_peoples_tower_level_1.mpn",
     "type": "maplink",
-    "position": [-214.95640564, -9.80249977112],
+    "position": [-2150, -98],
     "angle": -90.0,
     "view": "outdoor",
     "target_view": "map_skyscraper_lvl_1",
-    "target_position": [-215.324005127, -9.80539989471],
+    "target_position": [-2153, -98],
     "display_name": "People's Tower: Level 1"
   },
   {
     "name": "to_peoples_tower_exterior.mpn",
     "type": "maplink",
-    "position": [-215.324005127, -9.80539989471],
+    "position": [-2153, -98],
     "angle": 90.0,
     "view": "map_skyscraper_lvl_1",
     "target_view": "outdoor",
-    "target_position": [-214.95640564, -9.80249977112],
+    "target_position": [-2150, -98],
     "display_name": "People's Tower Plaza"
   },
   {
     "name": "to_peoples_tower_level_2.mpn",
     "type": "maplink",
-    "position": [-219.539993286, 1.64059996605],
+    "position": [-2195, 16],
     "angle": -180.0,
     "view": "map_skyscraper_lvl_1",
     "target_view": "map_skyscraper_lvl_2",
-    "target_position": [-219.501205444, 1.47839999199],
+    "target_position": [-2195, 15],
     "display_name": "People's Tower: Level 2"
   },
   {
     "name": "to_peoples_tower_level_1.mpn",
     "type": "maplink",
-    "position": [-219.501205444, 1.47839999199],
+    "position": [-2195, 15],
     "angle": -180.0,
     "view": "map_skyscraper_lvl_2",
     "target_view": "map_skyscraper_lvl_1",
-    "target_position": [-219.539993286, 1.64059996605],
+    "target_position": [-2195, 16],
     "display_name": "People's Tower: Level 1"
   },
   {
     "name": "to_orbital_station_zone_1.mpn",
     "type": "maplink",
-    "position": [22.0463008881, 71.9063034058],
+    "position": [220, 719],
     "angle": 90.0,
     "view": "outdoor",
     "display_name": "GSI Orbital Station",
     "target_view": "map_space_garage",
-    "target_position": [208.214996338, 19.7416992188]
+    "target_position": [2082, 197]
   },
   {
     "name": "to_orbital_station_zone_1.mpn",
     "type": "maplink",
-    "position": [-206.365493774, 12.7138004303],
+    "position": [-2064, 127],
     "angle": 90.0,
     "view": "outdoor",
     "display_name": "GSI Orbital Station",
     "target_view": "map_space_garage",
-    "target_position": [208.214996338, 19.7416992188]
+    "target_position": [2082, 197]
   },
   {
     "name": "to_landing_zone_3.mpn",
     "type": "maplink",
-    "position": [208.214996338, 19.7416992188],
+    "position": [2082, 197],
     "angle": -30.0,
     "view": "map_space_garage",
     "display_name": "Landing Zone",
     "target_view": "outdoor",
-    "target_position": [103.537597656, 72.5761032104]
+    "target_position": [1035, 726]
   },
   {
     "name": "to_orbital_station_zone_1.mpn",
     "type": "maplink",
-    "position": [175.406005859, -62.4551010132],
+    "position": [1754, -625],
     "angle": -180.0,
     "view": "outdoor",
     "display_name": "GSI Orbital Station",
     "target_view": "map_space_garage",
-    "target_position": [208.214996338, 19.7416992188]
+    "target_position": [2082, 197]
   },
   {
     "name": "text_shuttle.mpn",
     "type": "maplink",
-    "position": [209.473098755, 19.966999054],
+    "position": [2095, 200],
     "angle": 0.0,
     "view": "map_space_garage",
     "display_name": "Military Outpost",
     "target_view": "outdoor",
-    "target_position": [175.406005859, -62.4551010132]
+    "target_position": [1754, -625]
   },
   {
     "name": "to_landing_zone_2.mpn",
     "type": "maplink",
-    "position": [208.214996338, 19.7416992188],
+    "position": [2082, 197],
     "angle": -30.0,
     "view": "map_space_garage",
     "display_name": "Central District",
     "target_view": "outdoor",
-    "target_position": [22.0463008881, 71.9063034058]
+    "target_position": [220, 719]
   },
   {
     "name": "to_orbital_station_zone_4.mpn",
     "type": "maplink",
-    "position": [109.58769989, 38.7491989136],
+    "position": [1096, 387],
     "angle": 180.0,
     "view": "outdoor",
     "display_name": "GSI Orbital Station",
     "target_view": "map_space_garage",
-    "target_position": [208.214996338, 19.7416992188]
+    "target_position": [2082, 197]
   },
   {
     "name": "poi_landing_zone.mpn",
     "type": "maplink",
-    "position": [102.699897766, 76.6792984009],
+    "position": [1027, 767],
     "angle": 0.0,
     "view": "outdoor",
     "display_name": "Landing Zone"

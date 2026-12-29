@@ -73,7 +73,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [73, -1530]
         },
         {
           "id": "rancor",
@@ -84,7 +85,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-987, 1495]
         },
         {
           "id": "lurker",
@@ -95,7 +97,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [1001, 1068]
         },
         {
           "id": "acklay",
@@ -106,7 +109,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-315, 528]
         },
         {
           "id": "baspoor_glider",
@@ -117,7 +121,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [477, 891]
         },
         {
           "id": "varactyl",
@@ -128,7 +133,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-146, 1432]
         }
       ]
     },
@@ -255,12 +261,13 @@
           "id": "the_infinite_empire",
           "name": "The Infinite Empire",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-258, -3208]
         },
         {
           "id": "history_of_belsavis_prison",
@@ -279,17 +286,6 @@
           "interior": "map_hub4_republic_prisoner"
         },
         {
-          "id": "the_world_razer",
-          "name": "The World Razer",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
           "id": "mind_trap",
           "name": "Mind Trap",
           "level": 0,
@@ -302,8 +298,7 @@
           "coord": [
             199,
             -2831
-          ],
-          "interior": "map_hub4_red2_int_naturalcave_poi2"
+          ]
         },
         {
           "id": "belsavis_prison_personnel",

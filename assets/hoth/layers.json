@@ -86,9 +86,9 @@
           ]
         },
         {
-          "id": "jon_brygies",
-          "name": "Jon Brygies",
-          "coord": [2784, -562],
+          "id": "brygies",
+          "name": "Jon and Stev Brygies",
+          "coord": [2784, -563],
           "level": 0,
           "faction": "imperial",
           "modes": [
@@ -97,18 +97,7 @@
             "expert"
           ]
         },
-        {
-          "id": "stev_brygies",
-          "name": "Stev Brygies",
-          "coord": [2784, -564],
-          "level": 0,
-          "faction": "imperial",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
+
         {
           "id": "xesh_squad_commander",
           "name": "Xesh Squad Commander",
@@ -167,7 +156,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-1643, -828]
         },
         {
           "id": "pantran_whitefang",
@@ -178,7 +168,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [828, -77]
         },
         {
           "id": "skel",
@@ -189,7 +180,9 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-3206, -15],
+          "interior": "map_hub2_red_int_ice_cave_a"
         },
         {
           "id": "tauntaun",
@@ -200,7 +193,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-2800, 1158]
         },
         {
           "id": "wampa",
@@ -211,7 +205,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-2835, -69]
         }
       ]
     },
@@ -250,17 +245,7 @@
             "expert"
           ]
         },
-        {
-          "id": "imperial_war_strategy_quagmires",
-          "name": "Imperial War Strategy: Quagmires",
-          "level": 0,
-          "faction": "imperial",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
+
         {
           "id": "keeping_warm",
           "name": "Keeping Warm: Do's and Don'ts",
@@ -313,7 +298,7 @@
         {
           "id": "classic_zakxon_gewchi_camp",
           "name": "Zakxon Gewchi's Hidden Camp",
-          "coord": [-1581, 795],
+          "coord": [-1582, 795],
           "level": 0,
           "faction": "shared",
           "mode": "classic"
@@ -390,8 +375,7 @@
           "coord": [538, 1018],
           "level": 0,
           "faction": "imperial",
-          "mode": "expert",
-          "interior": "map_hub3_green_int_shared_room_10_access"
+          "mode": "expert"
         },
         {
           "id": "expert_republic_zakxon_gewchi",

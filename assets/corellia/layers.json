@@ -27,7 +27,7 @@
           "id": "prototype_rk_4_sentinel",
           "name": "Prototype Rk-4 Sentinel",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -136,17 +136,6 @@
           ]
         },
         {
-          "id": "first_class_corellian_bloodstripes",
-          "name": "First-Class Corellian Bloodstripes",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
           "id": "a_culture_of_freedom",
           "name": "A Culture of Freedom",
           "level": 0,
@@ -195,7 +184,7 @@
           "id": "the_rocket_tram_system",
           "name": "The Rocket Tram System",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -207,15 +196,16 @@
           ]
         },
         {
-          "id": "medal_of_imperial_glory",
-          "name": "Medal of Imperial Glory",
+          "id": "the_rocket_tram_system_republic",
+          "name": "The Rocket Tram System",
           "level": 0,
-          "faction": "shared",
+          "faction": "republic",
           "modes": [
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [598, 947]
         },
         {
           "id": "invasion_of_corellia",
@@ -251,7 +241,7 @@
           "id": "starship_manufacturing",
           "name": "Starship Manufacturing",
           "level": 0,
-          "faction": "shared",
+          "faction": "imperial",
           "modes": [
             "normal",
             "classic",
@@ -261,6 +251,18 @@
             -1787,
             3279
           ]
+        },
+        {
+          "id": "starship_manufacturing_republic",
+          "name": "Starship Manufacturing",
+          "level": 0,
+          "faction": "republic",
+          "modes": [
+            "normal",
+            "classic",
+            "expert"
+          ],
+          "coord": [823, 1182]
         }
       ]
     },
@@ -292,10 +294,7 @@
           "level": 0,
           "faction": "shared",
           "mode": "classic",
-          "coord": [
-            1175,
-            -1781
-          ]
+          "coord": [1172, -1787]
         },
         {
           "id": "expert_imperial_sam_ryus",

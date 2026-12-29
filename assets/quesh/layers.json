@@ -93,7 +93,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [639, 1165]
         },
         {
           "id": "trinthan_prowler",
@@ -104,7 +105,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [381, 826]
         },
         {
           "id": "lobel",
@@ -115,7 +117,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-164, 796]
         },
         {
           "id": "harvap",
@@ -126,7 +129,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [-75, -350]
         }
       ]
     },
@@ -141,21 +145,7 @@
       },
       "show_labels": true,
       "markers": [
-        {
-          "id": "quesh_venom",
-          "name": "Quesh Venom",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ],
-          "coord": [
-            994,
-            1280
-          ]
-        },
+
         {
           "id": "hutt_neutrality",
           "name": "Hutt Neutrality",
@@ -171,17 +161,7 @@
             -329
           ]
         },
-        {
-          "id": "military_adrenals",
-          "name": "Military Adrenals",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
+
         {
           "id": "the_three_families",
           "name": "The Three Families",
@@ -191,7 +171,9 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [857, -347],
+          "interior": "map_que_int_palace_three_families_top"
         },
         {
           "id": "discovering_quesh_venom",
@@ -208,17 +190,7 @@
             1280
           ]
         },
-        {
-          "id": "atmosphere_of_quesh",
-          "name": "Atmosphere of Quesh",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
+
         {
           "id": "the_quake",
           "name": "The Quake",

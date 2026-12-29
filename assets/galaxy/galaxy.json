@@ -32,7 +32,7 @@
     {"name": "Quesh", "position": [1191, 481], "label": "top", "icon": "planets/quesh.webp", "hidden": false, "zones": [{"slug": "quesh", "name": "Quesh"}]},
     {"name": "Rishi", "position": [1054, 827], "label": "top", "icon": "planets/rishi.webp", "hidden": false, "zones": [{"slug": "rishi", "name": "Rishi"}]},
     {"name": "Ruhnuk", "position": [251, 401], "label": "top", "icon": "planets/ruhnuk.webp", "hidden": true, "zones": []},
-    {"name": "Ryloth", "position": [739, 898], "label": "top", "icon": "planets/ryloth.webp", "hidden": false, "zones": [{"slug": "ryloth", "name": "Ryloth"}]},
+    {"name": "Ryloth", "position": [739, 898], "label": "top", "icon": "planets/ryloth.webp", "hidden": true, "zones": [{"slug": "ryloth", "name": "Ryloth"}]},
     {"name": "Taris", "position": [1010, 253], "label": "top", "icon": "planets/taris.webp", "hidden": false, "zones": [{"slug": "tarisimp", "name": "Imperial"}, {"slug": "tarisrep", "name": "Republic"}]},
     {"name": "Tatooine", "position": [882, 863], "label": "top", "icon": "planets/tatooine.webp", "hidden": false, "zones": [{"slug": "tatooine", "name": "Tatooine"}]},
     {"name": "Tython", "position": [687, 346], "label": "top", "icon": "planets/tython.webp", "hidden": false, "zones": [{"slug": "tython", "name": "Tython"}]},

@@ -132,8 +132,7 @@
             "classic",
             "expert"
           ],
-          "coord": [520, -487],
-          "interior": "map_outpost_lower"
+          "coord": [300, -446]
         },
         {
           "id": "imperial_mine_captain",
@@ -145,10 +144,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            191,
-            1031
-          ],
+          "coord": [52, 1070],
           "interior": "map_mine"
         },
         {
@@ -185,10 +181,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -406,
-            589
-          ],
+          "coord": [-363, 612],
           "interior": "map_lord_loyat"
         },
         {
@@ -225,10 +218,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            791,
-            -197
-          ]
+          "coord": [781, -142]
         },
         {
           "id": "jedi_armsmaster",
@@ -252,7 +242,7 @@
             "classic",
             "expert"
           ],
-          "coord": [591, 569]
+          "coord": [681, 600]
         },
         {
           "id": "jedi_blademaster",
@@ -264,11 +254,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            1052,
-            -77
-          ],
-          "interior": "map_garage_imperial_lobby"
+          "coord": [1052, -77]
         },
         {
           "id": "republic_major",
@@ -316,8 +302,7 @@
             "classic",
             "expert"
           ],
-          "coord": [25, 70],
-          "interior": "map_republic_waystation"
+          "coord": [7, 248]
         },
         {
           "id": "duros_veteran",
@@ -365,7 +350,7 @@
             "classic",
             "expert"
           ],
-          "coord": [499, 564]
+          "coord": [637, 676]
         },
         {
           "id": "republic_sergeant",
@@ -377,10 +362,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -217,
-            45
-          ],
+          "coord": [-203, 61],
           "interior": "map_republic_research"
         },
         {
@@ -393,10 +375,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            221,
-            -187
-          ]
+          "coord": [27, -122]
         },
         {
           "id": "jedi_sentinel",
@@ -408,56 +387,7 @@
             "classic",
             "expert"
           ],
-          "coord": [
-            -1645,
-            578
-          ]
-        }
-      ]
-    },
-    {
-      "id": "beastmaster",
-      "name": "Beastmaster",
-      "enabled": false,
-      "marker": {
-        "type": "circle",
-        "size": 5,
-        "color": "#2ecc71"
-      },
-      "show_labels": true,
-      "markers": [
-        {
-          "id": "asharl_panther",
-          "name": "Asharl Panther",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
-          "id": "bogwing",
-          "name": "Bogwing",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
-          "id": "kath_hound",
-          "name": "Kath Hound",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
+          "coord": [58, 219]
         }
       ]
     },
@@ -481,7 +411,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [90, 595]
         },
         {
           "id": "stealth_technology_and_warfare",
@@ -522,7 +453,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [127, 857]
         },
         {
           "id": "pilgrimages_to_ilum",
@@ -533,7 +465,8 @@
             "normal",
             "classic",
             "expert"
-          ]
+          ],
+          "coord": [667, -349]
         }
       ]
     },

@@ -50,74 +50,6 @@
       ]
     },
     {
-      "id": "beastmaster",
-      "name": "Beastmaster",
-      "enabled": false,
-      "marker": {
-        "type": "circle",
-        "size": 5,
-        "color": "#2ecc71"
-      },
-      "show_labels": true,
-      "markers": [
-        {
-          "id": "nexu",
-          "name": "Nexu",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
-          "id": "rakghoul",
-          "name": "Rakghoul",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
-          "id": "ferrazid_hound",
-          "name": "Ferrazid Hound",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
-          "id": "nekghoul",
-          "name": "Nekghoul",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        },
-        {
-          "id": "bogstalker",
-          "name": "Bogstalker",
-          "level": 0,
-          "faction": "shared",
-          "modes": [
-            "normal",
-            "classic",
-            "expert"
-          ]
-        }
-      ]
-    },
-    {
       "id": "loremaster",
       "name": "Loremaster",
       "enabled": false,
@@ -141,7 +73,8 @@
           "coord": [
             -445,
             -361
-          ]
+          ],
+          "interior": "map_int_hub3_dynamet_general_lvl2"
         },
         {
           "id": "republic_reconstruction",
@@ -172,7 +105,7 @@
             808,
             -148
           ],
-          "interior": "map_int_hub4_the_vault"
+          "interior": "map_int_hub4_transport_station5"
         },
         {
           "id": "taris_pre_bombardment",
@@ -242,7 +175,7 @@
             -401,
             -355
           ],
-          "interior": "map_int_hub3_dynamet_general"
+          "interior": "map_int_hub3_dynamet_general_lvl3"
         },
         {
           "id": "classic_imperial_master_berr_found_republic_resettlement_zone",
